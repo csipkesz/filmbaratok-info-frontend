@@ -8,6 +8,23 @@
   "releaseDate": "2024-03-07T00:00:00.000Z",
   "topics": [
     {
+      "id": "0b2a5e61-8753-4c16-9adb-b02bde10e455",
+      "title": "Úriemberek (1-2. évad)",
+      "subtitle": "1-2. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Úriemberek (1-2. évad)",
+        "youtubeId": "1Xu1OSWBV48",
+        "thumbnailUrl": "https://i.ytimg.com/vi/1Xu1OSWBV48/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1794428135000,
+        "participants": []
+      }
+    },
+    {
       "id": "962a96e1-47c3-4404-917f-d422c4e3c58c",
       "title": "Úriemberek",
       "subtitle": null,

@@ -8,23 +8,6 @@
   "releaseDate": "2025-03-04T00:00:00.000Z",
   "topics": [
     {
-      "id": "00e0ea1c-fd4c-49b2-a5a8-901c73047b0a",
-      "title": "Daredevil - Újjászületés (2. évad)",
-      "subtitle": "2. évad",
-      "timestampString": null,
-      "timestampInSeconds": 0,
-      "isSpoiler": false,
-      "content": {
-        "category": "EXPRESS",
-        "title": "Filmbarátok Expressz: Daredevil - Újjászületés (2. évad)",
-        "youtubeId": "NhoWH4zwDZo",
-        "thumbnailUrl": "https://i.ytimg.com/vi/NhoWH4zwDZo/hqdefault.jpg",
-        "durationInMinutes": 0,
-        "releaseDate": 1779638406000,
-        "participants": []
-      }
-    },
-    {
       "id": "5cc89155-66d9-4560-bc28-45a60bbd1e26",
       "title": "Daredevil: Újjászületés (1. évad)",
       "subtitle": "1. évad",
@@ -38,6 +21,23 @@
         "thumbnailUrl": "https://i.ytimg.com/vi/XjVNzKlQuSA/hqdefault.jpg",
         "durationInMinutes": 0,
         "releaseDate": 1746895999000,
+        "participants": []
+      }
+    },
+    {
+      "id": "a190a35b-394e-4c6c-8638-ef706dddf0ef",
+      "title": "Daredevil - Újjászületés (2. évad)",
+      "subtitle": "2. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Daredevil - Újjászületés (2. évad)",
+        "youtubeId": "NhoWH4zwDZo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/NhoWH4zwDZo/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1779638406000,
         "participants": []
       }
     }

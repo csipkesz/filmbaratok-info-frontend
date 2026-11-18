@@ -1067,6 +1067,20 @@
     "participants": []
   },
   {
+    "id": "1e2506f7-a685-4c60-9897-ea0a7572431b",
+    "title": "Filmbarátok Podcast #338",
+    "category": "PODCAST",
+    "youtubeId": "4AkitPW8b2s",
+    "thumbnailUrl": "https://i.ytimg.com/vi/4AkitPW8b2s/hqdefault.jpg",
+    "releaseDate": "2026-11-17",
+    "participants": [
+      "freddyD",
+      "Blacksheep",
+      "Márk",
+      "Gergő"
+    ]
+  },
+  {
     "id": "1e26e346-88aa-40fa-b341-08b71dda3e26",
     "title": "Filmbarátok Expressz: Szeretlek, most halj meg",
     "category": "EXPRESS",
@@ -1402,6 +1416,15 @@
     "youtubeId": "gcnQDiEsauA",
     "thumbnailUrl": "https://i.ytimg.com/vi/gcnQDiEsauA/hqdefault.jpg",
     "releaseDate": "2020-05-19",
+    "participants": []
+  },
+  {
+    "id": "281c0b21-6a92-48e6-8bfd-b27a4035021c",
+    "title": "Filmbarátok Expressz: Úriemberek (1-2. évad)",
+    "category": "EXPRESS",
+    "youtubeId": "1Xu1OSWBV48",
+    "thumbnailUrl": "https://i.ytimg.com/vi/1Xu1OSWBV48/hqdefault.jpg",
+    "releaseDate": "2026-11-11",
     "participants": []
   },
   {
@@ -7354,6 +7377,15 @@
     "youtubeId": "OqNSThtiPvY",
     "thumbnailUrl": "https://i.ytimg.com/vi/OqNSThtiPvY/hqdefault.jpg",
     "releaseDate": "2018-03-10",
+    "participants": []
+  },
+  {
+    "id": "fcf58090-3973-4978-b067-9a364204f8c5",
+    "title": "Filmbarátok Expressz: Elfelejtett sziget",
+    "category": "EXPRESS",
+    "youtubeId": "-YA2eT_TJhI",
+    "thumbnailUrl": "https://i.ytimg.com/vi/-YA2eT_TJhI/hqdefault.jpg",
+    "releaseDate": "2026-11-06",
     "participants": []
   },
   {

@@ -1,0 +1,45 @@
+{
+  "id": "f7808766-491e-477b-bc44-c96248fc0e61",
+  "title": "Godzilla Minus Zero",
+  "originalTitle": "ゴジラ-0.0",
+  "overview": "A háború utáni Japán romjai között a múlt sebei tovább gyógyulnak, amikor ismét felbukkan a pusztító Godzilla, és az embereknek ezúttal is szembe kell nézniük a túlélés, a gyász és az újjáépítés könyörtelen próbájával, miközben egy maroknyi túlélőnek mindent felül kell vizsgálnia, amit a reményről és az önfeláldozásról gondolt.",
+  "backdropPath": "/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+  "posterPath": "/zpcoFlZwyLnBt7bb5wmvGDCdg06.jpg",
+  "releaseDate": "2026-11-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5869a471-6c61-415c-91a0-c1d8f9f973c9",
+      "title": "Godzilla Minus Zero",
+      "subtitle": null,
+      "timestampString": "02:18:45",
+      "timestampInSeconds": 8325,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #338",
+        "youtubeId": "4AkitPW8b2s",
+        "thumbnailUrl": "https://i.ytimg.com/vi/4AkitPW8b2s/hqdefault.jpg",
+        "durationInMinutes": 240,
+        "releaseDate": 1794944128000,
+        "participants": [
+          {
+            "id": "095dedfe-6a52-491f-963d-88e8794b004b",
+            "name": "freddyD"
+          },
+          {
+            "id": "62efbaa4-1f6e-4ec8-bfd4-d193bde90839",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "bc2d6299-bc87-440a-8f97-6641a57b6347",
+            "name": "Márk"
+          },
+          {
+            "id": "f5c4bfcc-9259-4e33-96d2-1ab9515ac7f4",
+            "name": "Gergő"
+          }
+        ]
+      }
+    }
+  ]
+}

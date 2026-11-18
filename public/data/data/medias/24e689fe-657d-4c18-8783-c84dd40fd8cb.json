@@ -154,6 +154,23 @@
       }
     },
     {
+      "id": "4b2a83fb-6e75-4ce3-a158-685a43012cf8",
+      "title": "The Walking Dead (1. évad)",
+      "subtitle": "1. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: The Walking Dead (1. évad)",
+        "youtubeId": "N21Vfj9YGGE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/N21Vfj9YGGE/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1778518686000,
+        "participants": []
+      }
+    },
+    {
       "id": "5520363a-00d9-4f51-8b49-afb2eaeada61",
       "title": "The Walking Dead 6.évad/1 [SPOILERES]",
       "subtitle": "6.évad/1",
@@ -181,23 +198,6 @@
             "name": "Gergő"
           }
         ]
-      }
-    },
-    {
-      "id": "57e47697-b020-42d9-98da-df670b486657",
-      "title": "The Walking Dead (1. évad)",
-      "subtitle": "1. évad",
-      "timestampString": null,
-      "timestampInSeconds": 0,
-      "isSpoiler": false,
-      "content": {
-        "category": "EXPRESS",
-        "title": "Filmbarátok Expressz: The Walking Dead (1. évad)",
-        "youtubeId": "N21Vfj9YGGE",
-        "thumbnailUrl": "https://i.ytimg.com/vi/N21Vfj9YGGE/hqdefault.jpg",
-        "durationInMinutes": 0,
-        "releaseDate": 1778518686000,
-        "participants": []
       }
     },
     {

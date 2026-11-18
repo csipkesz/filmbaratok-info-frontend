@@ -28,7 +28,7 @@
     "title": "Adsz vagy kapsz",
     "originalTitle": "Trick 'r Treat",
     "posterPath": "/w0nmol4g7n6MFfhfphV7GzHHYjB.jpg",
-    "backdropPath": "/wYI3r4DGKhwjPoDpfPfGdLMrPLt.jpg",
+    "backdropPath": "/7rPwe5T63MT9GfOct0be50pYdAL.jpg",
     "contents": [
       {
         "id": "26b4c7c5-2ea1-41b6-b340-42a70cb373f2",
@@ -52,7 +52,7 @@
     "title": "A Gyűrűk Ura: A hatalom gyűrűi",
     "originalTitle": "The Lord of the Rings: The Rings of Power",
     "posterPath": "/wUJc5W6sM0Zi44LLO8ZV3CphfOq.jpg",
-    "backdropPath": "/achmETPRJZc9QVXsMPgHwYEyNar.jpg",
+    "backdropPath": "/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg",
     "contents": [
       {
         "id": "e9b7489e-8616-4b84-9f43-230dee88cefb",
@@ -291,7 +291,7 @@
     "title": "Nosferatu [2024]",
     "originalTitle": "Nosferatu",
     "posterPath": "/d0B8xDdqBZlzlPEzES8lu5LlNQn.jpg",
-    "backdropPath": "/gprjiZWY43vxSKngMha1wfb5TGG.jpg",
+    "backdropPath": "/2gAStVyyv9C3BSEKhP0a1aM3Qy9.jpg",
     "contents": [
       {
         "id": "ba92b183-6c05-4575-b82c-86d4f040de5d",
@@ -519,7 +519,7 @@
   {
     "id": "033d70d2-5750-4c8b-bfc2-fb8a60bf2a71",
     "title": "Volt egyszer egy Hollywood",
-    "originalTitle": "Once Upon a Time... in Hollywood",
+    "originalTitle": "Once Upon a Time in... Hollywood",
     "posterPath": "/8j58iEBw9pOXFD2L0nt0ZXeHviB.jpg",
     "backdropPath": "/kKTPv9LKKs5L3oO1y5FNObxAPWI.jpg",
     "contents": [
@@ -598,7 +598,7 @@
     "title": "Lámpások",
     "originalTitle": "Lanterns",
     "posterPath": "/jqPelP2DrBj9bFMXlholEphhQSR.jpg",
-    "backdropPath": "/6gqezQJ2mkm4jreWwLyOZy2Vf6i.jpg",
+    "backdropPath": "/wJjnJbVUwPz0GADAgpFt9nWtzUu.jpg",
     "contents": [
       {
         "id": "e75be9e8-7fbc-4044-9428-8718fe6ff86b",
@@ -710,6 +710,30 @@
           "Gergő"
         ],
         "isSpoiler": true
+      }
+    ]
+  },
+  {
+    "id": "03c5fa97-0350-47ae-8b57-cc505cffbbe2",
+    "title": "A massza [1988]",
+    "originalTitle": "The Blob",
+    "posterPath": "/10zzxn9PeGfydbBfZ5fnSwjNnbQ.jpg",
+    "backdropPath": "/v92h7ys8fRuG5pFny7rE24meLLI.jpg",
+    "contents": [
+      {
+        "id": "1e2506f7-a685-4c60-9897-ea0a7572431b",
+        "title": "Filmbarátok Podcast #338",
+        "subtitle": null,
+        "category": "PODCAST",
+        "youtubeId": "4AkitPW8b2s",
+        "timestampInSeconds": 10710,
+        "participants": [
+          "freddyD",
+          "Blacksheep",
+          "Márk",
+          "Gergő"
+        ],
+        "isSpoiler": false
       }
     ]
   },
@@ -1369,7 +1393,7 @@
     "title": "Tony - Egy séf születése",
     "originalTitle": "Tony",
     "posterPath": "/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
-    "backdropPath": "/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
+    "backdropPath": "/krECXoTSBzXezQA7KPPgdV3VBF3.jpg",
     "contents": [
       {
         "id": "80ac9e8d-7665-45ee-8c17-411cdf270279",
@@ -2213,7 +2237,7 @@
     "title": "Kampókéz [2021]",
     "originalTitle": "Candyman",
     "posterPath": "/dqoshZPLNsXlC1qtz5n34raUyrE.jpg",
-    "backdropPath": "/g1cMEQnEptUJ7Sv8SRjWBTTHyMv.jpg",
+    "backdropPath": "/xENKhotB6aYBlnDH2lE0m2y22v1.jpg",
     "contents": [
       {
         "id": "6ac2653c-264d-40f2-bcc2-cd03e2ee5c82",
@@ -2545,8 +2569,8 @@
     "id": "0ce0b71a-685d-4826-bd68-3976bc9d35d5",
     "title": "A mézkirály",
     "originalTitle": "The Rivals of Amziah King",
-    "posterPath": "/3iVDCDS1VwHIm95PjWEPwsfdhaf.jpg",
-    "backdropPath": "/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
+    "posterPath": "/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg",
+    "backdropPath": "/sUPFV7bilTqMRILfbUgpbV4Aj9n.jpg",
     "contents": [
       {
         "id": "00e992fa-c3ff-442e-b855-c295b0d94486",
@@ -4431,7 +4455,7 @@
     "id": "1510737c-2b5e-4ab4-9245-925412ce3475",
     "title": "I origins",
     "originalTitle": "I Origins",
-    "posterPath": "/k9y9RQ5T2qcCALoVVHjIgAxRICb.jpg",
+    "posterPath": "/gPkbUkfVMPu6r4wwCxdqv4sPszy.jpg",
     "backdropPath": "/cr8pv3Iel9T5Z3WTJX5VqvdIpAm.jpg",
     "contents": [
       {
@@ -4689,7 +4713,7 @@
     "title": "Hokum",
     "originalTitle": "Hokum",
     "posterPath": "/x6rHcQFiYcczLQPrmxXPAicm54E.jpg",
-    "backdropPath": "/qY7zVZ7liULhfRoXg4c9Xl83LcR.jpg",
+    "backdropPath": "/1FYdbchGR8WTNlneJ3Pvol5hbGE.jpg",
     "contents": [
       {
         "id": "89e6682b-2dc7-4d4b-a20c-f34c3472b267",
@@ -5367,7 +5391,7 @@
     "title": "Alf",
     "originalTitle": "ALF",
     "posterPath": "/shRed7ZrCRjdIMEYNx2YBVFkkNu.jpg",
-    "backdropPath": "/ebLHsB8wsBnZnNa9UhGAqYeo33B.jpg",
+    "backdropPath": "/rn7TTwCnoGA34vEhZGa2VdplLw4.jpg",
     "contents": [
       {
         "id": "c15a4a8a-0df0-48be-9673-139253de88f6",
@@ -6015,7 +6039,7 @@
     "title": "A hosszú menetelés",
     "originalTitle": "The Long Walk",
     "posterPath": "/wobVTa99eW0ht6c1rNNzLkazPtR.jpg",
-    "backdropPath": "/2dlt9I2ga6hweywz9zsFUz1PVii.jpg",
+    "backdropPath": "/jyghveaMeSnTMFKT2ZebfVymhET.jpg",
     "contents": [
       {
         "id": "6cdddc83-0c9d-413c-815e-af01ff0f61f2",
@@ -6146,6 +6170,30 @@
           "freddyD",
           "Blacksheep",
           "Sorter",
+          "Gergő"
+        ],
+        "isSpoiler": false
+      }
+    ]
+  },
+  {
+    "id": "1e33d6ee-754c-4e39-a050-9325769b8247",
+    "title": "Ali G: Ki lenni én?",
+    "originalTitle": "Ali G: Who Iz I?",
+    "posterPath": "/1qWt2D3CTuTvqUNGbpdZc19dC8l.jpg",
+    "backdropPath": "/h7gas4rrcaSitLgF2ODry3Wz9KZ.jpg",
+    "contents": [
+      {
+        "id": "1e2506f7-a685-4c60-9897-ea0a7572431b",
+        "title": "Filmbarátok Podcast #338",
+        "subtitle": null,
+        "category": "PODCAST",
+        "youtubeId": "4AkitPW8b2s",
+        "timestampInSeconds": 6487,
+        "participants": [
+          "freddyD",
+          "Blacksheep",
+          "Márk",
           "Gergő"
         ],
         "isSpoiler": false
@@ -7450,7 +7498,7 @@
     "id": "2420498f-be89-451f-a735-fcf6c229671f",
     "title": "Véres gyémánt",
     "originalTitle": "Blood Diamond",
-    "posterPath": "/sYAUuiWpoXGKHxUfHyjTj7Apj2h.jpg",
+    "posterPath": "/tnLxPpajkbVdbQl5B9CuD7sSpz9.jpg",
     "backdropPath": "/qrAwMckxNbnEdINi0aYU0608XMy.jpg",
     "contents": [
       {
@@ -7676,6 +7724,16 @@
         "isSpoiler": true
       },
       {
+        "id": "855cb0b5-3c28-4e45-aa7b-2492eb8d27eb",
+        "title": "Filmbarátok Expressz: The Walking Dead (1. évad)",
+        "subtitle": "1. évad",
+        "category": "EXPRESS",
+        "youtubeId": "N21Vfj9YGGE",
+        "timestampInSeconds": 0,
+        "participants": [],
+        "isSpoiler": false
+      },
+      {
         "id": "5d045c6d-7350-4dfe-bad1-8aa608eeb17d",
         "title": "Filmbarátok Expressz: The Walking Dead 6.évad/1 [SPOILERES]",
         "subtitle": "6.évad/1",
@@ -7688,16 +7746,6 @@
           "Gergő"
         ],
         "isSpoiler": true
-      },
-      {
-        "id": "855cb0b5-3c28-4e45-aa7b-2492eb8d27eb",
-        "title": "Filmbarátok Expressz: The Walking Dead (1. évad)",
-        "subtitle": "1. évad",
-        "category": "EXPRESS",
-        "youtubeId": "N21Vfj9YGGE",
-        "timestampInSeconds": 0,
-        "participants": [],
-        "isSpoiler": false
       },
       {
         "id": "8d75c43b-be05-4c25-b977-ec4b8ffa5074",
@@ -8544,7 +8592,7 @@
     "title": "Agyagpofa",
     "originalTitle": "Clayface",
     "posterPath": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-    "backdropPath": "/xSDoxv4pHvs4xZjvTb0Iqg1A6ro.jpg",
+    "backdropPath": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
     "contents": [
       {
         "id": "2cef798f-c7cf-4a5c-bbdb-e437284ffcac",
@@ -9510,8 +9558,8 @@
     "id": "2e8c9ab5-2e30-4c53-abf4-2e056d333054",
     "title": "A vadon szíve",
     "originalTitle": "Heart of the Beast",
-    "posterPath": "/1ApfSA8JTqeha3GTFEY8syV4auq.jpg",
-    "backdropPath": "/bicMU6xVD5deVyKP2azpyx7xkmH.jpg",
+    "posterPath": "/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+    "backdropPath": "/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
     "contents": [
       {
         "id": "36d33134-5606-4d14-b5e2-20640c3ecf23",
@@ -11546,7 +11594,7 @@
     "id": "39793b64-fd2d-45e9-9b0d-af0cb1289b59",
     "title": "Nincs más választás",
     "originalTitle": "어쩔수가없다",
-    "posterPath": "/vc2S0dvgpsM0XfSiXZDMVkRCSSU.jpg",
+    "posterPath": "/sBpxTGLzKnvPSVtL5yQYpSxvKEb.jpg",
     "backdropPath": "/1eM6Ey1FzpgJigrxRiSYtntSWq7.jpg",
     "contents": [
       {
@@ -12050,7 +12098,7 @@
     "title": "Az 5. hullám",
     "originalTitle": "The 5th Wave",
     "posterPath": "/4Dd79cz5qxKNoKWg1xsfrpOchEr.jpg",
-    "backdropPath": "/pXRAVmgcYnXGq6PAF7Hfe5P7QJR.jpg",
+    "backdropPath": "/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
     "contents": [
       {
         "id": "45db23a4-07df-416d-8974-096e79e08749",
@@ -12291,8 +12339,8 @@
     "id": "3c9998cf-fa58-40ac-92db-b220b6137a4c",
     "title": "The Ritual",
     "originalTitle": "The Ritual",
-    "posterPath": "/9022CYEGqYETCeXN1oE3uwYJWub.jpg",
-    "backdropPath": "/vaArQHq1lHFNppoJlMlv30Gs2fQ.jpg",
+    "posterPath": "/kJoFXZPTDwCy5ekrNV1JygBXvnD.jpg",
+    "backdropPath": "/yEbnDH0rCeQgvDVg3y90sUeG9yC.jpg",
     "contents": [
       {
         "id": "82b59b6b-1bb3-4a81-b0a2-7a9ebd42db18",
@@ -13248,11 +13296,30 @@
     ]
   },
   {
+    "id": "41323f29-5e30-473f-a50b-456af8025178",
+    "title": "Elfelejtett sziget",
+    "originalTitle": "Forgotten Island",
+    "posterPath": "/eHSYIs7jKIuZpGavxtiUCwdvfG9.jpg",
+    "backdropPath": "/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
+    "contents": [
+      {
+        "id": "fcf58090-3973-4978-b067-9a364204f8c5",
+        "title": "Filmbarátok Expressz: Elfelejtett sziget",
+        "subtitle": null,
+        "category": "EXPRESS",
+        "youtubeId": "-YA2eT_TJhI",
+        "timestampInSeconds": 0,
+        "participants": [],
+        "isSpoiler": false
+      }
+    ]
+  },
+  {
     "id": "4139f10c-0b2c-4854-b4bd-22f1b471370b",
     "title": "Street Fighter",
     "originalTitle": "Street Fighter",
     "posterPath": "/ccxdepKqORLwccbzvO4eAGkN0IC.jpg",
-    "backdropPath": "/qRN8eqYwG6HPSy0i3fKzuLrUOhp.jpg",
+    "backdropPath": "/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg",
     "contents": [
       {
         "id": "2cef798f-c7cf-4a5c-bbdb-e437284ffcac",
@@ -13322,7 +13389,7 @@
     "title": "Digger",
     "originalTitle": "Digger",
     "posterPath": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-    "backdropPath": "/vC5IxhgO6cVmw9O4QgkraRzfHvh.jpg",
+    "backdropPath": "/4A3r1AjJg9Wa6ms3MGOScetCY0o.jpg",
     "contents": [
       {
         "id": "97bbffb0-1fb4-4ea7-9256-47bad9e713a0",
@@ -13868,7 +13935,7 @@
     "title": "Birkakrimi",
     "originalTitle": "The Sheep Detectives",
     "posterPath": "/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
-    "backdropPath": "/a8uQvrplTkhGJQog6GZ6CqF8An6.jpg",
+    "backdropPath": "/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
     "contents": [
       {
         "id": "89e6682b-2dc7-4d4b-a20c-f34c3472b267",
@@ -14049,7 +14116,7 @@
     "title": "Vészjelzés",
     "originalTitle": "Blink Twice",
     "posterPath": "/lZGOK0I2DJSRlEPNOAFTSNxSjDD.jpg",
-    "backdropPath": "/NqqLef2ITlK8olXT4iFuUXFwSh.jpg",
+    "backdropPath": "/kEao7Bbs7qkuRgahdkKsyWTBaXO.jpg",
     "contents": [
       {
         "id": "b974694e-26e7-4e0b-a142-aa1caab91e6c",
@@ -15809,7 +15876,7 @@
     "id": "4c5bc5f3-89db-45fa-909d-3d525c98d77c",
     "title": "Cobra Kai",
     "originalTitle": "Cobra Kai",
-    "posterPath": "/6GDW4EsgsXlYrL1ASb5eCHQK4er.jpg",
+    "posterPath": "/5qMupAz4A9EN5Rutrkmov45mNXZ.jpg",
     "backdropPath": "/5NrSIzfcBOFI9HRGV4nRYgMGhDU.jpg",
     "contents": [
       {
@@ -15877,7 +15944,7 @@
     "id": "4cded55b-4137-44dc-8831-a1c032a9a35f",
     "title": "Tiszta románc",
     "originalTitle": "True Romance",
-    "posterPath": "/39lXk6ud6KiJgGbbWI2PUKS7y2.jpg",
+    "posterPath": "/AqlPzcILRi0IW0JodKp7pMMNEFt.jpg",
     "backdropPath": "/1Uh8yuXlFcMDpVHWZJidjanT06e.jpg",
     "contents": [
       {
@@ -16224,7 +16291,7 @@
     "id": "4ec239b0-9028-4fc2-bbe1-a93fe4d8d1db",
     "title": "Superman [2025]",
     "originalTitle": "Superman",
-    "posterPath": "/ldyfo0BKmz5rWtJJKCvwaNS4cJT.jpg",
+    "posterPath": "/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
     "backdropPath": "/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
     "contents": [
       {
@@ -16345,7 +16412,7 @@
     "title": "Lepattintva",
     "originalTitle": "Forgetting Sarah Marshall",
     "posterPath": "/d4elOzyhNWVlxpG7BwigrumkFTe.jpg",
-    "backdropPath": "/s39aQY3dK1s6ARrUKP5yeq824nR.jpg",
+    "backdropPath": "/xe0kqei6uS5qzcSEb2bmokld0YN.jpg",
     "contents": [
       {
         "id": "ef30dd3a-bb22-4b0b-a920-e68a855f10f0",
@@ -16394,7 +16461,7 @@
     "title": "Konklávé",
     "originalTitle": "Conclave",
     "posterPath": "/m5x8D0bZ3eKqIVWZ5y7TnZ2oTVg.jpg",
-    "backdropPath": "/eZzNdjNDvaSoyywy9ICg2UmFwul.jpg",
+    "backdropPath": "/91SnazWmEWnnH988aaz0l6NaWY9.jpg",
     "contents": [
       {
         "id": "deb8ae06-2d9f-4e2b-a60f-9b8c98c52d3e",
@@ -16417,7 +16484,7 @@
     "title": "Sully",
     "originalTitle": "Sully",
     "posterPath": "/4vs83YcJ8TsabADDtaeCJ6ZTjYY.jpg",
-    "backdropPath": "/oQ024BtJgArg8WI4zfuc2vkCJno.jpg",
+    "backdropPath": "/8TqBYPUscAWzSVtOZv8dAp6UKXI.jpg",
     "contents": [
       {
         "id": "25ac493b-be88-479f-97d2-90fbfac6ea29",
@@ -18039,7 +18106,7 @@
     "title": "The amazing Bulk",
     "originalTitle": "The Amazing Bulk",
     "posterPath": "/mClp6KhHY42iDQIC5Spha8ozbvr.jpg",
-    "backdropPath": "/6gXEchOPnTARjMREp6WJPIp9ECF.jpg",
+    "backdropPath": "/uAfGMZr15MIfDSYZOKWeBmOLmMj.jpg",
     "contents": [
       {
         "id": "7fe5d884-5194-4f37-943e-802b0ea3a8c0",
@@ -18332,7 +18399,7 @@
     "id": "5c6bfcea-a9cb-49d8-a371-7bfb213792be",
     "title": "Mission: Impossible – Titkos nemzet",
     "originalTitle": "Mission: Impossible - Rogue Nation",
-    "posterPath": "/fRJLXQBHK2wyznK5yZbO7vmsuVK.jpg",
+    "posterPath": "/mXwC63mlpijqllhoeGnKBGgPtBa.jpg",
     "backdropPath": "/vYIUN5rrCncHFY8WvcuXQlM4hk5.jpg",
     "contents": [
       {
@@ -18482,7 +18549,7 @@
     "title": "Gyűrűk ura - A hatalom gyűrűi",
     "originalTitle": "The Lord of the Rings: The Rings of Power",
     "posterPath": "/wUJc5W6sM0Zi44LLO8ZV3CphfOq.jpg",
-    "backdropPath": "/achmETPRJZc9QVXsMPgHwYEyNar.jpg",
+    "backdropPath": "/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg",
     "contents": [
       {
         "id": "021f110d-3dfd-46a6-8bb6-8ac6a33d44ec",
@@ -19351,7 +19418,7 @@
     "title": "Titkok és hazugságok [1996]",
     "originalTitle": "Secrets & Lies",
     "posterPath": "/zQBuRQ3hrLhkEsXcxteUxuxLrvs.jpg",
-    "backdropPath": "/oLh3r9BhrymkMjKtI2geTGkKMif.jpg",
+    "backdropPath": "/bBVLXyVfyNkgUPohCPVuu69B5Mc.jpg",
     "contents": [
       {
         "id": "c965fa1e-f937-4fa5-9a32-b3a4a6e3ffef",
@@ -19991,7 +20058,7 @@
     "id": "642a695c-5f26-4bc1-b051-0b2897d2aed2",
     "title": "A nyughatatlan",
     "originalTitle": "Walk the Line",
-    "posterPath": "/zMkD6FVikyPNnigoupO7vD5ti9p.jpg",
+    "posterPath": "/p8lPTjvjOjTfvC1E9pmMwcF9vkn.jpg",
     "backdropPath": "/pMBKzEotLUzk3NuQiyVjZEDlH70.jpg",
     "contents": [
       {
@@ -20061,7 +20128,7 @@
     "title": "Csak egy éjszaka",
     "originalTitle": "One Night Only",
     "posterPath": "/f1v8IcYcQggeq1N0unoMJMrzTd9.jpg",
-    "backdropPath": "/3afHil7EVm655wO2NS6RHxuyicE.jpg",
+    "backdropPath": "/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg",
     "contents": [
       {
         "id": "5f00a696-c660-4331-a164-c04fc85be9c5",
@@ -20899,7 +20966,7 @@
     "title": "Az Oak Street vége",
     "originalTitle": "The End of Oak Street",
     "posterPath": "/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
-    "backdropPath": "/b9q9VmbXDvJmTziRqkwdEmFdwhr.jpg",
+    "backdropPath": "/wnR8pwWtoL3TFwP41mLCt91ReCt.jpg",
     "contents": [
       {
         "id": "059035de-5038-4612-b5bc-5ddf275ae264",
@@ -21561,7 +21628,7 @@
     "title": "Dűne",
     "originalTitle": "Dune",
     "posterPath": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-    "backdropPath": "/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
+    "backdropPath": "/qVgZu5BTx6pu4owCvVOm4zjTfOi.jpg",
     "contents": [
       {
         "id": "f47f7c6b-04f2-4f9a-9304-8e8fcd72fc9e",
@@ -22392,7 +22459,7 @@
     "title": "Sing Street",
     "originalTitle": "Sing Street",
     "posterPath": "/sUWpVlrvzU2SJbnVZqIeKulPKwk.jpg",
-    "backdropPath": "/zArKQrtZRb4lqjYXepBMLdegiDz.jpg",
+    "backdropPath": "/eiJ8s0akgzHFhbMxw75B6UtRzQ4.jpg",
     "contents": [
       {
         "id": "25ac493b-be88-479f-97d2-90fbfac6ea29",
@@ -22508,7 +22575,7 @@
     "title": "A felejtés virágai",
     "originalTitle": "Harrison's Flowers",
     "posterPath": "/3L560a4NGBelJyRyutk41lzChCx.jpg",
-    "backdropPath": "/tknIuEAueIh4yKnRdTF1O4p3uFE.jpg",
+    "backdropPath": "/qIPHkdbeC5dkV2ik477S5gNWwba.jpg",
     "contents": [
       {
         "id": "642a9734-20eb-4365-bd9d-a95433bfbd31",
@@ -22600,7 +22667,7 @@
     "title": "High-Rise",
     "originalTitle": "High-Rise",
     "posterPath": "/tNBHTOdIoeT5PMnt4TJpTm1nohG.jpg",
-    "backdropPath": "/gsqKgZbXmge1FR7KHBKM5AQ93mb.jpg",
+    "backdropPath": "/gK5Z4LcT0QWwtFnxpkqXVlIuSSi.jpg",
     "contents": [
       {
         "id": "7ad55db6-5e1a-4b89-82fe-3e66f1a427b4",
@@ -23117,7 +23184,7 @@
     "title": "A szer",
     "originalTitle": "The Substance",
     "posterPath": "/lqoMzCcZYEFK729d6qzt349fB4o.jpg",
-    "backdropPath": "/bVSOgrxasVJF6V71T7v2KfBRSzu.jpg",
+    "backdropPath": "/9Whl7RAzes0oMaFAeSqD8ttN3fl.jpg",
     "contents": [
       {
         "id": "0c5de70f-770c-4acb-8cc9-42d264162615",
@@ -23226,7 +23293,7 @@
     "title": "Az utolsó emberig",
     "originalTitle": "Last Man Standing",
     "posterPath": "/2cWqlkXaKKdl32Waep4FwCQnyH0.jpg",
-    "backdropPath": "/2wpoSvwPkCMJeVTrjkMUAF5B1sW.jpg",
+    "backdropPath": "/1lp39afLVrgLpMDCB2FT87Z3Scd.jpg",
     "contents": [
       {
         "id": "609a890e-de95-47f4-b91f-132b887e4487",
@@ -24578,7 +24645,7 @@
     "id": "7ce4092a-574e-4a95-8526-66e6807e44ca",
     "title": "Halál a hídon",
     "originalTitle": "Blow Out",
-    "posterPath": "/uFzMscVLDrTaYd6KXOXlr6dly7w.jpg",
+    "posterPath": "/eaX40QqDv5uKeM8ZI9EAPN3yU87.jpg",
     "backdropPath": "/nk87CtgZ7wd86W37oJHGYAJbmLz.jpg",
     "contents": [
       {
@@ -25267,8 +25334,8 @@
     "id": "7fc8ff82-8b15-41ce-bb23-9351d5cc0e43",
     "title": "Dark Skies – Sötét égboltok",
     "originalTitle": "Dark Skies",
-    "posterPath": "/euLgEo2kvuLjYxbfOekWF3l82t6.jpg",
-    "backdropPath": "/oLuAgHcYk9UrulfFJCmYfcnvmgB.jpg",
+    "posterPath": "/wVhLQ3yqWMCZIO3zzyAoVva5VxE.jpg",
+    "backdropPath": "/dpacUvALgHNIDriiiYB7qBcG1H0.jpg",
     "contents": [
       {
         "id": "57347da7-7215-4806-8a19-2c327c088553",
@@ -25474,7 +25541,7 @@
     "id": "806f09e6-50fe-4ede-8cfe-5822a95c7425",
     "title": "Silent Hill: Visszatérés",
     "originalTitle": "Return to Silent Hill",
-    "posterPath": "/mdw7bSnE11WpwWf3ViXtnavuqiT.jpg",
+    "posterPath": "/4xf7KoifUAjMbhSRcjuZv4Eu0FQ.jpg",
     "backdropPath": "/v0NEB75SZjxY8GS3ho8WeEvjIT3.jpg",
     "contents": [
       {
@@ -26988,7 +27055,7 @@
     "title": "Végső visszaszámlálás",
     "originalTitle": "The Final Countdown",
     "posterPath": "/nJmWPdreWnbdjMpmXB5rnJMvsK1.jpg",
-    "backdropPath": "/5mO6N0SOlPQmoGYGjzOZfuX4Nmm.jpg",
+    "backdropPath": "/iMeZZP3Va50FbJzK0fOFRMJFSqd.jpg",
     "contents": [
       {
         "id": "1b399a4a-f5dd-4c62-8e24-90638258aa43",
@@ -27176,8 +27243,8 @@
     "id": "8a0a0d8e-4403-4cb0-b33f-e28bc48bf2da",
     "title": "A fülke",
     "originalTitle": "Phone Booth",
-    "posterPath": "/r6lIwPKVDa6Q76qH2TbIBqPhXL3.jpg",
-    "backdropPath": "/iYOEONglnxIsykyOGfzyc01fyg4.jpg",
+    "posterPath": "/5bRvXrcLmYz9ZNQsPIPqs7HVwb2.jpg",
+    "backdropPath": "/7JI7LrqD53rRVUBC0hoce65bDpb.jpg",
     "contents": [
       {
         "id": "7a66a1ab-1918-46e1-b59e-98e35ed49862",
@@ -28130,6 +28197,30 @@
     ]
   },
   {
+    "id": "8e93c782-a7fd-4a0e-90d2-705831522d96",
+    "title": "Wildwood - A tiltott Vadon",
+    "originalTitle": "Wildwood",
+    "posterPath": "/oXX1ofAZvJHzElgvV58JwvJ2tl.jpg",
+    "backdropPath": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+    "contents": [
+      {
+        "id": "1e2506f7-a685-4c60-9897-ea0a7572431b",
+        "title": "Filmbarátok Podcast #338",
+        "subtitle": null,
+        "category": "PODCAST",
+        "youtubeId": "4AkitPW8b2s",
+        "timestampInSeconds": 3633,
+        "participants": [
+          "freddyD",
+          "Blacksheep",
+          "Márk",
+          "Gergő"
+        ],
+        "isSpoiler": false
+      }
+    ]
+  },
+  {
     "id": "8ed8e8ae-5329-4f0c-8e37-0a5bd334dc25",
     "title": "Thor: Szerelem és mennydörgés",
     "originalTitle": "Thor: Love and Thunder",
@@ -28631,7 +28722,7 @@
     "title": "Hannibal",
     "originalTitle": "Hannibal",
     "posterPath": "/dQrKHaCP6C3wg4z93XQvgWDcTLz.jpg",
-    "backdropPath": "/vlG182ZY2WMzD5bjFZNnhyvv5V4.jpg",
+    "backdropPath": "/mCwQJqyuCFlbFyJR5sWg3PqtHEN.jpg",
     "contents": [
       {
         "id": "64508138-92ba-46a5-a7e6-85f81913197d",
@@ -29248,6 +29339,30 @@
           "freddyD",
           "Blacksheep",
           "Sorter",
+          "Gergő"
+        ],
+        "isSpoiler": false
+      }
+    ]
+  },
+  {
+    "id": "946bf393-cf05-446f-b358-9f674c691d28",
+    "title": "16 utca",
+    "originalTitle": "16 Blocks",
+    "posterPath": "/6ywZV9Qk1eR0wehUehzS6B5a9jY.jpg",
+    "backdropPath": "/z7BhlDkhAprUHugZlkVB9TPcB0T.jpg",
+    "contents": [
+      {
+        "id": "1e2506f7-a685-4c60-9897-ea0a7572431b",
+        "title": "Filmbarátok Podcast #338",
+        "subtitle": null,
+        "category": "PODCAST",
+        "youtubeId": "4AkitPW8b2s",
+        "timestampInSeconds": 12728,
+        "participants": [
+          "freddyD",
+          "Blacksheep",
+          "Márk",
           "Gergő"
         ],
         "isSpoiler": false
@@ -30089,7 +30204,7 @@
     "title": "Ellenség a kapuknál",
     "originalTitle": "Enemy at the Gates",
     "posterPath": "/cHRAbVdsCWFaQrswRsBP7Bn255W.jpg",
-    "backdropPath": "/pnEMDuaZeDXUQPPhhGTo9QMfMeA.jpg",
+    "backdropPath": "/wSMaPDDwqfYbwg1GX9B5MaMnmxe.jpg",
     "contents": [
       {
         "id": "75778ca2-50a3-495e-8f1f-c3ff0e992594",
@@ -30217,7 +30332,7 @@
     "title": "Nagymenők",
     "originalTitle": "GoodFellas",
     "posterPath": "/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
-    "backdropPath": "/gILte6Zd7m1YneIr6MVhh30S9pr.jpg",
+    "backdropPath": "/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
     "contents": [
       {
         "id": "50ebc308-85ff-41f2-9aae-42930968d84a",
@@ -30358,7 +30473,7 @@
     "title": "Mission: Impossible - A végső leszámolás",
     "originalTitle": "Mission: Impossible - The Final Reckoning",
     "posterPath": "/iKPsC9EFUafRP9SrUznI61getVP.jpg",
-    "backdropPath": "/xPNDRM50a58uvv1il2GVZrtWjkZ.jpg",
+    "backdropPath": "/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
     "contents": [
       {
         "id": "c5312296-f274-4d6e-9b4b-e24c7152001d",
@@ -30516,7 +30631,7 @@
     "id": "9a868d5c-971e-4874-8f97-6a0a25a7074c",
     "title": "A vágy villamosa",
     "originalTitle": "A Streetcar Named Desire",
-    "posterPath": "/aicdlO5vt7z2ARm279eGzJeYCLQ.jpg",
+    "posterPath": "/12VO9ioK1nfVyCk1CVuTWs1OTKW.jpg",
     "backdropPath": "/or90vNrOVnYwi07fYYpQ3pbnjxP.jpg",
     "contents": [
       {
@@ -31046,21 +31161,21 @@
     "backdropPath": "/qrTAc0ZtQ859Qu5O8cixJzNJpQs.jpg",
     "contents": [
       {
-        "id": "40634781-1057-4ce5-9019-48c5f42bf6a7",
-        "title": "Filmbarátok Expressz: Daredevil - Újjászületés (2. évad)",
-        "subtitle": "2. évad",
-        "category": "EXPRESS",
-        "youtubeId": "NhoWH4zwDZo",
-        "timestampInSeconds": 0,
-        "participants": [],
-        "isSpoiler": false
-      },
-      {
         "id": "0c494bca-0b4c-42b7-8b9f-8c611e4ea188",
         "title": "Filmbarátok Expressz: Daredevil: Újjászületés (1. évad)",
         "subtitle": "1. évad",
         "category": "EXPRESS",
         "youtubeId": "XjVNzKlQuSA",
+        "timestampInSeconds": 0,
+        "participants": [],
+        "isSpoiler": false
+      },
+      {
+        "id": "40634781-1057-4ce5-9019-48c5f42bf6a7",
+        "title": "Filmbarátok Expressz: Daredevil - Újjászületés (2. évad)",
+        "subtitle": "2. évad",
+        "category": "EXPRESS",
+        "youtubeId": "NhoWH4zwDZo",
         "timestampInSeconds": 0,
         "participants": [],
         "isSpoiler": false
@@ -31895,7 +32010,7 @@
     "title": "Ryan közlegény megmentése",
     "originalTitle": "Saving Private Ryan",
     "posterPath": "/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg",
-    "backdropPath": "/bdD39MpSVhKjxarTxLSfX6baoMP.jpg",
+    "backdropPath": "/rW2xRFlJRbTnBJlQTSjQmjevIwb.jpg",
     "contents": [
       {
         "id": "021048e5-774d-48e5-9492-1ca9c2175d3e",
@@ -35777,7 +35892,7 @@
     "title": "Marty Supreme",
     "originalTitle": "Marty Supreme",
     "posterPath": "/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg",
-    "backdropPath": "/6h7w8R4BA7vubEmEEW5vYEjuoz6.jpg",
+    "backdropPath": "/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
     "contents": [
       {
         "id": "642a9734-20eb-4365-bd9d-a95433bfbd31",
@@ -35848,7 +35963,7 @@
     "title": "V. Henrik [The King]",
     "originalTitle": "The King",
     "posterPath": "/8u0QBGUbZcBW59VEAdmeFl9g98N.jpg",
-    "backdropPath": "/nOqsmE2tdTDhq4bYawNrtwnpB9a.jpg",
+    "backdropPath": "/pmwTANjISHvxOmO3iz5kRGAArso.jpg",
     "contents": [
       {
         "id": "03a1a198-645b-4782-8a46-1e45c8068265",
@@ -35992,7 +36107,7 @@
     "title": "Odüsszeia",
     "originalTitle": "The Odyssey",
     "posterPath": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-    "backdropPath": "/nVBzWBqHTB3XD0iqWiJLfKLo5fq.jpg",
+    "backdropPath": "/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
     "contents": [
       {
         "id": "471f843c-97a7-4b82-a56c-7cd4b7d662f4",
@@ -36631,8 +36746,8 @@
     "id": "bd725c6e-6b13-48cf-b3be-4a81a8b607f6",
     "title": "Cápa",
     "originalTitle": "Jaws",
-    "posterPath": "/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
-    "backdropPath": "/i1yf91svRHX45l9BXL8rVFzLoPH.jpg",
+    "posterPath": "/N7QqRrmBbY7HZyh9KolQ1Zi0u6.jpg",
+    "backdropPath": "/i81949wTuXe4fsUSV9Yu0D9ezJ8.jpg",
     "contents": [
       {
         "id": "207632e5-9494-40d8-b412-efe61529492a",
@@ -36744,7 +36859,7 @@
     "title": "Saló, avagy a Sodoma 120 napja",
     "originalTitle": "Salò o le 120 giornate di Sodoma",
     "posterPath": "/xnaDdiRfZlJaTf6JRc4in40eaeI.jpg",
-    "backdropPath": "/wP1wgntZ6VIja8hprxV6UKdQugk.jpg",
+    "backdropPath": "/agwkvkJTJrpRlheTn1Qe1qEgJh4.jpg",
     "contents": [
       {
         "id": "911d1af8-24a3-4bbe-9eb5-6feae8b5e15b",
@@ -37980,7 +38095,7 @@
     "title": "Pókember: Vadonatúj nap",
     "originalTitle": "Spider-Man: Brand New Day",
     "posterPath": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-    "backdropPath": "/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
+    "backdropPath": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
     "contents": [
       {
         "id": "c2a0602c-4a69-4a45-9e65-3ccd24a94860",
@@ -38229,6 +38344,16 @@
     "posterPath": "/lPCRWWHfRb37fr1AoE1NFobkCeC.jpg",
     "backdropPath": "/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
     "contents": [
+      {
+        "id": "281c0b21-6a92-48e6-8bfd-b27a4035021c",
+        "title": "Filmbarátok Expressz: Úriemberek (1-2. évad)",
+        "subtitle": "1-2. évad",
+        "category": "EXPRESS",
+        "youtubeId": "1Xu1OSWBV48",
+        "timestampInSeconds": 0,
+        "participants": [],
+        "isSpoiler": false
+      },
       {
         "id": "8a5cfec6-f884-466e-a364-12539787fb7c",
         "title": "Filmbarátok Podcast #185",
@@ -38607,6 +38732,30 @@
           "freddyD",
           "Blacksheep",
           "Sorter",
+          "Gergő"
+        ],
+        "isSpoiler": false
+      }
+    ]
+  },
+  {
+    "id": "c7217c61-bafd-4df9-9de2-7dd6db033668",
+    "title": "Éjszakai rohanás",
+    "originalTitle": "Midnight Run",
+    "posterPath": "/rgUMnDS5rq4S2kkPxYzZWdOkTu5.jpg",
+    "backdropPath": "/5bJuEI1jHkZIktD3vnshdWkJSH8.jpg",
+    "contents": [
+      {
+        "id": "1e2506f7-a685-4c60-9897-ea0a7572431b",
+        "title": "Filmbarátok Podcast #338",
+        "subtitle": null,
+        "category": "PODCAST",
+        "youtubeId": "4AkitPW8b2s",
+        "timestampInSeconds": 11707,
+        "participants": [
+          "freddyD",
+          "Blacksheep",
+          "Márk",
           "Gergő"
         ],
         "isSpoiler": false
@@ -39275,7 +39424,7 @@
     "id": "ca7d9fe6-80ad-432a-b2b2-a799f47d80bf",
     "title": "Gyilkos Halloween",
     "originalTitle": "Halloween Kills",
-    "posterPath": "/ir9eyz1mtgsohjvo7UYtqUfFuES.jpg",
+    "posterPath": "/4CclCDyQXBBgz62Qtp3CoflQE5g.jpg",
     "backdropPath": "/fuuZFPc8x6gQ8mLGoBp9vrmcQMT.jpg",
     "contents": [
       {
@@ -40229,7 +40378,7 @@
     "id": "cec8754c-aa46-4d68-81af-756dfeae9dee",
     "title": "A szent hegy",
     "originalTitle": "La montaña sagrada",
-    "posterPath": "/mP5FGQbNjFkrjcZ6AVHrvokPRe5.jpg",
+    "posterPath": "/7mRD6D7t4Mq6A7O1FSj7wWypxQd.jpg",
     "backdropPath": "/35uGiE6AFbZBUCqcYGPANLuuoMn.jpg",
     "contents": [
       {
@@ -40430,8 +40579,8 @@
     "id": "cf872a1d-f232-4c7f-bb55-90a6f9d7ded0",
     "title": "Üvöltő szelek",
     "originalTitle": "“Wuthering Heights”",
-    "posterPath": "/3YBce6dTh1D5oCMITXk2S5QhPt.jpg",
-    "backdropPath": "/nHKscpZcAPkh97OsJJjyE5yaVE0.jpg",
+    "posterPath": "/ywRO5dyE8RyyXJd6cvd69jLZeic.jpg",
+    "backdropPath": "/2KArIXEUQbLuCYPnvPfQAZqnHpg.jpg",
     "contents": [
       {
         "id": "b6928546-6529-4049-851e-4b36a3b145f8",
@@ -40586,8 +40735,8 @@
     "id": "cfd693cf-3784-4c18-852c-cee7ac434c8c",
     "title": "Piedone nyomában",
     "originalTitle": "Piedone nyomában",
-    "posterPath": "/2Iqvf5SXKTOgKexivvobphMgemJ.jpg",
-    "backdropPath": null,
+    "posterPath": "/qUGlg0gDJ3YaJXMafMZ6367SRvH.jpg",
+    "backdropPath": "/a9Kvw6NK7pe6ummTtqhNWRrI3BL.jpg",
     "contents": [
       {
         "id": "63dfc4b1-27da-4172-a3d6-fd0dcb3033da",
@@ -40606,7 +40755,7 @@
     "title": "Larry Flynt -- A provokátor",
     "originalTitle": "The People vs. Larry Flynt",
     "posterPath": "/sAgHn7ys6TiVXBDTZ0UBEjinIUk.jpg",
-    "backdropPath": "/9oxTuL6on1LBalFyzP6cIp6eUwu.jpg",
+    "backdropPath": "/ui8D8I4YKWVs85YR5Dupnv7ykTT.jpg",
     "contents": [
       {
         "id": "afdef471-ad8d-4fad-8e56-af4e150aeb87",
@@ -43338,7 +43487,7 @@
     "title": "Azonosság",
     "originalTitle": "Identity",
     "posterPath": "/sYgimsiBywqVwJI8H4sETke8m7v.jpg",
-    "backdropPath": "/iiPBXynI88EgnpunHoUlBCnLpSE.jpg",
+    "backdropPath": "/5uf2KaYDecr2vTuKfArQN5EHIDx.jpg",
     "contents": [
       {
         "id": "8b4b3e61-1e0a-4597-88c6-995c676c1ab2",
@@ -44110,7 +44259,7 @@
     "title": "Száll a kakukk fészkére",
     "originalTitle": "One Flew Over the Cuckoo's Nest",
     "posterPath": "/kjWsMh72V6d8KRLV4EOoSJLT1H7.jpg",
-    "backdropPath": "/uA8eSNAUUUyfHNIrG4h0zHxzt9W.jpg",
+    "backdropPath": "/vMylmakO2K9cZexNUze8wa9muJp.jpg",
     "contents": [
       {
         "id": "74104e20-c051-427a-ae2b-bc434aa47f13",
@@ -44293,7 +44442,7 @@
     "id": "e1163daa-81ff-44e6-9ff7-2efe4d8f6358",
     "title": "Ígéretes fiatal nő",
     "originalTitle": "Promising Young Woman",
-    "posterPath": "/2h4EkRxy36zSsBDkijXSUMJFDaz.jpg",
+    "posterPath": "/73QoFJFmUrJfDG2EynFjNc5gJxk.jpg",
     "backdropPath": "/gESm6yc2MZpSXakgqLF0OlLaRn1.jpg",
     "contents": [
       {
@@ -45450,7 +45599,7 @@
     "title": "Andor",
     "originalTitle": "Andor",
     "posterPath": "/lIpB8N1lzwr6YA3JL6IB09GDDKG.jpg",
-    "backdropPath": "/quCeAmVQHfsdcYkicbxZWVauCVb.jpg",
+    "backdropPath": "/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg",
     "contents": [
       {
         "id": "0306108d-e5d2-4add-a1ff-7d0548031fee",
@@ -45593,7 +45742,7 @@
     "id": "e75928de-9590-4107-ba4d-bb87c0846f2a",
     "title": "The Wanderers",
     "originalTitle": "The Wanderers",
-    "posterPath": "/p8vxJHlCbmmnUX3p8bEAzXZfcIT.jpg",
+    "posterPath": "/dKEBkSlqAxVxTm5pVFtXBRYCniD.jpg",
     "backdropPath": "/c4hWk3pBYlpukYNFeEq29wpxAO1.jpg",
     "contents": [
       {
@@ -46594,7 +46743,7 @@
     "title": "Gran Turismo",
     "originalTitle": "Gran Turismo",
     "posterPath": "/51tqzRtKMMZEYUpSYkrUE7v9ehm.jpg",
-    "backdropPath": "/xFYpUmB01nswPgbzi8EOCT1ZYFu.jpg",
+    "backdropPath": "/7qlvs1lasmOVBZ0o7h5qkg4J6bd.jpg",
     "contents": [
       {
         "id": "26bbc34b-2389-43bd-b2d2-1aa4da47756a",
@@ -46760,7 +46909,7 @@
     "id": "ecf2773d-8ce1-49c6-a4f9-77de9203568a",
     "title": "Zsivány Egyes – Egy Star Wars történet",
     "originalTitle": "Rogue One: A Star Wars Story",
-    "posterPath": "/i0yw1mFbB7sNGHCs7EXZPzFkdA1.jpg",
+    "posterPath": "/1zoZ0e2q34FUnT7xuEnGazBFrbL.jpg",
     "backdropPath": "/6t8ES1d12OzWyCGxBeDYLHoaDrT.jpg",
     "contents": [
       {
@@ -46807,7 +46956,7 @@
     "title": "Hope - Remény",
     "originalTitle": "호프",
     "posterPath": "/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
-    "backdropPath": "/j96rurZqmBjyY37Fncl3IB0qJNe.jpg",
+    "backdropPath": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
     "contents": [
       {
         "id": "36d33134-5606-4d14-b5e2-20640c3ecf23",
@@ -47100,7 +47249,7 @@
     "id": "ee9b8b29-1352-4a0a-b6d7-947a5ca36c8d",
     "title": "A hullám",
     "originalTitle": "Die Welle",
-    "posterPath": "/vtJ4u0fpTZhibxAJHzXtcdCxhsL.jpg",
+    "posterPath": "/8j0stuDjQGvzL00EaL6h0DvObxm.jpg",
     "backdropPath": "/bxQT6xCjejpGtgKl0QH8WUtrs33.jpg",
     "contents": [
       {
@@ -47767,7 +47916,7 @@
     "title": "Kánikulai délután",
     "originalTitle": "Dog Day Afternoon",
     "posterPath": "/mavrhr0ig2aCRR8d48yaxtD5aMQ.jpg",
-    "backdropPath": "/ahqTRP5mPOm3fMO8WjXbHlaF4Mo.jpg",
+    "backdropPath": "/m10uqk0HI5JcITAbxNJIIiGA8HP.jpg",
     "contents": [
       {
         "id": "fd1e5838-a8a1-41bb-9edc-971cb8ea34fe",
@@ -47919,6 +48068,30 @@
         "participants": [
           "freddyD",
           "Blacksheep",
+          "Gergő"
+        ],
+        "isSpoiler": false
+      }
+    ]
+  },
+  {
+    "id": "f2b7862e-22ca-4cde-a9d2-ed27d3ea7b93",
+    "title": "Vadló Kilenc",
+    "originalTitle": "Wild Horse Nine",
+    "posterPath": "/rkOCZLTnpJVUbQMhFmzxUrb5XZL.jpg",
+    "backdropPath": "/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+    "contents": [
+      {
+        "id": "1e2506f7-a685-4c60-9897-ea0a7572431b",
+        "title": "Filmbarátok Podcast #338",
+        "subtitle": null,
+        "category": "PODCAST",
+        "youtubeId": "4AkitPW8b2s",
+        "timestampInSeconds": 5180,
+        "participants": [
+          "freddyD",
+          "Blacksheep",
+          "Márk",
           "Gergő"
         ],
         "isSpoiler": false
@@ -48216,7 +48389,7 @@
     "title": "Mulholland Drive",
     "originalTitle": "Mulholland Drive",
     "posterPath": "/x7A59t6ySylr1L7aubOQEA480vM.jpg",
-    "backdropPath": "/g9ClaS5EqU0Hk8WIbMNhld0Bk6f.jpg",
+    "backdropPath": "/kxgrGGbifN60x5BopH4wk7T4Twe.jpg",
     "contents": [
       {
         "id": "39997594-eea6-4bfb-84e2-3618d2841df4",
@@ -48775,6 +48948,30 @@
         "participants": [
           "freddyD",
           "Blacksheep",
+          "Gergő"
+        ],
+        "isSpoiler": false
+      }
+    ]
+  },
+  {
+    "id": "f7808766-491e-477b-bc44-c96248fc0e61",
+    "title": "Godzilla Minus Zero",
+    "originalTitle": "ゴジラ-0.0",
+    "posterPath": "/zpcoFlZwyLnBt7bb5wmvGDCdg06.jpg",
+    "backdropPath": "/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+    "contents": [
+      {
+        "id": "1e2506f7-a685-4c60-9897-ea0a7572431b",
+        "title": "Filmbarátok Podcast #338",
+        "subtitle": null,
+        "category": "PODCAST",
+        "youtubeId": "4AkitPW8b2s",
+        "timestampInSeconds": 8325,
+        "participants": [
+          "freddyD",
+          "Blacksheep",
+          "Márk",
           "Gergő"
         ],
         "isSpoiler": false
@@ -49824,7 +50021,7 @@
     "title": "Bűnösök",
     "originalTitle": "Sinners",
     "posterPath": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
-    "backdropPath": "/nAxGnGHOsfzufThz20zgmRwKur3.jpg",
+    "backdropPath": "/j7KqDRzjbvIjDv7cdHz9G3ZYEQy.jpg",
     "contents": [
       {
         "id": "8ee098a7-ddb3-41b4-a683-d1572fc9aed1",
