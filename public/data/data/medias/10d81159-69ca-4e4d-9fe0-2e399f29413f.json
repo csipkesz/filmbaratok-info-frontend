@@ -1,0 +1,41 @@
+{
+  "id": "10d81159-69ca-4e4d-9fe0-2e399f29413f",
+  "title": "Bosszúállók: Végjáték",
+  "originalTitle": "Avengers: Endgame",
+  "overview": "A galaxis őrzőinek és a bosszúállóknak a háborúja Thanos-szal a végső szakaszába lép. A végső csata kimenetele mindörökre megváltoztathatja nemcsak a Föld, de az egész univerzum sorsát.",
+  "backdropPath": "/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+  "posterPath": "/lwTr5hPyqdMXyZiPWimb0Xgdz3F.jpg",
+  "releaseDate": "2019-04-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "04e55735-0ac7-4476-94dd-f965149114e8",
+      "title": "Bosszúállók: Végjáték",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #167 (Bosszúállók: Végjáték)",
+        "youtubeId": "L-ZC-1ZbgR8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/L-ZC-1ZbgR8/hqdefault.jpg",
+        "durationInMinutes": 136,
+        "releaseDate": 1556562401000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "d7da5467-821d-4181-88f7-5bce0becb997",
+  "title": "A Hail Mary-küldetés",
+  "originalTitle": "Project Hail Mary",
+  "overview": "Ryland Grace, a természettudománytanár egy űrhajón ébred, fényévekre az otthonától és semmire sem emlékszik - sem arra, hogy kicsoda, sem arra, hogyan került oda. Ahogy lassan visszanyeri az emlékeit, feltárul előtte a küldetése: meg kell fejtenie annak a rejtélyes anyagnak a titkát, amely a Nap kihunyását okozza. Tudományos ismereteire és szokatlan ötleteire támaszkodva kell megakadályoznia a Föld teljes kipusztulását… ám egy váratlan barátság révén talán mégsem kell egyedül szembenéznie a lehetetlennel.",
+  "backdropPath": "/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
+  "posterPath": "/wD0dkVerZMQu2uv7C9pPKXNB2pm.jpg",
+  "releaseDate": "2026-03-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0049fb0b-6753-43d4-b17e-24771794aa75",
+      "title": "A Hail Mary-küldetés",
+      "subtitle": null,
+      "timestampString": "01:03:40",
+      "timestampInSeconds": 3820,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #323",
+        "youtubeId": "1Y8m-2qsHhw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/1Y8m-2qsHhw/hqdefault.jpg",
+        "durationInMinutes": 209,
+        "releaseDate": 1775020201000,
+        "participants": [
+          {
+            "id": "97cb4cd4-ffb5-49b6-88b5-37efb74927ac",
+            "name": "Zétény"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "49e64b88-780f-4da4-b44b-ac6424ea0624",
+      "title": "A Hail Mary-küldetés",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: A Hail Mary-küldetés",
+        "youtubeId": "G-Zj84p7T1k",
+        "thumbnailUrl": "https://i.ytimg.com/vi/G-Zj84p7T1k/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1775891593000,
+        "participants": []
+      }
+    }
+  ]
+}

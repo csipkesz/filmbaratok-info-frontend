@@ -1,0 +1,45 @@
+{
+  "id": "7cbf0f77-c283-498a-9aab-bda889c6dee2",
+  "title": "Ithaca",
+  "originalTitle": "Ithaca",
+  "overview": "",
+  "backdropPath": "/pY9vGDtO6PKMZHvth3FCQkncgUW.jpg",
+  "posterPath": "/4g4siEftWGiIkGfvaPyyizmx61f.jpg",
+  "releaseDate": "2015-10-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cf5ef9e2-55cc-4414-82c4-849ffaf59a49",
+      "title": "Ithaca",
+      "subtitle": null,
+      "timestampString": "01:57:00",
+      "timestampInSeconds": 7020,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #254",
+        "youtubeId": "TI74Dk0Q_o4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/TI74Dk0Q_o4/hqdefault.jpg",
+        "durationInMinutes": 202,
+        "releaseDate": 1683715646000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "b4aff25b-9c51-4cc4-81e3-541877b31d2f",
+  "title": "Botrány",
+  "originalTitle": "Scandal",
+  "overview": "Titkos szerelmi viszonyok, végletekig menő hatalmi harcok, gyilkosság, vesztegetés. Minden, ami bűnös és botrányt ígér. Azonban van egy ember, aki csapatával minden piszkos ügyet képes kezelni, hogy a legfelsőbb tízezer kényes titkai semmiképpen ne lássanak napvilágot. Ő Olivia Pope. A Botrány egy krízis-kommunikációból élő cég életét mutatja be a Grace klinika alkotójának jóvoltából.",
+  "backdropPath": "/hpvw89Vq6rYx1bzrE3zdnWBGLfS.jpg",
+  "posterPath": "/wJbNqV6yg6w38NWo8YImVjdAPY6.jpg",
+  "releaseDate": "2012-04-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "58c7c268-6533-46ab-98c6-f7ee0e3cd3e3",
+      "title": "Botrány",
+      "subtitle": null,
+      "timestampString": "03:50:26",
+      "timestampInSeconds": 13826,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #183",
+        "youtubeId": "uA5tRdykPyw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uA5tRdykPyw/hqdefault.jpg",
+        "durationInMinutes": 277,
+        "releaseDate": 1579802407000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

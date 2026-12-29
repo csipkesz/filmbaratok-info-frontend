@@ -1,0 +1,45 @@
+{
+  "id": "fb486011-2ac3-44c8-a7a7-64a3896126ab",
+  "title": "A Titanic éjszakája",
+  "originalTitle": "A Night to Remember",
+  "overview": "Századunk egyik legmegrázóbb katasztrófája sokszor megihlette már a filmeseket. A Titanic éjszakája volt a téma első nagyszabású feldolgozása és egyben - mindmáig - a legtényszerűbb. Walter Lord kiindulópontul szolgáló dokumentumregényét már nemzedékek olvasták ronggyá. Most, az új, romantikus filmváltozat világsikere után érdemes felidézni: mi is történt valójában...",
+  "backdropPath": "/gHWnnV2n9eS1aQKRmg6JSpj6bsC.jpg",
+  "posterPath": "/9KANHBsGdS7hNjcL0MpBbKu1poQ.jpg",
+  "releaseDate": "1958-07-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ed490e8c-b00e-476c-b581-d0400a985c38",
+      "title": "A Titanic éjszakája",
+      "subtitle": null,
+      "timestampString": "03:24:00",
+      "timestampInSeconds": 12240,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #147",
+        "youtubeId": "VFKKYddusFg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VFKKYddusFg/hqdefault.jpg",
+        "durationInMinutes": 235,
+        "releaseDate": 1531561740000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

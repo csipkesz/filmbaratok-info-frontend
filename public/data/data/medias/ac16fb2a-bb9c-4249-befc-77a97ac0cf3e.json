@@ -1,0 +1,45 @@
+{
+  "id": "ac16fb2a-bb9c-4249-befc-77a97ac0cf3e",
+  "title": "Lore (2012)",
+  "originalTitle": "Lore",
+  "overview": "A második világháború végnapjaiban járunk. Ahogy a szövetségesek a végső csapást mérik a német haderőkre, úgy omlik össze a fiatal Lore és testvérei élete. A tinédzsernek rá kell döbbennie, hogy a világ, amelyben felnőtt, maga volt a hazugság: náci szülei, akiket feltétel nélkül szeretett és tisztelt, igazából háborús bűnösök.  A Fekete-erdő környékét megszálló amerikai hadsereg letartóztatja a szülőket, a 17 éves lány egyik napról a másikra a család vezetőjévé válik, az ő feladata lesz gondoskodni négy fiatalabb testvéréről. A cél: átvágni a felégetett és kifosztott Németországon, hogy 900 kilométert megtéve elérjenek a Hamburg mellett élő nagymamájukhoz. Az utazás során lassan feltárul előttük a náci propaganda hamissága, és rá kell döbbenniük, hogy az életüket csak úgy folytathatják, ha szembenéznek szüleik bűneivel.",
+  "backdropPath": "/vjvrgGvCvS6crRg5bFcyoubQnZX.jpg",
+  "posterPath": "/1ORP3Ib4VRdM8EXn8ho4KGLq6Dt.jpg",
+  "releaseDate": "2012-09-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c7384049-585d-48d3-b5d0-c09a9687370f",
+      "title": "Lore (2012)",
+      "subtitle": null,
+      "timestampString": "02:06:15",
+      "timestampInSeconds": 7575,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #142",
+        "youtubeId": "9S7p7P1Y2po",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9S7p7P1Y2po/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1525105433000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

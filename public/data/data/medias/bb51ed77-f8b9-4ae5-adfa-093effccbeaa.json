@@ -1,0 +1,45 @@
+{
+  "id": "bb51ed77-f8b9-4ae5-adfa-093effccbeaa",
+  "title": "Fekete telefon",
+  "originalTitle": "The Black Phone",
+  "overview": "A félénk, de okos 13 éves fiút egy szadista gyilkos elrabolja, és egy hangszigetelt pincébe zárja. Amikor egy lekapcsolt telefon a falon csörögni kezd, Finney rájön, hogy a gyilkos korábbi áldozatainak hangját hallja. És készen állnak arra, hogy gondoskodjanak róla, hogy ami velük történt, az ne történjen meg vele.",
+  "backdropPath": "/AfvIjhDu9p64jKcmohS4hsPG95Q.jpg",
+  "posterPath": "/6RARiiQyxU0vQApdoUIUaLWD45U.jpg",
+  "releaseDate": "2022-06-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3dc9f4ec-da1e-4cb1-bbfe-8d69fc9800b6",
+      "title": "Fekete telefon",
+      "subtitle": null,
+      "timestampString": "01:41:03",
+      "timestampInSeconds": 6063,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #235",
+        "youtubeId": "E8HgTAqoW8U",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E8HgTAqoW8U/hqdefault.jpg",
+        "durationInMinutes": 220,
+        "releaseDate": 1657007879000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "d3bdabcb-bd3e-471a-8841-3d75b05f1eef",
+  "title": "A szakadár",
+  "originalTitle": null,
+  "overview": null,
+  "backdropPath": null,
+  "posterPath": null,
+  "releaseDate": null,
+  "topics": [
+    {
+      "id": "e455125a-a68d-4248-a11a-f24ee359ca7d",
+      "title": "A szakadár",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: A szakadár",
+        "youtubeId": "XZGund-bHaQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/XZGund-bHaQ/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1636577763000,
+        "participants": []
+      }
+    }
+  ]
+}

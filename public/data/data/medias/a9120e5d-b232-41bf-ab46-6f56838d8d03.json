@@ -1,0 +1,41 @@
+{
+  "id": "a9120e5d-b232-41bf-ab46-6f56838d8d03",
+  "title": "Popstar Never Stop Never Stopping",
+  "originalTitle": "Popstar: Never Stop Never Stopping",
+  "overview": "A Popstar: Never Stop Never Stopping című film egy híres rapper, Connor4Real új albumának megjelenése, és a hozzá tartozó koncertkörút körül forog. A csávó természetesen a popsztárokról alkotott valamennyi sztereotípiát magáénak tudhatja, tehát sík hülye, és akkora egója van, mint egy ház, kimeríthetetlen poénforrást nyújtva ezzel az ál-dokumentumfilm teljes játékidejére.  A hírességekkel teletűzdelt produkció olyan sztárokról szóló dolgokat parodizál, mint Katy Perry, a One Direction, valamint természetesen Justin Bieber, aki a legerősebb inspiráció volt Connor4Real megalkotásához.",
+  "backdropPath": "/nUUKoiMSRa82cxoltjhSpVNpFXO.jpg",
+  "posterPath": "/7o8b9LugiaEOQgq5di89pPP0Tz1.jpg",
+  "releaseDate": "2016-06-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4ff4e9f3-732f-4280-ad83-4f7447be6e67",
+      "title": "Popstar Never Stop Never Stopping",
+      "subtitle": null,
+      "timestampString": "01:34:47",
+      "timestampInSeconds": 5687,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #106",
+        "youtubeId": "HldVi4TfJ9Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/HldVi4TfJ9Y/hqdefault.jpg",
+        "durationInMinutes": 146,
+        "releaseDate": 1473495633000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

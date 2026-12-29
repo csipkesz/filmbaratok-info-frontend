@@ -1,0 +1,45 @@
+{
+  "id": "7f79dd5f-3ce1-4499-8964-7dbe566fa826",
+  "title": "Flash - A villám",
+  "originalTitle": "The Flash",
+  "overview": "Világok ütköznek össze, amikor a szupergyorsnál is gyorsabb Barry (Ezra Miller) arra használja a szupererejét, hogy visszafusson a múltba - reméli, hogy ha ott változtat, a jelen is más lesz. Csak a családja sorsát akarja jobbá tenni, a szülein szeretne segíteni, de sajnos, megtörténik, amiért nekirugaszkodott: megváltoztatja a jelent. Egy újfajta valóság csapdájába esik. Ebben Zod tábornok visszatér és a Föld elpusztításával fenyeget, de nincsenek szuperhősök, akik az emberiség segítségére siethetnének. Ha meg akarja menteni a világot, amiben élt és vissza akar térni a jövőbe, amit remél, Barry-nek futnia kell. Különleges gyorsasága segítségével elő kell kerítenie azokat a szuperhősöket, akik segíthetnek a bajban. De nem pont azokat találja, akikért indult és nem biztos, hogy az ő önfeláldozása elég hozzá, hogy helyretolja a kizökkent valóságot.",
+  "backdropPath": "/yF1eOkaYvwiORauRCPWznV9xVvi.jpg",
+  "posterPath": "/54QHzHr7SSDkCAVb6QGBHehzz6t.jpg",
+  "releaseDate": "2023-06-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c79fed9f-0c39-4d11-b67c-ef385e1c13db",
+      "title": "Flash - A villám [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "01:14:40",
+      "timestampInSeconds": 4480,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #257",
+        "youtubeId": "Jm_IXtsLHnw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Jm_IXtsLHnw/hqdefault.jpg",
+        "durationInMinutes": 280,
+        "releaseDate": 1687629613000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

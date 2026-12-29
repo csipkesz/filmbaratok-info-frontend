@@ -1,0 +1,45 @@
+{
+  "id": "e0d1aaa7-36e2-45ff-9cbe-212b063d2ea9",
+  "title": "Amerika Kapitány: Polgárháború",
+  "originalTitle": "Captain America: Civil War",
+  "overview": "Steve Rogers az újjáalakult Bosszúállók csapatának élén próbál gondoskodni az emberiség biztonságáról. Azonban egy újabb incidens következik be, amelynek nem várt következményei lesznek. A Bosszúállókon egyre nő a politikai nyomás, hogy egy kormányzati szerv irányítsa őket, akiknek be kell számolniuk akcióikról. Az új rend megosztja a Bosszúállókat, a csapat két részre szakad. Az egyik csoport élén Steve Rogers áll, aki úgy véli, a Bosszúállóknak szabadon kellene tevékenykednie, hogy védelmezhessék az emberiséget. A másik csoport élén Tony Stark, aki az irányítás és elszámoltathatóság eszméjét támogatja.",
+  "backdropPath": "/wdwcOBMkt3zmPQuEMxB3FUtMio2.jpg",
+  "posterPath": "/dQgJCkS5RVpVLjhHIAVKl8MP4D4.jpg",
+  "releaseDate": "2016-04-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "bac1b2d7-ce75-489c-b905-11cfd18c59e8",
+      "title": "Amerika Kapitány: Polgárháború",
+      "subtitle": null,
+      "timestampString": "00:43:40",
+      "timestampInSeconds": 2620,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #98",
+        "youtubeId": "5mDA3_R1VRw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/5mDA3_R1VRw/hqdefault.jpg",
+        "durationInMinutes": 152,
+        "releaseDate": 1463075301000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

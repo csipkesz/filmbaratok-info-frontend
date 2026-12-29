@@ -1,0 +1,41 @@
+{
+  "id": "2f896f1b-e0e9-4a14-8be1-53d9be939c2c",
+  "title": "Társ",
+  "originalTitle": "Companion",
+  "overview": "Változnak az idők, változnak a szerelmes történetek is. Ebben például néhány fiatal pár együtt lazul egy hétvégét az egyikük házában. Azután fokozatosan kiderül, hogy mindenki másért van ott, mást akar, másra vágyik. Van, aki a házban elrejtett rengeteg pénzt szemelte ki magának. Van, aki sokkal több szabadságot szeretne. Van, aki egyikük halálát kívánja. És van, aki a modern technikának köszönheti a létezését… A film hátborzongató thriller egy jól ismert alaphelyzetben: néhány fiatal egy házban összezárva, ahol elszabadulnak, és egyre durvább kanyarokat vesznek az események De meghökkentően fordulatos: van benne néhány olyan meglepetés, amitől minden nézőnek tátva marad majd a szája.",
+  "backdropPath": "/sc1abgWNXc29wSBaerrjGBih06l.jpg",
+  "posterPath": "/hav6FIfXvBz3yHfr0FXACjMIdb6.jpg",
+  "releaseDate": "2025-01-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8e6d3355-bae5-465f-9bb7-3250f00002ff",
+      "title": "Társ",
+      "subtitle": null,
+      "timestampString": "01:53:40",
+      "timestampInSeconds": 6820,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #296",
+        "youtubeId": "2X4YekH4jj4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/2X4YekH4jj4/hqdefault.jpg",
+        "durationInMinutes": 189,
+        "releaseDate": 1739562524000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

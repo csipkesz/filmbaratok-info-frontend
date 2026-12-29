@@ -1,0 +1,45 @@
+{
+  "id": "1cc4c9ca-3d10-422c-a595-8a19cf4f7cef",
+  "title": "Csillagok között",
+  "originalTitle": "Interstellar",
+  "overview": "A nem túl távoli jövőben járunk, melyben bolygónk kezd lakhatatlanná válni. A föld alig hoz termést, rendszeresek a homokviharok, és lassan levegőt se lehet venni. Egy jelenés Coopert a NASA titkos telepére vezeti, ahol felkérik, hogy legyen a tagja annak a csapatnak, mely az emberiségnek új lakhelyet keres az univerzumban. Egy ismeretlen segítséggel megnyitott átjárón keresztül eljutnak egy galaxisba, ahol a közelben kialakult fekete lyuk miatt az idő is másképp telik. Ami nekik egy óra, az a végét járó földön éveket jelent. Alaposan meg kell hát gondolnia Coopernek, hogy a szóba jöhető bolygók közül melyikre látogat el, ha vissza akar térni a lányához, ahogy azt megígérte.",
+  "backdropPath": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+  "posterPath": "/6KiSSndIMLj1swkpPNq2lYppDVQ.jpg",
+  "releaseDate": "2014-11-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b2e50c0d-48c7-4902-9f09-bd81e1ea5754",
+      "title": "Csillagok között (SPOILERES)",
+      "subtitle": null,
+      "timestampString": "01:34:45",
+      "timestampInSeconds": 5685,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #61",
+        "youtubeId": "lu3n5Wpq2k0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/lu3n5Wpq2k0/hqdefault.jpg",
+        "durationInMinutes": 185,
+        "releaseDate": 1415901482000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

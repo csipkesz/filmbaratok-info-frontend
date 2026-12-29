@@ -1,0 +1,49 @@
+{
+  "id": "4f849858-d7db-4222-8114-46d098d1d289",
+  "title": "Az egészség ellenszere",
+  "originalTitle": "A Cure for Wellness",
+  "overview": "Csak egészség legyen és ne haljon bele senki! Egy nagy cég fiatal alkalmazottját a svájci Alpokban pihenő főnöke után küldik, hogy hazakísérje. A szanatórium azonban nem az a békés, nyugodt hely, aminek kívülről látszik. A főnök eltűnt, a srác pedig kénytelen meghosszabbítani a saját ott tartózkodását: a betegek ugyanis sokkal inkább fogolynak tűnnek ezen a helyen. Aki pedig megpróbál valakit kiszabadítani, az hamarosan a saját egészsége miatt lesz kénytelen aggódni.",
+  "backdropPath": "/uXx9wjfJEzLlfqB8GW67SYBrhVT.jpg",
+  "posterPath": "/bjZVINPzaWY9XuUcHWBYs34ADzg.jpg",
+  "releaseDate": "2017-02-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "35fb8406-ba81-46d7-b8ca-2b3baaf1e24b",
+      "title": "Az egészség ellenszere",
+      "subtitle": null,
+      "timestampString": "00:32:24",
+      "timestampInSeconds": 1944,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #117",
+        "youtubeId": "pgzo-WxFTbU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/pgzo-WxFTbU/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1487953222000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "439753c4-68f6-4184-aa03-0307ed1e5e07",
+  "title": "Toy Story 5",
+  "originalTitle": "Toy Story 5",
+  "overview": "A játékok visszatérnek – és új kihívással találják szemben magukat: a technológiával! Buzz, Woody, Jessie és a banda többi tagjának feladata egyre-másra nehezedik, miközben a vadonatúj vetélytárssal küzdenek a gyerekek figyelméért.",
+  "backdropPath": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+  "posterPath": "/2Dib7rMctmMthKo75lhs3jtvqUo.jpg",
+  "releaseDate": "2026-06-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "55728b56-d506-4def-8f9f-c43309b4f904",
+      "title": "Toy Story 5",
+      "subtitle": null,
+      "timestampString": "01:07:45",
+      "timestampInSeconds": 4065,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #329",
+        "youtubeId": "mMxJ3JAYZY4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/mMxJ3JAYZY4/hqdefault.jpg",
+        "durationInMinutes": 212,
+        "releaseDate": 1782846925000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

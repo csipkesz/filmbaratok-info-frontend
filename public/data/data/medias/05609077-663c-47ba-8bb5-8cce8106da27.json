@@ -1,0 +1,45 @@
+{
+  "id": "05609077-663c-47ba-8bb5-8cce8106da27",
+  "title": "Colossus: The Forbin Project",
+  "originalTitle": "Colossus: The Forbin Project",
+  "overview": "",
+  "backdropPath": "/3eV9l3HhOGOytCilHJOACDL9DIT.jpg",
+  "posterPath": "/kmVDlTzERxSvBrqtQurjKf1zEy1.jpg",
+  "releaseDate": "1970-04-08T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0e5ccb2f-e086-4288-8a3a-9af9fe7c0cec",
+      "title": "Colossus: The Forbin Project",
+      "subtitle": null,
+      "timestampString": "02:41:01",
+      "timestampInSeconds": 9661,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #66",
+        "youtubeId": "E4v-47u65NI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E4v-47u65NI/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1422556505000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

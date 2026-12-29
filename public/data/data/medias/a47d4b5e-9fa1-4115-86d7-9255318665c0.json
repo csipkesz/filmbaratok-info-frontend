@@ -1,0 +1,49 @@
+{
+  "id": "a47d4b5e-9fa1-4115-86d7-9255318665c0",
+  "title": "Lara Croft: Tomb Raider [2001]",
+  "originalTitle": "Lara Croft: Tomb Raider",
+  "overview": "Az árva örökösnő és rettenthetetlen régész, Lara Croft veszélyes küldetésre indul, hogy visszaszerezze egy ősi műtárgy két felét, amely irányítja az időt, mielőtt rossz kezekbe kerülnek. Mivel egy rendkívül ritka bolygóegyüttállás 5000 év után először történik meg, a rettenthetetlen sírrablónak rivális kalandorokkal és esküdt ellenségekkel kell összefognia, hogy összegyűjtse a darabokat, miközben az idő fogy.",
+  "backdropPath": "/bL41GVWvp4YJDJ50PDcxaN4cds9.jpg",
+  "posterPath": "/dVrvQluc9lIJUDMeRL3Ojakf3a2.jpg",
+  "releaseDate": "2001-06-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a27526ed-a35e-4892-987b-847e405c4f00",
+      "title": "Lara Croft: Tomb Raider [2001]",
+      "subtitle": null,
+      "timestampString": "01:20:00",
+      "timestampInSeconds": 4800,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #301 [Videojáték megfilmesítések Stökivel]",
+        "youtubeId": "b-yzUkXog24",
+        "thumbnailUrl": "https://i.ytimg.com/vi/b-yzUkXog24/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1745990091000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "d9ca80e6-b059-4305-892d-46da5b85c4ac",
+            "name": "Stöckert Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "97392521-4d1e-4bf6-b9c1-6c1ab1791522",
+  "title": "I origins",
+  "originalTitle": "I Origins",
+  "overview": "Dr. Ian Gray molekuláris biológus a szem evolúcióján keresztül az emberi lét keletkezését kutatja. Egy este futó kalandba keveredik Sofival, az egzotikus fiatal nővel, aki gyökeresen más véleménnyel van a világ teremtéséről. Évekkel azután, hogy Sofit tragikus körülmények között elveszítette, Dr. Gray és asszisztense, Karen fantasztikus felfedezést tesznek, amely alapjaiban rengetheti meg a tudományos világot. A munkáját és a magánéletét kockára téve az orvos Indiába utazik, hogy szembenézzen az igazsággal.",
+  "backdropPath": "/cr8pv3Iel9T5Z3WTJX5VqvdIpAm.jpg",
+  "posterPath": "/465hr6ZUGHmHvJdk4xwJ0pn8hVi.jpg",
+  "releaseDate": "2014-07-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "346d8a1a-f7eb-430e-b009-145fbf6bb372",
+      "title": "I origins",
+      "subtitle": null,
+      "timestampString": "02:23:17",
+      "timestampInSeconds": 8597,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #88",
+        "youtubeId": "wEd9ZOCpPII",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wEd9ZOCpPII/hqdefault.jpg",
+        "durationInMinutes": 226,
+        "releaseDate": 1450458682000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "a518dac7-93be-412a-b4e0-ef0a473797cb",
+  "title": "Hamnet",
+  "originalTitle": "Hamnet",
+  "overview": "1580, Anglia. Az elszegényedett latintanár, William Shakespeare megismerkedik a szabadszellemű Agnes-szel, és a pár egymástól elragadtatva szenvedélyes viszonyba keveredik, amelynek vége házasság és három gyermek lesz. Viszont miközben Will a távoli Londonban egyengeti bimbózó színészi karrierjét, Agnes-nek egyedül kell helyt állnia otthon. Amikor tragédia történik, a pár egykor megingathatatlan köteléke próbára tétetik, ám a közös élményeik alapozzák meg Shakespeare időtlen remekművének, a Hamletnek a megírását.",
+  "backdropPath": "/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
+  "posterPath": "/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
+  "releaseDate": "2025-11-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "296afd47-0b9f-494b-b19d-bae19a0b279e",
+      "title": "Hamnet",
+      "subtitle": null,
+      "timestampString": "01:02:55",
+      "timestampInSeconds": 3775,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #320",
+        "youtubeId": "JOlQcUNht4E",
+        "thumbnailUrl": "https://i.ytimg.com/vi/JOlQcUNht4E/hqdefault.jpg",
+        "durationInMinutes": 181,
+        "releaseDate": 1771072699000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

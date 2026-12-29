@@ -1,0 +1,53 @@
+{
+  "id": "8ca91deb-a089-442c-8613-32177ad743cc",
+  "title": "Mi",
+  "originalTitle": "Us",
+  "overview": "Adelaide visszatér gyermekkori otthonába férjével és két gyermekükkel. Miután eltöltenek egy feszült napot a barátaikkal, Tylerékkal a tengerparton, Adelaide és a családja visszatérnek a nyaralójukba. Amikor besötétedik, észreveszik egy család sziluettjét, akik egymás kezét fogva állnak a kocsibejárójuknál, és furcsán ismerősnek tűnnek...",
+  "backdropPath": "/sC0b8iPUHfZdD8kseLiHw3N8gkp.jpg",
+  "posterPath": "/tqlQvSl5gJs5pXqOdGvI3gbVS79.jpg",
+  "releaseDate": "2019-03-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4312d504-8a55-41ec-8fe6-a8ce5c4fa903",
+      "title": "Mi [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "03:34:40",
+      "timestampInSeconds": 12880,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #165",
+        "youtubeId": "RSBwJungF40",
+        "thumbnailUrl": "https://i.ytimg.com/vi/RSBwJungF40/hqdefault.jpg",
+        "durationInMinutes": 274,
+        "releaseDate": 1554109205000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "2a76611d-fc7e-4e5b-a680-5c7312c081ad",
+            "name": "Károly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

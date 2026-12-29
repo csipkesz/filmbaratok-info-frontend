@@ -1,0 +1,41 @@
+{
+  "id": "bf1d963b-def9-43e6-8066-561687494c7b",
+  "title": "A védelmező 3",
+  "originalTitle": "The Equalizer 3",
+  "overview": "Robert McCall egy megállíthatatlan, legyőzhetetlen, az erőszak minden formájában otthonosan mozgó profi. Már régóta nem a kormánynak dolgozik. A nyugdíjasok csendes életét éli, de folyamatosan gyötri a lelkiismeret-furdalás. Utólag úgy látja, hogy szörnyű dolgokat csinált, mert azt hitte, hogy a jó ügyet szolgálja. Csak egy módot talált rá, hogy enyhítse a gyötrő bűntudatot: megvédi az ártatlanokat. Bárkitől. Bármi áron. Megvannak hozzá a módszerei. Dél-Olaszországba költözik és a helybeliek szeretettel fogadják. Ő úgy érzi, végre hazaérkezett. De itt sincs béke: a kisváros - ami idilli is lehetne - maga a pokol, a maffia fojtogatja. A védelmező itt érti meg, hogy számára nincs kiút: újra harcba kell szállnia azokért, akik gyengék, kiszolgáltatottak, ártatlanok. Egyedül van a maffiával szemben és ő az ilyen helyzetekben érzi igazán otthon magát.",
+  "backdropPath": "/gystuaqp5AkVqqu3Nf0564zeOv4.jpg",
+  "posterPath": "/jGmcYoKnXN1F6tzde3wgyd83AQ5.jpg",
+  "releaseDate": "2023-08-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6f03006c-fffd-44fa-bb58-c29695ac68c6",
+      "title": "A védelmező 3",
+      "subtitle": null,
+      "timestampString": "01:19:23",
+      "timestampInSeconds": 4763,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #262",
+        "youtubeId": "vHivX-OmQEI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/vHivX-OmQEI/hqdefault.jpg",
+        "durationInMinutes": 199,
+        "releaseDate": 1695357459000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

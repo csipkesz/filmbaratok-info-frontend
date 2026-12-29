@@ -1,0 +1,45 @@
+{
+  "id": "9e8c909a-cfe3-44db-a4c2-708fde356445",
+  "title": "Menekülés",
+  "originalTitle": "Kaçış",
+  "overview": "Mehmet (Engin Akyürek) a haditudósító és egy csoport külföldi újságíró anyaggyűjtés miatt érkezik egy jazidi (az iraki Szindzsár hegység körül élő, kurd nemzetiségű vallási kisebbség) faluba. A határt titokban átlépő csoport egy razzia következtében egy radikális terrorszervezet kezébe kerül.",
+  "backdropPath": "/lPwCXz5i6GYbzLe23ATjNXgEHPM.jpg",
+  "posterPath": "/2Lss0t2ouTnGSnQggg15W6MYI2M.jpg",
+  "releaseDate": "2022-06-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "81bdc155-b89a-45fd-988e-c60fbcee329b",
+      "title": "Menekülés",
+      "subtitle": null,
+      "timestampString": "03:06:14",
+      "timestampInSeconds": 11174,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #229",
+        "youtubeId": "yp41gn4f4Wo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/yp41gn4f4Wo/hqdefault.jpg",
+        "durationInMinutes": 273,
+        "releaseDate": 1648126053000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

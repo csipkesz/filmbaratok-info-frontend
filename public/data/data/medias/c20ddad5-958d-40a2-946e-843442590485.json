@@ -1,0 +1,45 @@
+{
+  "id": "c20ddad5-958d-40a2-946e-843442590485",
+  "title": "Atomszőke",
+  "originalTitle": "Atomic Blonde",
+  "overview": "A történet szerint a brit titkosszolgálat gyöngyszemét, az MI6 szexi és vad kémistennőjét egy nem mindennapi feladattal bízzák meg: Berlinbe küldik, hogy szerezzen meg egy titkosügynököket tartalmazó listát, amire a KGB is feni a fogát. A dögös hírszerző felveszi a kapcsolatot a helyi beépített ügynökkel és belevetik magukat a munkába. Na, de vajon kiben bízhatnak meg, kinek is dolgoznak valójában?!",
+  "backdropPath": "/g3hni0i9iAQ13jDGOFWavJFlojc.jpg",
+  "posterPath": "/40CK4C10ATmpcGEiulabQf8Z5Ex.jpg",
+  "releaseDate": "2017-07-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7db01008-87f6-4afe-bd90-6d5afd73900c",
+      "title": "Atomszőke",
+      "subtitle": null,
+      "timestampString": "01:25:55",
+      "timestampInSeconds": 5155,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #126",
+        "youtubeId": "oxUIpjJRf-Q",
+        "thumbnailUrl": "https://i.ytimg.com/vi/oxUIpjJRf-Q/hqdefault.jpg",
+        "durationInMinutes": 182,
+        "releaseDate": 1501690310000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

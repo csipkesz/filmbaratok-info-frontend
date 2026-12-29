@@ -1,0 +1,41 @@
+{
+  "id": "d768fc93-20ee-4355-a60e-6a13da9d4d68",
+  "title": "A szakasz",
+  "originalTitle": "Platoon",
+  "overview": "Önkéntesnek jelentkezik a vietnami háborúba az ifjú Chris Taylor. Ahhoz az egységhez osztják be, amelyet Elias és Barnes őrmester vezet. Elias betartja a játékszabályokat, törődik az embereivel, a kegyetlen Barnest viszont csak a harc, a küzdelem érdekli. Barnesnek és az embereinek semmi sem számít, hidegvérrel kivégzik az ártatlan embereket is. Amikor Eliasnak sikerül megakadályoznia az újabb mészárlást, a feldühödött Barnes lelövi. Chris sejti, mi történt. Mielőtt azonban az ügy kipattanna, a vietkongok támadásba lendülnek.",
+  "backdropPath": "/5hRvPi8z7XaGQJi1OZ3QKyJiAaA.jpg",
+  "posterPath": "/nAZFkap1AMwzvXoWBsHeKP5uAlY.jpg",
+  "releaseDate": "1986-12-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b092e3c1-1328-434e-a934-445c5468e98e",
+      "title": "A szakasz",
+      "subtitle": null,
+      "timestampString": "02:45:44",
+      "timestampInSeconds": 9944,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #148",
+        "youtubeId": "keV4hpdXcYo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/keV4hpdXcYo/hqdefault.jpg",
+        "durationInMinutes": 206,
+        "releaseDate": 1533062167000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

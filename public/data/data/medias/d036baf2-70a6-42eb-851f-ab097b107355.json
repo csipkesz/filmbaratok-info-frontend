@@ -1,0 +1,41 @@
+{
+  "id": "d036baf2-70a6-42eb-851f-ab097b107355",
+  "title": "Blokád",
+  "originalTitle": "Blokád",
+  "overview": "Taxisok tüntetnek az Országháznál a drasztikus benzináremelés ellen. A demokráciából hamar kiábrándulva blokád alá vonják a várost, majd hamarosan az egész országot. Az ellenzék melléjük áll és forradalomra buzdít. A köztársasági elnök, a sajtó, a közhangulat velük szimpatizál, a karhatalom pedig magára hagyja a népszerűtlen intézkedések miatt népszerűtlen kormányt. Antall József, az egykori 56-os forradalmár hirtelen a barikád másik oldalán találja magát. Magára maradtan, frissen műtve, egy kórteremben. Mit tegyen, hogyan, milyen eszközökkel lesz képest ezt a helyzetet megoldani?",
+  "backdropPath": "/1xzIPt74OUchBMDCs3CnG70d1JO.jpg",
+  "posterPath": "/znufhpkpZ6FKra5V4eK4hiQKfvT.jpg",
+  "releaseDate": "2022-10-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b4a63fe1-22e3-4246-a8c4-39d17d84c41d",
+      "title": "Blokád",
+      "subtitle": null,
+      "timestampString": "00:41:53",
+      "timestampInSeconds": 2513,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #242",
+        "youtubeId": "aT0O2kW4N38",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aT0O2kW4N38/hqdefault.jpg",
+        "durationInMinutes": 223,
+        "releaseDate": 1667206800000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

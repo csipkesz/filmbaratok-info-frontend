@@ -1,0 +1,45 @@
+{
+  "id": "a455eb2e-d9d9-4652-ba64-e26f9074e01e",
+  "title": "Odüsszeia",
+  "originalTitle": "The Odyssey",
+  "overview": "Odüsszeusz, Ithaka legendás görög királya a trójai háború után hosszú és veszélyes útra indul hazafelé. Útközben olyan mitikus lényekkel találkozik mint a küklopsz, Polüphémosz, a szirének és a boszorkányistennő, Kirké. Christopher Nolan filmje egy mitikus akcióeposz, melyet számos helyszínen forgattak, IMAX® technológiával.",
+  "backdropPath": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+  "posterPath": "/l1Y73TUlg8tC2lcPwexAOGesSVS.jpg",
+  "releaseDate": "2026-07-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d7d486ae-112c-404a-8fb3-7e3f6ebe8ce0",
+      "title": "Odüsszeia",
+      "subtitle": null,
+      "timestampString": "00:49:45",
+      "timestampInSeconds": 2985,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #331",
+        "youtubeId": "cygAIMZOaYA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/cygAIMZOaYA/hqdefault.jpg",
+        "durationInMinutes": 229,
+        "releaseDate": 1785534622000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

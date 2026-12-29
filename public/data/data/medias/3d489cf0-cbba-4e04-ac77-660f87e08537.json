@@ -1,0 +1,45 @@
+{
+  "id": "3d489cf0-cbba-4e04-ac77-660f87e08537",
+  "title": "Spencer",
+  "originalTitle": "All American",
+  "overview": "Spencer Paysinger, amerikai focista élete alapján egy menő, középiskolás amerikai foci játékosról, aki egy Los Angeles-i gettóból egy Beverly Hills-i középiskolába igazol utóbbi focicsapatának edzője, akinél a srác lakni is fog – szerencsére az edző lányában barátra lel, az iskolában pedig szerelemre, illetve féltékenységre is. A sorozat két, nagyon különböző világból származó család sikereit és kudarcait, valamint megpróbáltatásait mutatja be.",
+  "backdropPath": "/2sAQs9nIhLXcJU7rz8Vq19j8rO0.jpg",
+  "posterPath": "/24VehMP915egIyiTuGX6mb1TgLu.jpg",
+  "releaseDate": "2018-10-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e1656eab-be1c-4f60-aedc-e1b1f0269e5d",
+      "title": "Spencer",
+      "subtitle": null,
+      "timestampString": "02:01:54",
+      "timestampInSeconds": 7314,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #222",
+        "youtubeId": "KUigEmDa7Nc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KUigEmDa7Nc/hqdefault.jpg",
+        "durationInMinutes": 265,
+        "releaseDate": 1637694008000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

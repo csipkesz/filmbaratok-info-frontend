@@ -1,0 +1,45 @@
+{
+  "id": "212251bc-0e15-45c5-886f-02f6ee2318d0",
+  "title": "Thelma",
+  "originalTitle": "Thelma",
+  "overview": "Amikor egy telefonos csaló átveri Thelma Postot - az unokájának adva ki magát -, a 93 éves hölgy bosszút forral, hogy visszaszerezze, amit elvettek tőle.",
+  "backdropPath": "/wkPPRIducGfsbaUPsWfw0MCQdX7.jpg",
+  "posterPath": "/rUcuageYgv9SsJoWuc0seRWG6JC.jpg",
+  "releaseDate": "2024-06-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7524cea0-fca5-4f20-b5f2-804dbd0fed30",
+      "title": "Thelma",
+      "subtitle": null,
+      "timestampString": "00:20:55",
+      "timestampInSeconds": 1255,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #180",
+        "youtubeId": "jgXB2dSNVBA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/jgXB2dSNVBA/hqdefault.jpg",
+        "durationInMinutes": 286,
+        "releaseDate": 1576606373000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

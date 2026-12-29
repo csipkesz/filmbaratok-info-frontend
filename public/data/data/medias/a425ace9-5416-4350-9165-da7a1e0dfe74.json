@@ -1,0 +1,45 @@
+{
+  "id": "a425ace9-5416-4350-9165-da7a1e0dfe74",
+  "title": "A texasi láncfűrészes mészárlás [2022]",
+  "originalTitle": "Texas Chainsaw Massacre",
+  "overview": "Az influenszerek, akik új életet akarnak lehelni a texasi szellemvárosba, találkoznak Bőrpofával, a hírhedt gyilkossal, aki emberi bőrből készült maszkot visel.",
+  "backdropPath": "/aTSA5zMWlVFTYBIZxTCMbLkfOtb.jpg",
+  "posterPath": "/5wmAc1SQvqQu9SCYV51xGYkAtT.jpg",
+  "releaseDate": "2022-02-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "221f7fc1-aaf5-43ab-a21e-5629ffec28e1",
+      "title": "A texasi láncfűrészes mészárlás [2022]",
+      "subtitle": null,
+      "timestampString": "02:01:53",
+      "timestampInSeconds": 7313,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #228",
+        "youtubeId": "lv3ZpY859Dw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/lv3ZpY859Dw/hqdefault.jpg",
+        "durationInMinutes": 218,
+        "releaseDate": 1646480502000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "382b091e-4a91-4cec-b752-5c926870f0e8",
+  "title": "Virsliparti",
+  "originalTitle": "Sausage Party",
+  "overview": "Mi járhat egy virsli fejében? Vagy hát… mi járna, ha volna feje? Történetünk hőse, Frank a lét alapkérdéseit kutatja: várja, hogy megvásárolják végre, és boldog révbe érjen… mert fogalma sincs róla, hogy a virsliket megeszik. Így aztán, amikor kiesik egy bevásárlókosárból, hosszú, veszélyes útra indul, hogy visszajusson a saját hűtőpolcára, mielőtt kezdődik a nagy, július 4-i roham. Út közben összeismerkedik pár felelőtlen virslitárssal és másféle lényekkel: sütikkel, zöldségekkel és egyéb édes vagy keserű ételtársakkal. A polcokon túl pedig várja őt, az étel értelme…",
+  "backdropPath": "/hsb8nNBt3emvWqBs7Xv5IKlz6Im.jpg",
+  "posterPath": "/cbvMLu7aQa9oIAzYyM93jTejFLq.jpg",
+  "releaseDate": "2016-07-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "18f85144-819e-4abd-9b88-130a1e3fbccc",
+      "title": "Virsliparti",
+      "subtitle": null,
+      "timestampString": "00:43:00",
+      "timestampInSeconds": 2580,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #108",
+        "youtubeId": "zNzDplhnvlg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/zNzDplhnvlg/hqdefault.jpg",
+        "durationInMinutes": 175,
+        "releaseDate": 1476476267000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

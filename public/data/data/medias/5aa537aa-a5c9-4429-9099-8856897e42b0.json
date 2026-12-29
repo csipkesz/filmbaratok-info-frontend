@@ -1,0 +1,71 @@
+{
+  "id": "5aa537aa-a5c9-4429-9099-8856897e42b0",
+  "title": "Aquaman",
+  "originalTitle": "Aquaman",
+  "overview": "Arthur Curry megtudja, hogy Atlantisz, a víz alatti királyság trónja rá vár. Mint törvényes örökösnek, neki kell elfogadnia a koronát, hogy csatába vezesse a népét, mert a világ bajban van és nincs más, aki kiálljon érte.",
+  "backdropPath": "/9QusGjxcYvfPD1THg6oW3RLeNn7.jpg",
+  "posterPath": "/sUlURiu6h8UaASxmUSnxZktfhqr.jpg",
+  "releaseDate": "2018-12-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "02704e40-4622-4fb0-894b-bd71602c149f",
+      "title": "Aquaman",
+      "subtitle": null,
+      "timestampString": "01:59:11",
+      "timestampInSeconds": 7151,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #316",
+        "youtubeId": "tj6Fv2PRYFw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tj6Fv2PRYFw/hqdefault.jpg",
+        "durationInMinutes": 318,
+        "releaseDate": 1765639323000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4d46fe37-baa6-49af-80e9-a0fd33e158a3",
+      "title": "Aquaman",
+      "subtitle": null,
+      "timestampString": "00:23:22",
+      "timestampInSeconds": 1402,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #158",
+        "youtubeId": "0hDBNbfAMGU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/0hDBNbfAMGU/hqdefault.jpg",
+        "durationInMinutes": 112,
+        "releaseDate": 1545678001000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "18bab5fd-9410-4da5-90cf-e65a6d86b483",
+  "title": "Morbius",
+  "originalTitle": "Morbius",
+  "overview": "Dr. Michael Morbius, aki egy ritka vérbetegségben szenved, és eltökélt szándéka, hogy megmentsen másokat is, akik ugyanerre a sorsra jutnak, kétségbeesett hazárdjátékba kezd. Ami eleinte radikális sikernek tűnik, hamarosan kiderül, hogy a betegségnél is rosszabb gyógymód.",
+  "backdropPath": "/jzWT0zd8U77fqWg5WgUfYaMzSFz.jpg",
+  "posterPath": "/Av8Z2jZhEm1FLkFzMThzz9hndJF.jpg",
+  "releaseDate": "2022-03-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "70e3fed8-6883-4294-a5be-5d5df25f0f55",
+      "title": "Morbius",
+      "subtitle": null,
+      "timestampString": "01:56:50",
+      "timestampInSeconds": 7010,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #231",
+        "youtubeId": "GwvFCLoE8cY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/GwvFCLoE8cY/hqdefault.jpg",
+        "durationInMinutes": 252,
+        "releaseDate": 1650126613000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "c07be8d1-7dca-4f78-9968-38abb3860a1e",
+  "title": "Talpig fegyverben",
+  "originalTitle": "Guns Akimbo",
+  "overview": "Miles egy átlagos srác, aki teljesen átlagos életet él, utálja a munkáját és még fülig szerelemes az ex-barátnőjébe, Novába. Csak a televízióból értesül arról, mi folyik a városban, ahol is egy online banda, a SKIZM teljesen ismeretlen embereket kényszerít vérre menő gladiátorharcra. Egy napon aztán Miles a dolgok sűrűjében találja magát, amikor is a SKIZM felkeresi őt, mindkét tenyerébe pisztolyt szögel és azt az utasítást osztják rá, hogy ölje meg a játék történetének legjobbját, Nixet.",
+  "backdropPath": "/jKnZ3CavwSTsBbgSpAhQU8Z9nOy.jpg",
+  "posterPath": "/3XQ93DQnbd1tUMzGtqLwIEL5qxV.jpg",
+  "releaseDate": "2020-02-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5bcbdd71-c32c-4720-b6ca-628984b499e1",
+      "title": "Talpig fegyverben",
+      "subtitle": null,
+      "timestampString": "02:00:30",
+      "timestampInSeconds": 7230,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #186",
+        "youtubeId": "LvzEUgrbuec",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LvzEUgrbuec/hqdefault.jpg",
+        "durationInMinutes": 214,
+        "releaseDate": 1584373994000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

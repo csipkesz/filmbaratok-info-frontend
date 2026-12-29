@@ -1,0 +1,45 @@
+{
+  "id": "0b98bd04-6341-4cb8-b20e-e25a75c56ec0",
+  "title": "The fanatic",
+  "originalTitle": "The Fanatic",
+  "overview": "Moose (John Travolta) felnőtt ugyan, de nem is kicsit visszamaradott és gyerekes. Egy igazi filmrajongó, akinek az a legnagyobb vágya, hogy találkozhasson példaképeivel, sőt ha lehet, még autogramot is kérjen tőlük. A kedvenc akciósztárja egy Hunter Dunbar (Devon Sawa) nevű színész, akihez Moose minden létező eszközzel megpróbál közelebb kerülni. Az arrogáns Dunbar azonban ezt nem nézi túl jó szemmel...",
+  "backdropPath": "/c4UbjY6n3YvsRLbAPd8gK04Ag7Q.jpg",
+  "posterPath": "/mZFPlc86eGk4QyFjSdQXCF0gFae.jpg",
+  "releaseDate": "2019-08-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "15b579b9-ae7a-426a-b93a-20f19df913f8",
+      "title": "The fanatic [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "03:28:30",
+      "timestampInSeconds": 12510,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #176",
+        "youtubeId": "IBv2w6mBz1s",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IBv2w6mBz1s/hqdefault.jpg",
+        "durationInMinutes": 267,
+        "releaseDate": 1570124501000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

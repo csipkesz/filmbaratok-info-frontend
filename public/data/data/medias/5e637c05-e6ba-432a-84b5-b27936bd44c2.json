@@ -1,0 +1,45 @@
+{
+  "id": "5e637c05-e6ba-432a-84b5-b27936bd44c2",
+  "title": "Maradj!",
+  "originalTitle": "Stay",
+  "overview": "Sam Foster New York-i pszichiáter minden igyekezetével azon van, hogy megakadályozza fiatal páciense öngyilkosságát. Henry Letham egy hét múlva, a huszonegyedik születésnapján akar végezni magával. Miközben Sam egyre mélyebbre hatol Henry tudatalattijának labirintusába, a pszichiáter racionális világfelfogása is omladozni kezd. Sam hamarosan képtelen megkülönböztetni a valóságot az álomvilágtól, Nem tudja, hol végződik az ő, és hol kezdődik Henry világa. A kérdés voltaképpen az, hogy kicsoda ez a Henry Letham, és miért zúzza darabjaira Sam világát?",
+  "backdropPath": "/qgoDTTit5VfHzDrAKNCfv0meuhV.jpg",
+  "posterPath": "/8CAr3IUE2wLH239hdzXws40Ezh1.jpg",
+  "releaseDate": "2005-09-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c5123453-115c-4856-960c-72b0588d0e72",
+      "title": "Maradj!",
+      "subtitle": null,
+      "timestampString": "01:09:03",
+      "timestampInSeconds": 4143,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #157",
+        "youtubeId": "IAfkWR4qRU4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IAfkWR4qRU4/hqdefault.jpg",
+        "durationInMinutes": 222,
+        "releaseDate": 1545146746000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

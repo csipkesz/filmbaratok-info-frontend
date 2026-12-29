@@ -1,0 +1,45 @@
+{
+  "id": "f1a4a34e-3007-4431-986b-380df4f33d0c",
+  "title": "Cam",
+  "originalTitle": "Cam",
+  "overview": "Alice, a webkamerájával ambiciózusan ismertségre törekvő lány egy nap arra ébred, hogy a saját showjában egy rá a megszólalásig hasonlító hasonmás helyettesíti.",
+  "backdropPath": "/mcihRhEWdGJzPtzHK8G4YFcDwYw.jpg",
+  "posterPath": "/p7m3sSQhnoT2uuxUsxF4mQX6opr.jpg",
+  "releaseDate": "2018-10-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1bc8b80f-b9ae-49a4-b424-cd365622ac33",
+      "title": "Cam",
+      "subtitle": null,
+      "timestampString": "00:34:40",
+      "timestampInSeconds": 2080,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #157",
+        "youtubeId": "IAfkWR4qRU4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IAfkWR4qRU4/hqdefault.jpg",
+        "durationInMinutes": 222,
+        "releaseDate": 1545146746000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

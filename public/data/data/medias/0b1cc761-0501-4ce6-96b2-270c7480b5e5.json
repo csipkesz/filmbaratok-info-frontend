@@ -1,0 +1,45 @@
+{
+  "id": "0b1cc761-0501-4ce6-96b2-270c7480b5e5",
+  "title": "Az utolsó párbaj",
+  "originalTitle": "The Last Duel",
+  "overview": "A négyszeres Oscar-jelölt Ridley Scott rendezésében készült, megtörtént eseményeket feldolgozó Az utolsó párbaj izgalmas történet árulásról és bosszúról a 14. századi Franciaországban, ahol a nőknek az elnyomott szerepe jut. Jean de Carrouges (az Oscar-díjas Matt Damon) és Jacques Le Gris (a kétszeres Oscar-jelölt Adam Driver) két viszálykodó, nemesi születésű úr, akiknek sérelmeit csak egy halálig tartó párbaj orvosolhatja. A további szerepekben az Emmy-díjas Jodie Comer és az Oscar-díjas Ben Affleck láthatók.",
+  "backdropPath": "/4LrL40XecjGLRpX5I2gzMTUt04l.jpg",
+  "posterPath": "/f3UFUzrmmj8fD51Y7bJOvmHjZjB.jpg",
+  "releaseDate": "2021-10-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c0c8e742-a72d-4f2a-a98c-a5fa0c1aacb9",
+      "title": "Az utolsó párbaj",
+      "subtitle": null,
+      "timestampString": "01:56:35",
+      "timestampInSeconds": 6995,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #221",
+        "youtubeId": "BjeQjRFvXcM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/BjeQjRFvXcM/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1635519858000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

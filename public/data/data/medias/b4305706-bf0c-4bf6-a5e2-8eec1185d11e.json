@@ -1,0 +1,75 @@
+{
+  "id": "b4305706-bf0c-4bf6-a5e2-8eec1185d11e",
+  "title": "A csodálatos Pókember 2",
+  "originalTitle": "The Amazing Spider-Man 2",
+  "overview": "Még a szuperhősök sem tartják be az összes ígéretüket. Peter Parker, aki vörös-kék pókruhájában üldözi a gonoszt a nagyvárosi utcákon megígérte szerelme haldokló apjának, hogy kerülni fogja a lányt - és így gondoskodik a biztonságáról. Ám ez egyszer megszegi az ígéretét. Nem elég neki, hogy elkapjon minden bűnözőt, kevés a toronyházak fölötti, őrült tempójú száguldás és lendülés: Gwen nélkül már semmit sem ér az élete. Lehet, hogy meg fogja bánni: egy új szupergonosz ellenfél, Electro felbukkanása ugyanis minden eddiginél nagyobb veszélybe sodorja - és a múltjából is újabb, tisztázatlan emlékek kísértik…",
+  "backdropPath": "/k0hlAzTryCYX1O1LyC6P8tAa8s0.jpg",
+  "posterPath": "/dqdFXriRFOtH80XZnD6SrtUaYAr.jpg",
+  "releaseDate": "2014-04-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "76c3e0e5-5ac8-4cc1-9ba5-81736b78818a",
+      "title": "A csodálatos Pókember 2",
+      "subtitle": null,
+      "timestampString": "00:41:30",
+      "timestampInSeconds": 2490,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #50",
+        "youtubeId": "3fU-zjKUKtc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3fU-zjKUKtc/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1399567403000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "be646112-0838-40f2-85d5-fb180761f788",
+      "title": "A csodálatos pókember 2",
+      "subtitle": null,
+      "timestampString": "01:40:50",
+      "timestampInSeconds": 6050,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #55",
+        "youtubeId": "QgGmQw_m1m8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/QgGmQw_m1m8/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1407941546000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

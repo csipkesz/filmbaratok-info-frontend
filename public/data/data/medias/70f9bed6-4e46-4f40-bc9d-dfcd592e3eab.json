@@ -1,0 +1,49 @@
+{
+  "id": "70f9bed6-4e46-4f40-bc9d-dfcd592e3eab",
+  "title": "Super Mario Bros. [1993]",
+  "originalTitle": "Super Mario Bros.",
+  "overview": "A dinoszauruszok, mint köztudott, hatvanmillió évvel ezelőtt mind egyszálig kihaltak. De mi van, ha mégsem? Ha egy párhuzamos világban ők is tovább éltek, és pont olyan értelmessé és rosszindulatúvá váltak volna, mint az emberek? És csak arra várnának, hogy a mi világunkba betörve magukhoz kaparintsák a hatalmat? A két szuper vízvezeték-szerelőre, a legendás Mario fivérekre vár a feladat, hogy a New York alatt húzódó földalatti csőlabirintuson áthatolva megakadályozzák a gaz Koopa király terveit, és a bájos Daisy hercegnőt jogos örökségéhez segítsék...",
+  "backdropPath": "/1GGfWFp9hp4RUHRHxd505z9rVFa.jpg",
+  "posterPath": "/yt5bbMfKpg1nRr4k5edxs7tPK2m.jpg",
+  "releaseDate": "1993-05-08T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d0b95d35-9d5c-4a06-9854-430b8999283a",
+      "title": "Super Mario Bros. [1993]",
+      "subtitle": null,
+      "timestampString": "02:46:00",
+      "timestampInSeconds": 9960,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #301 [Videojáték megfilmesítések Stökivel]",
+        "youtubeId": "b-yzUkXog24",
+        "thumbnailUrl": "https://i.ytimg.com/vi/b-yzUkXog24/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1745990091000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "d9ca80e6-b059-4305-892d-46da5b85c4ac",
+            "name": "Stöckert Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

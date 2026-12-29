@@ -1,0 +1,71 @@
+{
+  "id": "c3f75868-3bff-4f68-8a3d-5d71c7ca4e10",
+  "title": "The Raid 2",
+  "originalTitle": "The Raid 2: Berandal",
+  "overview": "Rama arra kényszerül, hogy elvállaljon egy veszélyes feladatot, mert csak így tudhatja biztonságban a családját. Az egyetlen ember, akiben megbízik Bunawar, aki a rendőrség korrupcióellenes csoportját vezeti. Bunawar megbízza, hogy épüljön be a helyi maffiába. Rama a kegyetlen bűnöző, Bangun behajtója lesz, és a főnök fián keresztül próbál bizonyítékot szerezni arról, hogy a banda áll a rendőrséget átszövő vesztegetések mögött.",
+  "backdropPath": "/wJD1VaO6XMkOSAacUGLkzOKAd4D.jpg",
+  "posterPath": "/ftx0tDWEdrLq0g6X1mIuqoiEzJc.jpg",
+  "releaseDate": "2014-03-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7561d9d2-f15f-4738-9596-22c530525595",
+      "title": "The Raid 2",
+      "subtitle": null,
+      "timestampString": "01:46:54",
+      "timestampInSeconds": 6414,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #53",
+        "youtubeId": "m4ZV-tpyiqU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/m4ZV-tpyiqU/hqdefault.jpg",
+        "durationInMinutes": 174,
+        "releaseDate": 1404572612000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fbaf7faa-5112-4822-ae09-4bfee287b238",
+      "title": "The Raid 2",
+      "subtitle": null,
+      "timestampString": "01:29:40",
+      "timestampInSeconds": 5380,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #54",
+        "youtubeId": "z2MBRvmBR0k",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z2MBRvmBR0k/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1406308806000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

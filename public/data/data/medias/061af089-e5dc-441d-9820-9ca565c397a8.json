@@ -1,0 +1,45 @@
+{
+  "id": "061af089-e5dc-441d-9820-9ca565c397a8",
+  "title": "Die Hard",
+  "originalTitle": "Die Hard",
+  "overview": "John McClane, a New York-i zsaru feleségét jött meglátogatni és kiengesztelni, aki jelenleg munkahelyén a Nakatomi felhőkarcoló egyik emeleti irodájában karácsonyozik kollégáival és munkaadóival. Az egyébként néptelen épületben azonban hívatlan vendégek is megjelennek: terroristák, akik túszul ejtik az ünneplőket, és nekilátnak, hogy véghezvigyék tökéletesen kidolgozott tervüket, amely - szerintük legalábbis - támadhatatlan és bombabiztos. A terroristák csendes akcióra számítottak. Elvágták az épület összes kommunikációs csatornáját, és úgy tervezték, hogy mire a külvilág értesül a bűntényről, ők már messze járnak. Tervükbe azonban egy apró hiba csúszik: McClane, aki egyszemélyes hadseregként veszi fel ellenük a harcot, és aki megtalálja a módját, hogy megkeserítse a profi terror-kommandó tagjainak életét. Igaz, akciójának ára is van: egy több milliárdot érő felhőkarcoló, amely McClane ténykedése folytán majdnem a földdel lesz egyenlő...",
+  "backdropPath": "/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
+  "posterPath": "/oghqj0xS7HvLsuLuGSpdyrG12wA.jpg",
+  "releaseDate": "1988-07-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1c12f134-7616-4378-abdc-1383c17d1986",
+      "title": "Die Hard",
+      "subtitle": null,
+      "timestampString": "02:01:10",
+      "timestampInSeconds": 7270,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #72",
+        "youtubeId": "Mkw8rsdw7bc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Mkw8rsdw7bc/hqdefault.jpg",
+        "durationInMinutes": 199,
+        "releaseDate": 1430242149000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

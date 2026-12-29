@@ -1,0 +1,45 @@
+{
+  "id": "00622b7a-dce1-4c28-bbc8-3861273f0eec",
+  "title": "Volt egyszer egy Hollywood",
+  "originalTitle": "Once Upon a Time in... Hollywood",
+  "overview": "1969. Los Angeles. Egy munka nélkül maradt, western tévésorozatából kikerült, munkanélküli színész és jó barátja, kaszkadőre együtt próbálnak boldogulni Hollywood kegyetlen világában. Ez a világ azért kegyetlen, mert változik: Rick és Cliff eddig kiismerte magát a showbizniszben, de most bármerre járnak, arra kell rácsodálkozniuk, hogy minden megváltozott: a szabályok, a főnökök és a nők is…",
+  "backdropPath": "/er1S5nJyDSkmy7i2KkPMBjbwK8x.jpg",
+  "posterPath": "/adqhZZHcgYgmFpRVu6GS192NVPu.jpg",
+  "releaseDate": "2019-07-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9a7f0e62-02c9-4909-9fd2-879aa4792c24",
+      "title": "Volt egyszer egy Hollywood",
+      "subtitle": null,
+      "timestampString": "00:13:55",
+      "timestampInSeconds": 835,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #174",
+        "youtubeId": "SKngLJZbCLc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SKngLJZbCLc/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1567606261000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

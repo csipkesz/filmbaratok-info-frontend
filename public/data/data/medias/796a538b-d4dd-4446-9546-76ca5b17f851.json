@@ -1,0 +1,41 @@
+{
+  "id": "796a538b-d4dd-4446-9546-76ca5b17f851",
+  "title": "SpongyaBob: Ki a vízből",
+  "originalTitle": "The SpongeBob Movie: Sponge Out of Water",
+  "overview": "Vidám az élet Bikinifenéken, ahol az örök optimista SpongyaBob és barátai élnek: Patrick, a hű tengeri csillag, a kaján Tunyacsáp, a tudós mókus Szandi és a nagymenő vállalkozó Rák úr. Amikor ellopják a herkentyűburger titkos receptjét, SpongyaBob kénytelen összefogni örök ellenfelével, Planktonnal (Németh Gábor), hogy a tér és az idő határait átszelő utazásuk során felfedezzék saját szupererejüket és szembeszálljanak Burgerszakállal, az elvetemült kalózzal, akinek más tervei vannak a tengermélyi finomságokkal.",
+  "backdropPath": "/sqcqFzAj3IPSFprQSLHr5JOBU4m.jpg",
+  "posterPath": "/1jHPsWtgoOr1ukkFOQotD3ZjhlC.jpg",
+  "releaseDate": "2015-01-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f9fdfbff-2584-4d41-9c96-3acb48ac4a89",
+      "title": "SpongyaBob: Ki a vízből",
+      "subtitle": null,
+      "timestampString": "01:20:34",
+      "timestampInSeconds": 4834,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #70",
+        "youtubeId": "_vL1V5oablM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/_vL1V5oablM/hqdefault.jpg",
+        "durationInMinutes": 182,
+        "releaseDate": 1427860093000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "a2e3e614-f161-407f-8bec-6261a0f4b1ac",
+  "title": "Metro Manila",
+  "originalTitle": "Metro Manila",
+  "overview": "Metro Manila, azaz Manila és agglomerációja együttesen a világ 11. legnagyobb metropoliszát alkotja, ahol több mint 16 millió ember él egy Budapestnél nem sokkal nagyobb területen összezsúfolódva. Egy 2008-as felmérés szerint a Fülöp-szigetek fővárosa egyúttal a világ 28. legvagyonosabb agglomerációja. A pénzszállítás hatalmas biznisz, a pénzből viszont a vidéki tömegeknek semmi sem jut. Oscar Ramirez és családja is megtapasztalja a nélkülözést és a szebb jövő reményében egy rizstermesztő vidékről a metropoliszba költözik, ahol a megbízhatóság mintafigurájaként a férfi hamarosan egy pénzszállító autón kap biztonsági őr állást.",
+  "backdropPath": "/6HIJVGWxEwGFBvv0PCM5lgc9ZKC.jpg",
+  "posterPath": "/2OHaFLI0vIvW1z2kklNfpQZV2W7.jpg",
+  "releaseDate": "2013-07-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "91fadb8e-d9af-4e3c-9f5e-759237c0622d",
+      "title": "Metro Manila",
+      "subtitle": null,
+      "timestampString": "02:52:08",
+      "timestampInSeconds": 10328,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #88",
+        "youtubeId": "wEd9ZOCpPII",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wEd9ZOCpPII/hqdefault.jpg",
+        "durationInMinutes": 226,
+        "releaseDate": 1450458682000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

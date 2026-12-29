@@ -1,0 +1,45 @@
+{
+  "id": "5f10782d-298b-4b77-9850-060f0549a31d",
+  "title": "Barbie",
+  "originalTitle": "Barbie",
+  "overview": "Barbie és Ken életük minden idejét a színes és tökéletesnek tűnő világukban élik. Amikor azonban lehetőségük nyílik a való világba menni, hamarosan felfedezik az emberek között élés örömeit és veszélyeit.",
+  "backdropPath": "/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+  "posterPath": "/iy8BIZ2ApegBJ7WE2AAL63Wc7mF.jpg",
+  "releaseDate": "2023-07-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "80d3bb24-d659-418f-a052-d34a7e87554d",
+      "title": "Barbie",
+      "subtitle": null,
+      "timestampString": "01:07:35",
+      "timestampInSeconds": 4055,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #259",
+        "youtubeId": "pSiJphe8S5U",
+        "thumbnailUrl": "https://i.ytimg.com/vi/pSiJphe8S5U/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1690581661000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

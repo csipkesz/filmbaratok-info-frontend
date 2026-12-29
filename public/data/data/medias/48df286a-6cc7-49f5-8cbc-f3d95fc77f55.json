@@ -1,0 +1,45 @@
+{
+  "id": "48df286a-6cc7-49f5-8cbc-f3d95fc77f55",
+  "title": "Misztikus játék",
+  "originalTitle": "Mazes and Monsters",
+  "overview": "A történet az amerikai Grant Universityn játszódik, ahol egyetemistákból álló baráti társaságok szerepjátékot játszanak. Az egyik ilyen társaságnak sikerül eljutnia a játék kilencedik szintjére, amikor a harmadik játékos rejtélyes módon eltűnik. Robbie, akit éppen a játékszenvedélye miatt tanácsoltak el egy másik egyetemről, szintén a kilencedik szinten áll, így vele kiegészül a társaság. J.J. azonban már nem elégszik meg a játék nyújtotta izgalmakkal, s valódi helyszínen akarja folytatni a játékot. Váratlanul azonban Robbie is eltűnik. Társai a játék szabályai és a valódi események nyomán próbálják megtalálni, de vajon hol ér véget a játék és hol kezdődik a nyomasztó valóság?",
+  "backdropPath": "/A3QZT4yMvLE8RsnBxISrWgTdzQq.jpg",
+  "posterPath": "/pGLBZlEPEjcTJ4GtFqrqfzR9zdW.jpg",
+  "releaseDate": "1982-12-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b96f08de-43a3-4d73-b7e5-f235f4b2d0fe",
+      "title": "Misztikus játék",
+      "subtitle": null,
+      "timestampString": "03:12:35",
+      "timestampInSeconds": 11555,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #243",
+        "youtubeId": "gCWkf0UnSwY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gCWkf0UnSwY/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1668706204000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "640d808e-8bae-42bd-95b1-e70c9e380e65",
+  "title": "Cheap thrills",
+  "originalTitle": "Cheap Thrills",
+  "overview": "Craignek szörnyű egy napja volt. Elvesztette állását, és a kilakoltatás réme fenyegeti őt és családját is. Azon nyomban egy kocsmába indul, hogy leigya magát Vince nevű ismerősével, ahol megismerkednek egy beteg hajlamú tehetős párral, akiktől némi pénzért cserébe különféle őrült feladatokat vállal el...",
+  "backdropPath": "/1jpP5hIgpEX1mZK4uGZEVkwscJo.jpg",
+  "posterPath": "/cnGzB8L2Y4oEyAZ4VvLxAwTRA3N.jpg",
+  "releaseDate": "2013-03-08T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b1bc8dae-0b0f-4488-adc9-8114b6aec3bd",
+      "title": "Cheap thrills",
+      "subtitle": null,
+      "timestampString": "01:51:06",
+      "timestampInSeconds": 6666,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #65",
+        "youtubeId": "Nho9twpqK9c",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Nho9twpqK9c/hqdefault.jpg",
+        "durationInMinutes": 210,
+        "releaseDate": 1420868167000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "d1f6c920-4df8-449b-98a7-8280c4b2581d",
+  "title": "Pluto Nash",
+  "originalTitle": "The Adventures of Pluto Nash",
+  "overview": "Pluto Nash nemet mond Rex Carter tízmillió-dolláros ajánlatára, amellyel az üzletember magához kívánja venni Pluto menõ éjszakai klubját. A klub a válasz után alig két perccel felrobban, ugyanis Morgan, a közvetítõ nem szeret fõnökével rossz hírt közölni. Nash egy szép énekesnõvel az oldalán nyomozni kezd a titokzatos, nagy befolyással bíró Carter után, aki már a városi tanácsba is beférkõzött, s akit élõ ember még nem látott. A nyomozás során egyre bizonyosabbnak látszik, hogy az üzletember valójában klón, aki egy nagyszabású tervet próbál gátlástalan módszereivel megvalósítani.",
+  "backdropPath": "/lEGw5YRSN4WVY51Hadytked78nG.jpg",
+  "posterPath": "/cW62BBAp6qWeT1tPJTRVVprjtZY.jpg",
+  "releaseDate": "2002-08-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "79378e84-0a44-4a84-ab5a-d12b032747f5",
+      "title": "Pluto Nash",
+      "subtitle": null,
+      "timestampString": "02:48:00",
+      "timestampInSeconds": 10080,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #208",
+        "youtubeId": "VmpaZBFyHfg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VmpaZBFyHfg/hqdefault.jpg",
+        "durationInMinutes": 205,
+        "releaseDate": 1616583355000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

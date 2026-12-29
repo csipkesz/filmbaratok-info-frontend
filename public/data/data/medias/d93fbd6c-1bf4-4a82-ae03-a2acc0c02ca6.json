@@ -1,0 +1,45 @@
+{
+  "id": "d93fbd6c-1bf4-4a82-ae03-a2acc0c02ca6",
+  "title": "Hét nővér",
+  "originalTitle": "What Happened to Monday",
+  "overview": "A nem is olyan távoli jövőben a túlnépesedést megakadályozandó, a világ kormányai bevezetik a Csak-egy-gyerek törvényt, amelynek értelmében a családoknak mindössze egy gyerekük lehet. Az állam különleges megfigyelési hálózattal igyekszik betartatni a jogszabályt, s mindenkitől elveszik a többedik szülötteket. Egy férfinak különleges kihívást jelent, hogy hét, egymásra tökéletesen hasonlító lányunokáját  úgy nevelje fel, hogy az senkinek ne szúrjon szemet. A lányok egy személyi azonosság alatt élnek, mindegyikük hetente csak egyszer mehet el otthonról, a testvérek többi napi cselekedeteinek figyelembevételével. Egy nap egyikük nem megy haza, ezzel láncreakciót elindítva a többi testvér életében.",
+  "backdropPath": "/j7ij93mtHXAF8D3PjRSEaKPHpIE.jpg",
+  "posterPath": "/aaQVzqBJjW34Q5fBvM9Y75BFdZ3.jpg",
+  "releaseDate": "2017-08-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "95ff62a2-1442-4b7c-b97c-f16eb7ab1bc7",
+      "title": "Hét nővér",
+      "subtitle": null,
+      "timestampString": "00:33:00",
+      "timestampInSeconds": 1980,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #134",
+        "youtubeId": "gB5CFdGY70M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gB5CFdGY70M/hqdefault.jpg",
+        "durationInMinutes": 218,
+        "releaseDate": 1513874512000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

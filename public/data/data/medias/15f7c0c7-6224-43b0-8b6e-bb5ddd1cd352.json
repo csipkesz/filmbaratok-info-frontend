@@ -1,0 +1,45 @@
+{
+  "id": "15f7c0c7-6224-43b0-8b6e-bb5ddd1cd352",
+  "title": "Az 5. hullám",
+  "originalTitle": "The 5th Wave",
+  "overview": "Sötétség. Rombolás. Járvány. Invázió. És ez csak a kezdet. Eddig négy hullámot kellett kibírniuk a Föld lakóinak. Az idegenek nem kérdeznek, nem magyaráznak. Megfosztják az emberiséget az energiájuktól, a földdel teszik egyenlővé a városaikat, betegségeket küldenek rájuk, és támadásba lendülnek. De a legrosszabb még hátravan. Az érkezők emberi alakot tudnak felvenni. Így már a legyőzöttek közötti bizalomnak is vége, senki nem tudhatja, hogy embertársa nem-e az ellenség ügynöke. Egy kamaszlány azonban nem törődik azzal, hogy semmi esélye. Amikor elrabolják az öccsét, a nyomába ered, és makacs elszántsága minden támadót meglep. Reménytelen, őrült harca során egy srác az egyetlen segítsége. Csak az nem biztos, hogy ember-e egyáltalán.",
+  "backdropPath": "/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
+  "posterPath": "/89NVdoRIvIcK2vfKXK7TtQ47xwc.jpg",
+  "releaseDate": "2016-01-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b39413ea-0afe-4203-9b58-50cd6eeb9879",
+      "title": "Az 5. hullám",
+      "subtitle": null,
+      "timestampString": "03:08:22",
+      "timestampInSeconds": 11302,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #91",
+        "youtubeId": "G-6KMqIQhQQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/G-6KMqIQhQQ/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1454001243000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

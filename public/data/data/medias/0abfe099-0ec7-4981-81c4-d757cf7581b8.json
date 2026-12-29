@@ -1,0 +1,41 @@
+{
+  "id": "0abfe099-0ec7-4981-81c4-d757cf7581b8",
+  "title": "Vasököl",
+  "originalTitle": "Real Steel",
+  "overview": "Charlie Kenton egy kifacsart harcos, egykori bokszoló, akinek karrierjét a ringben megjelenő 2,5 méter magas acélrobotok megjelenése töri derékba. Most nem több mint egy piti kis üzletelő, aki épphogy elég pénzt keres a hulladékfém-bizniszből, hogy eljusson egyik meccshelyszínről a másikra. Amikor Charlie számára már nincs remény, úszik a tartozásokban, hirtelen a fiát is a nyakába varrják egy nyárra. Így kelletlenül összeáll Max-szel hogy együtt építsenek meg és közösen edzenek egy igazi bajnok-robotot. Vasököl ringbe lépésével Charlie és Max kapnak még egy esélyt a visszatérésre és az egymásra találásra.",
+  "backdropPath": "/2t8uXcm5CuChOoX5gEKl918yv6I.jpg",
+  "posterPath": "/hBnJZKKNaKinRraZFGau8inro2y.jpg",
+  "releaseDate": "2011-09-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3b1a93bc-8163-4ed6-b13b-37a78610c21c",
+      "title": "Vasököl",
+      "subtitle": null,
+      "timestampString": "01:24:25",
+      "timestampInSeconds": 5065,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #76",
+        "youtubeId": "wnZh6qcfn4E",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wnZh6qcfn4E/hqdefault.jpg",
+        "durationInMinutes": 128,
+        "releaseDate": 1435731107000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

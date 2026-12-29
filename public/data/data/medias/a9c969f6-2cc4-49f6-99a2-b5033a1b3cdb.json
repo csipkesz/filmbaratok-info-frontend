@@ -1,0 +1,49 @@
+{
+  "id": "a9c969f6-2cc4-49f6-99a2-b5033a1b3cdb",
+  "title": "Judy",
+  "originalTitle": "Judy",
+  "overview": "A negyvenes éveiben járó Judy Garland, az Óz, a csodák csodája Dorothyja több, tragikusan végződő házasságon jutott túl, és a hatvanas évek végére folyamatos anyagi és drog problémákkal küzdött. Annak reményében, hogy elegendő pénzt kereshet két kisebb gyermekének eltartására, elvállal egy londoni varietéturnét. Bár Garland népszerűsége Amerikában már megkopott, csillaga Európában még fényesen ragyogott, amikor 1969 telén megérkezett Londonba. A fellépések azonban nem minden zökkenő nélkül zajlanak, Garland folyamatos harcot folytat saját magával, a közönséggel, és a menedzsmenttel egyaránt.",
+  "backdropPath": "/x3u29Z4fWAeQmsUkgkRTFNgDZig.jpg",
+  "posterPath": "/iqJhHjD6k6T07waELjMKDpQJUP.jpg",
+  "releaseDate": "2019-09-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e69b10fe-ecc1-4b18-8eb5-903a97c68214",
+      "title": "Judy",
+      "subtitle": null,
+      "timestampString": "01:53:30",
+      "timestampInSeconds": 6810,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #184",
+        "youtubeId": "yDKXFhvljd4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/yDKXFhvljd4/hqdefault.jpg",
+        "durationInMinutes": 257,
+        "releaseDate": 1581012388000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "4c4305ad-8c5c-4506-8dc7-497df12fff49",
+  "title": "Blackhat",
+  "originalTitle": "Blackhat",
+  "overview": "Nicholas Hathaway egy eltávozásra engedett elítélt, aki amerikai és kínai társaival egy magas szintű kiberbűnözői hálózatot üldöz Chicagótól Los Angelesig, Hongkongtól Dzsakartáig.",
+  "backdropPath": "/1u7TuvR5mSUz2xRQhz01i75IwdT.jpg",
+  "posterPath": "/oXbBFsFIywtKjiPY34vK2ZmFIQ5.jpg",
+  "releaseDate": "2015-01-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ca701a77-3e42-47a5-85b7-da108b0a96cf",
+      "title": "Blackhat",
+      "subtitle": null,
+      "timestampString": "01:25:40",
+      "timestampInSeconds": 5140,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #67",
+        "youtubeId": "FATQkJjmAQg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/FATQkJjmAQg/hqdefault.jpg",
+        "durationInMinutes": 206,
+        "releaseDate": 1424108444000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

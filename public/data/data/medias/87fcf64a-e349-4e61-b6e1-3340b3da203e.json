@@ -1,0 +1,41 @@
+{
+  "id": "87fcf64a-e349-4e61-b6e1-3340b3da203e",
+  "title": "A pusztító",
+  "originalTitle": "Demolition Man",
+  "overview": "Phoenix, Los Angeles legelvetemültebb bűnözője összetűzésbe kerül minden idők legbrutálisabb zsarujával, Spartannal. Bár a harc döntetlennel ér véget, mindketten Kalifornia kirogenikus börtönébe kerülnek, ahol mélyfagyasztott állapotban várják büntetésük végét. 2032-ben azonban a tökéletesen erőszakmentes társadalomban Phoenix kiszabadul és ismét pokoli időszak köszönt a városra, melynek irányítói rövidesen belátják, csak egy ember képes megfékezni a fékevesztett terminátort: a nála is durvább Pusztító.",
+  "backdropPath": "/4pl165EUdvveHCr4J4YcHVA1MnD.jpg",
+  "posterPath": "/pApk7Vm7sEHUUQNzYDMjhRHmSee.jpg",
+  "releaseDate": "1993-10-08T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "305139d7-ec6a-4f25-badd-383522dad037",
+      "title": "A pusztító",
+      "subtitle": null,
+      "timestampString": "01:54:35",
+      "timestampInSeconds": 6875,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #313",
+        "youtubeId": "hdAN5nf2KLo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hdAN5nf2KLo/hqdefault.jpg",
+        "durationInMinutes": 179,
+        "releaseDate": 1761828306000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

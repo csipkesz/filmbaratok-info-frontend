@@ -1,0 +1,45 @@
+{
+  "id": "7e4f8a16-61d5-4ad3-ba07-6fde35c7d5ed",
+  "title": "Expedíció / Annihilation",
+  "originalTitle": "Annihilation",
+  "overview": "Az izgalmas történet egy biológusnőről szól, aki csatlakozik egy csak nőkből álló expedícióhoz az X Térségbe - egy titokzatos vadonba Florida déli végén, melyet lezárt a kormány. Ott kiderül, hogy nem minden az, aminek látszik a bizarr tájban, amely mindent elnyel és átalakít, ami az útjába kerül...",
+  "backdropPath": "/9trZvBr44UGedUOiGo3jgSUw13e.jpg",
+  "posterPath": "/oap0RrzsE1vMoXsa2mCVqwGZ3ZS.jpg",
+  "releaseDate": "2018-02-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "21de9502-82bf-4f13-9953-b4149bd15e18",
+      "title": "Expedíció / Annihilation",
+      "subtitle": null,
+      "timestampString": "02:38:47",
+      "timestampInSeconds": 9527,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #141",
+        "youtubeId": "gWd3V1HCpWA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gWd3V1HCpWA/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1522558409000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

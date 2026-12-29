@@ -1,0 +1,45 @@
+{
+  "id": "c841cd6a-963b-4ea4-a3ad-75dcaf99ad60",
+  "title": "Csendestárs",
+  "originalTitle": "The Associate",
+  "overview": "Laurel Ayres a Wall Street legtehetségesebb befektetési tanácsadója, de munkájáért mégis mindig másokat ér a dicséret. Amikor rájön, hogy egyetlen hibája, hogy nőnek született, elhatározza: változtat ezen! Csakhogy műtét helyett ő egy aprólékosan megalkotott és fantáziadús kis hazugsággal él. Kitalálja magának az ideális üzleti partner, Robert S. Cutty figuráját, akinek segítségével végre megnyílnak előtte a legnagyobbak tárgyalótermei. Ráadásul Cutty tanácsa komoly vagyont szerez egyik kliensének, így a \"legendás tőzsdecápa\" egy csapásra a New York-i üzleti világ középpontjába kerül. Mindenki rá kíváncsi, vele akar üzletet kötni, ezért Laurel kénytelen életre kelteni teremtményét, méghozzá úgy, hogy ő maga bújik Cutty bőrébe. Ilyet pedig még a Wall Street sem látott!",
+  "backdropPath": "/pzSXjRmejFNQUrqXqDyVlQhLVBo.jpg",
+  "posterPath": "/t1TbXgk6ohpvBfWWn4oTYe0Y9yb.jpg",
+  "releaseDate": "1996-10-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4fcc39e2-9e34-478f-8f61-fcd6bb1c3477",
+      "title": "Csendestárs",
+      "subtitle": null,
+      "timestampString": "03:23:20",
+      "timestampInSeconds": 12200,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #340",
+        "youtubeId": "KWxPdCU-W4Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KWxPdCU-W4Y/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1797445249000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

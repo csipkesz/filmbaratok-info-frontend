@@ -1,0 +1,41 @@
+{
+  "id": "aba1a82c-c579-42c3-ade2-8eaeb0fbaccc",
+  "title": "Egy különc srác feljegyzései",
+  "originalTitle": "The Perks of Being a Wallflower",
+  "overview": "A főhős, Charlie egy gimnazista srác, aki egy nem létező barátnak írt leveleken keresztül mutatja be életét. Charlie-nak elég unalmas élete van. Nincsenek barátai, és a családjával sem felhőtlen a kapcsolata. Nagy bánata, hogy a legjobb cimborája öngyilkos lett, de próbálja az eseményen túltenni magát. Később a gimiben összebarátkozik vele egy csoport végzős, Sam, Patrick, Brad és Mary, akik megmutatják a fiúnak, hogy bizony az életet lehet másképp is élni. Charlie élete gyökeresen megváltozik.",
+  "backdropPath": "/59ur074TVZ13QuQvRcubrEB3Izf.jpg",
+  "posterPath": "/gN5ZRFK3bj5Wmh9KAPxhG6TrQa3.jpg",
+  "releaseDate": "2012-09-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "379e235f-47ea-4d6c-8cfb-12f2dd655f62",
+      "title": "Egy különc srác feljegyzései",
+      "subtitle": null,
+      "timestampString": "02:28:59",
+      "timestampInSeconds": 8939,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #205",
+        "youtubeId": "GcqE0JN9mNg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/GcqE0JN9mNg/hqdefault.jpg",
+        "durationInMinutes": 170,
+        "releaseDate": 1612351186000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

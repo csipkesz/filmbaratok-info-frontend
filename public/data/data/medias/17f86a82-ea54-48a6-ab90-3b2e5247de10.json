@@ -1,0 +1,45 @@
+{
+  "id": "17f86a82-ea54-48a6-ab90-3b2e5247de10",
+  "title": "Everest",
+  "originalTitle": "Everest",
+  "overview": "",
+  "backdropPath": null,
+  "posterPath": "/7caCi3ySE8Jjh1EDHJVKD9oGoUs.jpg",
+  "releaseDate": "2014-11-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4758eec4-49d8-4a44-b0a3-d6cbf700840c",
+      "title": "Everest",
+      "subtitle": null,
+      "timestampString": "00:36:02",
+      "timestampInSeconds": 2162,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #82",
+        "youtubeId": "g8wdyUhhVtI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/g8wdyUhhVtI/hqdefault.jpg",
+        "durationInMinutes": 170,
+        "releaseDate": 1443630602000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

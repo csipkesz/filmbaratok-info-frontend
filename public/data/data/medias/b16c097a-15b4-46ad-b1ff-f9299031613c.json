@@ -1,0 +1,49 @@
+{
+  "id": "b16c097a-15b4-46ad-b1ff-f9299031613c",
+  "title": "A martfűi rém",
+  "originalTitle": "A martfűi rém",
+  "overview": "Halálra ítéltek egy férfit egy fiatal nő brutális meggyilkolásáért Martfűn, 1957-ben. Hét évvel később azonban ismét egymást követik a megrázó halálesetek. A forradalom utáni politikai tébolyban nehéz megtalálni az összefüggéseket és újra felvenni a nyomozás fonalát. Egy országban, ahol nem léteznek sorozatgyilkosok, egyre több az áldozat. A kirendelt fiatal ügyésznek minden kitartására szükség lesz, ha le akarja leplezni a rettegő kisváros kíméletlen ragadozóját.",
+  "backdropPath": "/iYTWSplMqEuUTZt85jKvNFlmzPH.jpg",
+  "posterPath": "/zk8AdxhckMsh2FsjG9oeLRwUkkI.jpg",
+  "releaseDate": "2016-11-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d72c43f2-619e-45a4-b107-f90b332d3a42",
+      "title": "A martfűi rém",
+      "subtitle": null,
+      "timestampString": "02:30:03",
+      "timestampInSeconds": 9003,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #110",
+        "youtubeId": "8krx-cw6vdg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/8krx-cw6vdg/hqdefault.jpg",
+        "durationInMinutes": 260,
+        "releaseDate": 1479296565000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

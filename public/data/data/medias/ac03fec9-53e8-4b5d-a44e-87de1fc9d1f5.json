@@ -1,0 +1,41 @@
+{
+  "id": "ac03fec9-53e8-4b5d-a44e-87de1fc9d1f5",
+  "title": "Upgrade",
+  "originalTitle": "Upgrade",
+  "overview": "Egy férfi feleségét meggyilkolják egy rablás során, míg ő deréktól lefelé lebénul. Egy új, kísérleti technológiának köszönhetően mesterséges intelligenciával ellátott implantátumot kap, mely lehetővé teszi, hogy újra a saját lábára álljon. Ez azonban még korántsem minden! A férfi új képességeinek birtokában kegyetlen és véres bosszú-hadjáratra indul.",
+  "backdropPath": "/oiPUcD1IIZrYGTSIpvTmd3dRmPo.jpg",
+  "posterPath": "/rCPH12ywOYAvFkwIdXt9iBTrTUf.jpg",
+  "releaseDate": "2018-05-31T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b598541b-29c9-40c0-8c79-f5e5d917963d",
+      "title": "Upgrade",
+      "subtitle": null,
+      "timestampString": "02:33:11",
+      "timestampInSeconds": 9191,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #151",
+        "youtubeId": "hcylcX_kgM0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hcylcX_kgM0/hqdefault.jpg",
+        "durationInMinutes": 234,
+        "releaseDate": 1537428229000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

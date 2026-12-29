@@ -1,0 +1,41 @@
+{
+  "id": "9a073a9e-8556-4899-8ecf-cc1335b5b567",
+  "title": "Motorosok",
+  "originalTitle": "The Bikeriders",
+  "overview": "Voltak már szelídek, voltak már kemények, voltak már vadak. Ezúttal simán: MOTOROSOK. Ezek a motorosok a 60-as években alapítják meg klubjukat „Vandálok” néven az amerikai Középnyugaton, Marlon Brando A vad című filmjének hatására. A klub kezdetben a chicagói kívülállók menedéke, ám Johnny (Tom Hardy) vezetésével egyre kiszámíthatatlanabbá válik, és fokozatosan mélyebbre csúszik a bűnözés világába, veszélybe sodorva ezzel a motorosok eredeti életmódját. A fiatal Bennyben (Austin Butler) lassan kételyek ébrednek a bandában betöltött szerepével kapcsolatban...",
+  "backdropPath": "/kwGvFyRtGSSm8AFfnRNXoZTQmJj.jpg",
+  "posterPath": "/4Yqzf9TmpDN5okqrn9HM30N5Kx7.jpg",
+  "releaseDate": "2024-06-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4e5774a6-2b51-43e2-b6bd-a1d0a04a134e",
+      "title": "Motorosok",
+      "subtitle": null,
+      "timestampString": "02:18:50",
+      "timestampInSeconds": 8330,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #281",
+        "youtubeId": "ov4eiYi-ekw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ov4eiYi-ekw/hqdefault.jpg",
+        "durationInMinutes": 248,
+        "releaseDate": 1719661725000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

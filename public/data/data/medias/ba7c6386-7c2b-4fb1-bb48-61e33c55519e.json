@@ -1,0 +1,41 @@
+{
+  "id": "ba7c6386-7c2b-4fb1-bb48-61e33c55519e",
+  "title": "Greenland – Az új menedék",
+  "originalTitle": "Greenland 2: Migration",
+  "overview": "Nem sokkal azután, hogy egy üstökös megtizedelte a Föld élővilágát, a Garrity család kénytelen hátrahagyni a grönlandi bunker nyújtotta biztonságot, és nekivágni a darabjaira hullott világnak, hogy új otthont találjanak.",
+  "backdropPath": "/cLFbDVfhllIMybpo2fkGNzehiQG.jpg",
+  "posterPath": "/cqh16FjRjInJg36Fuh2pIk6s2pE.jpg",
+  "releaseDate": "2026-01-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "00ce6e6e-17bf-4090-ab72-8626affb153f",
+      "title": "Greenland – Az új menedék",
+      "subtitle": null,
+      "timestampString": "01:22:25",
+      "timestampInSeconds": 4945,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #319",
+        "youtubeId": "WElfYZiSFrk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/WElfYZiSFrk/hqdefault.jpg",
+        "durationInMinutes": 210,
+        "releaseDate": 1769866830000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "f46a4b82-b355-46e0-8ce7-d23e59a3b685",
+  "title": "A rosszfiúk",
+  "originalTitle": "The Bad Guys",
+  "overview": "Miután egy életen át legendás rablásokat hajtottak végre, öt hírhedt rosszfiú – Mr. Farkas, Mr. Kígyó, Mr. Piranha, Mr. Cápa és Ms. Tarantula – nekiveselkednek az eddigi legnehezebb kihívásnak... megpróbálnak jó útra térni.",
+  "backdropPath": "/a8w3luV9uCjveB8v7grHfvXVOFJ.jpg",
+  "posterPath": "/ocFG1cYpiyQ29TezvYYBGp623x0.jpg",
+  "releaseDate": "2022-03-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b64e4178-9552-4db1-96a7-4965ab6dfea0",
+      "title": "A rosszfiúk",
+      "subtitle": null,
+      "timestampString": "02:03:20",
+      "timestampInSeconds": 7400,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #232",
+        "youtubeId": "9TzGQXyouWk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9TzGQXyouWk/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1651670332000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

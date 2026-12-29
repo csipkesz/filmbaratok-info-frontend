@@ -1,0 +1,45 @@
+{
+  "id": "2f2b760f-a3ab-4c8b-9c88-269b02339410",
+  "title": "A vörös teknős",
+  "originalTitle": "La Tortue rouge",
+  "overview": "Hajótörött férfit mos partra a tenger. A szerencsés, ám magára hagyott túlélő felfedezi a trópusi sziget élővilágát, miközben különös kapcsolatba lép az egyik óriás teknőssel. Az élet örök körforgásáról szóló, elsősorban felnőtteket megcélzó, lenyűgöző látványvilágú mese egyszerre ötvözi az európai és japán gondolkodásmódot, miközben szívszorító módon mutatja be természet és ember egymásra utalt kapcsolatát.",
+  "backdropPath": "/dotEMpAXmAp6lAYulMVK4lqKFiX.jpg",
+  "posterPath": "/1Nllt3CBMSkfzSfPXV2CMLuU4wV.jpg",
+  "releaseDate": "2016-03-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1d65be9e-d2fa-48e1-856a-450acf528412",
+      "title": "A vörös teknős",
+      "subtitle": null,
+      "timestampString": "02:15:30",
+      "timestampInSeconds": 8130,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #115",
+        "youtubeId": "kbUqk0bddqo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kbUqk0bddqo/hqdefault.jpg",
+        "durationInMinutes": 231,
+        "releaseDate": 1485969786000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

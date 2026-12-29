@@ -1,0 +1,45 @@
+{
+  "id": "dbd09b8e-fdd5-4666-a868-79e14f321e26",
+  "title": "The invisible guest",
+  "originalTitle": "The Invisible Guest",
+  "overview": "",
+  "backdropPath": "/thKVLeS5rgEJzT40FiYFBRl0r3t.jpg",
+  "posterPath": "/z3ZQXbY05pfeDwbozfxdbj7yQjM.jpg",
+  "releaseDate": "2026-11-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "278d410e-36d3-4785-abf3-56f1dc0bc77f",
+      "title": "The invisible guest",
+      "subtitle": null,
+      "timestampString": "02:27:35",
+      "timestampInSeconds": 8855,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #202",
+        "youtubeId": "E2b82odyb3w",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E2b82odyb3w/hqdefault.jpg",
+        "durationInMinutes": 223,
+        "releaseDate": 1608135119000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

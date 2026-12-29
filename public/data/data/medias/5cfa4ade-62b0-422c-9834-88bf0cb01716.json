@@ -1,0 +1,41 @@
+{
+  "id": "5cfa4ade-62b0-422c-9834-88bf0cb01716",
+  "title": "A brutalista",
+  "originalTitle": "The Brutalist",
+  "overview": "A háború utáni Európából elmenekülve a nagy ívű víziókkal megáldott építész, Tóth László Amerikába érkezik, hogy újra építse az életét, a karrierjét, valamint a házasságát Erzsébettel, miután a háború közben elszakadtak egymástól, határokon és rezsimeken átlépve. Az új, idegen országban magára utalva László Pennsylvaniában állapodik meg, ahol a gazdag és befolyásos gyáros, Harrison Lee Van Buren felismeri építészi tehetségét. Ám a hatalomnak és az örökségnek nagy ára van…",
+  "backdropPath": "/hmZnqijPaaACjenDkrbWcCmcADI.jpg",
+  "posterPath": "/gtrrJeDONGIm5cFaEoq7Jrxq9ua.jpg",
+  "releaseDate": "2024-12-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c5cbc583-cec7-4e95-b759-1b472e522a22",
+      "title": "A brutalista",
+      "subtitle": null,
+      "timestampString": "01:12:20",
+      "timestampInSeconds": 4340,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #295",
+        "youtubeId": "GjY5Xs-Vbyc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/GjY5Xs-Vbyc/hqdefault.jpg",
+        "durationInMinutes": 231,
+        "releaseDate": 1738346406000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

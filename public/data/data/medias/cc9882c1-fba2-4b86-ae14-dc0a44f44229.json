@@ -1,0 +1,41 @@
+{
+  "id": "cc9882c1-fba2-4b86-ae14-dc0a44f44229",
+  "title": "A halott menyasszony",
+  "originalTitle": "Corpse Bride",
+  "overview": "Egy kis faluban, valamikor a 19. század derekán két család a gyermekeik esküvőjére készül. Mindenki boldog, a két házasulandó fiatalt kivéve. Victor és Victoria az esküvő előestéjén találkoznak először. A menyegzőpróbán Victor belezavarodik a házassági eskü szövegébe, az erdőbe megy gyakorolni a szöveget. Végül annyira belejön a szerepébe, hogy egy öreg fa gyökerére húzza a jegygyűrűt. A gyökér azonban nem az, aminek látszik. Victor akaratán kívül eljegyezte magát a Halott Menyasszonnyal, akinek szíve régóta megszűnt dobogni, ám szüntelenül keresi az igaz szerelmet és a társat, aki megosztja vele örök nyugodalmát.",
+  "backdropPath": "/v23fWgJUEt8EMmvn19btIacxP8E.jpg",
+  "posterPath": "/7FTypoDkQp2q5iSTtCexexvr9mK.jpg",
+  "releaseDate": "2005-09-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8cc1ad8f-c8e1-42f8-ad74-093ef577b007",
+      "title": "A halott menyasszony",
+      "subtitle": null,
+      "timestampString": "02:16:15",
+      "timestampInSeconds": 8175,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #81",
+        "youtubeId": "jxVu-FT-Qv8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/jxVu-FT-Qv8/hqdefault.jpg",
+        "durationInMinutes": 158,
+        "releaseDate": 1442306890000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

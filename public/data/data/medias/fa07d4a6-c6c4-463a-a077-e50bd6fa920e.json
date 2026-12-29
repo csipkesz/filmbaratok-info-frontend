@@ -1,0 +1,45 @@
+{
+  "id": "fa07d4a6-c6c4-463a-a077-e50bd6fa920e",
+  "title": "A suttogó [2026]",
+  "originalTitle": "The Whisper Man",
+  "overview": "Amikor kisfia eltűnik, egy özvegy az ügyben is érintett sorozatgyilkost börtönbe juttató, elhidegült apjához fordul segítségért.",
+  "backdropPath": "/uauoVKKCkNA9iWjgJCL8TdSfLf5.jpg",
+  "posterPath": "/c8IOnjA3Ihj9beT9s0TupTucORg.jpg",
+  "releaseDate": "2026-08-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "92fd3919-fc87-4328-98ca-acef14bb85b6",
+      "title": "A suttogó [2026]",
+      "subtitle": null,
+      "timestampString": "00:54:55",
+      "timestampInSeconds": 3295,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #334",
+        "youtubeId": "wGwhgYM7L7I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wGwhgYM7L7I/hqdefault.jpg",
+        "durationInMinutes": 229,
+        "releaseDate": 1789561805000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

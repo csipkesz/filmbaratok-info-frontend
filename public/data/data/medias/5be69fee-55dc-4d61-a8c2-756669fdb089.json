@@ -1,0 +1,49 @@
+{
+  "id": "5be69fee-55dc-4d61-a8c2-756669fdb089",
+  "title": "Rém rom",
+  "originalTitle": "Monster House",
+  "overview": "Esténként különös hangok szűrődnek ki a régi házból, nyögések, reccsenések, elfojtott sóhajok zavarják az utca nyugalmát. Három utcabeli gyerek arra gyanakszik, hogy az ódon falak között valami olyasmi tanyázik, aminek nem volna szabad. Kíváncsiságuk hamarosan megbosszulja magát. Nincs senki a romos házban, maga a ház a rém! Él és nem kegyelmez. Aki az ajtaja mögé kerül, többé nem látja meg az utcát. A három jó barát azonban nem ijedős. Vagy ha ijedős is, legyűri félelmét, és elhatározza, hogy szembeszáll az ellenséggel.",
+  "backdropPath": "/aDnCTWpWMHcQxOeGWsITmoLuEGy.jpg",
+  "posterPath": "/xkq9parjxmO7flZWkGZN9JN7jCo.jpg",
+  "releaseDate": "2006-06-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ae9e3621-efb0-4a0d-8452-b742e6b1deaf",
+      "title": "Rém rom",
+      "subtitle": null,
+      "timestampString": "00:48:22",
+      "timestampInSeconds": 2902,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #210",
+        "youtubeId": "33ZlR26Llk0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/33ZlR26Llk0/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1619018789000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

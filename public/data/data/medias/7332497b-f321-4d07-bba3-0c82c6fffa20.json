@@ -1,0 +1,41 @@
+{
+  "id": "7332497b-f321-4d07-bba3-0c82c6fffa20",
+  "title": "Konklávé",
+  "originalTitle": "Conclave",
+  "overview": "Egy bíboros, akit az új pápa megválasztásának lebonyolításával bíznak meg, egy összeesküvés középpontjában találja magát, és olyan titokra bukkan, amely alapjaiban rengetheti meg az egyházat.",
+  "backdropPath": "/91SnazWmEWnnH988aaz0l6NaWY9.jpg",
+  "posterPath": "/1UtjGyQSOaBBKmk21qbeJXSru29.jpg",
+  "releaseDate": "2024-10-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "34c85235-d500-4292-abaf-8ed8b5428774",
+      "title": "Konklávé",
+      "subtitle": null,
+      "timestampString": "00:51:05",
+      "timestampInSeconds": 3065,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #290",
+        "youtubeId": "SsQxsH7PCqY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SsQxsH7PCqY/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1731829298000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

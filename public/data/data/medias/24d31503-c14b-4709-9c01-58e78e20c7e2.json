@@ -1,0 +1,45 @@
+{
+  "id": "24d31503-c14b-4709-9c01-58e78e20c7e2",
+  "title": "12 katona",
+  "originalTitle": "12 Strong",
+  "overview": "Amikor 2001. szeptember 11-én sosem látott méretű támadás érte az Egyesült Államokat, egy nap sem kellett hozzá, hogy döntés szülessen az első válaszcsapásról. Egy fiatal, vakmerő, de igazi háborút még sosem látott tiszt vezetésével egy elit kommandós egységet dobtak le az afgán hegyek közé. A feladatuk az, hogy eljussanak Mazár-e Sarifba, elfoglalják a várost és elvágják az al-Kaida utánpótlási vonalát.",
+  "backdropPath": "/x5EUEv1N9g4BCX9GQXKvv3nqMVo.jpg",
+  "posterPath": "/chQCpXyzlNRGVZuLJ1ApwJsCS4W.jpg",
+  "releaseDate": "2018-01-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e5a898eb-c135-49c1-b21d-5f943c08ed54",
+      "title": "12 katona",
+      "subtitle": null,
+      "timestampString": "01:24:20",
+      "timestampInSeconds": 5060,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #140",
+        "youtubeId": "LQ8tU4s4F2M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LQ8tU4s4F2M/hqdefault.jpg",
+        "durationInMinutes": 184,
+        "releaseDate": 1521209750000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

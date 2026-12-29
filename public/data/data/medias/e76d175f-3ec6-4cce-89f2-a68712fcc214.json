@@ -1,0 +1,41 @@
+{
+  "id": "e76d175f-3ec6-4cce-89f2-a68712fcc214",
+  "title": "Végképp eltörölni",
+  "originalTitle": "Eraser",
+  "overview": "John Kruger, a Takarító védelemre szakosodott titkosügynök, aki a kormány tanúvédelmi programjának legfelkészültebb tagja: megszervezi a veszélyeztetett tanúk új életét és eltörli a régit. Nála jobban senki sem tud megrendezni egy véletlen balesetet vagy egy katasztrófát, ám egy napon ő is veszélybe kerül. Munkatársai árulással vádolják és ellene fordulnak, még legbizalmasabb barátaiban sem bízhat. Jól tudja, ebben a játszmában nemcsak a gondjaira bízott nő élete, hanem a világ sorsa is rajta múlik.",
+  "backdropPath": "/8n6ZCFJWwK7UiX7NYuIEvHLRPYG.jpg",
+  "posterPath": "/7HKspPQMuz8QNo0BbjDnCvwgiho.jpg",
+  "releaseDate": "1996-06-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b4f0748f-eba5-4149-af17-83f6035e7a14",
+      "title": "Végképp eltörölni",
+      "subtitle": null,
+      "timestampString": "01:46:00",
+      "timestampInSeconds": 6360,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #71",
+        "youtubeId": "K9mj59Uot1I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/K9mj59Uot1I/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1428520974000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

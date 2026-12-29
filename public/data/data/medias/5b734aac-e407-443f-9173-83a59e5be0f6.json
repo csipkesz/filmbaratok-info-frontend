@@ -1,0 +1,41 @@
+{
+  "id": "5b734aac-e407-443f-9173-83a59e5be0f6",
+  "title": "Farkasember",
+  "originalTitle": "Wolf Man",
+  "overview": "A Farkasember egy hátborzongató új film a Blumhouse-tól és Leigh Whannell író-rendezőtől, A láthatatlan ember alkotóitól. A Golden Globe-jelölt Christopher Abbott főszereplésével készült horror főszereplője Blake, a San Franciscó-i férj és apa, aki egy távoli oregoni vidéki házat örököl, miután apját halottnak nyilvánítják. Mivel házassága a befolyásos Charlotte-tal (az Emmy-díjas Julia Garner) válságban van, Blake rábeszéli a nőt, hogy lányukkal, Gingerrel (Mathilda Firth) együtt hagyják el a várost és költözzenek a birtokra. Ahogy éjszaka megérkeznek a házhoz, egy láthatatlan lény támadja meg őket, arra kényszerítve a családot, hogy elbarikádozzák magukat odabent, míg a lény odakint várakozik. Az éjszaka folyamán Blake egyre furcsábban kezd viselkedni, és felismerhetetlenné változik, így Charlotte-nak súlyos döntést kell meghoznia.",
+  "backdropPath": "/wwARk7hRIfHfh2n2ubN6N7lvTne.jpg",
+  "posterPath": "/y2X5bQIarGWcVFaHnDqjmZeIXIW.jpg",
+  "releaseDate": "2025-01-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "243f03a4-02a5-4944-a94c-3dcf35271677",
+      "title": "Farkasember",
+      "subtitle": null,
+      "timestampString": "01:59:36",
+      "timestampInSeconds": 7176,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #295",
+        "youtubeId": "GjY5Xs-Vbyc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/GjY5Xs-Vbyc/hqdefault.jpg",
+        "durationInMinutes": 231,
+        "releaseDate": 1738346406000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

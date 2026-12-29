@@ -1,0 +1,37 @@
+{
+  "id": "ae7f801a-4fdc-4f3a-bead-8f6c313fd653",
+  "title": "Farkas",
+  "originalTitle": "Farkas",
+  "overview": "",
+  "backdropPath": null,
+  "posterPath": null,
+  "releaseDate": "2007-09-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e80f5372-323d-4f2c-8abe-30ea36b4e141",
+      "title": "Farkas",
+      "subtitle": null,
+      "timestampString": "00:51:01",
+      "timestampInSeconds": 3061,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #33",
+        "youtubeId": "IomFNhWRQNA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IomFNhWRQNA/hqdefault.jpg",
+        "durationInMinutes": 148,
+        "releaseDate": 1375255137000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

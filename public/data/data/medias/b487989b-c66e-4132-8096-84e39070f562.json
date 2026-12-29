@@ -1,0 +1,41 @@
+{
+  "id": "b487989b-c66e-4132-8096-84e39070f562",
+  "title": "Slender Man - Az ismeretlen rém",
+  "originalTitle": "Slender Man",
+  "overview": "Eltűnt egy gyerek? Kétségbeesett szülők fésülik át az erdőt? Kiskorúak követnek el megmagyarázhatatlan gyilkosságokat? A felelős mindig ugyanaz: egy több mint két méter magas, nevetségesen hosszú karú és lábú, feketébe öltözött alak, akiknek nincs arca, de mindenütt felbukkan, ahol gyerekek vannak. És azok általában engedelmeskednek neki. Számára álom és ébrenlét között nincs határ, mindenhova eljut, de türelmes. Nem sürget, kivár. És azután lecsap.",
+  "backdropPath": "/tQPDwl1jNZi59KoFT2oxDDnlqhG.jpg",
+  "posterPath": "/69gGHEVi7pmH72ady1il1eRjpKZ.jpg",
+  "releaseDate": "2018-05-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c0268a7a-d7ff-4449-b75f-7f02cf720ffd",
+      "title": "Slender Man - Az ismeretlen rém",
+      "subtitle": null,
+      "timestampString": "02:06:10",
+      "timestampInSeconds": 7570,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #151",
+        "youtubeId": "hcylcX_kgM0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hcylcX_kgM0/hqdefault.jpg",
+        "durationInMinutes": 234,
+        "releaseDate": 1537428229000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

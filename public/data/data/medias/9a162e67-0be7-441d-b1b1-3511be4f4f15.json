@@ -1,0 +1,45 @@
+{
+  "id": "9a162e67-0be7-441d-b1b1-3511be4f4f15",
+  "title": "Minden, mindenhol, mindenkor",
+  "originalTitle": "Everything Everywhere All at Once",
+  "overview": "Megállíthatatlan fenyegetés készül elsöpörni az összes multiverzumot… de talán nincs minden veszve. A létezésünket fenyegető sötétségnek ugyanis van valaki, aki képes útját állni: egy középkorú, kínai bevándorló, Evelyn. A bökkenő csak az, hogy a mosodatulajdonosnak jelenleg nincs ideje ilyen apróságokon aggódni, mivel azzal van elfoglalva, hogy időre befejezze az adóbevallását.",
+  "backdropPath": "/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+  "posterPath": "/4nbQhDoKMvNwuEkjE3MSnpoTdBP.jpg",
+  "releaseDate": "2022-03-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b3dd65b9-41a4-49c0-ae92-55cce2886551",
+      "title": "Minden, mindenhol, mindenkor",
+      "subtitle": null,
+      "timestampString": "00:38:00",
+      "timestampInSeconds": 2280,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #232",
+        "youtubeId": "9TzGQXyouWk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9TzGQXyouWk/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1651670332000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

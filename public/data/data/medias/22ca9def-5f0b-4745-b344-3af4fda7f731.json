@@ -1,0 +1,45 @@
+{
+  "id": "22ca9def-5f0b-4745-b344-3af4fda7f731",
+  "title": "Nem",
+  "originalTitle": "Nope",
+  "overview": "Kalifornia belseje egy magányos öblében lakók egy elképesztő, dermesztő eseménynek lesznek a tanúi.",
+  "backdropPath": "/yRutvYkM3OP8N9oqqfjSK1VC7fs.jpg",
+  "posterPath": "/9xuT84lvhXPXr6AZuF3UKIRJkCn.jpg",
+  "releaseDate": "2022-07-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d47fb161-1724-47fe-af46-691e729116dd",
+      "title": "Nem [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "00:50:27",
+      "timestampInSeconds": 3027,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #238",
+        "youtubeId": "B0d915GjLlk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/B0d915GjLlk/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1661879000000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

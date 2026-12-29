@@ -1,0 +1,45 @@
+{
+  "id": "da6b1dfc-ecf6-45e0-98e0-2c4bb2d2a935",
+  "title": "Időhurok",
+  "originalTitle": "Predestination",
+  "overview": "Egy időügynök barangol múltban és jövőben: minden bevetés más korba vezeti. Utolsó megbízatásán fiatalkori saját magát kell beszerveznie a Cégbe, miközben egy olyan bűnözőre vadászik, aki valahogy folyton kicsúszik a kezéből, bármilyen időben is készül lecsapni rá…",
+  "backdropPath": "/cvq9cRMDJIGzNpHaPVGFftqPcLj.jpg",
+  "posterPath": "/mLEODrQmgWHj5ykRtZQa3875eQt.jpg",
+  "releaseDate": "2014-08-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7a4a1769-f302-4a11-989f-c4617c00cd12",
+      "title": "Időhurok",
+      "subtitle": null,
+      "timestampString": "01:23:34",
+      "timestampInSeconds": 5014,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #63",
+        "youtubeId": "PgKECs1kHoY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/PgKECs1kHoY/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1418847403000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

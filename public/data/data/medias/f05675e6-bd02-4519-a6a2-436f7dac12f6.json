@@ -1,0 +1,45 @@
+{
+  "id": "f05675e6-bd02-4519-a6a2-436f7dac12f6",
+  "title": "Assassin's Creed",
+  "originalTitle": "Assassin's Creed",
+  "overview": "Egy forradalmian új technológia segítségével Callum Lynch újraéli egyik őse, a 15. századi Spanyolországban született Aguilar kalandjait. A férfi így érti meg, hogy egy titokzatos, ősi szövetség, az Orgyilkosok rendjének leszármazottja. Hihetetlen tudással és ügyességgel rendelkezik - de csak azért, hogy szembeszállhasson a nagy erejű és gonosz szándékú Templomosokkal.",
+  "backdropPath": "/e29oMyfzzlWbhRlCBrzmZhlsw2m.jpg",
+  "posterPath": "/kDXewoEcvbn0pUvJ8W3vfkuWgHw.jpg",
+  "releaseDate": "2016-12-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "903af773-242a-4c99-a20d-dcddcab33fb6",
+      "title": "Assassin's Creed",
+      "subtitle": null,
+      "timestampString": "02:06:05",
+      "timestampInSeconds": 7565,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #114",
+        "youtubeId": "-MXopm_I1eY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-MXopm_I1eY/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1484786554000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

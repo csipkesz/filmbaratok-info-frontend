@@ -1,0 +1,45 @@
+{
+  "id": "84279341-cd0e-4dd6-8014-83e8e2a67943",
+  "title": "Préda",
+  "originalTitle": "Quarry",
+  "overview": "Mac Conway megjárta a poklot, a fiatalember tengerészgyalogosként harcolt a vietnami háborúban 1972-ben. Miután visszatér a hazájába, a Tennessee állambeli szülővárosába, Memphisbe, azon találja magát, hogy minden megváltozott körülötte. A közösség eltaszította magától, még azok is, akik szerették, messze elkerülik. Miközben megpróbálja feldolgozni a dzsungelháborúban átélt, megtapasztalt szörnyűségeket, gyilkosság és korrupció ördögi hálójába kerül, ami átszövi az egész államot.",
+  "backdropPath": "/iqWy5vtos77hgs7poBjb6GMKM0v.jpg",
+  "posterPath": "/xwMe48lnOx9qJ3bYky4pY91ygn5.jpg",
+  "releaseDate": "2016-09-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "720018ee-eac5-45f7-9212-43df5e690c52",
+      "title": "Préda",
+      "subtitle": null,
+      "timestampString": "01:36:55",
+      "timestampInSeconds": 5815,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #237",
+        "youtubeId": "c2QWiknBzts",
+        "thumbnailUrl": "https://i.ytimg.com/vi/c2QWiknBzts/hqdefault.jpg",
+        "durationInMinutes": 246,
+        "releaseDate": 1660371499000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

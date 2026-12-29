@@ -1,0 +1,45 @@
+{
+  "id": "da2d25f6-a06a-4527-8fe1-ae157b5940ac",
+  "title": "The hater",
+  "originalTitle": "The Hater",
+  "overview": "",
+  "backdropPath": "/exZCrDXoUygfRbG1TqaAmvlrjVq.jpg",
+  "posterPath": "/reufAUM5lx8XIC9jRnErNnkG9Dr.jpg",
+  "releaseDate": "2022-03-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d58c6fd9-cee8-4e20-a984-42177188f96a",
+      "title": "The hater",
+      "subtitle": null,
+      "timestampString": "02:31:52",
+      "timestampInSeconds": 9112,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #197",
+        "youtubeId": "j1hyfnPoTyg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/j1hyfnPoTyg/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1600408834000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

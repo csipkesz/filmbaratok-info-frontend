@@ -1,0 +1,45 @@
+{
+  "id": "af7435e2-2c36-4bb0-985c-37e572fbd96a",
+  "title": "Akasztófa",
+  "originalTitle": "The Gallows",
+  "overview": "A halottak is lámpalázasak néha. Charlie húsz évvel ezelőtt, egy szörnyű balesetben vesztette életét: a gimnáziumi színielőadás egyik kelléke rosszul működött, és a show kedvéért mímelt kivégzés valóságosra sikerült. Két évtizeddel később az iskolai színjátszók újra előadnák a régi darabot. Nem is sejtik, hogy bármit csinálnak - akár próba közben, akár éjszaka, amikor poénból belopóznak az épületbe -, valaki figyeli őket. Valaki, aki izgatottan készül rá, hogy kezdetét vegye végre az az előadás, amit ezúttal ő akar rendezni...",
+  "backdropPath": "/rYCul6NhirNtQcd6Msr9q9cxGXJ.jpg",
+  "posterPath": "/cqINKL7hkail0cyqBJRELEULurc.jpg",
+  "releaseDate": "2015-07-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2d01c556-b27d-4529-b788-b8c160e4cb37",
+      "title": "Akasztófa",
+      "subtitle": null,
+      "timestampString": "01:41:00",
+      "timestampInSeconds": 6060,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #77",
+        "youtubeId": "GxURCHDmpLM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/GxURCHDmpLM/hqdefault.jpg",
+        "durationInMinutes": 246,
+        "releaseDate": 1437150395000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

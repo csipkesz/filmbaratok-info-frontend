@@ -1,0 +1,58 @@
+{
+  "id": "7b640518-9280-402c-99a8-1754c4504422",
+  "title": "The Star Wars Holiday Special",
+  "originalTitle": "The Star Wars Holiday Special",
+  "overview": "Chewbacca és Han Solo meglátogatja Chewbacca családját.",
+  "backdropPath": "/7WlXCoOTR0sqBswT7Q5HoKqRNg0.jpg",
+  "posterPath": "/lGJDx7RCgyMMa3owtp150umMnnJ.jpg",
+  "releaseDate": "1978-11-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a49d4ad3-88d5-440d-90a9-b680b1ea704c",
+      "title": "The Star Wars Holiday Special",
+      "subtitle": null,
+      "timestampString": "02:17:05",
+      "timestampInSeconds": 8225,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #123",
+        "youtubeId": "bURb6dAUghs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/bURb6dAUghs/hqdefault.jpg",
+        "durationInMinutes": 147,
+        "releaseDate": 1497253469000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ebc43622-b7f0-4994-ac83-3cd027dc1fa7",
+      "title": "The Star Wars Holiday Special",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "AUDIO_COMMENTARY",
+        "title": "Filmbarátok Audiokommentár: The Star Wars Holiday Special",
+        "youtubeId": "nT99LQIhFUQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nT99LQIhFUQ/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1497253279000,
+        "participants": []
+      }
+    }
+  ]
+}

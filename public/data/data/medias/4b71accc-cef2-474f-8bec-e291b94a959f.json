@@ -1,0 +1,41 @@
+{
+  "id": "4b71accc-cef2-474f-8bec-e291b94a959f",
+  "title": "Pusztítás / Havoc",
+  "originalTitle": "Havoc",
+  "overview": "Miután egy drogbalhé halálos módon kicsúszik az irányítás alól, egy kiábrándult zsaru átküzdi magát egy korrupt város alvilágán, hogy megmentse egy politikus fiát.",
+  "backdropPath": "/7rKyFSg6SdLoCRCVoWLjL5k658k.jpg",
+  "posterPath": "/fNayx3FYA9AfXxhYdgIUQT3fM8v.jpg",
+  "releaseDate": "2025-04-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3cbd7325-a7d2-40af-bb37-2c230052d9a2",
+      "title": "Pusztítás / Havoc",
+      "subtitle": null,
+      "timestampString": "02:11:35",
+      "timestampInSeconds": 7895,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #302",
+        "youtubeId": "3K4xdZiHI_w",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3K4xdZiHI_w/hqdefault.jpg",
+        "durationInMinutes": 235,
+        "releaseDate": 1747414746000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

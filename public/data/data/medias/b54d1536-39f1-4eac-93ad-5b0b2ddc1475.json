@@ -1,0 +1,45 @@
+{
+  "id": "b54d1536-39f1-4eac-93ad-5b0b2ddc1475",
+  "title": "Tiszta szívvel",
+  "originalTitle": "Amor Real",
+  "overview": "Joaquín Fuentes-Guerra halála előtt elismeri törvénytelen fiát, a szegények orvosaként ismert Manuelt. Az arisztokrata származású Matilde szerelmes Adolfóba, aki szegény katonatiszt, és a lány reménykedik benne, hogy apja megengedi, hogy összeházasodjanak.",
+  "backdropPath": "/hl1wdvtyD3Z44pbkRJlcjbGFbYa.jpg",
+  "posterPath": "/mOJvN5aEZ13a2E029O2StAYuOHZ.jpg",
+  "releaseDate": "2003-06-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "bf896178-c55e-414b-8407-8b8230a26243",
+      "title": "Tiszta szívvel",
+      "subtitle": null,
+      "timestampString": "01:41:45",
+      "timestampInSeconds": 6105,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #98",
+        "youtubeId": "5mDA3_R1VRw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/5mDA3_R1VRw/hqdefault.jpg",
+        "durationInMinutes": 152,
+        "releaseDate": 1463075301000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

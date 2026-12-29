@@ -1,0 +1,45 @@
+{
+  "id": "d8ea2bce-e88c-4763-bd6b-a1d633742c15",
+  "title": "Szárazon",
+  "originalTitle": "Smashed",
+  "overview": "A történet egy fiatal házaspárról szól, akiknek kapcsolatában jelentős szerepet játszik az alkohol. A baj akkor kezdődik, amikor a feleség elhatározza, leszokik az ivásról, ugyanis így már az ital nem lehet kettejük kapcsolatának az alapja.",
+  "backdropPath": "/5rdtiEBC6znvGr5ep2TfeqI1JCC.jpg",
+  "posterPath": "/shvh4JODc6uidnEnTmbQau66hQ3.jpg",
+  "releaseDate": "2012-01-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0fdb68e5-c479-435b-8f38-2f49c5da5959",
+      "title": "Szárazon",
+      "subtitle": null,
+      "timestampString": "02:59:37",
+      "timestampInSeconds": 10777,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #66",
+        "youtubeId": "E4v-47u65NI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E4v-47u65NI/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1422556505000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

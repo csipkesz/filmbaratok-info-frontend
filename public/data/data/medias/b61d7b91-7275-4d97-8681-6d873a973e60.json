@@ -1,0 +1,45 @@
+{
+  "id": "b61d7b91-7275-4d97-8681-6d873a973e60",
+  "title": "Országúti bosszú",
+  "originalTitle": "The Rover",
+  "overview": "Tíz évvel a világgazdaság összeomlása után egy ex-katona magányosan rója az utakat autójával. Egy nap betér egy út menti csehóba, majd arra lesz figyelmes, hogy elkötik a kint parkoló járgányát. Nem az értékről, hanem az elvről van szó: a kalandor nem tűri, hogy lopjanak tőle. Üldözőbe veszi az őt megrövidítő bűnözőket, és bár mindössze a saját autóját szeretné visszaszerezni, miután ezt szép szóval nem éri el, kíméletlen bosszúba kezd. Ebben váratlanul a segítségére lesz a banda egy rablás során megsérült és hátrahagyott tagja, a sótlan és szellemileg kissé visszamaradott Rey, akivel furcsa párost formálnak a bosszúhadjárat során.",
+  "backdropPath": "/wXI4ljoRVDBp2vHRoXKb2jPlmAj.jpg",
+  "posterPath": "/f3AtTZiawp3fqq4To0iBfaid0or.jpg",
+  "releaseDate": "2014-06-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8ef28a00-142b-4f4e-89fe-3d50d2daab1d",
+      "title": "Országúti bosszú",
+      "subtitle": null,
+      "timestampString": "00:47:28",
+      "timestampInSeconds": 2848,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #55",
+        "youtubeId": "QgGmQw_m1m8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/QgGmQw_m1m8/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1407941546000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "1d54b5d7-aa62-4899-a52e-2563ff7cc786",
+  "title": "Immigrants: Jóska menni Amerika",
+  "originalTitle": "Immigrants (L.A. Dolce Vita)",
+  "overview": "A magyar származású Jóska és orosz származású barátja, Vlad úgy döntenek, hogy beveszik Amerikát. A feladat nem könnyű, de ők - a maguk sajátos módján - megoldják.",
+  "backdropPath": "/2HNBAsuCJbm2OPyZz2OhZfKGkP0.jpg",
+  "posterPath": "/mXCChNFAf3e9R9TyLIeLFQy4iG6.jpg",
+  "releaseDate": "2008-10-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cb61f0d8-3678-46a3-aea1-a6e2ae773637",
+      "title": "Immigrants: Jóska menni Amerika",
+      "subtitle": null,
+      "timestampString": "02:13:30",
+      "timestampInSeconds": 8010,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #98",
+        "youtubeId": "5mDA3_R1VRw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/5mDA3_R1VRw/hqdefault.jpg",
+        "durationInMinutes": 152,
+        "releaseDate": 1463075301000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

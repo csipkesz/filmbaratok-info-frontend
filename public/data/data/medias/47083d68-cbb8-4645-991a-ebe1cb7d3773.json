@@ -1,0 +1,28 @@
+{
+  "id": "47083d68-cbb8-4645-991a-ebe1cb7d3773",
+  "title": "Riki-Oh: The Story of Ricky",
+  "originalTitle": null,
+  "overview": null,
+  "backdropPath": null,
+  "posterPath": null,
+  "releaseDate": null,
+  "topics": [
+    {
+      "id": "1bdb0b05-05ec-42c8-b65e-69fb9a875b7c",
+      "title": "Riki-Oh: The Story of Ricky",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "AUDIO_COMMENTARY",
+        "title": "Filmbarátok Audiokommentár: Riki-Oh: The Story of Ricky",
+        "youtubeId": "LIjtG59hPuU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LIjtG59hPuU/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1586602667000,
+        "participants": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "56269e76-1777-409c-ade0-e28db17899bd",
+  "title": "Johnny háborúba megy",
+  "originalTitle": "Johnny Got His Gun",
+  "overview": "Johnny, annyi kortársához hasonlóan, önkéntesként jelentkezik a Nagy Háborúba. És a harcmezőn, mint megannyi sorstársa, az ellenséges tűzben borzalmasan megsebesül. Szerencse, vagy inkább balszerencse, hogy életben marad, holott keze-lába és arca nagy része odaveszett. Így egy külön kórteremben, vakon-némán-süketen tengeti napjait. Az orvosok meggyőződése, hogy nincs magánál, így az emberi test működését illusztráló, amolyan bemutató \"mintadarabként\" tartják mesterségesen életben. Johnny azonban öntudatra ébred, s végletesen korlátozott eszközeivel, kétségbeesetten próbál kapcsolatba lépni a külvilággal, miközben agyában újra és újra, egyre vadabb fordulatokkal tarkítva, leperegnek életének eseményei.",
+  "backdropPath": "/cnf41Zu7ue1VgYdJEIYRC9w5yhS.jpg",
+  "posterPath": "/wjyXznmGSmcsYuGHMzQLpPdyPPh.jpg",
+  "releaseDate": "1971-08-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "afacf973-888b-4b89-b31f-bb6632508e19",
+      "title": "Johnny háborúba megy",
+      "subtitle": null,
+      "timestampString": "02:27:13",
+      "timestampInSeconds": 8833,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #165",
+        "youtubeId": "RSBwJungF40",
+        "thumbnailUrl": "https://i.ytimg.com/vi/RSBwJungF40/hqdefault.jpg",
+        "durationInMinutes": 274,
+        "releaseDate": 1554109205000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "2a76611d-fc7e-4e5b-a680-5c7312c081ad",
+            "name": "Károly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

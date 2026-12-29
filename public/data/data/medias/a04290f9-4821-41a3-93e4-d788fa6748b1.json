@@ -1,0 +1,41 @@
+{
+  "id": "a04290f9-4821-41a3-93e4-d788fa6748b1",
+  "title": "Elit Halálosztók 1",
+  "originalTitle": "Tropa de Elite",
+  "overview": "Két gyerekkori jó barát úgy dönt, hogy csatlakozik a Rio De Jaineróban működő katonai rendőrség alakulatához. Miután mindketten hamar belerázódnak a kemény mindennapokba, egy speciális alakulat létrehozásába fognak, hogy a helyi kábítószer kereskedők méregfogait kihúzzák. Tervük véghezvitele sokkal nehezebb, mint gondolnák - rengeteg életveszélyes helyzetből kell kimászniuk, hogy felszámolják a maffia örökösen újjáformálódó hálózatát.",
+  "backdropPath": "/huUgrGkCetYSkDl5fMvZCXCbFKl.jpg",
+  "posterPath": "/tqLmkZ3pilgMeEOwt8v4Q5XOeHE.jpg",
+  "releaseDate": "2007-10-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6ba12020-7224-41d8-826b-bb68ca11045f",
+      "title": "Elit Halálosztók 1-2",
+      "subtitle": null,
+      "timestampString": "01:44:53",
+      "timestampInSeconds": 6293,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #45",
+        "youtubeId": "9hNSnIZK61I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9hNSnIZK61I/hqdefault.jpg",
+        "durationInMinutes": 145,
+        "releaseDate": 1392563971000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

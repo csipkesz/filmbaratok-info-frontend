@@ -1,0 +1,49 @@
+{
+  "id": "6958f764-1921-47b8-ac2b-76800533e56a",
+  "title": "A kapitány küldetése [News of the world]",
+  "originalTitle": "News of the World",
+  "overview": "A vadnyugaton átutazó texasi, aki a világ híreit juttatja el a helyi városiakhoz, vállalja, hogy segít egy elrabolt fiatal lány megmentésében.",
+  "backdropPath": "/oyBZyY5GdzZdofVVsDda49QmvFP.jpg",
+  "posterPath": "/mASCBLlZcMkglcUcGDgZMpktNym.jpg",
+  "releaseDate": "2020-12-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6439fddc-a818-46c4-89c6-a3298b1a8fcd",
+      "title": "A kapitány küldetése [News of the world]",
+      "subtitle": null,
+      "timestampString": "03:07:30",
+      "timestampInSeconds": 11250,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #206",
+        "youtubeId": "S-UKPF0VNZA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/S-UKPF0VNZA/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1613740510000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

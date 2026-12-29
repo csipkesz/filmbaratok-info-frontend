@@ -1,0 +1,75 @@
+{
+  "id": "a62510c4-b84a-4e69-8fee-edb91dd895a7",
+  "title": "The Mandalorian",
+  "originalTitle": "The Mandalorian",
+  "overview": "A történet a Birodalom bukása után játszódik, de még az Első rend megerősödése előtt. Egy magányos mandalóri harcos talált gyermekével, Groguval vág át a törvénytelen galaxison.",
+  "backdropPath": "/9zcbqSxdsRMZWHYtyCd1nXPr2xq.jpg",
+  "posterPath": "/vFce9eGSY172Za9unIsgsrcYYvc.jpg",
+  "releaseDate": "2019-11-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "55b9c252-7394-4e1f-9f69-35831b9f1291",
+      "title": "The Mandalorian (3. évad)",
+      "subtitle": "3. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: The Mandalorian (3. évad)",
+        "youtubeId": "1KlGIrDD9iU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/1KlGIrDD9iU/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1682608639000,
+        "participants": [
+          {
+            "id": "2b1932a2-000d-4777-81d3-0cc46f5a76ac",
+            "name": "Shirin"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9102b928-6769-4f70-ad20-7042de8dbc66",
+      "title": "The Mandalorian (2. évad)",
+      "subtitle": "2. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: The Mandalorian (2. évad)",
+        "youtubeId": "n6GIRRIul9Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/n6GIRRIul9Y/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1608817725000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "2b1932a2-000d-4777-81d3-0cc46f5a76ac",
+            "name": "Shirin"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

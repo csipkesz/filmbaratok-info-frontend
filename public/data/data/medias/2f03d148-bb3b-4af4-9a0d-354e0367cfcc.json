@@ -1,0 +1,45 @@
+{
+  "id": "2f03d148-bb3b-4af4-9a0d-354e0367cfcc",
+  "title": "Athena",
+  "originalTitle": "Athena",
+  "overview": "Egy fiatal fiú tragikus meggyilkolása háborút robbant ki az Athena lakótelep közösségében. A konfliktus középpontjában az áldozat idősebb testvérei állnak.",
+  "backdropPath": "/gV31rejG3kVpwH5T7HG8G99eLy.jpg",
+  "posterPath": "/vlhTjZ6fSL6YzjW3VnaaM8x2vLr.jpg",
+  "releaseDate": "2022-09-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "133c9b7c-1b99-49d7-bdaa-67c576c90903",
+      "title": "Athena",
+      "subtitle": null,
+      "timestampString": "01:54:38",
+      "timestampInSeconds": 6878,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #243",
+        "youtubeId": "gCWkf0UnSwY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gCWkf0UnSwY/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1668706204000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

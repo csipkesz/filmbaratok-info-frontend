@@ -1,0 +1,45 @@
+{
+  "id": "c3b10298-de2d-4ae9-a662-46aac8e15c5e",
+  "title": "Zombieland 2: A második lövés",
+  "originalTitle": "Zombieland: Double Tap",
+  "overview": "Columbus, Tallahasse, Wichita és Little Rock az Államok szíve felé veszik az irányt, miközben a korábbiaknál sokkal fejlettebb zombik seregével kell felvenniük a harcot. A küzdelem azonban igazi családdá kovácsolja őket.",
+  "backdropPath": "/e7tMI0zVKJB2TS74TaBifIZIkCp.jpg",
+  "posterPath": "/4JmkjjvKzvll1tizBSoJyfYRp5.jpg",
+  "releaseDate": "2019-10-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a08e82a6-f68b-47e6-a61d-55ae64ef90c5",
+      "title": "Zombieland 2: A második lövés",
+      "subtitle": null,
+      "timestampString": "02:16:20",
+      "timestampInSeconds": 8180,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #177",
+        "youtubeId": "SiiouPY48NM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SiiouPY48NM/hqdefault.jpg",
+        "durationInMinutes": 237,
+        "releaseDate": 1571926127000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

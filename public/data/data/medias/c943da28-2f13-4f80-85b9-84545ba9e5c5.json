@@ -1,0 +1,41 @@
+{
+  "id": "c943da28-2f13-4f80-85b9-84545ba9e5c5",
+  "title": "Chappie",
+  "originalTitle": "Chappie",
+  "overview": "Chappie-t születésekor elrabolják. Idegen emberek közé kerül, és egy különleges, össze-vissza, teljesen működésképtelen családban nevelkedik. Lassacskán kiderül róla, hogy különleges tehetség, természetfeletti érzékek birtokosa. Egyedi és megismételhetetlen, ám egyben megnevelhetetlen is. És nem mellesleg, ő egy robot...",
+  "backdropPath": "/sKQc2hBwFW1gMOGiG5nxGhdD1SN.jpg",
+  "posterPath": "/uuDUpzlMFomdSfNWlpEPS9nVZWV.jpg",
+  "releaseDate": "2015-03-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6f0328ee-df5f-4910-9320-99191ad88d61",
+      "title": "Chappie",
+      "subtitle": null,
+      "timestampString": "00:51:30",
+      "timestampInSeconds": 3090,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #69",
+        "youtubeId": "pVv5pcdaViY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/pVv5pcdaViY/hqdefault.jpg",
+        "durationInMinutes": 169,
+        "releaseDate": 1426321772000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

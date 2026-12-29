@@ -1,0 +1,45 @@
+{
+  "id": "6eea7d38-8217-4536-9e61-87392843bd1b",
+  "title": "The Jack and Triumph Show",
+  "originalTitle": "The Jack and Triumph Show",
+  "overview": "",
+  "backdropPath": "/8K501Vx4io8usbjIu71pjyYO78T.jpg",
+  "posterPath": "/t5ucaWt5M4YoSWxSbfcN0nKJ1Gb.jpg",
+  "releaseDate": "2015-02-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0fbcfc0e-a943-4023-b08d-8b7c58389f12",
+      "title": "The Jack and Triumph Show",
+      "subtitle": null,
+      "timestampString": "02:40:21",
+      "timestampInSeconds": 9621,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #72",
+        "youtubeId": "Mkw8rsdw7bc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Mkw8rsdw7bc/hqdefault.jpg",
+        "durationInMinutes": 199,
+        "releaseDate": 1430242149000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

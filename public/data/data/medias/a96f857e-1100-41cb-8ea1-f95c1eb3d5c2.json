@@ -1,0 +1,45 @@
+{
+  "id": "a96f857e-1100-41cb-8ea1-f95c1eb3d5c2",
+  "title": "Harakiri",
+  "originalTitle": "切腹",
+  "overview": "Hanshiro bosszút áll egy klán vezetőin, mert vejét kényszerítették, hogy bambuszkéssel harakirit hajtson végre, elrettentésül azok számára, akik, mint ő, nyomorúságukban már a kardjukat is eladták, és abban a reményben jönnek a klánhoz, hogy annak vezetői -harakirire is kész szamuráj-büszkeségük láttán- alkalmazzák őket...",
+  "backdropPath": "/5UOJ8wYxblPNE9KIdzbGCUC7gti.jpg",
+  "posterPath": "/zL7wROlStCwPVIgjfTSU6ESRZHh.jpg",
+  "releaseDate": "1962-09-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "67ec3279-e098-4c67-9cc1-9000d04cb814",
+      "title": "Harakiri",
+      "subtitle": null,
+      "timestampString": "02:50:23",
+      "timestampInSeconds": 10223,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #323",
+        "youtubeId": "1Y8m-2qsHhw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/1Y8m-2qsHhw/hqdefault.jpg",
+        "durationInMinutes": 209,
+        "releaseDate": 1775020201000,
+        "participants": [
+          {
+            "id": "97cb4cd4-ffb5-49b6-88b5-37efb74927ac",
+            "name": "Zétény"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "521c18b8-80c9-4e64-90e0-922b20716aa1",
+  "title": "Macbeth tragédiája",
+  "originalTitle": "The Tragedy of Macbeth",
+  "overview": "William Shakespeare azonos című tragédiája nyomán. Egy skót nagyúr három boszorkány meggyőz arról, hogy ő lesz Skócia következő királya. A férfit ambiciózus felesége is támogatja a hatalomátvételi terveiben.",
+  "backdropPath": "/lMjY6kMBOHhloz2Ul16fLJn8xuw.jpg",
+  "posterPath": "/1Ws36RogpzIMM9gyxvuGbi3Vi2W.jpg",
+  "releaseDate": "2021-12-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3c51bcbf-4c08-43e2-89f6-c6a33669ae0f",
+      "title": "Macbeth tragédiája",
+      "subtitle": null,
+      "timestampString": "02:49:25",
+      "timestampInSeconds": 10165,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #229",
+        "youtubeId": "yp41gn4f4Wo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/yp41gn4f4Wo/hqdefault.jpg",
+        "durationInMinutes": 273,
+        "releaseDate": 1648126053000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

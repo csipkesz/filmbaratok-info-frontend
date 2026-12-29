@@ -1,0 +1,45 @@
+{
+  "id": "2f0ada81-43a0-4c99-ab36-9ff98f243320",
+  "title": "Fresh",
+  "originalTitle": "Fresh",
+  "overview": "Noa (Daisy Edgar-Jones) valahogy nem tudja megtalálni az igazit. A randiappok felszínes világa kiábrándítja, mígnem egy bevásárlás alkalmával találkozik a sármos Steve-vel (Sebastian Stan), akinek különc stílusa rögtön megtetszik a lánynak. Hamar összemelegednek és minden tökéletesnek tűnik, ám a férfinak igen sötét titkai vannak...",
+  "backdropPath": "/oVv5l6L5Wi5j3gd4P2vt0YvVMOg.jpg",
+  "posterPath": "/kINWMst2vyIBPToF5ZVZMTR72wn.jpg",
+  "releaseDate": "2022-03-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "edd9e433-24d2-4afd-82a6-919da83bcd65",
+      "title": "Fresh",
+      "subtitle": null,
+      "timestampString": "03:23:45",
+      "timestampInSeconds": 12225,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #245",
+        "youtubeId": "thnBmMbVpOo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/thnBmMbVpOo/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1671033623000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

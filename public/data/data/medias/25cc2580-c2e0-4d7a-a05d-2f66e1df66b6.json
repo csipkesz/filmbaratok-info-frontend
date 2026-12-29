@@ -1,0 +1,41 @@
+{
+  "id": "25cc2580-c2e0-4d7a-a05d-2f66e1df66b6",
+  "title": "Tűnj el!",
+  "originalTitle": "Get Out",
+  "overview": "Az afroamerikai Chris és fehér barátnője, Rose kapcsolata elérkezett ahhoz a mérföldkőhöz, hogy a fiú végre megismerkedhet a lány szüleivel, Missy-vel és Dean-nel. Erre egy hétvégi kiruccanás keretein belül kerül sor. Eleinte Chris úgy látja, a lány családja nem nézi jó szemmel a rasszok közti kapcsolatot, de a hétvége előrehaladtával rájön, olyan információk húzódnak a háttérben, melyet korábban elképzeni sem tudott.",
+  "backdropPath": "/bBQHALHRAaaORlPNXv7fNcRXYdx.jpg",
+  "posterPath": "/zMuU3UIF3AE2gvGrqQMZGAhHJ6X.jpg",
+  "releaseDate": "2017-02-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0cd67ea9-0651-461f-b7fd-b9ecc0d0bb1a",
+      "title": "Tűnj el!",
+      "subtitle": null,
+      "timestampString": "03:35:13",
+      "timestampInSeconds": 12913,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #120",
+        "youtubeId": "-3teFOfAauw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-3teFOfAauw/hqdefault.jpg",
+        "durationInMinutes": 251,
+        "releaseDate": 1493646027000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

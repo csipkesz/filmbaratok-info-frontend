@@ -1,0 +1,49 @@
+{
+  "id": "86e97d2f-d8e5-437e-8c0a-b892b3726f73",
+  "title": "Sosem voltál itt",
+  "originalTitle": "You Were Never Really Here",
+  "overview": "Joe háborús veterán, és egykori FBI-ügynök. Karrierje során olyan dolgokat látott és tett, amik lényegében tönkretették az életét. Amikor épp nem az öngyilkosság gondolata marcangolja, különböző megbízásoknak tesz eleget, otthonról megszökött, eltűnt vagy emberkereskedők kezére jutott lányokat szabadít ki. Egy napon azonban olyan megbízást kap, mely sokkal veszélyesebb, mint bármi, amivel eddig szembe kellett néznie.",
+  "backdropPath": "/g2yZ1kiGwLO5AUSmtsEJeFEWghJ.jpg",
+  "posterPath": "/tTBSqqDjHSN0HQVlxVLYkF6nEFK.jpg",
+  "releaseDate": "2017-11-08T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f1251812-7191-403b-b118-2628d57ecfcb",
+      "title": "Sosem voltál itt",
+      "subtitle": null,
+      "timestampString": "02:01:20",
+      "timestampInSeconds": 7280,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #144",
+        "youtubeId": "7oPd5jzdemY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/7oPd5jzdemY/hqdefault.jpg",
+        "durationInMinutes": 182,
+        "releaseDate": 1527255570000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

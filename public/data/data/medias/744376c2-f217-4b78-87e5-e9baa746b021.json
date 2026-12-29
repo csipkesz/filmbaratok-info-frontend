@@ -1,0 +1,45 @@
+{
+  "id": "744376c2-f217-4b78-87e5-e9baa746b021",
+  "title": "Tenet",
+  "originalTitle": "Tenet",
+  "overview": "Egy angol kémnek kell megmentenie a Földet a rá leselkedő és pusztulással fenyegető katasztrófától. Ám a szuperügynöknek nemcsak az idegen hatalmak embereivel, hanem a legnagyobb ellenséggel, az Idővel is meg kell küzdenie.",
+  "backdropPath": "/7BYtnXUfweV6EryNYDpZFeS31Ia.jpg",
+  "posterPath": "/k68nPLbIST6NP96JmTxmZijEvCA.jpg",
+  "releaseDate": "2020-08-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6f297f85-5370-40d7-b453-ef1d85a5896b",
+      "title": "Tenet [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "00:52:50",
+      "timestampInSeconds": 3170,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #197",
+        "youtubeId": "j1hyfnPoTyg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/j1hyfnPoTyg/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1600408834000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

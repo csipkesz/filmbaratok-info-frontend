@@ -1,0 +1,45 @@
+{
+  "id": "f2cfbdbb-17cc-45a3-a78e-b71e1c1fc5fb",
+  "title": "Tomb Raider",
+  "originalTitle": "Tomb Raider",
+  "overview": "A rettenthetetlen, független fiatal nő, Lara Croft kislány volt még, mikor édesapja, a különc kalandor nyomtalanul eltűnt. Hét év eltelte és a tényekkel való folytonos szembesítés dacára Lara elindul, hogy egyszer s mindenkorra megoldja az apja halálát övező rejtélyt. Hátrahagyva addigi életét, Lara apja utolsó ismert tartózkodási helyét veszi célba: egy mesebeli sírkamrát, ami egy legendás szigeten, valahol Japán mellett található. Küldetésével nagy fába vágja a fejszéjét; már a sziget megközelítése is veszedelmes kalandot ígér. A tét nagyobb nem is lehetne Lara számára, aki a kedvezőtlen esélyekre fittyet hányva, éles eszére és tántoríthatatlanságára támaszkodva feszegeti tűrőképessége határait, útban az ismeretlen felé.",
+  "backdropPath": "/ohijjhvNqAPKTURQr6VIF7xuAjY.jpg",
+  "posterPath": "/tWEvJPp9SzFASkFV22QGkXjzOCA.jpg",
+  "releaseDate": "2018-03-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e1c8c825-0243-4295-bb75-025175dd6434",
+      "title": "Tomb Raider",
+      "subtitle": null,
+      "timestampString": "00:22:40",
+      "timestampInSeconds": 1360,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #141",
+        "youtubeId": "gWd3V1HCpWA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gWd3V1HCpWA/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1522558409000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

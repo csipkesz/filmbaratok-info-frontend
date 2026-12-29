@@ -1,0 +1,45 @@
+{
+  "id": "70dbc290-e70f-4376-8098-e7d8394f2ba9",
+  "title": "Enola Holmes",
+  "originalTitle": "Enola Holmes",
+  "overview": "Enola Holmes, az eltűnt édesanyja után kutató elszánt tini nyomozói képességeivel próbálja túlszárnyalni bátyját, Sherlockot, miközben egy menekülő lordnak is segít.",
+  "backdropPath": "/kMe4TKMDNXTKptQPAdOF0oZHq3V.jpg",
+  "posterPath": "/k0VzrfnUQA8IgTwxplv4BOEFf8v.jpg",
+  "releaseDate": "2020-09-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ba3aab93-5429-459d-9664-769006049362",
+      "title": "Enola Holmes",
+      "subtitle": null,
+      "timestampString": "00:48:40",
+      "timestampInSeconds": 2920,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #199",
+        "youtubeId": "fQW3yV4nVGM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fQW3yV4nVGM/hqdefault.jpg",
+        "durationInMinutes": 264,
+        "releaseDate": 1603214829000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

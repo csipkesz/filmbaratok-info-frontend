@@ -1,0 +1,45 @@
+{
+  "id": "368df0ea-d152-4e49-98c0-82eff7960edf",
+  "title": "Két magányos farkas / Wolfs",
+  "originalTitle": "Wolfs",
+  "overview": "Két rivális problémamegoldó keresztezi egymás útját, amikor mindkettejüket riasztják, hogy segítsenek eltussolni egy magas rangú New York-i tisztviselő ballépését. Egy puskaporos éjszakán át félre kell tenniük a sérelmeiket – és az egójukat – hogy elvégezzék a munkát.",
+  "backdropPath": "/nSVwus6Vcnw06zqKAa1ioacrpUF.jpg",
+  "posterPath": "/c1xOvUpzouWVS5ZEWenuul5dmfk.jpg",
+  "releaseDate": "2024-09-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7ee2f1f0-510c-45e8-a349-29133fd778c6",
+      "title": "Két magányos farkas / Wolfs",
+      "subtitle": null,
+      "timestampString": "00:47:12",
+      "timestampInSeconds": 2832,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #288",
+        "youtubeId": "y8PRwmbTmMM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/y8PRwmbTmMM/hqdefault.jpg",
+        "durationInMinutes": 241,
+        "releaseDate": 1729192342000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

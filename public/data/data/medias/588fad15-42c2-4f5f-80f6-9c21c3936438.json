@@ -1,0 +1,45 @@
+{
+  "id": "588fad15-42c2-4f5f-80f6-9c21c3936438",
+  "title": "Watchmen",
+  "originalTitle": "Watchmen",
+  "overview": "A történet egy alternatív történelemben játszódik, ahol az álarcos szuperhősök ténykedését betiltották. A központi karakter Angela Abar, aki két „maszkot\" visel: egyfelől nyomozó a tulsai rendőrségnél, másfelől feleség és anya.",
+  "backdropPath": "/fh2CStc3fKFYhkKOFyUHBGksRWj.jpg",
+  "posterPath": "/m8rWq3j73ZGhDuSCZWMMoE9ePH1.jpg",
+  "releaseDate": "2019-10-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d400e579-1af1-47ca-8857-57b4de079a3e",
+      "title": "Watchmen",
+      "subtitle": null,
+      "timestampString": "02:49:25",
+      "timestampInSeconds": 10165,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #105",
+        "youtubeId": "73Hk03Cs0mQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/73Hk03Cs0mQ/hqdefault.jpg",
+        "durationInMinutes": 214,
+        "releaseDate": 1471773217000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

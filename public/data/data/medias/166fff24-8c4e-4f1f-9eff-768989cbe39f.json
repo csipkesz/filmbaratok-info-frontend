@@ -1,0 +1,41 @@
+{
+  "id": "166fff24-8c4e-4f1f-9eff-768989cbe39f",
+  "title": "A galaxis őrzői vol. 2",
+  "originalTitle": "Guardians of the Galaxy Vol. 2",
+  "overview": "Folytatódnak a csapat kalandjai, melyek a kozmosz távolabbi szegleteibe vezetik őket. Az őrzőknek sokat kell tenniük azért, hogy összetartsák újdonsült családjukat, miközben kiderítenek egyet s mást Peter Quill igazi szüleiről is.",
+  "backdropPath": "/aJn9XeesqsrSLKcHfHP4u5985hn.jpg",
+  "posterPath": "/9FE5szVvKwpDS5UfSaDUS3e8yYA.jpg",
+  "releaseDate": "2017-04-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "dbf1f737-3fb0-4019-9d5a-2e9904aabb75",
+      "title": "A galaxis őrzői vol. 2",
+      "subtitle": null,
+      "timestampString": "00:28:30",
+      "timestampInSeconds": 1710,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #121",
+        "youtubeId": "-73qLSZm328",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-73qLSZm328/hqdefault.jpg",
+        "durationInMinutes": 130,
+        "releaseDate": 1494559801000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "2ee8ea72-0a95-4f8c-9e35-c968a282e610",
+  "title": "Ernelláék Farkaséknál",
+  "originalTitle": "Ernelláék Farkaséknál",
+  "overview": "Eszter nővére, Ernella családjával egy év után hazatér Skóciából, és Eszterék kénytelenek őket befogadni. A kényszerű együttlét szembesíti a családtagokat egymással, felszínre hozva a két család között feszülő ellentéteket. A film az egymástól eltávolodott rokonok újra találkozása által felszínre törő konfliktusok sorát mutatja meg. Hajdu Szabolcs új filmje szarkasztikus humorú, finom rajzolatú portré a mai Magyarország hétköznapjairól.",
+  "backdropPath": null,
+  "posterPath": "/fCgpVHZhjcE6wPO3UhmRpUgY8bD.jpg",
+  "releaseDate": "2016-10-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "32c73080-f72f-43c9-a81d-65b94205d21f",
+      "title": "Ernelláék Farkaséknál",
+      "subtitle": null,
+      "timestampString": "02:09:29",
+      "timestampInSeconds": 7769,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #107",
+        "youtubeId": "nil8BrN67hQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nil8BrN67hQ/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1475265113000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "53101d4f-6984-4ef4-a27b-4de90150805c",
+            "name": "Emese"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f8678b7c-0941-4e0c-9910-16d9d75ede17",
+      "title": "Ernelláék Farkaséknál",
+      "subtitle": null,
+      "timestampString": "01:59:25",
+      "timestampInSeconds": 7165,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #108",
+        "youtubeId": "zNzDplhnvlg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/zNzDplhnvlg/hqdefault.jpg",
+        "durationInMinutes": 175,
+        "releaseDate": 1476476267000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

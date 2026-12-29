@@ -1,0 +1,28 @@
+{
+  "id": "c8629ddd-c651-4088-9030-7a8eae2d7e62",
+  "title": "Török Star Wars",
+  "originalTitle": null,
+  "overview": null,
+  "backdropPath": null,
+  "posterPath": null,
+  "releaseDate": null,
+  "topics": [
+    {
+      "id": "7f2a5505-b080-4544-abd6-424b9be2b6f9",
+      "title": "Török Star Wars",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "AUDIO_COMMENTARY",
+        "title": "Filmbarátok Audiokommentár: Török Star Wars",
+        "youtubeId": "S7G9M-GS5ag",
+        "thumbnailUrl": "https://i.ytimg.com/vi/S7G9M-GS5ag/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1523992419000,
+        "participants": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "f6325811-3670-4cb5-a91b-333e2672e292",
+  "title": "Az ifjú nyomozó / The kid detective",
+  "originalTitle": "The Kid Detective",
+  "overview": "Az egykor ünnepelt gyereknyomozó, most 31 éves, továbbra is ugyanazokat a triviális rejtélyeket oldja meg a másnaposság és az önsajnálat rohamai között. Egészen addig, amíg egy naiv ügyfél el nem hozza neki az első „felnőtt” ügyét, hogy segítsen kideríteni, ki követte el a kegyetlen gyilkosságot, amelynek áldozatul esett a barátja.",
+  "backdropPath": "/qO69gIS6ECZllXToivvNsfQG7Sp.jpg",
+  "posterPath": "/hvUcLvHUZgdcXnate0c2dR8KI5i.jpg",
+  "releaseDate": "2020-10-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1e2480b0-3aa6-4b63-85f8-4a033e63ce78",
+      "title": "Az ifjú nyomozó / The kid detective",
+      "subtitle": null,
+      "timestampString": "02:32:15",
+      "timestampInSeconds": 9135,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #245",
+        "youtubeId": "thnBmMbVpOo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/thnBmMbVpOo/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1671033623000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

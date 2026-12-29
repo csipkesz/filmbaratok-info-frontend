@@ -1,0 +1,45 @@
+{
+  "id": "d165f7e1-4ce5-4575-b284-24e36f72ab0c",
+  "title": "Otthon, biztonságban",
+  "originalTitle": "Right at Your Door",
+  "overview": "Brad (Rory Cochrane), az állástalan zenész egy nap arra ébred, hogy a városban bomba robbant. Kiderül, hogy veszélyes, valószínűleg mérgező porfelhő került a levegőbe. Az utcán bolyongó túlélőket karanténba zárják, és azt kérik, aki otthon van, zárkózzon be, és lehetőség szerint hermetikusan zárja le a lakást. A kétségbeesett Brad képtelen telefonon elérni a feleségét, Lexit (Mary McCormack), ezért a házába betévedt munkással együtt szigetelőszalaggal lefedik a nyílászárókat. Ám Lexi, aki közben autóbalesetet szenvedett, még él, és sikerül hazajutnia. Most ott áll a bezárt ajtó előtt a halálosan rettegő és összezavarodott Braddel szemben.",
+  "backdropPath": "/6MRz7SEqTAGYQ2dSvFjyKVr6IYK.jpg",
+  "posterPath": "/83pr1wgoLLYd7PbTsFpSUTaqLiU.jpg",
+  "releaseDate": "2006-01-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "683048a4-9604-43a0-9e9f-8a541096188f",
+      "title": "Otthon, biztonságban",
+      "subtitle": null,
+      "timestampString": "03:36:31",
+      "timestampInSeconds": 12991,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #77",
+        "youtubeId": "GxURCHDmpLM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/GxURCHDmpLM/hqdefault.jpg",
+        "durationInMinutes": 246,
+        "releaseDate": 1437150395000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

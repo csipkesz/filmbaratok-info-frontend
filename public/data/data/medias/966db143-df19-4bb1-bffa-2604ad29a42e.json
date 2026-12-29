@@ -1,0 +1,45 @@
+{
+  "id": "966db143-df19-4bb1-bffa-2604ad29a42e",
+  "title": "Vírus",
+  "originalTitle": "Outbreak",
+  "overview": "Egy majom szervezetében halálos vírus kerül Afrikából az Egyesült Államokba. Még mielőtt a tudósok lokalizálni tudnák a vírushordozót, több száz ember fertőződik meg és óráról órára duplázódik az áldozatok száma. Ha nem sikerül megállítani a járványt, hetvenkét órán belül elpusztul Észak-Amerika egész lakossága.",
+  "backdropPath": "/6DV03OulKfeCyaCTpIsLCxoP48E.jpg",
+  "posterPath": "/lM1KnhTdwTLWu6pvvd0mOuS0uCd.jpg",
+  "releaseDate": "1995-03-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "69bc457c-81d0-4728-9153-c462c45f4689",
+      "title": "Vírus",
+      "subtitle": null,
+      "timestampString": "03:24:05",
+      "timestampInSeconds": 12245,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #221",
+        "youtubeId": "BjeQjRFvXcM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/BjeQjRFvXcM/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1635519858000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

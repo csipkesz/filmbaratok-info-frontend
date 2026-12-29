@@ -1,0 +1,45 @@
+{
+  "id": "81a31e9e-8f4f-49d7-bfee-a6e6d35ef666",
+  "title": "Énekelj",
+  "originalTitle": "Sing",
+  "overview": "Buster Moon, az elegáns koala egy valaha szebb napokat látott színház igazgatója. Buster örök optimista –na jó, azért kissé zsivány is–, de mindennél jobban szereti a színházát, és bármit megtenne azért, hogy az fennmaradjon. Látva, hogy élete álma az összeomlás szélén áll, egy utolsó esélye van, hogy visszaadja ékkövének a régi fényét: megrendezi a világ legnagyobb énekversenyét…",
+  "backdropPath": "/z9ft5HYHzWcasR6SGcgeluxTznB.jpg",
+  "posterPath": "/py8J5yhECa4p1xLmp5US8NoxdSV.jpg",
+  "releaseDate": "2016-11-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3f6b7ff9-f1fd-4c67-9f28-f197854e00a3",
+      "title": "Énekelj",
+      "subtitle": null,
+      "timestampString": "01:04:40",
+      "timestampInSeconds": 3880,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #114",
+        "youtubeId": "-MXopm_I1eY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-MXopm_I1eY/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1484786554000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

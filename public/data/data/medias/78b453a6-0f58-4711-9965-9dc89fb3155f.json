@@ -1,0 +1,41 @@
+{
+  "id": "78b453a6-0f58-4711-9965-9dc89fb3155f",
+  "title": "Fekete táska",
+  "originalTitle": "Black Bag",
+  "overview": "George Woodhouse a szigorúan őrzött brit Nemzeti Kiberbiztonsági Központ elit ügynöke, akinek csak egyetlen gyengéje van: megingathatatlanul odaadó a felesége iránt. Ő kapja azt az érzékeny és sürgős feladatot, hogy vadássza le az ügynökségbe beférkőzött patkányt, mielőtt az aktiválhatná a Severus nevű pusztító kiberférget, és kap egy listát az öt gyanúsítottról. Ebből négyen a barátai és egyben a munkatársai a Központban. Az ötödik pedig imádott felesége, Kathryn St. Jean, aki a szervezet egyik legbefolyásosabb és legmegbízhatóbb ügynöke. George követi a titkok és hazugságok nyomát, egyre közelebb kerül a célszemélyhez, és minden újabb felfedezés egyre terhelőbbnek tűnik Kathrynre nézve. Ahogy George halad a látszólag nyilvánvaló konklúzió felé, egyre égetőbb a kérdés: vajon a házasságához vagy a hazájához marad-e hű.",
+  "backdropPath": "/gxO51FVgADhYGGnnRPIlutVqb30.jpg",
+  "posterPath": "/xWQyvb9gWwBmZrEF7UAOJjQhtgR.jpg",
+  "releaseDate": "2025-03-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "48a42f2d-86fc-4a64-8792-66215ae3f114",
+      "title": "Fekete táska",
+      "subtitle": null,
+      "timestampString": "01:03:52",
+      "timestampInSeconds": 3832,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #302",
+        "youtubeId": "3K4xdZiHI_w",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3K4xdZiHI_w/hqdefault.jpg",
+        "durationInMinutes": 235,
+        "releaseDate": 1747414746000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "4050ae08-4535-4add-9403-e11dc14a0165",
+  "title": "A Simpson család - A film",
+  "originalTitle": "The Simpsons Movie",
+  "overview": "Springfieldben, az Örökzöld sétány 742. szám alatti házban élő Simpson család korántsem hétköznapi família. Nem elég, hogy sárgák (pedig nem is kínaiak), csúcsfejűek, gülüs szeműek, ráadásul imádják a fánkot. A kelekótya család bajba kerül, amikor a családfő, Homer véletlenül mérgező anyagot önt a városka folyójába. Arnold Schwarzenegger kormányzó emiatt katasztrófa sújtotta övezetnek nyilvánítja a várost, amely fölé üvegbúrát építenek, hogy elszigeteljék a külvilágtól. Homernek nincs más választása, a tettek mezejére kell lépnie, hogy megmentse a világot és a világukat.",
+  "backdropPath": "/8ln5VUVk7gnNGIb2VNgw8nICDVt.jpg",
+  "posterPath": "/1aYQNrsq5LLsdqUTfHe7XxbOiMq.jpg",
+  "releaseDate": "2007-07-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3ba886f2-4303-4eb2-8a62-7f3d6ef41e63",
+      "title": "A Simpson család - A film",
+      "subtitle": null,
+      "timestampString": "01:48:54",
+      "timestampInSeconds": 6534,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #309",
+        "youtubeId": "yH7NkqL8uXA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/yH7NkqL8uXA/hqdefault.jpg",
+        "durationInMinutes": 148,
+        "releaseDate": 1756490346000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

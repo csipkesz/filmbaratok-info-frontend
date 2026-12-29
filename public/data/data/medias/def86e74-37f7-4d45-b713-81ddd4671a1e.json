@@ -1,0 +1,45 @@
+{
+  "id": "def86e74-37f7-4d45-b713-81ddd4671a1e",
+  "title": "A pók feje",
+  "originalTitle": "Spiderhead",
+  "overview": "Egy modern büntetés-végrehajtási intézet rabja elkezdi megkérdőjelezni az érzelemcsökkentő gyógyszerek célját, amelyeket egy gyógyszerész zseninek tesztel.",
+  "backdropPath": "/ulkWS7Atv0vv33KVCSAmNizAmJd.jpg",
+  "posterPath": "/5dfQmXXxGSPu6V1DZwOl8ZB5017.jpg",
+  "releaseDate": "2022-06-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c6847c0c-ae54-4f94-8e16-3796a8f60264",
+      "title": "A pók feje",
+      "subtitle": null,
+      "timestampString": "02:01:47",
+      "timestampInSeconds": 7307,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #235",
+        "youtubeId": "E8HgTAqoW8U",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E8HgTAqoW8U/hqdefault.jpg",
+        "durationInMinutes": 220,
+        "releaseDate": 1657007879000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

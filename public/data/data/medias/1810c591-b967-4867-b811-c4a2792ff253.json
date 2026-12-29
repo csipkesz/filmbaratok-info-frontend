@@ -1,0 +1,79 @@
+{
+  "id": "1810c591-b967-4867-b811-c4a2792ff253",
+  "title": "Én, Tonya",
+  "originalTitle": "I, Tonya",
+  "overview": "Tonya Harding bulvártörténete a kilencvenes évek amerikai médiaeseményeinek egyik legnagyobb port kavaró sztorija volt. A tehetséges fiatal műkorcsolyázó karrierje ragyogóan ívelt felfelé, amelyben a sportoló elszántsága mellett elvitathatatlan része volt a nem éppen finomkodó nevelési és edzői módszereket alkalmazó szabad szájú anyjának. Aztán Tonya egy nap megismerkedett egy férfival, s az élete innentől meredeken más irányt vett. Például egy, legnagyobb riválisa elleni merényletig. Tonya egyszeriben a legnagyobb közellenséggé vált, pedig lehet, hogy ő is csak egy áldozat volt, neveltetése és ex-pasija áldozata.",
+  "backdropPath": "/5owIV2sqdfILBKyOOIkLYVqanZp.jpg",
+  "posterPath": "/afrmc0KjTq2WMPOEGAqiWjXyeHD.jpg",
+  "releaseDate": "2017-12-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1fd0f2fc-1563-452d-8ee1-8a9a9200864a",
+      "title": "Én, Tonya",
+      "subtitle": null,
+      "timestampString": "02:28:20",
+      "timestampInSeconds": 8900,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #140",
+        "youtubeId": "LQ8tU4s4F2M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LQ8tU4s4F2M/hqdefault.jpg",
+        "durationInMinutes": 184,
+        "releaseDate": 1521209750000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "44d07aef-f6b4-4121-8d77-92dc7cbbfee5",
+      "title": "Én, Tonya",
+      "subtitle": null,
+      "timestampString": "00:28:00",
+      "timestampInSeconds": 1680,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #138",
+        "youtubeId": "nNL55zk0j6I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nNL55zk0j6I/hqdefault.jpg",
+        "durationInMinutes": 255,
+        "releaseDate": 1519187400000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

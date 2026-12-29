@@ -1,0 +1,49 @@
+{
+  "id": "b5c4bbfc-3ca9-4455-8f17-cba8fc52f79e",
+  "title": "Interjú a vámpírral",
+  "originalTitle": "Interview with the Vampire",
+  "overview": "A sorozat újraértelmezi és feldolgozza a klasszikus regényt, amiben megismerhetjük Lestat és Louis kalandjait, akik vámpírok New Orleans-ban. Bepillantást nyerhetünk életükbe, és a szörnyeteg fészkébe is beleláthatunk.",
+  "backdropPath": "/r5RoeEWuslP6svlZsHsCKo7TZs7.jpg",
+  "posterPath": "/mQ0fbfc5ELwb2zjFZM4uwAnN3ee.jpg",
+  "releaseDate": "2022-10-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7b5c9071-31a7-4274-9b75-aa25f3fa6555",
+      "title": "Interjú a vámpírral",
+      "subtitle": null,
+      "timestampString": "03:18:31",
+      "timestampInSeconds": 11911,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #280",
+        "youtubeId": "hOuoPd65teo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hOuoPd65teo/hqdefault.jpg",
+        "durationInMinutes": 259,
+        "releaseDate": 1718650807000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

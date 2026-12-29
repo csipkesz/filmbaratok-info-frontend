@@ -1,0 +1,41 @@
+{
+  "id": "eff439b8-3c02-4c7d-ab46-1f0b650cbcc5",
+  "title": "A bűn útja",
+  "originalTitle": "Crime 101",
+  "overview": "A bűn útja egy ékszertolvaj (Chris Hemsworth) története, akinek aprólékosan megtervezett rablásai a napos Los Angelesben, a 101-es autópálya mentén, fejtörést okoznak a rendőrséget. Egy magányos nyomozó (Mark Ruffalo) a nyomába ered. Amikor útjaik keresztezik egy kiábrándult biztosítási ügynökét (Halle Berry), sorsdöntő döntéseket kell hozniuk egy halálos végjátékban, ahol milliók forognak kockán.",
+  "backdropPath": "/kKF4gEiBDArhONlCcunHVgBp3bA.jpg",
+  "posterPath": "/7ryVqPv2hKHgSWJPsMLnZlynHij.jpg",
+  "releaseDate": "2026-02-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b9214048-3844-4500-9836-e415e08c4dde",
+      "title": "A bűn útja",
+      "subtitle": null,
+      "timestampString": "02:13:14",
+      "timestampInSeconds": 7994,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #321",
+        "youtubeId": "ASzT3k0iUdk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ASzT3k0iUdk/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1772128964000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

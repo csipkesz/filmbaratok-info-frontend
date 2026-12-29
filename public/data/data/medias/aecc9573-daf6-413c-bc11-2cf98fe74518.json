@@ -1,0 +1,41 @@
+{
+  "id": "aecc9573-daf6-413c-bc11-2cf98fe74518",
+  "title": "Túl szexi lány",
+  "originalTitle": "I Feel Pretty",
+  "overview": "Renee Bennett jól tudja, milyen átlagosnak lenni egy olyan világban, amelyet a génlottó nyertesei uralnak. Miután egy balesetben beveri a fejét, arra ébred, hogy valóságos bombázó lett belőle, és bár rajta kívül senki sem látja a különbséget, hatalmas magabiztossággal kezdi élni az életét. Újonnan szerzett önbizalmának köszönhetően egyre sikeresebb lesz, nem csak a munkájában, de magánéletében is.",
+  "backdropPath": "/7XM7kxa3U2g8TO3OGSiETCroNRD.jpg",
+  "posterPath": "/XzZDIenZaRx2o7quD77nIhiH6l.jpg",
+  "releaseDate": "2018-04-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ea94202c-2207-4cb4-a680-a51dbde3ed45",
+      "title": "Túl szexi lány",
+      "subtitle": null,
+      "timestampString": "01:35:25",
+      "timestampInSeconds": 5725,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #146",
+        "youtubeId": "sfip_5w7OMc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/sfip_5w7OMc/hqdefault.jpg",
+        "durationInMinutes": 163,
+        "releaseDate": 1530162133000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

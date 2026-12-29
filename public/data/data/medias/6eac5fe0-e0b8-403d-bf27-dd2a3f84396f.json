@@ -1,0 +1,41 @@
+{
+  "id": "6eac5fe0-e0b8-403d-bf27-dd2a3f84396f",
+  "title": "Idétlen időkig",
+  "originalTitle": "Groundhog Day",
+  "overview": "Az időjós Phil önző, cinikus szűklátókörű alak, aki utálja a világot és pokollá teszi mások életét. Amikor vidékről kell tudósítania, már alig várja, hogy visszatérhessen Pittsburghbe a \"száműzetéséből\". Ebben azonban megakadályozza a váratlan hóvihar, amelyről azt jósolta, hogy nagy ívben elkerüli a környéket. Másnap reggel különös dolog történik vele: úgy érzi megismétlődik vele az előző nap, minden nyomorúságával együtt. A következő nap sem változik a helyzet, megint minden újra megismétlődik. A kétségbeesett Phil orvoshoz, majd pszichiáterhez fordul segítségért.",
+  "backdropPath": "/4W6RYDNe4OByNryOCvJprrutm9h.jpg",
+  "posterPath": "/gf0P5ZY74QriyrhgmfG7XpBhCtY.jpg",
+  "releaseDate": "1993-02-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "afcebc34-9214-4542-a558-6228e363e2c1",
+      "title": "Idétlen időkig",
+      "subtitle": null,
+      "timestampString": "01:47:09",
+      "timestampInSeconds": 6429,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #54",
+        "youtubeId": "z2MBRvmBR0k",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z2MBRvmBR0k/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1406308806000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "0538bd99-e807-4a0a-8114-943adb5a34a2",
+  "title": "Az űrhajós",
+  "originalTitle": "Spaceman",
+  "overview": "Egy magányos asztronauta hat hónapja tartó szólóküldetésén szembesül a házasságát feszítő repedésekkel, egy űrhajóján felfedezett titokzatos lény segítségével.",
+  "backdropPath": "/9ZFNRs58TTnvf3utagd0uSJluXa.jpg",
+  "posterPath": "/7R5PiLzPMIIAtaLEZP9j40GYury.jpg",
+  "releaseDate": "2024-02-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b3bc5630-13fe-4d7e-be8f-c28cf6ddcdfd",
+      "title": "Az űrhajós",
+      "subtitle": null,
+      "timestampString": "01:18:57",
+      "timestampInSeconds": 4737,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #274",
+        "youtubeId": "U5btDyv5pPk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/U5btDyv5pPk/hqdefault.jpg",
+        "durationInMinutes": 285,
+        "releaseDate": 1710534459000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

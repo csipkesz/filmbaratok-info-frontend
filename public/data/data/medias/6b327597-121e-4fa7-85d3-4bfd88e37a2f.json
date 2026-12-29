@@ -1,0 +1,45 @@
+{
+  "id": "6b327597-121e-4fa7-85d3-4bfd88e37a2f",
+  "title": "Doctor Strange az őrület multiverzumában",
+  "originalTitle": "Doctor Strange in the Multiverse of Madness",
+  "overview": "Doctor Strange, régi és új misztikus szövetségesei segítségével bejárja a Multiverzum észbontó és veszélyes alternatív valóságait, hogy szembeszálljon egy titokzatos új ellenféllel.",
+  "backdropPath": "/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg",
+  "posterPath": "/2elKJvY70TQx3jW9GQum3SCQ0xk.jpg",
+  "releaseDate": "2022-05-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "86bd0f74-9ffb-4692-a0a6-c0786423494d",
+      "title": "Doctor Strange az őrület multiverzumában",
+      "subtitle": null,
+      "timestampString": "01:27:35",
+      "timestampInSeconds": 5255,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #233",
+        "youtubeId": "YF7Jep8cRvw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YF7Jep8cRvw/hqdefault.jpg",
+        "durationInMinutes": 256,
+        "releaseDate": 1654016337000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

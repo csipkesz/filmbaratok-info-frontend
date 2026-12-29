@@ -1,0 +1,45 @@
+{
+  "id": "c7aae263-5323-490a-8c5b-6a19123a7154",
+  "title": "Feláldozhatók 4",
+  "originalTitle": "Expend4bles",
+  "overview": "Felfegyverkezve minden fegyverrel és a használatukhoz szükséges készségekkel, a Feláldozhatók a világ utolsó védelmi vonala és az a csapat, amelyet akkor hívnak, ha más lehetőség már nem létezik. De az új csapattagok új stílussal és taktikával teljesen új értelmet fognak adni az „új vérnek”.",
+  "backdropPath": "/rMvPXy8PUjj1o8o1pzgQbdNCsvj.jpg",
+  "posterPath": "/evTxCeAtwc18YBrjdHAzaMxZXkG.jpg",
+  "releaseDate": "2023-09-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "aa4e1ffc-fef5-4d6f-a51e-141634605cad",
+      "title": "Feláldozhatók 4 [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "00:24:00",
+      "timestampInSeconds": 1440,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #263",
+        "youtubeId": "NClyKPWf8XU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/NClyKPWf8XU/hqdefault.jpg",
+        "durationInMinutes": 174,
+        "releaseDate": 1695962100000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

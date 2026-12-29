@@ -1,0 +1,41 @@
+{
+  "id": "92714031-06a9-4b12-9688-37f039322a6b",
+  "title": "Torment",
+  "originalTitle": "Torment",
+  "overview": "Cory Morgan elvesztette a feleségét és nemrég újra házasodott, amit a fia nehezményez. Hogy javuljanak a családi kapcsolatok a régi vidéki otthonukba mennek az új feleséggel és a fiúval, aki időnként nagyon furcsa megnyilvánulásokat produkál. A megérkezésük után rá kell jönniük, a távollétükben valakik használták a házukat. A helyi seriff csak holmi csavargókat vél látni az ügy mögött, de nagyot téved. Az idegenek visszatérnek és a család tagjai az életükért kényszerülnek küzdeni.",
+  "backdropPath": "/wCRul5KlCJgrx5dS98fUxNJtMdJ.jpg",
+  "posterPath": "/d65LSiq6UzqCE6DC7Bh5uiYIjZq.jpg",
+  "releaseDate": "2013-10-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "368c924d-ab8c-4e05-8314-7b4fbfe8fd1b",
+      "title": "Torment",
+      "subtitle": null,
+      "timestampString": "03:30:30",
+      "timestampInSeconds": 12630,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #326",
+        "youtubeId": "PyX_W5BWsXo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/PyX_W5BWsXo/hqdefault.jpg",
+        "durationInMinutes": 236,
+        "releaseDate": 1778948292000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

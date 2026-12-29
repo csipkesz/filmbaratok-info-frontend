@@ -1,0 +1,45 @@
+{
+  "id": "489a3d7c-da71-47b2-b3f5-d06439e718f1",
+  "title": "A zsákos",
+  "originalTitle": "The Man with the Bag",
+  "overview": "Amikor egy bosszút forraló manó ellopja a Mikulás híres piros zsákját, hirtelen veszélybe kerül a karácsony. Vészesen közeleg az év legfontosabb éjszakája, ezért a Mikulás felbérel egy tolvajt a virgácslistáról, aki gyorsan összeverbuvál egy simlis alakokból álló bandát. A manók és a rénszarvasok segítségével életük legfurcsább rablására készülnek.",
+  "backdropPath": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+  "posterPath": "/po9AlQIxLtE4SD0Zqnt4VUxvEmt.jpg",
+  "releaseDate": "2026-12-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "977633ce-e6a6-4f91-b497-cb964d31fff7",
+      "title": "A zsákos",
+      "subtitle": null,
+      "timestampString": "00:58:30",
+      "timestampInSeconds": 3510,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #340",
+        "youtubeId": "KWxPdCU-W4Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KWxPdCU-W4Y/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1797445249000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

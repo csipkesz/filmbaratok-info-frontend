@@ -1,0 +1,45 @@
+{
+  "id": "b91c823e-6ea5-4670-83a8-1ccbc476e934",
+  "title": "Hullajó (Braindead)",
+  "originalTitle": "Braindead",
+  "overview": "Valami gonosz érkezett egy Új-Zélandi kisvárosba. Patkánymajom névre hallgató lény harapása nem halálos ,de végzetes. A gyanútlan vadász aki megtalálta azóta jobb létre szenderült. Köszönhetõen annak a gyógykezelésnek amelyben a helyiek részesítették. Lionel aki régóta szenved édesanyja sanyargatásától még nem is sejti hogy sorsa milyen szorosan összefonódik ezzel a szörnnyel. Ami miatt az egész környezete zombivá változik.",
+  "backdropPath": "/z07GWpT24sV7PDaaRKm71W63yAC.jpg",
+  "posterPath": "/uFY3HkDFgEgWOCuI4MbOHPbXyLY.jpg",
+  "releaseDate": "1992-08-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1186adc6-f8e4-4504-8aa0-42576dc1709e",
+      "title": "Hullajó (Braindead)",
+      "subtitle": null,
+      "timestampString": "01:06:15",
+      "timestampInSeconds": 3975,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #32",
+        "youtubeId": "6P4PZX3FJGA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/6P4PZX3FJGA/hqdefault.jpg",
+        "durationInMinutes": 125,
+        "releaseDate": 1373643280000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "61bbeae2-b864-4e0c-927b-71087746b05e",
+            "name": "DreamerInstinct"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

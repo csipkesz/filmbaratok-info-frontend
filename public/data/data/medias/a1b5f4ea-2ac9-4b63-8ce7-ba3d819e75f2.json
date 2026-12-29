@@ -1,0 +1,41 @@
+{
+  "id": "a1b5f4ea-2ac9-4b63-8ce7-ba3d819e75f2",
+  "title": "A világ összes pénze",
+  "originalTitle": "All the Money in the World",
+  "overview": "John Paul Getty a világ leggazdagabb és legfukarabb embereként, még elrabolt unokájáért sem volt hajlandó pénzt kiadni. Szeretet vagy pénz? A milliárdos számára a válasz egyértelmű.",
+  "backdropPath": "/wJLTRnFKAVDDD7ci2L1eVnNJ7aI.jpg",
+  "posterPath": "/6puCLIe3zORFBczVaNV7MMLEdTp.jpg",
+  "releaseDate": "2017-12-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "86fc1034-e81c-414d-af4a-31586a010dbe",
+      "title": "A világ összes pénze",
+      "subtitle": null,
+      "timestampString": "02:22:55",
+      "timestampInSeconds": 8575,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #137",
+        "youtubeId": "TmsK4Kf-Bj8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/TmsK4Kf-Bj8/hqdefault.jpg",
+        "durationInMinutes": 228,
+        "releaseDate": 1518110484000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

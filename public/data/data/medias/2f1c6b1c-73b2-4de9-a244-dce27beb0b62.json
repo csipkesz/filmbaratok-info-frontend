@@ -1,0 +1,41 @@
+{
+  "id": "2f1c6b1c-73b2-4de9-a244-dce27beb0b62",
+  "title": "A szobalány",
+  "originalTitle": "아가씨",
+  "overview": "A szobalány az 1930­as évek Koreájában játszódik, a japán megszállás éveiben. Egy pénzéhes szélhámos felbérel egy ifjú zsebtolvajnőt, hogy egy japán úrnő szobalányaként férkőzzön annak a bizalmába, így segítve, hogy a férfi megszerezze a nő pénzét. A különösen csavaros történetben a két gyönyörű nő fantáziái szépen lassan valóra válnak, és a szerelmi háromszög résztvevőinek választaniuk kell, ki mellé állnak az érdekektől hemzsegő harcban.",
+  "backdropPath": "/eUKJrORgXWAMFoBwTqJgwqSFprs.jpg",
+  "posterPath": "/xKFFWmbet4x9TsyuoWgVzcYo6Vf.jpg",
+  "releaseDate": "2016-06-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7f4871b2-bdec-4d3e-99de-3d6b790872a0",
+      "title": "A szobalány",
+      "subtitle": null,
+      "timestampString": "01:23:13",
+      "timestampInSeconds": 4993,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #116",
+        "youtubeId": "z6ZDT1e89XY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z6ZDT1e89XY/hqdefault.jpg",
+        "durationInMinutes": 146,
+        "releaseDate": 1487003611000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "abbc2404-bbf9-4bd0-839c-4068986c0313",
+  "title": "Black Adam",
+  "originalTitle": "Black Adam",
+  "overview": "Majdnem 5000 évvel azután, hogy az egyiptomi istenek mindenható hatalmával ruházták fel – és ugyanilyen gyorsan bebörtönözték –, Black Adam kiszabadul földi sírjából, készen arra, hogy rászabadítsa egyedülálló igazságszolgáltatását a modern világra.",
+  "backdropPath": "/bQXAqRx2Fgc46uCVWgoPz5L5Dtr.jpg",
+  "posterPath": "/rCtreCr4xiYEWDQTebybolIh6Xe.jpg",
+  "releaseDate": "2022-10-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b7a38ea1-a3ba-49cc-9219-1dfa83558c40",
+      "title": "Black Adam",
+      "subtitle": null,
+      "timestampString": "01:48:50",
+      "timestampInSeconds": 6530,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #242",
+        "youtubeId": "aT0O2kW4N38",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aT0O2kW4N38/hqdefault.jpg",
+        "durationInMinutes": 223,
+        "releaseDate": 1667206800000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

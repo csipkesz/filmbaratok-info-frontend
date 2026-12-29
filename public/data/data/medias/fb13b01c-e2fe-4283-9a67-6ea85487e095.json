@@ -1,0 +1,45 @@
+{
+  "id": "fb13b01c-e2fe-4283-9a67-6ea85487e095",
+  "title": "Hős",
+  "originalTitle": "英雄",
+  "overview": "Kína történetének egyik legvéresebb korszaka ez: a birodalom hét királyságra szakadt, a különböző uralkodók évszázadok óta vívnak elkeseredett küzdelmet a hatalomért, a halál és a szenvedés a mindennapi élet részévé vált. A hét királyság közül a Csin birodalom a legerősebb, királya az egész országot meg akarja hódítani, hogy ő lehessen a Kínai Birodalom első császára. A többi uralkodó orgyilkosok seregét küldi ellene, de mindeddig senkinek sem sikerült a közelébe férkőznie.A merénylők közül senki nem jelent akkora veszélyt, mint a király ellen szövetkezett három legendás harcos: Törött Kard, Repülő Hó és Végtelen Ég. Csin királya hatalmat, tonnányi aranyat és személyes meghallgatást ígér annak a harcosnak, aki legyőzi három félelmetes ellenfelét, csakhogy ez szinte lehetetlen feladat, tíz év alatt senkinek sem sikerült.",
+  "backdropPath": "/jDz6RYN3nKYtlo7J9IMvGoJit7B.jpg",
+  "posterPath": "/d5GVwr11qmf1cqStbZGQrcuLukm.jpg",
+  "releaseDate": "2002-12-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3b1978b1-68a2-494e-9f16-289a92462e14",
+      "title": "Hős",
+      "subtitle": null,
+      "timestampString": "02:03:15",
+      "timestampInSeconds": 7395,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #340",
+        "youtubeId": "KWxPdCU-W4Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KWxPdCU-W4Y/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1797445249000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

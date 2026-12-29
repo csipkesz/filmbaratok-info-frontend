@@ -1,0 +1,41 @@
+{
+  "id": "e6e8c6cd-8740-48e1-9eea-8f59ba599ceb",
+  "title": "Csontok és skalpok",
+  "originalTitle": "Bone Tomahawk",
+  "overview": "Vad kannibálcsoport rabolja el a Bright Hope nevű kisváros telepes lakóit. Az áldozatok megmentésére induló lövészeket Franklin Hunt seriff vezeti. Ellenségük azonban könyörtelenebb, mint gondolták: a csoport küldetése és saját túlélése is súlyos veszélybe kerül.",
+  "backdropPath": "/orXMq2jZy8wFmePv7zXS2Kor7Ug.jpg",
+  "posterPath": "/7fN74wXI8ood7HLiKO9CBi36iGR.jpg",
+  "releaseDate": "2015-10-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2305efcb-c57b-47be-9130-de015f29e1ce",
+      "title": "Csontok és skalpok",
+      "subtitle": null,
+      "timestampString": "01:18:40",
+      "timestampInSeconds": 4720,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #104",
+        "youtubeId": "OY96XihUHYY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/OY96XihUHYY/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1469739871000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

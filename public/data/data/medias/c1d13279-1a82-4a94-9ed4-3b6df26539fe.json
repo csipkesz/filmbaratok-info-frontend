@@ -1,0 +1,49 @@
+{
+  "id": "c1d13279-1a82-4a94-9ed4-3b6df26539fe",
+  "title": "Ma Rainey: A blues nagyasszonya",
+  "originalTitle": "Ma Rainey's Black Bottom",
+  "overview": "Egyre feszültebb és forróbb a hangulat a chicagói stúdióban, amikor 1927-ben a vad és vakmerő bluesénekesnő, Ma Rainey egy lemezfelvétel erejéig csatlakozik zenekarához.",
+  "backdropPath": "/4mK222kB3vyrNjYl8eHliYacvJS.jpg",
+  "posterPath": "/2nN7ESmsZCwelk0sMI19qu1msEg.jpg",
+  "releaseDate": "2020-11-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5133d79c-235f-4997-abf6-fa21a40546a5",
+      "title": "Ma Rainey: A blues nagyasszonya",
+      "subtitle": null,
+      "timestampString": "02:46:08",
+      "timestampInSeconds": 9968,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #210",
+        "youtubeId": "33ZlR26Llk0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/33ZlR26Llk0/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1619018789000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

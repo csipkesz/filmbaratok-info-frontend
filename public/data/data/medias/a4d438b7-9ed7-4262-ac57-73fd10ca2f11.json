@@ -1,0 +1,28 @@
+{
+  "id": "a4d438b7-9ed7-4262-ac57-73fd10ca2f11",
+  "title": "Steve-O's - Bucket List",
+  "originalTitle": "Steve-O's Bucket List",
+  "overview": "",
+  "backdropPath": "/4GomxKgzLhmF5BcrJrUYSy9VQko.jpg",
+  "posterPath": "/itFdJNtBSl1oBhzrLJjKYFyZkO1.jpg",
+  "releaseDate": "2023-11-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9d894064-db0e-4d0c-a54b-3bd699bd6fab",
+      "title": "Steve-O's - Bucket List",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "AUDIO_COMMENTARY",
+        "title": "Filmbarátok audiokommentár: Steve-O's - Bucket List",
+        "youtubeId": "I3qwKhUyQM4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/I3qwKhUyQM4/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1714845621000,
+        "participants": []
+      }
+    }
+  ]
+}

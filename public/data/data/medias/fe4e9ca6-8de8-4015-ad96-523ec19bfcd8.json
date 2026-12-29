@@ -1,0 +1,92 @@
+{
+  "id": "fe4e9ca6-8de8-4015-ad96-523ec19bfcd8",
+  "title": "Hurok",
+  "originalTitle": "Hurok",
+  "overview": "Az illegális gyógyszerkészítmények csempészésével foglalkozó Ádám szorult helyzetében hoz egy rossz döntést, ami nem várt, tragikus események láncolatát indítja el és ennek áldozatául esik terhes barátnője is. Azonban mikor már minden veszni látszik, váratlanul új esélyt kap, hogy helyrehozza maga körül a dolgokat. Aztán még egyet. És még egyet...",
+  "backdropPath": "/fCW103v8WNOLQXtO2O9Q3PI4rI2.jpg",
+  "posterPath": "/miwEX3eLSJxY3OW90l7USTipUEj.jpg",
+  "releaseDate": "2016-04-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2447b2b6-ea3f-45e9-9a61-19948becaa18",
+      "title": "Hurok",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #96 (Madarász Isti)",
+        "youtubeId": "hEFAfhr31rA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hEFAfhr31rA/hqdefault.jpg",
+        "durationInMinutes": 181,
+        "releaseDate": 1460668688000,
+        "participants": [
+          {
+            "id": "563ef476-3c85-47f1-ac31-6e42c0452a17",
+            "name": "Madarász Isti"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "82f1aa72-6eee-4dcb-afe5-6de256d1fb59",
+      "title": "Hurok",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "AUDIO_COMMENTARY",
+        "title": "Filmbarátok Audiokommentár: Hurok",
+        "youtubeId": "LyGkyB8h7s4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LyGkyB8h7s4/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1488997332000,
+        "participants": []
+      }
+    },
+    {
+      "id": "98511cb1-da5c-49c8-b555-4d048e90ddab",
+      "title": "Hurok",
+      "subtitle": null,
+      "timestampString": "02:35:45",
+      "timestampInSeconds": 9345,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #97",
+        "youtubeId": "544nF31uOsc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/544nF31uOsc/hqdefault.jpg",
+        "durationInMinutes": 219,
+        "releaseDate": 1461517994000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

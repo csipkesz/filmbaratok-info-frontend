@@ -1,0 +1,45 @@
+{
+  "id": "938347ac-bf9c-4822-94bb-f67c228bb647",
+  "title": "65",
+  "originalTitle": "65",
+  "overview": "Katasztrofális baleset következtében a Mills vezette űrhajó egy ismeretlen bolygóra zuhan. A Földre... 65 millió évvel ezelőtt. Mills és Koa egyetlen esélye a menekülésre, ha átkelnek a veszélyekkel teli ismeretlen terepen.",
+  "backdropPath": "/eSVu1FvGPy86TDo4hQbpuHx55DJ.jpg",
+  "posterPath": "/1jWBBxhJzfJAF3h2MFhKfgcuyLS.jpg",
+  "releaseDate": "2023-03-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "20d51900-f6c7-41fb-a03d-85a6008e8976",
+      "title": "65",
+      "subtitle": null,
+      "timestampString": "01:48:00",
+      "timestampInSeconds": 6480,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #252",
+        "youtubeId": "BAb0S4ADaoM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/BAb0S4ADaoM/hqdefault.jpg",
+        "durationInMinutes": 219,
+        "releaseDate": 1680329169000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

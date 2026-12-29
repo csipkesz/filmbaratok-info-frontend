@@ -1,0 +1,49 @@
+{
+  "id": "f2184762-64e4-47b8-a686-f4c8f5e61013",
+  "title": "Star Wars: Az utolsó Jedik",
+  "originalTitle": "Star Wars: The Last Jedi",
+  "overview": "Rey az Ahch-To szigetbolygón tanul Luke Skywalkertől, aki titkon még mindig abban reménykedik, hogy béke szállhat a galaxisra. Kylo Ren azonban még nem fejezte be azt a kegyetlen küldetést, melyet Snoke adott neki. Közben nem csak az Erővel kapcsolatos ősi rejtélyekre találnak választ, hanem megdöbbentő múltbéli titkokra is fényt derítenek.",
+  "backdropPath": "/5Iw7zQTHVRBOYpA0V6z0yypOPZh.jpg",
+  "posterPath": "/vlnjV69itGLhll1P0Cyr9Fk3G0d.jpg",
+  "releaseDate": "2017-12-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cfdff4e7-a3c1-412b-9be2-32ae5f2a762e",
+      "title": "Star Wars: Az utolsó Jedik",
+      "subtitle": null,
+      "timestampString": "00:06:25",
+      "timestampInSeconds": 385,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #135",
+        "youtubeId": "mgsV8GC_2o4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/mgsV8GC_2o4/hqdefault.jpg",
+        "durationInMinutes": 301,
+        "releaseDate": 1514470829000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

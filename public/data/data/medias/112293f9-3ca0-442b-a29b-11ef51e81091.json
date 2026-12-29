@@ -1,0 +1,41 @@
+{
+  "id": "112293f9-3ca0-442b-a29b-11ef51e81091",
+  "title": "Yesterday",
+  "originalTitle": "Yesterday",
+  "overview": "Egy sikertelen zenész egy baleset és egy globális áramszünet után rádöbben, hogy senki sem emlékszik a legendás brit zenekarra, a The Beatlesre. Szóval mi lenne, ha az egész világ elfelejtené minden idők legzseniálisabb zenekarát, a Beatlest? Mi lenne, ha csak te emlékeznél a felejthetetlen slágerekre? Mi lenne, ha elkezdenéd játszani a mesés négyes dalait, és egy csapásra világsztár válna belőled? És mi lenne, ha a hirtelen hírnév kikezdené a magánéletedet?",
+  "backdropPath": "/t5Kp02Jzixl0KfpwthHp9ZUex9t.jpg",
+  "posterPath": "/nUMPtBoOYhkLX0D3AIwYDIxYLfw.jpg",
+  "releaseDate": "2019-06-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ede25b25-26e8-4df8-ba42-27649281f811",
+      "title": "Yesterday",
+      "subtitle": null,
+      "timestampString": "01:12:32",
+      "timestampInSeconds": 4352,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #171",
+        "youtubeId": "3KzIveF4J8o",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3KzIveF4J8o/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1562329911000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

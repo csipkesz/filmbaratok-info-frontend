@@ -1,0 +1,41 @@
+{
+  "id": "52d5673f-35c2-4708-b931-76f0fa92c8bb",
+  "title": "Boogeyman",
+  "originalTitle": "Boogeyman",
+  "overview": "Tim (Barry Watson) látszólag normális, pedig nyolcéves kora óta egy szörnyeteg tartja rettegésben. Miután apját szörnyű kínok között elrabolja a szobájából, a lakásában megszüntetett minden sötét sarkot; nehogy a gonosz erő rejtekhelyet találjon magának. Egy nap azonban barátnője, Jessica (Tory Mussett) szüleihez utaznak, ezért el kell hagynia a biztonságos övezetet. Amint kilép saját védett burkából, a dolgok lassan összeomlanak körülötte.",
+  "backdropPath": "/sJEcInnWer58nvYEbZmrx5eAQ7R.jpg",
+  "posterPath": "/5KffN0UcuAKJdUAcOvZ21OrqXc8.jpg",
+  "releaseDate": "2005-02-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "69fc9dc5-2f84-4267-974a-6a5cab4a2cdf",
+      "title": "Boogeyman",
+      "subtitle": null,
+      "timestampString": "03:17:29",
+      "timestampInSeconds": 11849,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #295",
+        "youtubeId": "GjY5Xs-Vbyc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/GjY5Xs-Vbyc/hqdefault.jpg",
+        "durationInMinutes": 231,
+        "releaseDate": 1738346406000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

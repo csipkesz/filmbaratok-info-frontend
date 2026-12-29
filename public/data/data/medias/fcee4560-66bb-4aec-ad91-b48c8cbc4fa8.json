@@ -1,0 +1,45 @@
+{
+  "id": "fcee4560-66bb-4aec-ad91-b48c8cbc4fa8",
+  "title": "Predator: Gyilkosok gyilkosa",
+  "originalTitle": "Predator: Killer of Killers",
+  "overview": "Ez a saját gyártású antológia a történelem három legelszántabb harcosának történetét mutatja be: egy viking portyázóét, aki véres bosszúhadjáratra indul fiával; egy nindzsáét a feudális Japánban, aki szamuráj fivére ellen fordul a trónért folytatott brutális küzdelemben; és egy második világháborús pilótáról, aki gépre száll, hogy felderítsen egy túlvilági fenyegetést, amely megtizedelte a szövetségeseket.",
+  "backdropPath": "/3AGZKVr2DPT9H53gYtkSEC1tK1E.jpg",
+  "posterPath": "/v7XzsLWLd3vYAeujIl4YbAazjsp.jpg",
+  "releaseDate": "2025-06-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6d6cb9fe-6f8d-4ae0-80ee-8f6b184f3022",
+      "title": "Predator: Gyilkosok gyilkosa",
+      "subtitle": null,
+      "timestampString": "02:31:42",
+      "timestampInSeconds": 9102,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #304",
+        "youtubeId": "ok8JUwMUPIA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ok8JUwMUPIA/hqdefault.jpg",
+        "durationInMinutes": 212,
+        "releaseDate": 1749920369000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

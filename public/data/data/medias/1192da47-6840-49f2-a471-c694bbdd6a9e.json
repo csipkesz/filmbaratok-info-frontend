@@ -1,0 +1,45 @@
+{
+  "id": "1192da47-6840-49f2-a471-c694bbdd6a9e",
+  "title": "Playmobil: A film",
+  "originalTitle": "Playmobil: The Movie",
+  "overview": "Marla kénytelen feladni gondosan felépített életét, hogy elinduljon egy epikus utazáson, hogy fiatalabb testvére, Charlie nyomára bukkanjon, aki eltűnt a Playmobil játékok hatalmas és csodálatos világában.",
+  "backdropPath": "/9RykqvfLhZ47ZHEmQUjyMI64zDm.jpg",
+  "posterPath": "/mB9JLp8c5ZaumXs30AHmBjTFQZD.jpg",
+  "releaseDate": "2019-06-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "16306e3a-4324-4f61-a6b2-a91fa682063f",
+      "title": "Playmobil: A film",
+      "subtitle": null,
+      "timestampString": "01:25:40",
+      "timestampInSeconds": 5140,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #176",
+        "youtubeId": "IBv2w6mBz1s",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IBv2w6mBz1s/hqdefault.jpg",
+        "durationInMinutes": 267,
+        "releaseDate": 1570124501000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

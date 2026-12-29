@@ -1,0 +1,49 @@
+{
+  "id": "0fc1a784-7fe2-44c3-ae61-5e02d0774713",
+  "title": "Műanyag égbolt",
+  "originalTitle": "Műanyag égbolt",
+  "overview": "A cselekmény 100 évvel előre, 2123 Magyarországára repíti a nézőt. Ebben a nem túl távoli jövőben, ahol az emberiség túlélésének kegyetlen ára van, egy férfi minden szabályt áthág, hogy megmentse a felesége életét.",
+  "backdropPath": "/tIw0BWPKJSfkEHcj2tT3EIQNwXx.jpg",
+  "posterPath": "/5y8FfrBJmxfix2AUeS4VMQiJtab.jpg",
+  "releaseDate": "2023-03-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1f007734-5f2c-46b5-a043-57f1c564ee8d",
+      "title": "Műanyag égbolt",
+      "subtitle": null,
+      "timestampString": "03:56:48",
+      "timestampInSeconds": 14208,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #253",
+        "youtubeId": "qh8K0plyKrk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/qh8K0plyKrk/hqdefault.jpg",
+        "durationInMinutes": 284,
+        "releaseDate": 1682442009000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "db49070d-9d85-4b4a-b4ce-ba60d5d7ca3a",
+            "name": "ChatGPT"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

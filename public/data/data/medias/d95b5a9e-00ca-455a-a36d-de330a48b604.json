@@ -1,0 +1,45 @@
+{
+  "id": "d95b5a9e-00ca-455a-a36d-de330a48b604",
+  "title": "A fegyvertelen katona",
+  "originalTitle": "Hacksaw Ridge",
+  "overview": "Desmond Doss a második világháború egyik legvéresebb csatájában Okinawa szigetén 75 bajtársa életét mentette meg úgy, hogy ő maga nem viselt fegyvert. Vallási meggyőződése volt, hogy noha hazája igazságos háborút vív, neki magának nem szabad ölnie. Szanitécként több alkalommal is egymaga hozta ki sebesült bajtársait az ellenséges vonalak mögül vagy a tűz alatt tartott senkiföldjéről, miközben ő maga is súlyos sérüléseket szenvedett. Doss volt az első olyan katona, aki lelkiismereti okokból megtagadta a fegyveres szolgálatot és megkapta a Kongresszusi Becsület Érdemrendet, Amerika legmagasabb katonai kitüntetését.",
+  "backdropPath": "/vDKRMZGFTKP9nQolzeSB1rB1w6p.jpg",
+  "posterPath": "/aFt3XBNNxWMFIVNfI2aOsh3xn18.jpg",
+  "releaseDate": "2016-10-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ec1978dc-a6b7-41b1-8053-6eafb2de82c8",
+      "title": "A fegyvertelen katona",
+      "subtitle": null,
+      "timestampString": "00:26:48",
+      "timestampInSeconds": 1608,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #114",
+        "youtubeId": "-MXopm_I1eY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-MXopm_I1eY/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1484786554000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

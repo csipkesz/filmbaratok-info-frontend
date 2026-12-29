@@ -1,0 +1,45 @@
+{
+  "id": "3d1fa08e-b12f-4c74-9a7b-30f66b6735af",
+  "title": "A szomszéd",
+  "originalTitle": "Arlington Road",
+  "overview": "Michael Faraday hivatását tekintve tanár, ami pedig a magánéletét illeti: egyedül neveli gyerekét. Felesége szövetségi nyomozó volt, s életét veszítette egy balul sikerült akció során, amikor rajtaütöttek egy szélsőséges terrorista csoporton. A tragédiába kis híján beleőrült tanárt mind jobban a hatalmába keríti a rettegés, s hajlamos mindenben a bosszúszomjas terroristák kezét látni. Gyanakvása lassacskán a szomszédban lakó baráti házaspár felé fordul, s a legkíméletlenebb eszközöket felhasználva kezd nyomozni utánuk, egyre több gyanús jelet találva.",
+  "backdropPath": "/fejBH0x6Tn5UE7phdOMz2drp3jB.jpg",
+  "posterPath": "/y6QzDvfKRwdkYs2pbXMWd9wlWea.jpg",
+  "releaseDate": "1999-03-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "edb41fef-85a6-4f43-ac97-6acc04ad560f",
+      "title": "A szomszéd",
+      "subtitle": null,
+      "timestampString": "01:49:57",
+      "timestampInSeconds": 6597,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #223",
+        "youtubeId": "uKeMDPapOJE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uKeMDPapOJE/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1639837304000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

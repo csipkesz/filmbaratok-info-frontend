@@ -1,0 +1,45 @@
+{
+  "id": "e00a7733-abb0-424e-b704-e5aedfb9139d",
+  "title": "Borderlands",
+  "originalTitle": "Borderlands",
+  "overview": "Lilith, a hírhedt, titokzatos múltú kincsvadász, vonakodva tér vissza hazájába, Pandorára, a galaxis legkaotikusabb bolygójára. Küldetése megtalálni Atlas, az univerzum leghatalmasabb gengszterének eltűnt lányát. Lilith váratlanul szövetségre lép a söpredék néhány tagjával: Rolanddal, a tapasztalt zsoldossal, Tiny Tinával, az elvadult, pusztító kis tinivel, Krieggel, Tina tagbaszakadt védelmezőjével, Tannis-szel, a különc tudóssal, aki már mindent látott, valamint Claptrappel, a tudálékos robottal. Együtt, ezeknek a valószínűtlen hősöknek kell megküzdeniük egy idegen fajjal és veszélyes banditákkal azért, hogy Pandora egyik legrobbanékonyabb titkát felfedjék. Az univerzum sorsa lehet kezükben, ők mégis valami nagyobbért szállnak harcba: egymásért. Üdvözöljük a BORDERLANDS-ben, amely minden idők egyik legkelendőbb videojáték-franchise-án alapul.",
+  "backdropPath": "/mKOBdgaEFguADkJhfFslY7TYxIh.jpg",
+  "posterPath": "/4JGoZu1ZKFpMJTWAP35PCfkMgu8.jpg",
+  "releaseDate": "2024-08-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c6956559-13ae-4f18-b503-ee89968cf115",
+      "title": "Borderlands",
+      "subtitle": null,
+      "timestampString": "01:14:57",
+      "timestampInSeconds": 4497,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #284",
+        "youtubeId": "dLG-a7fBRaY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/dLG-a7fBRaY/hqdefault.jpg",
+        "durationInMinutes": 239,
+        "releaseDate": 1723568433000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

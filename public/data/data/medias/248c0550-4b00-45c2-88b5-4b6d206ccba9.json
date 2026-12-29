@@ -1,0 +1,45 @@
+{
+  "id": "248c0550-4b00-45c2-88b5-4b6d206ccba9",
+  "title": "Átkozottul veszett, sokkolóan gonosz és hitvány",
+  "originalTitle": "Extremely Wicked, Shockingly Evil and Vile",
+  "overview": "Ted Bundy bűneinek krónikája régi barátnője, Elizabeth Kloepfer szemszögéből, aki évekig nem akarta elhinni az igazságot róla.",
+  "backdropPath": "/uRoA67sM5vvCI4cplxhl67BTPly.jpg",
+  "posterPath": "/tWuDt37t3VzznT5DYAj5YP0kEW7.jpg",
+  "releaseDate": "2019-05-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "99fb2f01-6eb6-48a6-b0f3-9c68b65214ed",
+      "title": "Átkozottul veszett, sokkolóan gonosz és hitvány",
+      "subtitle": null,
+      "timestampString": "03:14:45",
+      "timestampInSeconds": 11685,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #169",
+        "youtubeId": "-bLznzpWJe8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-bLznzpWJe8/hqdefault.jpg",
+        "durationInMinutes": 317,
+        "releaseDate": 1559569793000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

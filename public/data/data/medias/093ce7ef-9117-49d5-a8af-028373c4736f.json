@@ -1,0 +1,45 @@
+{
+  "id": "093ce7ef-9117-49d5-a8af-028373c4736f",
+  "title": "Hokum",
+  "originalTitle": "Hokum",
+  "overview": "A Hokum című filmben Adam Scott egy horrorírót alakít, aki egy isten háta mögötti ír fogadóba látogat, hogy ott szórja szét szülei hamvait. A férfit a helyiek elkezdik ijesztgetni egy ősi boszorkány történetével, akiről az a hír járja, hogy a nászutas lakosztályban kísért. A sztori hamarosan elárasztja az író elméjét, látomások kezdik kísérteni, emberek tűnnek el körülötte, ezek pedig egy olyan rémálomszerű helyzetbe sodorják, amiben múltjának legsötétebb titkaival kell szembenéznie.",
+  "backdropPath": "/arNKUmatyuAjDsO8y3BNfu7jJZc.jpg",
+  "posterPath": "/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
+  "releaseDate": "2026-04-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "dd113626-583b-45fd-852c-9afb4ffdb28d",
+      "title": "Hokum",
+      "subtitle": null,
+      "timestampString": "02:14:10",
+      "timestampInSeconds": 8050,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #327",
+        "youtubeId": "UYCI_LATeS8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/UYCI_LATeS8/hqdefault.jpg",
+        "durationInMinutes": 221,
+        "releaseDate": 1780218018000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "c64ac0be-aeda-471c-9ca8-07a323332ed1",
+            "name": "Szabolcs"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

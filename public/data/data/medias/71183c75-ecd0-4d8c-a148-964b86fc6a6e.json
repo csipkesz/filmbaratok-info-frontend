@@ -1,0 +1,45 @@
+{
+  "id": "71183c75-ecd0-4d8c-a148-964b86fc6a6e",
+  "title": "Életem legjobb száma",
+  "originalTitle": "Power Ballad",
+  "overview": "A zeneileg tehetséges, de elkötelezettség-fóbiás Robbie Hart, a leendő rocksztár esküvői énekes lesz. A kedves felszolgálóval való románca azonban veszélybe kerül, amikor egykori ingatag szerelme, Amanda felbérli, hogy énekeljen a nászéjszakáján.  (Szarka Károly)",
+  "backdropPath": "/euUEDjof7fVX2t3nYFvLLN9ADK2.jpg",
+  "posterPath": "/tJPGXKqwNFzaBFDvrVs84bUkrwN.jpg",
+  "releaseDate": "2026-05-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "820ff8d6-bb7f-4063-a051-82f2db7e5cd4",
+      "title": "Életem legjobb száma",
+      "subtitle": null,
+      "timestampString": "02:10:55",
+      "timestampInSeconds": 7855,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #329",
+        "youtubeId": "mMxJ3JAYZY4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/mMxJ3JAYZY4/hqdefault.jpg",
+        "durationInMinutes": 212,
+        "releaseDate": 1782846925000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "28bd7e2c-7b79-4aae-b304-8b89378ae6c3",
+  "title": "A szurdok",
+  "originalTitle": "The Gorge",
+  "overview": "Két tapasztalt ügynök egymásra talál, miután egy titokzatos szurdok két szélére helyezik őket. Amikor a gonosz feltör a mélyből, összefognak, hogy túléljék az ismeretlent.",
+  "backdropPath": "/9nhjGaFLKtddDPtPaX5EmKqsWdH.jpg",
+  "posterPath": "/4v7EOTO8S8uFHmMoxiBa836Y0LT.jpg",
+  "releaseDate": "2025-02-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b91cf0d2-1803-480a-8fc2-0257277875c1",
+      "title": "A szurdok",
+      "subtitle": null,
+      "timestampString": "01:48:20",
+      "timestampInSeconds": 6500,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #298",
+        "youtubeId": "3I1VL7x6j0A",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3I1VL7x6j0A/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1742031565000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

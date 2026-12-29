@@ -1,0 +1,62 @@
+{
+  "id": "242d64b2-8faf-47c2-b313-07b0ba351d73",
+  "title": "365 nap: Egy újabb nap",
+  "originalTitle": "Kolejne 365 dni",
+  "overview": "Laura és Massimo kapcsolata a tét, ahogy megpróbálják leküzdeni a bizalmi problémákat és a féltékenységet, miközben a kitartó Nacho azon dolgozik, hogy szétválassza őket.",
+  "backdropPath": "/6cpRpfD3isvluFwXDGSiDVyibPJ.jpg",
+  "posterPath": "/wBw5ItwEI80XewMBRUB5cFu5Ok6.jpg",
+  "releaseDate": "2022-08-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "39777672-1b92-4980-8ca5-8cd2cb1d5b03",
+      "title": "365 nap: Egy újabb nap",
+      "subtitle": null,
+      "timestampString": "02:40:09",
+      "timestampInSeconds": 9609,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #238",
+        "youtubeId": "B0d915GjLlk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/B0d915GjLlk/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1661879000000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "487335c0-4e88-4604-bf49-59bef123351a",
+      "title": "365 nap: Egy újabb nap",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "AUDIO_COMMENTARY",
+        "title": "Filmbarátok audiokommentár: 365 nap: Egy újabb nap",
+        "youtubeId": "pjbqkxn2v0U",
+        "thumbnailUrl": "https://i.ytimg.com/vi/pjbqkxn2v0U/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1661328395000,
+        "participants": []
+      }
+    }
+  ]
+}

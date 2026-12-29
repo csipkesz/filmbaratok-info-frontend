@@ -1,0 +1,41 @@
+{
+  "id": "76f87c77-5dc9-4e01-b523-3936c083dc98",
+  "title": "Gladiátor",
+  "originalTitle": "Gladiator",
+  "overview": "Maximus, a hatalmas római generális a nép kedvence és az idős uralkodó, Marcus Aurelius bizalmát is élvezi. Az összeesküvés áldozataként haldokló Marcus Aurelius őt teszi meg örökösévé hataloméhes fia, Commodus ellenében. Commodus átveszi mégis a hatalmat és halálra ítéli Maximust: ő megmenekül, a Hispániában élő családjára mért csapást azonban nem tudja megakadályozni. Összetörten a rabszolgakereskedők kezére jut, akik eladják gladiátornak. Az életéért küzdő Maximust Rómába viszik, ahol felhasználja régi hírnevét, hogy lázadást szítson az eltunyult rómaiak között az elnyomó hatalom megdöntésére.",
+  "backdropPath": "/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
+  "posterPath": "/qaZN3mDNSFKOmTQ90WhOsuAkrcX.jpg",
+  "releaseDate": "2000-05-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b0f01324-97c1-4e77-90cd-57f30add679c",
+      "title": "Gladiátor",
+      "subtitle": null,
+      "timestampString": "02:20:39",
+      "timestampInSeconds": 8439,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #54",
+        "youtubeId": "z2MBRvmBR0k",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z2MBRvmBR0k/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1406308806000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

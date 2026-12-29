@@ -1,0 +1,41 @@
+{
+  "id": "1d331e75-1d5b-4d47-bed9-a641f510ed8b",
+  "title": "Lego Batman – A film",
+  "originalTitle": "The Lego Batman Movie",
+  "overview": "Egyáltalán nem kockák. Dilisek, felelőtlenek, tele vannak ötlettel. A LEGO kaland bebizonyította, hogy sok humorral és fantáziával világokat lehet teremteni, és azután átépíteni őket, és most az előző film alkotói újabb dilivel támadnak: LEGO Batman történetével. Gothamben hatalmas változások készülődnek, és Batmannek komolyan fel kell kötnie a köpönyegét, ha meg akarja menteni Jokertől az otthonát. Lehet, hogy az ügy érdekében magányos hős sem lehet többé, mert együtt kell működnie másokkal… lehet, de nem biztos. Majd meglátjuk.",
+  "backdropPath": "/jqnbac3oind5VOcAN0mTXyapOGh.jpg",
+  "posterPath": "/ohC2DrjCrEnWrcDaPBzo08Yn65y.jpg",
+  "releaseDate": "2017-02-08T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3aaa88e5-0b47-492e-8252-ce61374719a4",
+      "title": "Lego Batman – A film",
+      "subtitle": null,
+      "timestampString": "01:35:00",
+      "timestampInSeconds": 5700,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #116",
+        "youtubeId": "z6ZDT1e89XY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z6ZDT1e89XY/hqdefault.jpg",
+        "durationInMinutes": 146,
+        "releaseDate": 1487003611000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

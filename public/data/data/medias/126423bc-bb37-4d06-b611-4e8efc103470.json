@@ -1,0 +1,45 @@
+{
+  "id": "126423bc-bb37-4d06-b611-4e8efc103470",
+  "title": "Reneszánsz",
+  "originalTitle": "Renaissance",
+  "overview": "Párizs 2052-ben: a túlburjánzó technika és a nagyvárosi üledék céltalan kavargása. A Pigalle környékén hologram-prostituáltak csalogatják a járókelőket, a háztetők magasságában üvegpavilonok rejtik a felső tízezer mesterséges kertjeit. Az Európai Unió még mindig él és virul, sőt hologramos személyivel látja el a lakosságot. A közutakon annyira áramvonalas Citroënek száguldoznak, hogy a felületes szemlélő alighanem folyékony halmazállapotúnak mondaná őket. A járókelők és a turisták egy szinttel feljebb, az utak fölé épített üvegsétányokon közlekedhetnek.",
+  "backdropPath": "/8ZwAm4sgZlAf8fvKApzla4j2eCz.jpg",
+  "posterPath": "/2rRZPRzs8PBwNXs6eMDM8ABhuOs.jpg",
+  "releaseDate": "2006-03-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "89587270-c30b-499d-8f6b-3f6dd686d840",
+      "title": "Reneszánsz",
+      "subtitle": null,
+      "timestampString": "02:26:08",
+      "timestampInSeconds": 8768,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #143",
+        "youtubeId": "l804b8dtAzA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/l804b8dtAzA/hqdefault.jpg",
+        "durationInMinutes": 166,
+        "releaseDate": 1526485744000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

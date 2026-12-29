@@ -1,0 +1,45 @@
+{
+  "id": "143b91e4-4177-4b4c-8c86-3b03d05974f3",
+  "title": "A négyzet",
+  "originalTitle": "The Square",
+  "overview": "A sikeres múzeumigazgató, Christian tökéletes életének gépezetébe egyszer csak porszem kerül: egy ügyesen kitervelt átverés révén fényes nappal zsebelik ki a múzeum előtti forgalmas téren. Christian nem hagyja annyiban a dolgot, és bosszúhadjáratra indul a feltételezett tolvajok ellen. Közben egy erőszakos amerikai újságírónővel is bonyolult viszonyba kezd. Komikus, majd egyre abszurdabb és kínosabb helyzetek során kezd szétfoszlani látszólagos magabiztossága és irigylésre méltó élete.",
+  "backdropPath": "/bYZM4DoHrmzY3oq2qrcXAYQmLNp.jpg",
+  "posterPath": "/1HmQlj16E6NPtTupdJLuUXD2CyG.jpg",
+  "releaseDate": "2017-08-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1d135b9c-2df4-4385-b3c2-71e465dd27e8",
+      "title": "A négyzet",
+      "subtitle": null,
+      "timestampString": "01:51:35",
+      "timestampInSeconds": 6695,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #131",
+        "youtubeId": "QymLKg2wvV4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/QymLKg2wvV4/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1509033085000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

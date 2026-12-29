@@ -1,0 +1,41 @@
+{
+  "id": "35b90351-2ec2-423b-ac29-5904b41d03f4",
+  "title": "Wheelman",
+  "originalTitle": "Wheelman",
+  "overview": "A bankrablókat kimenekítő sofőrt elárulják, így hősünk most az idővel versenyezve próbál rájönni arra, hogy ki tett neki keresztbe.",
+  "backdropPath": "/zABLkisR5i0HQgpBcyWwQGVk89c.jpg",
+  "posterPath": "/qitUsN1Ea8Bsg8R0QtBB35H2xgB.jpg",
+  "releaseDate": "2017-10-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7cab0c54-259e-4499-8d72-13d677d92a91",
+      "title": "Wheelman",
+      "subtitle": null,
+      "timestampString": "01:28:30",
+      "timestampInSeconds": 5310,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #137",
+        "youtubeId": "TmsK4Kf-Bj8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/TmsK4Kf-Bj8/hqdefault.jpg",
+        "durationInMinutes": 228,
+        "releaseDate": 1518110484000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

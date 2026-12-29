@@ -1,0 +1,45 @@
+{
+  "id": "7879c0b9-0624-4f3b-bca2-26d846445320",
+  "title": "Street Fighter",
+  "originalTitle": "Street Fighter",
+  "overview": "1993-ban a külön utakon járó harcosok, Ryu és Ken Masters ismét küzdelembe keverednek, amikor a titokzatos Chun-Li beszervezi őket a következő World Warrior Tournamentre, egy brutális összecsapásra. De a háttérben egy halálos összeesküvés húzódik, amely arra kényszeríti őket, hogy szembenézzenek egymással és múltjuk démonaival.",
+  "backdropPath": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+  "posterPath": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+  "releaseDate": "2026-10-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1b0902a1-ee08-4f23-a459-d8233fa93a06",
+      "title": "Street Fighter",
+      "subtitle": null,
+      "timestampString": "01:53:22",
+      "timestampInSeconds": 6802,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #337",
+        "youtubeId": "gCt1l_PsgQk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gCt1l_PsgQk/hqdefault.jpg",
+        "durationInMinutes": 250,
+        "releaseDate": 1793462407000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

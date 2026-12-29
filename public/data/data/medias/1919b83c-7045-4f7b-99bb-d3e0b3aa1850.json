@@ -1,0 +1,45 @@
+{
+  "id": "1919b83c-7045-4f7b-99bb-d3e0b3aa1850",
+  "title": "Házassági történet",
+  "originalTitle": "Marriage Story",
+  "overview": "A színpadi rendező Charlie és színésznő felesége, Nicole, egy fárasztó válással küzdenek, melynek hatására személyiségük szélsőségeken megy keresztül.",
+  "backdropPath": "/wDwQXLDUuiEaaiuWIDBpbqnwYGX.jpg",
+  "posterPath": "/3b8cjQRN8W9AUvIOX6hLe35qOgj.jpg",
+  "releaseDate": "2019-09-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "74ffaca4-351f-4c6e-8521-ae233e08e3c6",
+      "title": "Házassági történet",
+      "subtitle": null,
+      "timestampString": "00:20:00",
+      "timestampInSeconds": 1200,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #183",
+        "youtubeId": "uA5tRdykPyw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uA5tRdykPyw/hqdefault.jpg",
+        "durationInMinutes": 277,
+        "releaseDate": 1579802407000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

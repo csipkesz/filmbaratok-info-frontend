@@ -1,0 +1,45 @@
+{
+  "id": "aeb9b96a-4bed-4dd4-82ba-2fd73ffbb837",
+  "title": "Alien (Nyolcadik utas: A halál)",
+  "originalTitle": "Alien",
+  "overview": "A Nostromo űrhajó a hazatérés helyett a képernyőn villogó pont nyomába ered. Váratlan küldetésük egy kihalt bolygóra vezeti őket, ahol egy elhagyott űrhajót találnak, belsejében számtalan, tojás alakú kapszulával. Miközben óvatosan próbálják feltárni az űrsikló titkát, az egyik tojásból hirtelen kirobban egy lény és rátapad Kane arcára, aki teljesen megbénul. Miután Kane visszanyeri az eszméletét és csatlakozik a többiekhez, megdöbbentő dolog történik. Kane testéből egy szörny kel ki, amely sorra végez az űrhajósokkal. Ripley azonban nem törődik bele a halálba.",
+  "backdropPath": "/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+  "posterPath": "/5th8wPsPgRFA9lrLyqWYZmHAbCr.jpg",
+  "releaseDate": "1979-05-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8916bcde-c62a-4062-9268-ddcb74354cc4",
+      "title": "Alien (Nyolcadik utas: A halál)",
+      "subtitle": null,
+      "timestampString": "02:26:30",
+      "timestampInSeconds": 8790,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #57",
+        "youtubeId": "NItQ0G4BTsQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/NItQ0G4BTsQ/hqdefault.jpg",
+        "durationInMinutes": 177,
+        "releaseDate": 1410890684000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "5e0e57da-a190-4377-95d6-18f3ec7012ed",
+  "title": "Kutyák szigete",
+  "originalTitle": "Isle of Dogs",
+  "overview": "A jövőben járvány tör ki a kutyák közt. Egy japán város polgármestere úgy dönt, hogy nem várja meg, amíg minden eb kutyainfluenzás lesz, száműzi egytől egyig az összeset egy szigetre. Megaszaki összes kutyáját egy széles kiterjedésű, hulladéklerakóként használt szigetre viszik. Atari, a polgármester 12 éves fia egymaga indul apró repülőjén a Szemét-szigetre, hogy felkutassa szeretett testőrkutyáját. Ott egy falka új barátra lel, akik segítségével belevág nagy kalandjába, ami megváltoztatja az egész város jövőjét.",
+  "backdropPath": "/jB5zHG1eHh0OC1S61itXNApZlLD.jpg",
+  "posterPath": "/hhGGyeaHdEUPRKz9AbuIVImf7Bi.jpg",
+  "releaseDate": "2018-03-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "85685b5a-aaed-498d-bd7b-17cc80c44394",
+      "title": "Kutyák szigete",
+      "subtitle": null,
+      "timestampString": "01:02:30",
+      "timestampInSeconds": 3750,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #143",
+        "youtubeId": "l804b8dtAzA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/l804b8dtAzA/hqdefault.jpg",
+        "durationInMinutes": 166,
+        "releaseDate": 1526485744000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

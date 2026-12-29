@@ -1,0 +1,45 @@
+{
+  "id": "57d60039-fd5c-45e1-936e-b7befc0bb10d",
+  "title": "A mézkirály",
+  "originalTitle": "The Rivals of Amziah King",
+  "overview": "Az oklahomai vidék mélyén él Amziah King, egy karizmatikus és rendkívül tehetséges zenész, aki egy különcökből álló bluegrass zenekar tagja, miközben a környék legjelentősebb méztermelő üzemét is irányítja. Amikor Amziah elhidegült nevelt lánya váratlanul visszatér, a férfi azonnal megragadja az alkalmat, hogy újra közel kerüljenek egymáshoz és családi vállalkozást alapítsanak. De a mézipar kegyetlen világ, és Amziah riválisai azzal fenyegetőznek, hogy tönkreteszik mindazt, amit a férfi felépített.",
+  "backdropPath": "/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
+  "posterPath": "/dPX9wNuonCIlnyNgKl79Z9Lw2YB.jpg",
+  "releaseDate": "2026-08-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "82615fd5-a3dc-4e24-974f-46b2a86f6777",
+      "title": "A mézkirály",
+      "subtitle": null,
+      "timestampString": "02:01:30",
+      "timestampInSeconds": 7290,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #334",
+        "youtubeId": "wGwhgYM7L7I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wGwhgYM7L7I/hqdefault.jpg",
+        "durationInMinutes": 229,
+        "releaseDate": 1789561805000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

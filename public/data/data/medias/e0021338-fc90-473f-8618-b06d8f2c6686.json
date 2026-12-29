@@ -1,0 +1,41 @@
+{
+  "id": "e0021338-fc90-473f-8618-b06d8f2c6686",
+  "title": "Avatar",
+  "originalTitle": "Avatar",
+  "overview": "A 22. században, egy deréktól lefelé megbénult tengerészgyalogos érkezik a Pandorára, egyedülálló küldetés céljából. Jake hamarosan választásra kényszerül, a parancsok követése és az idegen civilizáció védelme között.",
+  "backdropPath": "/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
+  "posterPath": "/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg",
+  "releaseDate": "2009-12-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d718a149-5669-42d9-b87c-c5190ba9e6a9",
+      "title": "Avatar",
+      "subtitle": null,
+      "timestampString": "02:12:45",
+      "timestampInSeconds": 7965,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #240",
+        "youtubeId": "T9F8CwPjgqQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/T9F8CwPjgqQ/hqdefault.jpg",
+        "durationInMinutes": 249,
+        "releaseDate": 1664376879000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

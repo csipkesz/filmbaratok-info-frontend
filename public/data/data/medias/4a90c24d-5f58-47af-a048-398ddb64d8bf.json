@@ -1,0 +1,45 @@
+{
+  "id": "4a90c24d-5f58-47af-a048-398ddb64d8bf",
+  "title": "Az elveszett város",
+  "originalTitle": "The Lost City",
+  "overview": "Loretta Sage mindig egzotikus helyekről írt a népszerű kalandregényeiben, melyek címlapján a Dash nevű hőst megjelenítő, jóképű borítómodell, Alan feszít, aki erre a karakterre tette fel az életét. Miközben Loretta az új könyvét népszerűsíti, elrabolja őt egy különc milliárdos, aki azt reméli, hogy elvezeti őt a könyvében található elveszett város kincséhez. Alan bizonyítani szeretné, hogy a valóságban is hős tud lenni, nem csak a könyvekben, így nekivág, hogy megmentse a nőt. A furcsa párnak össze kell dolgoznia, hogy megtalálják az ősi kincset, mielőtt örökre elveszne...",
+  "backdropPath": "/1Ds7xy7ILo8u2WWxdnkJth1jQVT.jpg",
+  "posterPath": "/2Zz6L6rYuXApccdlrJEWiQa5YwO.jpg",
+  "releaseDate": "2022-03-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d53580b1-655b-440b-8bab-c40e48554e56",
+      "title": "Az elveszett város",
+      "subtitle": null,
+      "timestampString": "02:17:43",
+      "timestampInSeconds": 8263,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #232",
+        "youtubeId": "9TzGQXyouWk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9TzGQXyouWk/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1651670332000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

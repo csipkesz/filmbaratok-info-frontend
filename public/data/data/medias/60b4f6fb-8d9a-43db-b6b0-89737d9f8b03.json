@@ -1,0 +1,45 @@
+{
+  "id": "60b4f6fb-8d9a-43db-b6b0-89737d9f8b03",
+  "title": "VFW",
+  "originalTitle": "VFW",
+  "overview": "A VFW-ben lévő háborús veteránok éjszakája túlélési harccá válik, amikor egy kétségbeesett tinédzser egy zsák ellopott droggal fut be a bárba. Amikor  a punk-mutánsok hadserege megtalálja őt, minden rendelkezésére álló fegyverrel megvédik a lányt és magukat a könyörtelen támadástól.",
+  "backdropPath": "/qhGHcg1RxrAObpabDu03MkxCI1G.jpg",
+  "posterPath": "/AnVD7Gn14uOTQhcc5xYZGQ9DRvS.jpg",
+  "releaseDate": "2019-09-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "890afd8a-8393-418c-9827-2484174fed71",
+      "title": "VFW",
+      "subtitle": null,
+      "timestampString": "01:28:00",
+      "timestampInSeconds": 5280,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #223",
+        "youtubeId": "uKeMDPapOJE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uKeMDPapOJE/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1639837304000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

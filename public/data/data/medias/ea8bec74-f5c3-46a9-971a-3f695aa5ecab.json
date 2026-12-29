@@ -1,0 +1,41 @@
+{
+  "id": "ea8bec74-f5c3-46a9-971a-3f695aa5ecab",
+  "title": "Ivanhoe (1952)",
+  "originalTitle": "Ivanhoe",
+  "overview": "Ivanhoe a fogságban lévő Richárd király megbízásából a kiszabadítására gyűjt pénzt. Közben választania kell szerelem és eskü, a szép zsidó Rebecca és a szász Lady Rowena közt. Ezalatt találkozik a nép nyomorával, az urak kapzsiságával és János herceg hatalomvágyával.",
+  "backdropPath": "/pKAq05IpPBoO6B6xmhiLoCvPCGD.jpg",
+  "posterPath": "/2Se7dafuvchdSr6vdZ5L0DXsYWv.jpg",
+  "releaseDate": "1952-07-31T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "389c4ff9-7569-43bb-8c9d-7f862256f1c4",
+      "title": "Ivanhoe (1952)",
+      "subtitle": null,
+      "timestampString": "01:32:10",
+      "timestampInSeconds": 5530,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #112",
+        "youtubeId": "M7gzW5_pVZk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/M7gzW5_pVZk/hqdefault.jpg",
+        "durationInMinutes": 160,
+        "releaseDate": 1481731219000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "3f91ac0c-79b2-48fd-860c-4f2320dfea0a",
+  "title": "Napóleon",
+  "originalTitle": "Napoléon",
+  "overview": "A francia forradalom zűrzavaros éveiben az ifjú katona egyszerre találja meg az érvényesülést, és a szerelmet, Josephine személyében. Hadvezérként sikereket ér el, nevét a forradalom megmentőjeként emlegetik, a katonák és a francia nép mellette áll, akkor is, mikor feldúlva a köztársaság eszméit, államcsínyt hajt végre, magához ragadja a hatalmat, és maga a pápa koronázza császárrá. Egész Európa retteg a nevétől, övé a győzelem mind a csatákban, mind a nagyhatalmi politikában, ám hatalmát meggyengíti az orosz tél, és az európai uralkodók összefogása, hogy végül a Waterloo-i csata után száműzetésben kelljen leélnie életét, Szt. Ilona szigetén.",
+  "backdropPath": "/w00UB3mFj4dmU0ImlsjMQ9rXt3E.jpg",
+  "posterPath": "/f2Z4e3BZWMzNaTDRu8sMuwKRUpK.jpg",
+  "releaseDate": "2002-10-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3881190f-927e-4a5c-adf0-7099e91c3bc7",
+      "title": "Napóleon",
+      "subtitle": null,
+      "timestampString": "01:17:20",
+      "timestampInSeconds": 4640,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #267",
+        "youtubeId": "fjGmqt2DQZg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fjGmqt2DQZg/hqdefault.jpg",
+        "durationInMinutes": 201,
+        "releaseDate": 1701380416000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

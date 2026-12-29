@@ -1,0 +1,45 @@
+{
+  "id": "4568d1a9-b510-43db-b16d-3a669fcb1afe",
+  "title": "Az univerzum védelmezői",
+  "originalTitle": "Masters of the Universe",
+  "overview": "15 év távollét után Adam herceg visszatér Eterniába a Hatalom Kardjával, ahol szembesül otthona romjaival, amelyeket Skeletor gonosz uralma hozott. Hogy megmentse családját és világát, Adamnak össze kell fognia legközelebbi szövetségeseivel, Teelával és Duncannel (Man-At-Arms), hogy elfogadja valódi sorsát és He-Man-né, az univerzum leghatalmasabb emberévé váljon.",
+  "backdropPath": "/piV2OnzTZCyGBP9JCjlHIgKGlfo.jpg",
+  "posterPath": "/kYpuxRQIBzaQybgTJwbYAxSLz5y.jpg",
+  "releaseDate": "2026-06-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d1e02bcb-a681-4b92-b1ad-34b5d726550b",
+      "title": "Az univerzum védelmezői",
+      "subtitle": null,
+      "timestampString": "02:59:00",
+      "timestampInSeconds": 10740,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #328",
+        "youtubeId": "f89B62DScOs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/f89B62DScOs/hqdefault.jpg",
+        "durationInMinutes": 253,
+        "releaseDate": 1781722805000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

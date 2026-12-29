@@ -1,0 +1,45 @@
+{
+  "id": "20b85db6-c99f-4de9-addb-d7e1a5a00802",
+  "title": "Hang nélkül",
+  "originalTitle": "A Quiet Place",
+  "overview": "Világunkat látszólag sebezhetetlen, ragadozó lények foglalták el, melyek a legkisebb zajra is azonnal lecsapnak prédájukra, kíméletlen, halálos erővel. Egy leleményes családnak sikerült életben maradnia teljes csendben, úgy, hogy elnyomnak minden lehetséges zajt, ami a mindennapi életükkel jár. Egyik gyermekük már odaveszett a borzalomban, így a szülők és a két megmaradt gyermek a gyásztól sújtva küszködnek a túlélésért… és megpróbálnak minden lehetséges módon felkészülni egy újabb gyermek születésére…",
+  "backdropPath": "/nHRUtBwFNnNN70vcQ7lAsjc2T6S.jpg",
+  "posterPath": "/dAFBQuEKvHFZJZmT2NngvanhqX9.jpg",
+  "releaseDate": "2018-04-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f46bfe4c-4db4-46dc-92d0-cce67ec0d30d",
+      "title": "Hang nélkül",
+      "subtitle": null,
+      "timestampString": "00:35:25",
+      "timestampInSeconds": 2125,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #143",
+        "youtubeId": "l804b8dtAzA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/l804b8dtAzA/hqdefault.jpg",
+        "durationInMinutes": 166,
+        "releaseDate": 1526485744000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

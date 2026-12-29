@@ -1,0 +1,45 @@
+{
+  "id": "f8aceebf-0653-4eee-8c19-5d8b59cd18f8",
+  "title": "Hosszúsági fok",
+  "originalTitle": "Longitude",
+  "overview": "A Dava Sobel regényéből készült pazar kiállítású, két részes, megtörtént eseményeken alapuló történet a XVIII. századi John Harrisonnak és az elfeledett tengerészeti kronométereket eredeti pompájukba visszaállító tengerésztisztnek, a XX. századi Rupert T. Gouldnak állít maradandó emléket. A két idősíkban, párhuzamosan zajló cselekményt olyan neves brit színészek keltik életre, mint Michael Gambon, Jeremy Irons és Ian Hart.",
+  "backdropPath": "/b258MdHe8P942mJgf5V1bZbTy9c.jpg",
+  "posterPath": "/e0JjmMSQa0l5iSTsXpSCOdWjSN.jpg",
+  "releaseDate": "2000-01-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "bd5e3122-e79f-40d5-afdf-f876587cb341",
+      "title": "Hosszúsági fok",
+      "subtitle": null,
+      "timestampString": "01:21:00",
+      "timestampInSeconds": 4860,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #134",
+        "youtubeId": "gB5CFdGY70M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gB5CFdGY70M/hqdefault.jpg",
+        "durationInMinutes": 218,
+        "releaseDate": 1513874512000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

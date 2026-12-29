@@ -1,0 +1,41 @@
+{
+  "id": "905f3d41-3e8f-478f-86cd-c9d95c4feb6a",
+  "title": "Jurassic World: Világuralom",
+  "originalTitle": "Jurassic World Dominion",
+  "overview": "Négy évvel azután, hogy a Nublar-sziget elpusztult, a dinoszauruszok most már világszerte az emberek között élnek - és vadásznak. Ez a törékeny egyensúly átformálja a jövőt és egyszer s mindenkorra meghatározza, hogy az emberi lények maradnak-e a fő ragadozók a bolygón, melyen most a történelem legfélelmetesebb teremtményeivel kell osztozniuk.",
+  "backdropPath": "/9hk5iiycq7ukRAAXQiJT9HZX3SX.jpg",
+  "posterPath": "/jJAroLVhgH2NunVoAgHGA2mG0SX.jpg",
+  "releaseDate": "2022-06-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f959d748-4d3e-4ec3-affe-6835cce209b1",
+      "title": "Jurassic World: Világuralom",
+      "subtitle": null,
+      "timestampString": "00:52:15",
+      "timestampInSeconds": 3135,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #234",
+        "youtubeId": "IyLcC8Sig7I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IyLcC8Sig7I/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1655823277000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

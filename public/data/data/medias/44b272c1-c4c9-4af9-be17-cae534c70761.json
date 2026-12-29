@@ -1,0 +1,45 @@
+{
+  "id": "44b272c1-c4c9-4af9-be17-cae534c70761",
+  "title": "I see you",
+  "originalTitle": "I See You",
+  "overview": "A feleség hűtlensége beárnyékolja a Harper család életét. A férj, Greg nyomozó, aki egy fiatal fiú eltűnése ügyében nyomoz. Miközben a munkáját végzi, próbálja rendezni kapcsolatát a nejével. Jackie is mindent megtesz annak érdekében, hogy feledtesse a botlását, azonban úgy tűnik, hogy a bűntudata lassan az agyára megy, amikor szokatlan dolgokat kezd tapasztalni a házukban. Ám a furcsa jelenések egyre gyakoribbak lesznek, a megmagyarázhatatlan gonosz már Greg és Jackie kisfiát fenyegeti.",
+  "backdropPath": "/oIJenVsuK42zgfJd8E1hZqId3s5.jpg",
+  "posterPath": "/zngf30cbDCfD28l9QYHHfa1RZPs.jpg",
+  "releaseDate": "2019-09-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2dc1c2c2-4492-40bf-93d7-204b3737a650",
+      "title": "I see you [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "02:15:20",
+      "timestampInSeconds": 8120,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #202",
+        "youtubeId": "E2b82odyb3w",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E2b82odyb3w/hqdefault.jpg",
+        "durationInMinutes": 223,
+        "releaseDate": 1608135119000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "27dea762-7b7f-4746-bf1e-66f874e59239",
+  "title": "The Way Back",
+  "originalTitle": "The Way Back",
+  "overview": "A szabadság felbecsülhetetlen értékű kincs, és az ember akár a lehetetlenre is vállalkozik, hogy visszanyerje azt. Ez a gondolat jár a fejében néhány hadifogolynak is, amikor eldöntik, hogy megszöknek a szibériai gulagból, és bármi áron is, de hazajutnak. Hat rab indul útnak, hogy eljussanak Indiába, köztük az amerikai Mr. Smith, az indulatos orosz, Valka és a fiatal lengyel srác, Janusz, valamint hozzájuk csapódik egy árva lengyel lány, Irena, aki szintén az életéért menekül. 4000 mérföldet kell megtenniük gyalog a Takla-Makán sivatagon és a Himalája fagyos csúcsain keresztül. Az út a biztos halállal egyenlő, a kis csapat szökevénynek azonban ez az egyetlen esélye, hogy újra szabad emberként éljenek.",
+  "backdropPath": "/jcQfgcq1j7Vit4wQ54niXiLfvE8.jpg",
+  "posterPath": "/yLwFZgkHfuBp729eLDLPnhCXE0J.jpg",
+  "releaseDate": "2010-11-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d645706c-3eea-4e80-86e5-f3051a056d7c",
+      "title": "The Way Back",
+      "subtitle": null,
+      "timestampString": "03:22:06",
+      "timestampInSeconds": 12126,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #77",
+        "youtubeId": "GxURCHDmpLM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/GxURCHDmpLM/hqdefault.jpg",
+        "durationInMinutes": 246,
+        "releaseDate": 1437150395000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

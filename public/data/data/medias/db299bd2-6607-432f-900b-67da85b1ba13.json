@@ -1,0 +1,45 @@
+{
+  "id": "db299bd2-6607-432f-900b-67da85b1ba13",
+  "title": "Jane Eyre",
+  "originalTitle": "Jane Eyre",
+  "overview": "Charlotte Brontë halhatatlan romantikus szerelmi történetének vadonatúj BBC-adaptációja. Az elárvult kislány, Jane Eyre, kőszívű nagynénje rideg házában cseperedik fel. Iskoláit elvégezvén házvezetői állást nyer a rejtélyes Edward Rochester titkokkal teli birtokán, mely a baljós Thornfield Hall nevet viseli. Egy éjszaka ijesztő zajok szűrődnek ki a ház urának szobájából. Rochester ágya lángokban áll, s a férfi élete hajszálon függ. Gyilkos merénylet történt? S ki lehet a merénylő?",
+  "backdropPath": "/oolJUXleyfiTFul9uwuDMrBztmD.jpg",
+  "posterPath": "/ipeCMscJ8l7Tr214Q4EFrtSe530.jpg",
+  "releaseDate": "2006-09-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c4f49e1e-a69c-40bb-9356-aef00c6bccde",
+      "title": "Jane Eyre",
+      "subtitle": null,
+      "timestampString": "00:42:59",
+      "timestampInSeconds": 2579,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #32",
+        "youtubeId": "6P4PZX3FJGA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/6P4PZX3FJGA/hqdefault.jpg",
+        "durationInMinutes": 125,
+        "releaseDate": 1373643280000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "61bbeae2-b864-4e0c-927b-71087746b05e",
+            "name": "DreamerInstinct"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

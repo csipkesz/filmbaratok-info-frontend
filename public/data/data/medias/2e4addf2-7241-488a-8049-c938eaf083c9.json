@@ -1,0 +1,41 @@
+{
+  "id": "2e4addf2-7241-488a-8049-c938eaf083c9",
+  "title": "Peacemaker - Békeharcos",
+  "originalTitle": "Peacemaker",
+  "overview": "Az öngyilkos osztag című 2021-es film történetének folytatása, középpontjában Peacemaker karakterével, ezzel a lenyűgözően öntelt figurával, aki bármi áron kivívja a békét, és nem érdekli, hogy hány embert kell megölnie érte.",
+  "backdropPath": "/aJcUU3LMlqMKBi8L3eaxGfAbd4G.jpg",
+  "posterPath": "/szVLxyeWkxVCtxW9ab6r8LxvfNZ.jpg",
+  "releaseDate": "2022-01-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5341d936-c7a4-47f9-ad05-d0b8f2d3c500",
+      "title": "Peacemaker - Békeharcos 1. évad",
+      "subtitle": "1. évad",
+      "timestampString": "00:02:00",
+      "timestampInSeconds": 120,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Sorozatok (Békeharcos, A farkas gyermekei 2. évad, Holdlovag)",
+        "youtubeId": "b3LUO08pTFI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/b3LUO08pTFI/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1653110209000,
+        "participants": [
+          {
+            "id": "2b1932a2-000d-4777-81d3-0cc46f5a76ac",
+            "name": "Shirin"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

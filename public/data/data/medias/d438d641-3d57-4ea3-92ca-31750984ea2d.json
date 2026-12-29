@@ -1,0 +1,45 @@
+{
+  "id": "d438d641-3d57-4ea3-92ca-31750984ea2d",
+  "title": "Batman",
+  "originalTitle": "Batman",
+  "overview": "Gotham City városát a \"dinamikus duó\", azaz Batman és Robin védelmezi az olyan gonosztevőktől mint Joker, Pingvin vagy a Macskanő. Hőseinknek zseniális felszereléseik és technikai eszközeik is segítségükre vannak abban, hogy megvédjék Gotham városát.",
+  "backdropPath": "/c4zV2ysi5Qlns4CPjRJj3hBGMSx.jpg",
+  "posterPath": "/1ZEJuuDh0Zpi5ELM3Zev0GBhQ3R.jpg",
+  "releaseDate": "1966-01-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a80006ba-1068-491e-8bfd-80a18a7e5103",
+      "title": "Batman [2022, SPOILERES]",
+      "subtitle": null,
+      "timestampString": "00:17:00",
+      "timestampInSeconds": 1020,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #229",
+        "youtubeId": "yp41gn4f4Wo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/yp41gn4f4Wo/hqdefault.jpg",
+        "durationInMinutes": 273,
+        "releaseDate": 1648126053000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

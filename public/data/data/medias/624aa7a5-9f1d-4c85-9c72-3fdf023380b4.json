@@ -1,0 +1,45 @@
+{
+  "id": "624aa7a5-9f1d-4c85-9c72-3fdf023380b4",
+  "title": "Kémek hídja",
+  "originalTitle": "Bridge of Spies",
+  "overview": "A hatvanas években játszódó, megtörtént eseményeken alapuló film történetének főhőse egy ügyvéd, James Donovan, akit a CIA arra utasít, hogy védjen meg egy KGB-ügynököt, Rudolf Abelt. Miután a szovjetek foglyul ejtenek egy amerikai pilótát, Francis Gary Powerst, az ügyvédnek Kelet-Berlinben kell végrehajtania a fogolycserét.",
+  "backdropPath": "/12M3SvYO4WMdlXCajWklz1zUAly.jpg",
+  "posterPath": "/sN1gK62W5N5dNn4g0uzvmKpKdOv.jpg",
+  "releaseDate": "2015-10-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "bcc37f04-41eb-475e-9d37-9d02522b003d",
+      "title": "Kémek hídja",
+      "subtitle": null,
+      "timestampString": "00:09:59",
+      "timestampInSeconds": 599,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #88",
+        "youtubeId": "wEd9ZOCpPII",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wEd9ZOCpPII/hqdefault.jpg",
+        "durationInMinutes": 226,
+        "releaseDate": 1450458682000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

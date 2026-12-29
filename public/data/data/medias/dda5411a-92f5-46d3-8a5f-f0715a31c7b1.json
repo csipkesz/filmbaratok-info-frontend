@@ -1,0 +1,45 @@
+{
+  "id": "dda5411a-92f5-46d3-8a5f-f0715a31c7b1",
+  "title": "Tyrone klónja",
+  "originalTitle": "They Cloned Tyrone",
+  "overview": "Hátborzongató események sorozata egy valószínűtlen triót sodor egy aljas kormányzati összeesküvés nyomába ebben a pörgős krimiben.",
+  "backdropPath": "/9mXBHMSDLi0Ty0HXcnLtQnqNBmI.jpg",
+  "posterPath": "/fjME5IBgn25l236lp9PEoSgHWib.jpg",
+  "releaseDate": "2023-06-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "268b756c-29ae-44e5-80d4-9b4024ef723e",
+      "title": "Tyrone klónja",
+      "subtitle": null,
+      "timestampString": "01:49:55",
+      "timestampInSeconds": 6595,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #260",
+        "youtubeId": "zYQ9QEagtZM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/zYQ9QEagtZM/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1691817511000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

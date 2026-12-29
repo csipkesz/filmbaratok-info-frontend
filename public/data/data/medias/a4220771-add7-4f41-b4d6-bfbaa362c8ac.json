@@ -1,0 +1,45 @@
+{
+  "id": "a4220771-add7-4f41-b4d6-bfbaa362c8ac",
+  "title": "Tini Nindzsa Teknőcök: Mutáns káosz",
+  "originalTitle": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+  "overview": "Miután évekig rejtőztek az emberek világa elől, a Teknőc-tesók nekivágnak, hogy megnyerjék a New York-iak szívét, és hogy a hőstetteik által elfogadtassák magukat rendes tinédzserekként. Új barátjuk, April O’Neil segít nekik szembeszállni egy titokzatos bűnözői szindikátussal, de hamarosan kiderül, hogy túl nagy fába vágták a fejszéjüket, amikor egy egész mutánshadsereg szabadul rájuk…",
+  "backdropPath": "/2Cpg8hUn60PK9CW9d5SWf605Ah8.jpg",
+  "posterPath": "/3OWy7mPbSBjic3IIwryew5G3gTX.jpg",
+  "releaseDate": "2023-07-31T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "eb69fca6-e6db-48b1-bee1-7f9d0d36fd0d",
+      "title": "Tini Nindzsa Teknőcök: Mutáns káosz",
+      "subtitle": null,
+      "timestampString": "01:49:33",
+      "timestampInSeconds": 6573,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #261",
+        "youtubeId": "riCSpLjExWo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/riCSpLjExWo/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1693369891000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

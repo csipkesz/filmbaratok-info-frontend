@@ -1,0 +1,45 @@
+{
+  "id": "3fd0056a-a818-4bc5-8e7e-c19e0010559a",
+  "title": "Pieces of a woman",
+  "originalTitle": "Pieces of a Woman",
+  "overview": "Martha (Kirby) és Sean (LaBeouf) egy bostoni pár, akik hamarosan szülővé válnak, ám életük végérvényesen megváltozik, amikor az otthonszülés tragédiába torkollik, és a nő elveszíti a gyermekét. Ekkor egy egész éven át tartó odüsszeia kezdődik Martha életében, amelynek során a saját gyászán kívül meg kell küzdenie a férjével való kapcsolata megváltozásával, hatalmaskodó anyjával és azzal az élménnyel, hogy a bíróságon nézzen szembe a szülést levezető bábával.",
+  "backdropPath": "/izNpxVcjKbF9BiYF4GVqxCOfewL.jpg",
+  "posterPath": "/OgUfLlhfBFx5BPK6LzBWFvBW1w.jpg",
+  "releaseDate": "2020-12-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f8ae2312-b4f5-4a4b-997e-239a9eb12f7d",
+      "title": "Pieces of a woman",
+      "subtitle": null,
+      "timestampString": "01:55:00",
+      "timestampInSeconds": 6900,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #204",
+        "youtubeId": "uCWG2Ku59nQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uCWG2Ku59nQ/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1610723034000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "b4f2d724-b631-4922-bbf9-4fae452e7e18",
+  "title": "Halálos iramban 7",
+  "originalTitle": "Furious 7",
+  "overview": "Miután végeztek Owen Shaw-val és bandájával, Dominic, Brian és a csapat visszatérhetnek az Egyesült Államokba, hogy ismét normális életet éljenek, ahogyan azt tervezték. De Owen bátyja, Ian Shaw, aki Han halála után lép színre, Dominic nyomában van, és bosszút esküszik öccse halála miatt. A csapat készen áll, hogy megölje azt az embert, aki a legjobb barátjuk haláláért felelős.",
+  "backdropPath": "/ehzI1mVcnHqB58NqPyQwpMqcVoz.jpg",
+  "posterPath": "/mB7bkKIOx3mADJPeqDi8YyTZWjp.jpg",
+  "releaseDate": "2015-04-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0e347da2-cd90-43e8-9fc9-8c4cc2c06811",
+      "title": "Halálos iramban 7",
+      "subtitle": null,
+      "timestampString": "00:43:50",
+      "timestampInSeconds": 2630,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #71",
+        "youtubeId": "K9mj59Uot1I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/K9mj59Uot1I/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1428520974000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "ba299079-07df-467f-a32a-921ca1bdebbf",
+  "title": "Amadeus",
+  "originalTitle": "Amadeus",
+  "overview": "Mozart és Salieri: a tehetség és a középszerűség ellentéte, örök harca sokakat megihletett már. Milos Forman szakított e művészi hagyományokkal. Filmje nem a középszerűség szívósságát és a zseni törékenységét ábrázolja. Az Amadeusban két súlyos egyéniség mérkőzik, ütközik meg. Forman Salierije cseppet sem kisszerű, csupán a tehetség félreismerhetetlen nagyvonalúsága hiányzik belőle. Az a fajta művészi és emberi természetesség, ami Mozartot igazán naggyá tette... Mozart halálos ágyánál Salierinek lassacskán megvilágosodik: hiába a düh és a görcsös akarás, a tehetség egészen más anyagból van. Mozarttal olyan ember távozott, aki valóban a teremtő kegyeltje volt.",
+  "backdropPath": "/rnQyWw68dPHPRtvSWMtLSueXf05.jpg",
+  "posterPath": "/gQRfiyfGvr1az0quaYyMram3Aqt.jpg",
+  "releaseDate": "1984-09-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "110d2dae-f38d-4ae2-b3a7-27c79414fdd5",
+      "title": "Amadeus",
+      "subtitle": null,
+      "timestampString": "02:09:30",
+      "timestampInSeconds": 7770,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #58",
+        "youtubeId": "fTyqWvDVF00",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fTyqWvDVF00/hqdefault.jpg",
+        "durationInMinutes": 178,
+        "releaseDate": 1412093302000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3fb96f73-5b18-4769-99f4-b602b1aa23de",
+      "title": "Amadeus",
+      "subtitle": null,
+      "timestampString": "02:08:15",
+      "timestampInSeconds": 7695,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #55",
+        "youtubeId": "QgGmQw_m1m8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/QgGmQw_m1m8/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1407941546000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

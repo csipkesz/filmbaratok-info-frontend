@@ -1,0 +1,45 @@
+{
+  "id": "298dbd0a-ff41-4dbb-853c-38fa52532a34",
+  "title": "Csillag születik",
+  "originalTitle": "A Star Is Born",
+  "overview": "Jackson Maine egy alkoholizmussal küzdő zenész, aki egy tehetséges, de még nem ismert énekes-dalszövegíró, Ally karrierjét próbálja sínre tenni, miközben kettejük közt szerelem szövődik.",
+  "backdropPath": "/dDYpjrwh1wNVQk0rEpc9P81wQt4.jpg",
+  "posterPath": "/dscNt8Oz78ReFcxbp89RtrreDNr.jpg",
+  "releaseDate": "2018-10-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "21597d12-0845-4e92-87a0-a87406d05e3d",
+      "title": "Csillag születik",
+      "subtitle": null,
+      "timestampString": "02:39:55",
+      "timestampInSeconds": 9595,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #153",
+        "youtubeId": "o2r_oHM2CEM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/o2r_oHM2CEM/hqdefault.jpg",
+        "durationInMinutes": 239,
+        "releaseDate": 1539286396000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

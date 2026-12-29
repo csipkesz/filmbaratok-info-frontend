@@ -1,0 +1,41 @@
+{
+  "id": "666c1f78-cbbc-4985-aebc-d976bcd95ead",
+  "title": "A hosszú menetelés",
+  "originalTitle": "The Long Walk",
+  "overview": "Egy disztópikus világban járunk, ahol az Egyesült Államokban évente száz tizenéves fiút kényszerítenek egy brutális, halálig tartó gyalogversenyre. A szabály egyszerű: a résztvevőknek legalább három mérföld per órás sebességgel kell haladniuk; aki három figyelmeztetést kap és nem tud visszatérni a tempóhoz, azt azonnal kivégzik. Ray Garraty együtt gyalogol Peter McVries‑szel, akivel barátságot köt a túlélésért folyó küzdelemben.",
+  "backdropPath": "/jyghveaMeSnTMFKT2ZebfVymhET.jpg",
+  "posterPath": "/cOwcDE3icC7r0zKnqbjRpncCocu.jpg",
+  "releaseDate": "2025-09-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8ffe84b8-a8d5-438d-a3d0-6baaa16e79c0",
+      "title": "A hosszú menetelés [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "00:55:55",
+      "timestampInSeconds": 3355,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #311",
+        "youtubeId": "Q-eXASxeAjo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Q-eXASxeAjo/hqdefault.jpg",
+        "durationInMinutes": 217,
+        "releaseDate": 1759337946000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "9936eb26-33b0-4e6b-98e2-bcdbb9578ef5",
+  "title": "Shazam!",
+  "originalTitle": "Shazam!",
+  "overview": "Mindannyiunkban ott bujkál a szuperhős – de van,  akiből elő is jön. A 14 éves Billy Batson egy árvaházból kerül nevelőszüleihez. Nem a legnépszerűbb srác az iskolában… de Shazam az ősöreg, különleges erejű varázsló mégis kiválasztja. Amikor a srác hangosan kimondja a varázsló nevét, átalakul. Igazi szuperhős válik belőle, annak minden kellékével: testhezálló, köpönyeggel kiegészített ruha, különleges eszközök, rendkívüli erő és meghökkentő képességek.",
+  "backdropPath": "/o7JVhqMmrex1TPbmuxl8YXVlcfl.jpg",
+  "posterPath": "/dRuODqGUwoVgjZdd2tvWU2QWLG7.jpg",
+  "releaseDate": "2019-03-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9dcd9064-b150-4046-8344-7ea8c11b25f5",
+      "title": "Shazam!",
+      "subtitle": null,
+      "timestampString": "01:07:27",
+      "timestampInSeconds": 4047,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #166",
+        "youtubeId": "NaqCtn_eZNI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/NaqCtn_eZNI/hqdefault.jpg",
+        "durationInMinutes": 241,
+        "releaseDate": 1555772517000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

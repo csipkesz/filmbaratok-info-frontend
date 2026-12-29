@@ -1,0 +1,45 @@
+{
+  "id": "2f437e39-6e1c-46ef-832f-d7b0ba11e305",
+  "title": "Karácsonyi meglepi",
+  "originalTitle": "Happiest Season",
+  "overview": "Állítólag egy házasságban a lánykérés a legszebb pillanat. Feledhetetlen, felülmúlhatatlan emlék. Kivéve, ha minden rosszul sikerül. Abby nagyon készül. Mindent eltervez, mindent kigondol, és már a boldogság gondolatától is boldog: a nagy karácsonyi családi összejövetelen akarja megkérni a barátnője kezét. Csak egy a baj: amikor megérkezik Harper karácsonyi családi partijába, kénytelen szembesülni vele, hogy a szerelme még nem árulta el a szüleinek, hogy egy lánnyal él. És amikor megismeri őket, azt is megérti, miért nem mert még beszélni nekik…",
+  "backdropPath": "/jOWgFmD1H5t6nL7ChbmX8oDFUZl.jpg",
+  "posterPath": "/9nsymeoMbGgidE0i1ddqgt8kSIw.jpg",
+  "releaseDate": "2020-11-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c47af15b-cf87-4918-88a1-b3fce3b22b28",
+      "title": "Karácsonyi meglepi",
+      "subtitle": null,
+      "timestampString": "02:47:00",
+      "timestampInSeconds": 10020,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #223",
+        "youtubeId": "uKeMDPapOJE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uKeMDPapOJE/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1639837304000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

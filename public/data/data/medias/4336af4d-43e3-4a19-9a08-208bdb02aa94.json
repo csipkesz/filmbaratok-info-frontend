@@ -1,0 +1,41 @@
+{
+  "id": "4336af4d-43e3-4a19-9a08-208bdb02aa94",
+  "title": "A túlélő",
+  "originalTitle": "Lone Survivor",
+  "overview": "2005. június 28-án a Navy Seals négy tagját veszélyes és titkos akcióba küldik Afganisztán Hindu Kush régiójában. A Vörös Szárnyak fedőnevű küldetés célja magas rangú tálib vezetők semlegesítése. Azonban a küldetés balul sül el, a csapatra ellenséges erők támadnak, s a négy katona csakhamar magára marad, minimális eséllyel a túlélésre.",
+  "backdropPath": "/a66QNfdMrJ2IrneVMnzt0NnVmjG.jpg",
+  "posterPath": "/oRbsgb9W5TpXsjvyHxN9QtyhedY.jpg",
+  "releaseDate": "2013-12-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "178ce47a-d66d-40a6-8b24-20b99d53b7d8",
+      "title": "A túlélő",
+      "subtitle": null,
+      "timestampString": "00:57:40",
+      "timestampInSeconds": 3460,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #45",
+        "youtubeId": "9hNSnIZK61I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9hNSnIZK61I/hqdefault.jpg",
+        "durationInMinutes": 145,
+        "releaseDate": 1392563971000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

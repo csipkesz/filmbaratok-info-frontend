@@ -1,0 +1,49 @@
+{
+  "id": "83a5b50b-4bbf-4b6c-8d15-d11d8c4e41d0",
+  "title": "Kommandó",
+  "originalTitle": "Commando",
+  "overview": "A visszavonult John Matrix egyszemélyes hadsereg, a különleges kommandó egykori vezetője, ismét akcióba lép amikor lányát elrabolják. Át kell küzdenie magát egy sor gyilkoson, korábbi kommandóson, egy teljesen felszerelt magánhadseregen, és csak néhány órája van, hogy megtalálja a lányát, mielőtt megölik.",
+  "backdropPath": "/gvao0WZchzudp2oMF5sjgzwHY0q.jpg",
+  "posterPath": "/9okkxJGzHQjrsCdpRTsdeSfoxkE.jpg",
+  "releaseDate": "1985-10-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ca21f8ab-48d3-4182-9905-b5fc2b44f458",
+      "title": "Kommandó",
+      "subtitle": null,
+      "timestampString": "02:29:16",
+      "timestampInSeconds": 8956,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #335",
+        "youtubeId": "SBrIMTb3Y38",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SBrIMTb3Y38/hqdefault.jpg",
+        "durationInMinutes": 232,
+        "releaseDate": 1790751633000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

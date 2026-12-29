@@ -1,0 +1,45 @@
+{
+  "id": "7fd56e7b-ba38-464e-ad97-9a468ed36cb0",
+  "title": "A csúf mostohatestvér",
+  "originalTitle": "Den stygge stesøsteren",
+  "overview": "A Grimm testvérek klasszikusa alapján. Hamupipőke történetét mindenki ismeri, ám ezúttal a gonosz mostohája, Elvira szemszögéből ismerhetjük meg a történéseket, aki épp ugyanúgy vágyik arra, hogy rátaláljon a herceg.",
+  "backdropPath": "/kG8bBajeSTUxJGmS47WujcraZUk.jpg",
+  "posterPath": "/xglqrmSAJikvaOzcUcYc4y9oF7Y.jpg",
+  "releaseDate": "2025-03-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0c3de690-933b-4df0-939c-93c5bae70dd6",
+      "title": "A csúf mostohatestvér",
+      "subtitle": null,
+      "timestampString": "01:51:33",
+      "timestampInSeconds": 6693,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #304",
+        "youtubeId": "ok8JUwMUPIA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ok8JUwMUPIA/hqdefault.jpg",
+        "durationInMinutes": 212,
+        "releaseDate": 1749920369000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

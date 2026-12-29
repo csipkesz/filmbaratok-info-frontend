@@ -1,0 +1,45 @@
+{
+  "id": "ec756a84-084d-4641-aec5-43db8c477742",
+  "title": "Krampusz",
+  "originalTitle": "Krampus",
+  "overview": "Amikor problémás családjának tagjai egymásnak esnek az ünnepek miatt, az ifjú Max kiábrándul az egészből, és hátat fordít a Karácsonynak. Nem sejti azonban, hogy az ünnep elutasításával magára szabadította a Krampusz haragját. A Krampusz egy ősi démoni erő, amely megbünteti a hitetleneket. Elszabadul a pokol, kedvelt ünnepi alakok kelnek szörnyűséges önálló életre, és ostrom alá veszik a családi otthont, arra kényszerítve őket, hogy harcoljanak egymásért, ha túl akarják élni az ünnepeket.",
+  "backdropPath": "/h3X1YZXNeklLNKRVOS6DHGRosog.jpg",
+  "posterPath": "/5nl71b6Vs7O9Yi0z06hueIiOnH9.jpg",
+  "releaseDate": "2015-11-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e6161a3e-ef9f-4fa1-a7c5-28bb5eb87590",
+      "title": "Krampusz",
+      "subtitle": null,
+      "timestampString": "00:26:20",
+      "timestampInSeconds": 1580,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #88",
+        "youtubeId": "wEd9ZOCpPII",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wEd9ZOCpPII/hqdefault.jpg",
+        "durationInMinutes": 226,
+        "releaseDate": 1450458682000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

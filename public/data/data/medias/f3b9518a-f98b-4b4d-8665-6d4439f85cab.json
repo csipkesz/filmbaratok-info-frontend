@@ -1,0 +1,49 @@
+{
+  "id": "f3b9518a-f98b-4b4d-8665-6d4439f85cab",
+  "title": "Vadászat",
+  "originalTitle": "The Hunt",
+  "overview": "Tizenkét idegen egy tisztáson ébred. Nem tudják, hol vannak, és hogy kerültek oda. Nem tudják, hogy egy nagyon különleges célból lettek kiválasztva. Ez a cél pedig… a Vadászat.  Egy sötét internetes összeesküvés árnyékában a globalista elit egy csoportja először találkozik egy félreeső birtokon, hogy sportból emberekre vadásszanak. Ám az elit mesteri terve félre fog siklani, mert az egyik préda, Crystal jobban ért náluk ehhez a játékhoz. Keresztülhúzza a gyilkosok számítását, és egyesével elkapja őket. Közben egyre közelebb kerül egy rejtélyes nőhöz, aki az egész ügy középpontjában áll…",
+  "backdropPath": "/qfQ78ZKiouoM2yhAnfNblp9ijQE.jpg",
+  "posterPath": "/bNmcLbhDdSQwCtbkEb73G5qBMSh.jpg",
+  "releaseDate": "2020-03-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b1249ba3-470a-4ee6-93d5-04e9d4c653e1",
+      "title": "Vadászat",
+      "subtitle": null,
+      "timestampString": "03:20:00",
+      "timestampInSeconds": 12000,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #187",
+        "youtubeId": "Jy2n7Zw18FQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Jy2n7Zw18FQ/hqdefault.jpg",
+        "durationInMinutes": 339,
+        "releaseDate": 1585709102000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

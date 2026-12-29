@@ -1,0 +1,45 @@
+{
+  "id": "a3daff8f-d442-4f26-b488-f0ae4bf660c7",
+  "title": "A sziget szellemei",
+  "originalTitle": "The Banshees of Inisherin",
+  "overview": "Pádraic és Colm életre szóló barátsága zsákutcába kerül, amikor egyikük hirtelen véget vet a kapcsolatnak, ami mindkettőjük számára aggasztó következményekkel jár.",
+  "backdropPath": "/1vXD5HXqkhvsXFHE7KmCPZGPR1e.jpg",
+  "posterPath": "/zhdbGOrX1KpAriBsHVJ2tLjCCwD.jpg",
+  "releaseDate": "2022-10-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ab5f019a-cceb-4582-94e5-99ab251529a6",
+      "title": "A sziget szellemei",
+      "subtitle": null,
+      "timestampString": "02:05:05",
+      "timestampInSeconds": 7505,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #249",
+        "youtubeId": "1greFyKaw1M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/1greFyKaw1M/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1676703823000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

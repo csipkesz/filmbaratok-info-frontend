@@ -1,0 +1,45 @@
+{
+  "id": "dff074bc-1152-4813-8868-3f292a42bf0d",
+  "title": "Randevú",
+  "originalTitle": "Randevú",
+  "overview": "",
+  "backdropPath": "/jnY1ICEuEgCqhLvk7VM5SqYuSRL.jpg",
+  "posterPath": "/sITX4v3YVzEGZAK095F2QQwyFR8.jpg",
+  "releaseDate": "2004-04-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c83568c5-6325-453d-9a0a-c51881a28edd",
+      "title": "Randevú [2019, SPOILERES]",
+      "subtitle": null,
+      "timestampString": "03:10:20",
+      "timestampInSeconds": 11420,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #268",
+        "youtubeId": "9TmBeKJi0og",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9TmBeKJi0og/hqdefault.jpg",
+        "durationInMinutes": 211,
+        "releaseDate": 1702918793000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

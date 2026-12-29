@@ -1,0 +1,45 @@
+{
+  "id": "a8440065-c42e-428f-a163-cf381935c6a7",
+  "title": "Űrgolyhók",
+  "originalTitle": "Spaceballs",
+  "overview": "Félelmet és pontos úti célját nem ismerve vág neki Szóló Sztár, a magányos űrhős legújabb kalandjának. Oldalán hű társával, a félig ember, félig kutya lénnyel elindul kívülről kissé rozogának tűnő, de ugyancsak felspécizett motorzattal rendelkező csillagközi lakóautójával kiszabadítani a gonosz Lord Kobak fogságába esett Vespa hercegnőt. Útközben összefutnak a gusztustalan Pizza a Hutt-tal, aki legutóbbi találkozásuk óta legalább dupla sajtnyit hízott, egy kissé idegesítő stílusú robottal, valamint egy különös kis emberkével, Yoghurt-tal, aki bevezeti őket egy titokzatos erő, a Svarc rejtelmeibe.",
+  "backdropPath": "/5j77rB8NRa7lXuu1Sgmm6wfgrzZ.jpg",
+  "posterPath": "/yQQFodyDOSowuPiLmBu8LvMANin.jpg",
+  "releaseDate": "1987-06-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e6300fa6-d799-4e92-8711-d6d1276097a6",
+      "title": "Űrgolyhók",
+      "subtitle": null,
+      "timestampString": "03:14:40",
+      "timestampInSeconds": 11680,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #337",
+        "youtubeId": "gCt1l_PsgQk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gCt1l_PsgQk/hqdefault.jpg",
+        "durationInMinutes": 250,
+        "releaseDate": 1793462407000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

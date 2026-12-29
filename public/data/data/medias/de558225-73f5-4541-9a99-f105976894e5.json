@@ -1,0 +1,49 @@
+{
+  "id": "de558225-73f5-4541-9a99-f105976894e5",
+  "title": "Amikor leszáll az éj",
+  "originalTitle": "Arcadian",
+  "overview": "Senki nem tudja, honnan jöttek és miért vannak itt. Egy dolog biztos, sötétedés után érkeznek és mindent elpusztítanak, ami az útjukba kerül. Paul (Nicolas Cage) és két tizenéves fia minden nap a túlélésért küzd ebben a posztapokaliptikus világban, amit ismeretlen lények uralnak. A legfontosabb szabály, hogy sötétedés után be kell zárkózni. Paul egyik fia azonban balesetet szenved az erdőben, miközben leszáll az éj…",
+  "backdropPath": "/9s9o9RT9Yj6nDuRJjnJm78WFoFl.jpg",
+  "posterPath": "/4ZLe0Nn77tz0lSCmHjlbNOoYl8N.jpg",
+  "releaseDate": "2024-04-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4ace5ad0-d225-4d61-ac9a-cccad5caccdf",
+      "title": "Amikor leszáll az éj",
+      "subtitle": null,
+      "timestampString": "03:00:40",
+      "timestampInSeconds": 10840,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #280",
+        "youtubeId": "hOuoPd65teo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hOuoPd65teo/hqdefault.jpg",
+        "durationInMinutes": 259,
+        "releaseDate": 1718650807000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

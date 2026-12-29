@@ -1,0 +1,45 @@
+{
+  "id": "4d0c96b8-3bee-4c8c-91cf-3c3f7f9185eb",
+  "title": "Pókember: Idegenben",
+  "originalTitle": "Spider-Man: Far From Home",
+  "overview": "Pókember nem pihenhet. Az már kiderült, hogy az ifjú pók egyedül is képes megmenteni a világot, és csoportban is megállja a helyét, de közben ő úgy érzi, hogy neki is jár mindaz, ami bármelyik középiskolásnak: és a haverjaival európai utazásra indul.  De éppen, amikor végre élvezhetné mindazt, amit a baráti lazulás kínálhat, újabb ellenség tör a világra. A rejtélyes Mysterio erősebb az eddigi ellenfeleknél, és könnyen lehet, hogy Pókember, aki nagy nehezen próbálja a hátizsákos utazást a hősi küzdelemmel összehangolni, kénytelen régi bosszúálló társaitól segítséget kérni.",
+  "backdropPath": "/34jW8LvjRplM8Pv06cBFDpLlenR.jpg",
+  "posterPath": "/nAAockG0HFADBwq1t9oNplVH924.jpg",
+  "releaseDate": "2019-06-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e226dca2-8adc-4c32-8e75-378e9f40eb4c",
+      "title": "Pókember: Idegenben",
+      "subtitle": null,
+      "timestampString": "00:22:55",
+      "timestampInSeconds": 1375,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #172",
+        "youtubeId": "ahOskajDN8o",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ahOskajDN8o/hqdefault.jpg",
+        "durationInMinutes": 250,
+        "releaseDate": 1564145413000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

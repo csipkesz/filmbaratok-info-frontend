@@ -1,0 +1,49 @@
+{
+  "id": "dc47260f-ae7a-42cd-b6c1-1bf84422ce14",
+  "title": "A kaptár [2026]",
+  "originalTitle": "Resident Evil",
+  "overview": "Bryan, az egészségügyi futár akaratlanul is a túlélésért küzd, miközben egy sorsdöntő, rémisztő éjszaka káoszba fullad körülötte.",
+  "backdropPath": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+  "posterPath": "/htCDIZzGzhtEzIKwYGvMys0podk.jpg",
+  "releaseDate": "2026-09-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3244ca98-f5a2-431e-8349-3b05f38640e9",
+      "title": "A kaptár [2026]",
+      "subtitle": null,
+      "timestampString": "01:29:10",
+      "timestampInSeconds": 5350,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #335",
+        "youtubeId": "SBrIMTb3Y38",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SBrIMTb3Y38/hqdefault.jpg",
+        "durationInMinutes": 232,
+        "releaseDate": 1790751633000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

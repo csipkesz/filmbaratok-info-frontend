@@ -1,0 +1,49 @@
+{
+  "id": "709d5be1-8980-4c57-9f12-2dd06ee64c9b",
+  "title": "Mank",
+  "originalTitle": "Mank",
+  "overview": "Az 1930-as évek Hollywoodjának metszően szellemes újraértékelése az Aranypolgárt befejezni igyekvő alkoholista forgatókönyvíró, Herman J. Mankiewicz szemén keresztül.",
+  "backdropPath": "/hBOH4PNnhcGPgZbZjBwkx9gnNxI.jpg",
+  "posterPath": "/4yzTcAtvzyZLLto4z04xobUK9el.jpg",
+  "releaseDate": "2020-11-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0f139d64-929d-4e84-9dbe-b434a2e21c61",
+      "title": "Mank",
+      "subtitle": null,
+      "timestampString": "01:21:10",
+      "timestampInSeconds": 4870,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #203",
+        "youtubeId": "TH0CGD6FmvQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/TH0CGD6FmvQ/hqdefault.jpg",
+        "durationInMinutes": 297,
+        "releaseDate": 1609408808000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

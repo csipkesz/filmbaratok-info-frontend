@@ -1,0 +1,58 @@
+{
+  "id": "98124813-d996-4750-9d56-8fe059fb9ef5",
+  "title": "Elfújta a szél",
+  "originalTitle": "Gone with the Wind",
+  "overview": "Az amerikai polgárháború idején játszódó történet főhőse egy georgiai ültetvényes gyönyörű lánya, Scarlett O'Hara. A tüzes és makacs teremtés hiába szerelmes a szomszéd birtokos legidősebb fiába, Ashley-be, a fiatalember mégsem őt, hanem unokatestvérét választja. Házasság és pusztulás, születés és halál kíséri végig Scarlett életét, melyben egy különös férfi, Rhett Butler válik főszereplővé.",
+  "backdropPath": "/4FHcxMtVruMr7ltU2cItWssLjTP.jpg",
+  "posterPath": "/qIrLmNHcmQHuc9CkfPaMnVQovQZ.jpg",
+  "releaseDate": "1939-12-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "052fd011-1cd9-4df0-9463-6a0f4af5e84f",
+      "title": "Elfújta a szél",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Elfújta a szél",
+        "youtubeId": "SawaSOVe9v0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SawaSOVe9v0/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1460305402000,
+        "participants": []
+      }
+    },
+    {
+      "id": "feb429fc-8ddf-4a6f-8bbf-38ecde7402d7",
+      "title": "Elfújta a szél",
+      "subtitle": null,
+      "timestampString": "02:04:20",
+      "timestampInSeconds": 7460,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #95",
+        "youtubeId": "IB6YAtikVd0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IB6YAtikVd0/hqdefault.jpg",
+        "durationInMinutes": 151,
+        "releaseDate": 1459485369000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

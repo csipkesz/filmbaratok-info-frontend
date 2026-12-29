@@ -1,0 +1,45 @@
+{
+  "id": "d3dbf445-41f4-4a27-a8ab-8dec15881c54",
+  "title": "Menny és pokol",
+  "originalTitle": "天国と地獄",
+  "overview": "A könnyed amerikai thriller érdekesen komor japán filmváltozatában, amikor a váltságdíjat követelő bűnözők a gazdag cipőgyáros fia helyett tévedésből a sofőrje fiát rabolják el, a gyáros erkölcsi dilemmája kerül a középpontba...",
+  "backdropPath": "/i1NjlccZcuqbgDCS92RHdhEnx59.jpg",
+  "posterPath": "/rFD6mlnGbbrbSxnw5nH8OXhwYcG.jpg",
+  "releaseDate": "1963-03-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "489a92e6-4694-428a-8b2f-888514fa2025",
+      "title": "Menny és pokol",
+      "subtitle": null,
+      "timestampString": "01:46:35",
+      "timestampInSeconds": 6395,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #109",
+        "youtubeId": "J8Vj2ckmHM4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/J8Vj2ckmHM4/hqdefault.jpg",
+        "durationInMinutes": 132,
+        "releaseDate": 1477582510000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

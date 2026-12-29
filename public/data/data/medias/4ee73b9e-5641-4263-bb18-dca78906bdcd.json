@@ -1,0 +1,45 @@
+{
+  "id": "4ee73b9e-5641-4263-bb18-dca78906bdcd",
+  "title": "Vinyan - Az elveszett lelkek",
+  "originalTitle": "Vinyan",
+  "overview": "Jeanne és Paul képtelenek feldolgozni kisfiúk halálát, akit a délkelet-Ázsiában pusztító szökőár miatt vesztettek el. Hat hónappal a tragédia után még mindig a helyszínen vannak, amikor a kétségbeesett Jeanne egy felvételen látni véli gyermekét, és bebeszéli magának, hogy kisfiát elrabolták. Férje szkeptikus ugyan, de mivel képtelen elvenni feleségétől a reményt, elutazik vele Burma veszélyes dzsungeleibe, ahol egy emberkereskedő banda tagjának segítségével próbálnak a gyermek nyomára bukkanni. Hamarosan azonban legszörnyűbb rémálmaik válnak valóra.",
+  "backdropPath": "/nz38b87zXy5XnY3OKGXlUx64tcf.jpg",
+  "posterPath": "/jCuDZ5uzren7gfBScZwaze46yvO.jpg",
+  "releaseDate": "2008-10-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e2208085-c802-4db4-8e5e-7e56fa259f62",
+      "title": "Vinyan - Az elveszett lelkek",
+      "subtitle": null,
+      "timestampString": "04:00:00",
+      "timestampInSeconds": 14400,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #239",
+        "youtubeId": "fLgXm-yTEGg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fLgXm-yTEGg/hqdefault.jpg",
+        "durationInMinutes": 259,
+        "releaseDate": 1663259409000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

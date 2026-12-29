@@ -1,0 +1,45 @@
+{
+  "id": "24075d3a-3b3a-4930-964e-93021a6f059d",
+  "title": "Kódjátszma",
+  "originalTitle": "The Imitation Game",
+  "overview": "1939-ben a brit titkosszolgálat létrehozott egy kódfejtő csapatot, akiknek a német katonai Enigma-kódoló készülék feltörése a feladata. A tudósok közül az egyik Alan Turing, aki briliáns elme, de emellett szociális készségei elég hiányosak. A különc férfi mögött kollégái rendszeresen összesúgdolóznak és megmosolyogják módszereit. Hamarosan Winston Churchill Turingot nevezi ki a csoport vezetőjének. Arról azonban senki sem tud, hogy a férfi homoszexuális, ami tilosnak számít az Egyesült Királyságban. Ha felettesei ezt megneszelik, az pályafutása végét jelentené.",
+  "backdropPath": "/8FCHJ21JBQOgATY2WI8vwYAiXg8.jpg",
+  "posterPath": "/wmqe52KFScR9IZHOoP0IAsGkTry.jpg",
+  "releaseDate": "2014-11-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b62cc920-54bd-4f12-b9ed-5f3fd85d9958",
+      "title": "Kódjátszma",
+      "subtitle": null,
+      "timestampString": "00:40:00",
+      "timestampInSeconds": 2400,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #67",
+        "youtubeId": "FATQkJjmAQg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/FATQkJjmAQg/hqdefault.jpg",
+        "durationInMinutes": 206,
+        "releaseDate": 1424108444000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

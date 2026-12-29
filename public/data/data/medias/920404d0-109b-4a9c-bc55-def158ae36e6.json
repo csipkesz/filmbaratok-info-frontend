@@ -1,0 +1,41 @@
+{
+  "id": "920404d0-109b-4a9c-bc55-def158ae36e6",
+  "title": "Oculus",
+  "originalTitle": "Oculus",
+  "overview": "Tíz évvel ezelőtt a Russell család két gyerekének, Timnek és Kaylie-nek az élete gyökeresen megváltozott. a srácot elítélték szüleinek brutális meggyilkolása miatt. Tim a 20 éveiben jár, végre kiengedik a rácsok mögül és egyetlen vágya, hogy normális életet élhessen, de Kaylie-t továbbra is azon szörnyű este emlékei kísértül. Édesanyjuk és édesapjuk haláláért az egykori házukban található antik tükörből előbújó gonosz természetfeletti erő volt a felelős. Kicsit utánajárva kiderül, hogy a tükör már az eltelt évszázad során minden tulajának gondot okozott, halottakat hagyott maga mögött.",
+  "backdropPath": "/o0EQmMhHA6Gpf7MS7KxPafWqTPp.jpg",
+  "posterPath": "/5Jf4tpUQzGQHIMcFxwCuKQbXMLJ.jpg",
+  "releaseDate": "2014-04-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "fe63769f-b025-4409-98cf-6d50c808ebfa",
+      "title": "Oculus",
+      "subtitle": null,
+      "timestampString": "02:17:22",
+      "timestampInSeconds": 8242,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #56",
+        "youtubeId": "IGq19Ebu3DU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IGq19Ebu3DU/hqdefault.jpg",
+        "durationInMinutes": 199,
+        "releaseDate": 1409327568000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

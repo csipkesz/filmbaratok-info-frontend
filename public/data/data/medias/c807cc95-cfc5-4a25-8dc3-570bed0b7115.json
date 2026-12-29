@@ -1,0 +1,41 @@
+{
+  "id": "c807cc95-cfc5-4a25-8dc3-570bed0b7115",
+  "title": "Mr. Scorsese",
+  "originalTitle": "Mr. Scorsese",
+  "overview": "Fedezze fel Scorsese életét privát archívuma, barátaival, családjával, legendás munkatársaival és magával a rendezővel folytatott beszélgetések által.",
+  "backdropPath": "/yvToMgv3CHs7T4yQe9EPsMgEXG3.jpg",
+  "posterPath": "/atok9lbfro3hZxGTlaJZWN0BWRM.jpg",
+  "releaseDate": "2025-10-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ae96723b-f2eb-482e-9d64-877e86891115",
+      "title": "Mr. Scorsese",
+      "subtitle": null,
+      "timestampString": "02:08:17",
+      "timestampInSeconds": 7697,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #315 (Életrajzi dokumentumfilmek)",
+        "youtubeId": "pvQvVCuAEDI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/pvQvVCuAEDI/hqdefault.jpg",
+        "durationInMinutes": 229,
+        "releaseDate": 1764442162000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

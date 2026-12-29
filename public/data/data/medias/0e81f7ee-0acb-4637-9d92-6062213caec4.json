@@ -1,0 +1,45 @@
+{
+  "id": "0e81f7ee-0acb-4637-9d92-6062213caec4",
+  "title": "Velvet Buzzsaw",
+  "originalTitle": "Velvet Buzzsaw",
+  "overview": "Egy rettegett kritikus, egy hideg galériatulajdonos és egy ambiciózus asszisztens felvásárolják egy nemrég elhunyt művész képeit, ám ennek szörnyű következményei lesznek.",
+  "backdropPath": "/u0jOKULZyFhnN47jAhclmPw5MGl.jpg",
+  "posterPath": "/3rViQPcrWthMNecp5XnkKev6BzW.jpg",
+  "releaseDate": "2019-02-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "68b073ce-9e43-4017-a811-1fb792257035",
+      "title": "Velvet Buzzsaw",
+      "subtitle": null,
+      "timestampString": "02:18:25",
+      "timestampInSeconds": 8305,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #162",
+        "youtubeId": "Pm_3kToMJek",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Pm_3kToMJek/hqdefault.jpg",
+        "durationInMinutes": 231,
+        "releaseDate": 1550070901000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "7bf262b4-f230-4462-8df7-bbbc8b2b90aa",
+  "title": "A pofátlan",
+  "originalTitle": "The Ringer",
+  "overview": "Steve (Johnny Knoxville) hatalmas adósságot örököl. Meglehetősen merész ötlettel áll elő, hogyan lehetne pénzt szerezni. Fogyatékosnak adja ki magát, és benevez a paralimpiára, a győztes ugyanis ezer dollárt kap. Csakhogy a versenytársakat sem ejtették a fejükre, és a szép Lynn (Katherine Heigl) kivételével, mindannyian rájönnek a turpisságra. Ám ahelyett, hogy lebuktatnák Steve-et, a csapat elhatározza, hogy a segítségével végre móresre tanítják az arrogáns vetélytársat, aki évről évre elnyeri a trófeát. Steve beadja a derekát, nem is sejtve, mi vár rá.",
+  "backdropPath": "/nYVrpgFL2kTbcQGNvbDy65NsXfP.jpg",
+  "posterPath": "/5VHI5Asa8WpLgSZIBIGa3H2DKl7.jpg",
+  "releaseDate": "2005-12-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "79a98bd0-b6d0-4703-8d89-7fd51381c444",
+      "title": "A pofátlan",
+      "subtitle": null,
+      "timestampString": "01:52:35",
+      "timestampInSeconds": 6755,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #340",
+        "youtubeId": "KWxPdCU-W4Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KWxPdCU-W4Y/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1797445249000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

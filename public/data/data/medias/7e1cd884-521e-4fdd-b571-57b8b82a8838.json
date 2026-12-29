@@ -1,0 +1,45 @@
+{
+  "id": "7e1cd884-521e-4fdd-b571-57b8b82a8838",
+  "title": "Hasadás",
+  "originalTitle": "The Divide",
+  "overview": "Néhány ember egy New York-i toronyház bunkerszerű alagsorában vészeli át a várost ért atomtámadást. Napokig csapdába esve, a legkisebb remény nélkül a csoporton lassan úrrá lesz az őrület, ami kezdi egymás ellen fordítani őket. Ahogy a tartalékok is fogyni kezdenek, a nyomás tovább fokozódik, és az eddigi szóváltások egyre gyakrabban érnek erőszakos véget. Míg a bunkerben egymás után vesztik el emberi mivoltukat a kényszerű lakótársak, egyikük egy hajszálnyi esélyt lát a szabadulásra - és megragadja, még akkor, is ha kint talán még rosszabb helyzet vár rá.",
+  "backdropPath": "/sFtBsQVPZdR13MQh36Npfx9m9Lw.jpg",
+  "posterPath": "/f390sQ2rjiBLMDl71M6Qk2qL8Oq.jpg",
+  "releaseDate": "2012-01-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6ede5fc0-1724-4b60-ac73-690859859d5f",
+      "title": "Hasadás (SPOILERES résszel is)",
+      "subtitle": null,
+      "timestampString": "02:44:13",
+      "timestampInSeconds": 9853,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #73",
+        "youtubeId": "CojqY6DJFQM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/CojqY6DJFQM/hqdefault.jpg",
+        "durationInMinutes": 197,
+        "releaseDate": 1431625186000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

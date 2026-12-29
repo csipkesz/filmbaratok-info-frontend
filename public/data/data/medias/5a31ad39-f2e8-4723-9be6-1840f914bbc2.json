@@ -1,0 +1,41 @@
+{
+  "id": "5a31ad39-f2e8-4723-9be6-1840f914bbc2",
+  "title": "Legénylakás",
+  "originalTitle": "The Apartment",
+  "overview": "A szürke kis irodakukac, \"Buddy\" Baxter egyszerűen képtelen nemet mondani, amikor főnökei nógatják: engedje át legénylakását holmi alkalmi légyottokhoz. Mivel fél, hogy végképp elvágja magát a munkahelyén, jobb meggyőződése ellenére ismét és ismét enged - mígnem egy este ott találja a lakásán közvetlen főnöke elhagyott szeretőjét, aki bánatában kis híján öngyilkos lett. Miss Kubelik, a liftes lány az illető, akibe titkon Baxter maga is szerelmes. Most két legyet üthet egy csapásra: megmenti imádottja életét, s életében első ízben a szavát is felemeli mind a lány, mind a maga érdekében.",
+  "backdropPath": "/vRTKNKNWLZ22fAgPa5kY8wT2b1F.jpg",
+  "posterPath": "/zuZC6UI6mOR4A9tzLzB92JxFH5p.jpg",
+  "releaseDate": "1960-06-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7b58f5e8-6dbd-41cd-b3f3-0b66db7aea08",
+      "title": "Legénylakás",
+      "subtitle": null,
+      "timestampString": "02:14:44",
+      "timestampInSeconds": 8084,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #49",
+        "youtubeId": "KInB1pvzVo0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KInB1pvzVo0/hqdefault.jpg",
+        "durationInMinutes": 177,
+        "releaseDate": 1397986559000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "1974a0a0-6828-4323-b298-0be2d0f8bf5b",
+  "title": "Carolina Caroline",
+  "originalTitle": "Carolina Caroline",
+  "overview": "",
+  "backdropPath": "/5dE3rixgMUTXOQLuO3zya4zSFav.jpg",
+  "posterPath": "/9Jkylw7Y5NQyi7C8IwXLBvVSrH2.jpg",
+  "releaseDate": "2026-06-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5b4af711-17da-4acf-9c5c-faeee09cc179",
+      "title": "Carolina Caroline",
+      "subtitle": null,
+      "timestampString": "02:56:25",
+      "timestampInSeconds": 10585,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #340",
+        "youtubeId": "KWxPdCU-W4Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KWxPdCU-W4Y/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1797445249000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

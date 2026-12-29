@@ -1,0 +1,45 @@
+{
+  "id": "9a743493-bbc4-4286-a727-c4f2d27c51ea",
+  "title": "Tudom mit tettél tavaly nyáron",
+  "originalTitle": "I Know What You Did Last Summer",
+  "overview": "Egy titkokkal teli városban rejtélyes gyilkos leselkedik kamaszok egy csoportjára egy évvel az érettségijük éjjelén történt halálos baleset után.",
+  "backdropPath": "/cENiQ3AJIHjpPsE9dW8KDmvldTK.jpg",
+  "posterPath": "/hU0ELuxlIP6g5IzqUGwN6bWHpMz.jpg",
+  "releaseDate": "2021-10-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9b3331f7-74f9-462e-8507-b5aa845539bc",
+      "title": "Tudom mit tettél tavaly nyáron [2025, SPOILERES]",
+      "subtitle": null,
+      "timestampString": "01:39:10",
+      "timestampInSeconds": 5950,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #307",
+        "youtubeId": "VKMsNci80C8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VKMsNci80C8/hqdefault.jpg",
+        "durationInMinutes": 233,
+        "releaseDate": 1753986708000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

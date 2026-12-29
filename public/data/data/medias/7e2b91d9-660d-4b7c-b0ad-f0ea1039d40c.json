@@ -1,0 +1,45 @@
+{
+  "id": "7e2b91d9-660d-4b7c-b0ad-f0ea1039d40c",
+  "title": "Suicide Squad",
+  "originalTitle": "Suicide Squad",
+  "overview": "Elkapták őket, és mindenre hajlandóak, hogy újra kiszabadulhassanak. Egy titkos állambiztonsági szervezet, az A.R.G.U.S. összefogta a gonosz szuperhősök leggonoszabbjait, és különleges börtönökben helyezte el őket: úgy, hogy semmiképpen ne szökhessenek meg. A Cég saját maga akarja szélesre tárni a zárkaajtókat. A raboknak szabadságukért cserébe szolgálatot kell vállalniuk. A gonoszok kénytelenek jót cselekedni. Létrejön az Öngyilkos Osztag, mely akkor indul bevetésre, ha az emberiség már nagy bajban van. Tagjai őrültek, kegyetlenek, kiszámíthatatlanok… mégis a mi oldalunkon állnak. Remélhetőleg.",
+  "backdropPath": "/wAk0yKrhAmvsoMvlKs4QImhvK5X.jpg",
+  "posterPath": "/y4qeKBZ0HYI8Rl5w06VkEVfD5DS.jpg",
+  "releaseDate": "2016-08-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4c3883d4-e590-43d7-9fa9-2731e70aef58",
+      "title": "Suicide Squad",
+      "subtitle": null,
+      "timestampString": "00:31:20",
+      "timestampInSeconds": 1880,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #105",
+        "youtubeId": "73Hk03Cs0mQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/73Hk03Cs0mQ/hqdefault.jpg",
+        "durationInMinutes": 214,
+        "releaseDate": 1471773217000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

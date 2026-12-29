@@ -1,0 +1,45 @@
+{
+  "id": "4255026d-90e5-4696-b45c-076b66341189",
+  "title": "Góliát",
+  "originalTitle": "Goliath",
+  "overview": "A régen felkapott ügyvéd, Billy McBride mára kiégett, több időt tölt a kocsmában, mint a bíróságon. Vonakodva ugyan, de elfogad egy ügyet: volt ügyvédi irodája ellen kérik fel egy jogtalan haláleset vádjának kivizsgálására. Billy ügyetlen csapatával egy halálos összeesküvést fedez fel, életükkel játszanak a Góliát elleni tárgyaláson.",
+  "backdropPath": "/ypWZ3iWt16kOoXfaD7KzgPqa8Bl.jpg",
+  "posterPath": "/rUW8gAyJdqCq0CnqzaYQ5DI0Zng.jpg",
+  "releaseDate": "2016-10-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b8fa9ffa-be1f-4881-8d15-0fcf326161e5",
+      "title": "Góliát",
+      "subtitle": null,
+      "timestampString": "01:41:53",
+      "timestampInSeconds": 6113,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #173",
+        "youtubeId": "JMHD67V99Tw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/JMHD67V99Tw/hqdefault.jpg",
+        "durationInMinutes": 178,
+        "releaseDate": 1565982605000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

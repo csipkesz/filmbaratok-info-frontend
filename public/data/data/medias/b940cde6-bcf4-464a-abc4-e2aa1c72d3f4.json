@@ -1,0 +1,41 @@
+{
+  "id": "b940cde6-bcf4-464a-abc4-e2aa1c72d3f4",
+  "title": "Kínai negyed",
+  "originalTitle": "Chinatown",
+  "overview": "J.J. Gittes magánnyomozó házasságtörésekre szakosodott Los Angelesben, a harmincas évek második felében. Új megbízója Evelyn Mulwray. A nő szerint a férje, a helyi vízmű főmérnöke megcsalja őt. Gittes elvállalja a munkát és sikerül bizonyítékot szereznie. Ám amikor kitör a botrány, feltűnik az igazi Evelyn Mulwray. Magyarázatot követel a történtekre. Gittes keserűen veszi tudomásul, hogy csúnyán felültették. Nyomozni kezd az ügyben és a családi perpatvar mögött az épülő duzzasztógáttal kapcsolatos korrupció és telekspekuláció nyomára bukkan.",
+  "backdropPath": "/pyvkujOZ5qvY2NlQVC71flfgVWE.jpg",
+  "posterPath": "/beld7p6zmC0jXi9ITV7qEJnEjHe.jpg",
+  "releaseDate": "1974-06-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ac5028b5-487e-47cd-83b4-e5807c8b700d",
+      "title": "Kínai negyed",
+      "subtitle": null,
+      "timestampString": "02:44:55",
+      "timestampInSeconds": 9895,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #242",
+        "youtubeId": "aT0O2kW4N38",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aT0O2kW4N38/hqdefault.jpg",
+        "durationInMinutes": 223,
+        "releaseDate": 1667206800000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

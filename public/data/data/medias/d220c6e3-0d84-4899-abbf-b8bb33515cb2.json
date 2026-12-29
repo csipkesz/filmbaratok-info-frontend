@@ -1,0 +1,41 @@
+{
+  "id": "d220c6e3-0d84-4899-abbf-b8bb33515cb2",
+  "title": "Szabotázs",
+  "originalTitle": "Sabotage",
+  "overview": "A szabotőr nem más, mint a jámbor mozitulajdonos Verloc, aki fiatal feleségével és annak kisöccsével él. A mozit figyelni kezdi egy fiatal nyomozó, aki zöldségkereskedőnek adja ki magát s udvarolgat a feleségnek. Verloc gyanút fog, s ezért felesége mit sem sejtő öccsével küld el egy időzített bombát a város másik végébe. A kisfiú, akinek késlekedése miatt a bomba egy autóbuszon robban fel, életét veszti. Az igazságra ráébredő feleségben vacsora közben érlelődik meg az elhatározás: megöli a férjét.",
+  "backdropPath": "/hdl5cBE9zx5vBKuJ3RUQW0o1yEf.jpg",
+  "posterPath": "/A6cyOt9mhmvWA2uHcVsGkcCaHCz.jpg",
+  "releaseDate": "1936-12-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7fb95281-cf09-4382-aca4-7282b2d8c9d5",
+      "title": "Szabotázs",
+      "subtitle": null,
+      "timestampString": "01:59:50",
+      "timestampInSeconds": 7190,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #54",
+        "youtubeId": "z2MBRvmBR0k",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z2MBRvmBR0k/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1406308806000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

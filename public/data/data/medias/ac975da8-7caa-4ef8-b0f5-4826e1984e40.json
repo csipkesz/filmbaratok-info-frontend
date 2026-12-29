@@ -1,0 +1,45 @@
+{
+  "id": "ac975da8-7caa-4ef8-b0f5-4826e1984e40",
+  "title": "The childe",
+  "originalTitle": "귀공자",
+  "overview": "Egy koreai apa és filippínó anya gyermekeként született férfi bokszoló szeretne lenni. A Fülöp-szigetekre utazik, hogy felkutassa az apját, de közben rossz emberek közé keveredik.",
+  "backdropPath": "/x9d7iSZNn6LNBzYHbM6x0vhrCPW.jpg",
+  "posterPath": "/a3G0rqGkk3qmfZsI2mOj1kftoZ1.jpg",
+  "releaseDate": "2023-06-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "30c5984c-c41b-4ec4-a322-511169817e74",
+      "title": "The childe",
+      "subtitle": null,
+      "timestampString": "02:18:09",
+      "timestampInSeconds": 8289,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #340",
+        "youtubeId": "KWxPdCU-W4Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KWxPdCU-W4Y/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1797445249000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

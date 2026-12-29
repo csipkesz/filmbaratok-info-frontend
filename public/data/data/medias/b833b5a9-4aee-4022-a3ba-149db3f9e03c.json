@@ -1,0 +1,45 @@
+{
+  "id": "b833b5a9-4aee-4022-a3ba-149db3f9e03c",
+  "title": "A Fantasztikus 4-es: Első lépések",
+  "originalTitle": "The Fantastic 4: First Steps",
+  "overview": "A Marvel eredeti szuperhőscsapatát bemutató, élénken elképzelt, az 1960-as éveket idéző, retro-futurisztikus környezetben bontakozik ki. A történet középpontjában Reed Richards/Mister Fantastic, Sue Storm/Láthatatlan Nő, Johnny Storm/Emberi Fáklya és Ben Grimm/The Thing áll, akik a legkeményebb kihívásukkal néznek elébe. Meg kell védeniük a Földet Galactus és rejtélyes hírnöke, az Ezüst Szörfös fenyegetésétől.",
+  "backdropPath": "/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+  "posterPath": "/jj4sQ2RElnzUptt7lPp6I75N8bD.jpg",
+  "releaseDate": "2025-07-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1f46a1e9-78ea-4290-9913-6b258cf59087",
+      "title": "A Fantasztikus 4-es: Első lépések",
+      "subtitle": null,
+      "timestampString": "02:17:05",
+      "timestampInSeconds": 8225,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #307",
+        "youtubeId": "VKMsNci80C8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VKMsNci80C8/hqdefault.jpg",
+        "durationInMinutes": 233,
+        "releaseDate": 1753986708000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

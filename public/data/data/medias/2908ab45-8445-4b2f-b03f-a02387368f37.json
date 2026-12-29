@@ -1,0 +1,45 @@
+{
+  "id": "2908ab45-8445-4b2f-b03f-a02387368f37",
+  "title": "A szörfös",
+  "originalTitle": "The Surfer",
+  "overview": "Egy férfi visszatér gyermekkora idilli színterére, hogy szörfözzön egyet fiával. Ám terveit keresztülhúzza egy csapat helyi figura, akik folyvást azt vágják a képébe, hogy „ha nem lakol itt, nem szörfölsz itt.” A megszégyenült és dühtől fűtött férfi mélyebbre és mélyebbre merül ebben az idegtépő konfliktusban, miközben a hőség is egyre elviselhetetlenebb – csak idő kérdése, hogy az agya végleg elboruljon…",
+  "backdropPath": "/iuW4CPRcaTZzTRDr8iLg2KYdKCM.jpg",
+  "posterPath": "/3CHMB6eOjmNoSQjQq14stq1RUVt.jpg",
+  "releaseDate": "2025-04-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5e1b2f32-5d6b-419d-a913-935c326da422",
+      "title": "A szörfös",
+      "subtitle": null,
+      "timestampString": "02:07:15",
+      "timestampInSeconds": 7635,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #304",
+        "youtubeId": "ok8JUwMUPIA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ok8JUwMUPIA/hqdefault.jpg",
+        "durationInMinutes": 212,
+        "releaseDate": 1749920369000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

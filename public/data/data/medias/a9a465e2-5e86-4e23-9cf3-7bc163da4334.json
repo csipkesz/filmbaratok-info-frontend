@@ -1,0 +1,45 @@
+{
+  "id": "a9a465e2-5e86-4e23-9cf3-7bc163da4334",
+  "title": "A rendszer",
+  "originalTitle": "El reino",
+  "overview": "Manuel befolyásos helyi politikus, akinek minden vágya, hogy országosan ismert politikus legyen. Ám tökéletesnek hitt élete összeomlik, amikor korrupciós botrányba keveredik a legjobb barátjával, Pacóval. Miközben a médiában dagad a botrány, a párt összezárja sorait, de csak Paco mellett állnak ki. Manuel egy éjszaka alatt kiesik a pixisből, elárulják azok, akiket barátainak hitt. De Manuel nem hajlandó elvinni a balhét. A felesége és lánya támogatásával harcba kezd a korrupciós gépezet ellen.",
+  "backdropPath": "/cLAvMhCYwRelzzOJTXuXxzMFZZV.jpg",
+  "posterPath": "/hPYRQYycflQbUcb6H0XRGwZkGLz.jpg",
+  "releaseDate": "2018-09-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1940021e-00f9-4e1d-ab4e-0e65b01a7b77",
+      "title": "A rendszer",
+      "subtitle": null,
+      "timestampString": "02:32:25",
+      "timestampInSeconds": 9145,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #176",
+        "youtubeId": "IBv2w6mBz1s",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IBv2w6mBz1s/hqdefault.jpg",
+        "durationInMinutes": 267,
+        "releaseDate": 1570124501000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

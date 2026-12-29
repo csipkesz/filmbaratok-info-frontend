@@ -1,0 +1,41 @@
+{
+  "id": "90a4430f-8e03-4b72-a711-d9a4a1295cc7",
+  "title": "An American Pickle",
+  "originalTitle": "An American Pickle",
+  "overview": "Az Amerikába emigrált Herschel Greenbaum (Seth Rogen), aki mindig is jobb életet álmodott családjának, egy nap véletlenül belepottyan egy hordónyi ecetes uborkába, ami száz évig tartósítja őt. Így jut el 1920-ból 2020-ba, vele együtt pedig dédunokájához, Benhez. A 100 éves férfi megpróbál beilleszkedni a modern társadalomba és közben be akarja tartani feleségének tett ígéretét is.",
+  "backdropPath": "/3H1yUIL1KxIuIMRwNMSL9cvifby.jpg",
+  "posterPath": "/5uP90xWS8KvCyp8ZWpQVZGT20ue.jpg",
+  "releaseDate": "2020-08-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f2e93511-8c0e-4102-8e5f-212faf7e1ec8",
+      "title": "An American Pickle",
+      "subtitle": null,
+      "timestampString": "02:50:00",
+      "timestampInSeconds": 10200,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #195",
+        "youtubeId": "ub7UnLmmwMA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ub7UnLmmwMA/hqdefault.jpg",
+        "durationInMinutes": 217,
+        "releaseDate": 1597415274000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

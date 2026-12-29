@@ -1,0 +1,45 @@
+{
+  "id": "df45c421-b223-4ed7-aef2-31a39aa10002",
+  "title": "A halálod appja",
+  "originalTitle": "Countdown",
+  "overview": "Az okostelefonok teljesen átszövik mindennapjainkat, egymás után jelennek meg a hasznosabbnál hasznosabb applikációk, a legújabb őrületnek azonban az az alkalmazás számít, amely képes megjósolni, mennyi van hátra az életünkből. Quinn döbbenten veszi észre, hogy mindössze két napja maradt. A másodpercek egyre csak peregnek visszafelé, a lány pedig próbál versenyt futni az idővel, miközben egy gyanús és sötét alak is a nyomába…",
+  "backdropPath": "/jGq40i1j9lrxt6HVKLFKSqREjXj.jpg",
+  "posterPath": "/fWRmunMryydpmH6imSQxjVYJzh9.jpg",
+  "releaseDate": "2019-10-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4ae21699-ff0b-4020-9e1a-b26948672484",
+      "title": "A halálod appja",
+      "subtitle": null,
+      "timestampString": "02:06:18",
+      "timestampInSeconds": 7578,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #179",
+        "youtubeId": "xquBnjUaMAg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/xquBnjUaMAg/hqdefault.jpg",
+        "durationInMinutes": 206,
+        "releaseDate": 1574800160000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

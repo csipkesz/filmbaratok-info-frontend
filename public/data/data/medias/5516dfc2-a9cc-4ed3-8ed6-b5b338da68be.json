@@ -1,0 +1,45 @@
+{
+  "id": "5516dfc2-a9cc-4ed3-8ed6-b5b338da68be",
+  "title": "Fekete pont",
+  "originalTitle": "Fekete pont",
+  "overview": "Szimler Bálint első nagyjátékfilmje személyes élményekből szőtt, iskolai közegben játszódó történet, melynek főhősei egy alsós diákfiú és egy tanárnő.",
+  "backdropPath": "/otYaFP7WKuzgaFFtqNrBnXbJYsd.jpg",
+  "posterPath": "/A3BaQ0Adb0RmttV1VkQ3LZvVdje.jpg",
+  "releaseDate": "2024-09-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "425f0a27-c356-42a9-acc6-d68dcf14df34",
+      "title": "Fekete pont",
+      "subtitle": null,
+      "timestampString": "01:33:25",
+      "timestampInSeconds": 5605,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #288",
+        "youtubeId": "y8PRwmbTmMM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/y8PRwmbTmMM/hqdefault.jpg",
+        "durationInMinutes": 241,
+        "releaseDate": 1729192342000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

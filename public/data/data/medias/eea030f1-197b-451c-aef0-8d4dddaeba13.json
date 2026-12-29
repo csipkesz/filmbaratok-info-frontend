@@ -1,0 +1,45 @@
+{
+  "id": "eea030f1-197b-451c-aef0-8d4dddaeba13",
+  "title": "A szerelem hullámhosszán",
+  "originalTitle": "Sleepless in Seattle",
+  "overview": "Karácsony este a rádióban egy talk-show műsorvezetője álmokról, vágyakról, kívánságokról kérdezi a hallgatókat. Egy seattle-i kisfiú betelefonál és az édesapjának kér segítséget, aki felesége halála óta magányosan neveli őt. Annie-t, a bájos, házasság előtt álló lányt, aki autóvezetés közben a rádió éjszakai műsorát hallgatja, valósággal elvarázsolják a kisfiú és az édesapa megindító szavai. A messzi távolból úgy érzi, épp a nagy ő hangját hallja a rádió hullámhosszán. Elhatározza, hogy kerül, amibe kerül, elindul és megkeresi az ismeretlent, akiben felismerni vélte az \"igazit\".",
+  "backdropPath": "/3wgbvYv6Nv6Bkbls2M8OeeLmqxm.jpg",
+  "posterPath": "/tpz2iTwhFJpnt8LoOsMSgIwKES1.jpg",
+  "releaseDate": "1993-06-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "795570c8-aa08-422f-a812-1acd835b2d4c",
+      "title": "A szerelem hullámhosszán",
+      "subtitle": null,
+      "timestampString": "02:26:13",
+      "timestampInSeconds": 8773,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #208",
+        "youtubeId": "VmpaZBFyHfg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VmpaZBFyHfg/hqdefault.jpg",
+        "durationInMinutes": 205,
+        "releaseDate": 1616583355000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

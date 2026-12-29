@@ -1,0 +1,45 @@
+{
+  "id": "db2ed0ae-e680-417b-89f3-6275049dffc0",
+  "title": "Six Underground – Hatan az alvilágból",
+  "originalTitle": "6 Underground",
+  "overview": "Miután megrendezte a saját halálát, egy milliárdos vakmerő és véres küldetésre toboroz nemzetközi csapatot. A cél: egy kegyetlen diktátor megdöntése.",
+  "backdropPath": "/eFw5YSorHidsajLTayo1noueIxI.jpg",
+  "posterPath": "/e2zqFNYITIrHJ2pqnamv3amogLo.jpg",
+  "releaseDate": "2019-12-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b068c965-64ea-4e59-94eb-97c7fad18e1d",
+      "title": "Six Underground – Hatan az alvilágból",
+      "subtitle": null,
+      "timestampString": "01:16:38",
+      "timestampInSeconds": 4598,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #183",
+        "youtubeId": "uA5tRdykPyw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uA5tRdykPyw/hqdefault.jpg",
+        "durationInMinutes": 277,
+        "releaseDate": 1579802407000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

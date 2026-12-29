@@ -1,0 +1,41 @@
+{
+  "id": "2cd4b0ac-8e48-45e5-8c3f-18afa9935fcc",
+  "title": "Felhőkarcoló",
+  "originalTitle": "Skyscraper",
+  "overview": "Will Sawyer, aki egykor az FBI túszmentő osztagát vezette, jelenleg felhőkarcolókra specializálódott biztonsági szakértőként dolgozik. Legújabb megbízása miatt Hongkongba utazik, amikor a világ legmagasabb épülete hirtelen kigyullad, és őt kiáltják ki felelősnek. Will ellen körözést adnak ki, így kell megállítania az igazi felelősöket, tisztára mosnia a nevét, és legfőként megmenteni a családját, akik az épületben rekedtek… a tűzvonal fölött.",
+  "backdropPath": "/oMKFQmoVgB69fyXfSMu0lGlHJP2.jpg",
+  "posterPath": "/4t3E383EFKMRjMwXlvsWkcjWvNu.jpg",
+  "releaseDate": "2018-07-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b2f18e9f-3c09-4920-9fe9-02c0fe02b30e",
+      "title": "Felhőkarcoló [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "01:42:22",
+      "timestampInSeconds": 6142,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #148",
+        "youtubeId": "keV4hpdXcYo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/keV4hpdXcYo/hqdefault.jpg",
+        "durationInMinutes": 206,
+        "releaseDate": 1533062167000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

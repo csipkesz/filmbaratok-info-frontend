@@ -1,0 +1,45 @@
+{
+  "id": "4daa303c-9ab8-4b7f-bcae-b3e3f16112fc",
+  "title": "Hidegháború",
+  "originalTitle": "Zimna wojna",
+  "overview": "Pawlikowski legújabb alkotása egy évtizedeken és országokon átívelő szerelmi történet. A Hidegháborúban két lengyel zenész kapcsolata bontakozik ki előttünk, akiket egy idő után elválaszt a nő disszidálása. A férfi a kommunista rendszerben próbál érvényesülni, miközben szerelme a lüktető párizsi szalonokban és jazzklubokban próbál szerencsét. Európa különböző pontjain keresztezik egymás útját, hiába telnek az évek, a köztük lévő vonzalom úgy tűnik, hogy erősebb az őket körülvevő világnál.",
+  "backdropPath": "/5z8LDc5XIxP57cUCHIsIkYFmVZf.jpg",
+  "posterPath": "/sGOfmWtt51jREOH6qh25hLJrS7h.jpg",
+  "releaseDate": "2018-06-08T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "77e94c51-6bac-474e-ac70-804478386277",
+      "title": "Hidegháború",
+      "subtitle": null,
+      "timestampString": "00:50:36",
+      "timestampInSeconds": 3036,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #163 (Oscar)",
+        "youtubeId": "eQI9z_VhYj4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/eQI9z_VhYj4/hqdefault.jpg",
+        "durationInMinutes": 244,
+        "releaseDate": 1550837351000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

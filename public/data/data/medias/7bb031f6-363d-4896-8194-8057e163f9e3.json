@@ -1,0 +1,45 @@
+{
+  "id": "7bb031f6-363d-4896-8194-8057e163f9e3",
+  "title": "A boldogság nyomában",
+  "originalTitle": "The Pursuit of Happyness",
+  "overview": "Chris Gardner mindent elkövet, hogy a családja boldogan, biztonságban éljen. Ám a szerencse valahogy sosem szegődik mellé. Bár fáradhatatlanul próbál meggazdagodni, egyre szegényebbek lesznek, végül a felesége is elhagyja. A férfi magára marad az ötéves kisfiával. Chris ekkor kockázatos lépésre szánja el magát. Feladja állását, és jelentkezik egy bróker cég tanfolyamára. Miközben egyre mélyebbre merül a brókerkedés rejtelmeiben, pénz híján hamarosan várótermek, menhelyek lakói lesznek. Chris bízik abban, hogy jókedvvel, szeretettel minden bajt legyőznek.",
+  "backdropPath": "/5jhG1lTgV0MS6tDkBMQSSitttTT.jpg",
+  "posterPath": "/agROfmWtgHLYDhAgP4d8NGETMXu.jpg",
+  "releaseDate": "2006-12-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e96e00d3-c55b-4396-9eb4-2c1121116331",
+      "title": "A boldogság nyomában",
+      "subtitle": null,
+      "timestampString": "03:32:30",
+      "timestampInSeconds": 12750,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #337",
+        "youtubeId": "gCt1l_PsgQk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gCt1l_PsgQk/hqdefault.jpg",
+        "durationInMinutes": 250,
+        "releaseDate": 1793462407000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

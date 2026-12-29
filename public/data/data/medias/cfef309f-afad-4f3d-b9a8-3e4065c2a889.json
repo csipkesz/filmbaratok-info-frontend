@@ -1,0 +1,45 @@
+{
+  "id": "cfef309f-afad-4f3d-b9a8-3e4065c2a889",
+  "title": "Akik maradtak",
+  "originalTitle": "Akik maradtak",
+  "overview": "Egy kamaszlány és egy középkorú férfi egymásra találásának megható hangvételű története a második világháború után. Mindketten sokat veszítettek, és mindketten szeretnének új életet kezdeni, miközben körülöttük már a Rákosi-rendszer diktatúrája alakul. Vajon túl lehet-e élni a múlt és a jövő tragédiáit, ha összekapaszkodnak azok, akik még megmaradtak?",
+  "backdropPath": "/gQgJ6AImfwNDmf299K1Ut6iFWNT.jpg",
+  "posterPath": "/uIjpXbJY20AGeIJ0ygEqUhw77N1.jpg",
+  "releaseDate": "2019-06-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a11ac4c8-e5c3-4855-b46a-7c786e8a733d",
+      "title": "Akik maradtak",
+      "subtitle": null,
+      "timestampString": "00:54:40",
+      "timestampInSeconds": 3280,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #178",
+        "youtubeId": "9GYtmUHS9Wg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9GYtmUHS9Wg/hqdefault.jpg",
+        "durationInMinutes": 253,
+        "releaseDate": 1573139236000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

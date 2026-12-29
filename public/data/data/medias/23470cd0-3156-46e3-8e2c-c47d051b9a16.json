@@ -1,0 +1,41 @@
+{
+  "id": "23470cd0-3156-46e3-8e2c-c47d051b9a16",
+  "title": "Mars - Az utolsó napok",
+  "originalTitle": "The Last Days on Mars",
+  "overview": "Az első emberi legénységgel kivitelezett Mars-misszió utolsó napján a Tantalus bázis egyik asztonautája fantasztikus felfedezést tesz: olyan fosszíliákat talál, amelyek egyértelműen a bakteriális életre utalnak. Vincent azonban nem akar osztozni a dicsőségen a legénység többi tagjával, így a parancs ellenére egyedül indul küldetésre, hogy további bizonyítékokat találjon. Mintagyűjtés közben azonban a porózus talaj beszakad alatta, és egy mély barlangba zuhan.",
+  "backdropPath": "/zZUuNeCzA5W6YJweyFLxBN6xTHx.jpg",
+  "posterPath": "/xAGQ70UoccE9PmKM42nto48EJRn.jpg",
+  "releaseDate": "2013-08-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ab7bb1b1-e71f-47c5-9848-57dc827e7b93",
+      "title": "Mars - Az utolsó napok",
+      "subtitle": null,
+      "timestampString": "01:53:24",
+      "timestampInSeconds": 6804,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #43",
+        "youtubeId": "WupIquHhCt0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/WupIquHhCt0/hqdefault.jpg",
+        "durationInMinutes": 164,
+        "releaseDate": 1389645501000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "d82237b4-398c-4b6b-bedf-57130c2c4f59",
+  "title": "Bloodshot",
+  "originalTitle": "Bloodshot",
+  "overview": "Mi haszna a halott gengszternek? Többnyire semmi. Ray Garrison azonban kap egy második esélyt. Egy orvosi kísérlet keretében nanorobotokat fecskendeznek a vérébe, ezzel pedig nemcsak feltámasztják, hanem szuperképességekkel látják el: és az így teremtett félig ember/félig legyőzhetetlen szuperhőst egy olyan akcióban vetik be, amelyet ember biztosan nem élne túl.",
+  "backdropPath": "/zlqMASc3vEtdym2OvXgE7fC6onT.jpg",
+  "posterPath": "/8LMqx42nK7F1z73RAEHHE5CxwIR.jpg",
+  "releaseDate": "2020-03-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ca99dbe4-4246-43c2-9a0d-17db039386e0",
+      "title": "Bloodshot",
+      "subtitle": null,
+      "timestampString": "01:14:03",
+      "timestampInSeconds": 4443,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #186",
+        "youtubeId": "LvzEUgrbuec",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LvzEUgrbuec/hqdefault.jpg",
+        "durationInMinutes": 214,
+        "releaseDate": 1584373994000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

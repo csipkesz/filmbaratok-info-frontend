@@ -1,0 +1,45 @@
+{
+  "id": "0b893aac-6b9d-4b57-b41c-83c41d519f03",
+  "title": "Vérapó",
+  "originalTitle": "Violent Night",
+  "overview": "Amikor karácsony estéjén egy zsoldoscsapat betör egy gazdag családhoz, és mindenkit túszul ejt, a csapat nincs felkészülve a meglepetésre: a Télapó a helyszínen van, és meg akarja mutatni, hogy ez a név nem egy szentet takar.",
+  "backdropPath": "/4osLKux8s7ieEdP9XwmNk446uxm.jpg",
+  "posterPath": "/ieDHyNW46YJ9qPjMxDc2QFlz66.jpg",
+  "releaseDate": "2022-11-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3dc5a0cd-0e4e-4ce9-83d2-7a849ed08d90",
+      "title": "Vérapó",
+      "subtitle": null,
+      "timestampString": "01:35:48",
+      "timestampInSeconds": 5748,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #245",
+        "youtubeId": "thnBmMbVpOo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/thnBmMbVpOo/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1671033623000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "735e82a2-4761-4f68-9c20-f961abd23998",
+  "title": "Élet",
+  "originalTitle": "Life",
+  "overview": "Egy űrhajóscsapat a Mars-kutatás eddigi legnagyobb áttörését éri el: élet jeleire találnak a vörös bolygón. De a siker megrészegíti és felelőtlenné teszi őket: az idegen életet egy tárolóedényben magukkal viszik.  Olyasmi kerül a Földre, ami nem odavaló. Valami elkeveredik a földi életformával, ami addig egészen másképp élt, és másképp gondolkodott. A működése ismeretlen, a céljai kideríthetetlenek. A Föld még sosem volt ekkora veszélyben. És ami a bajt hozza rá, az az élet…",
+  "backdropPath": "/nNh7vHHISVAaziJEqAq0P9iL52w.jpg",
+  "posterPath": "/uGN3Y5T52n3Dw1aomFuyhtvRSQc.jpg",
+  "releaseDate": "2017-03-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "fc6e1321-2f3f-496b-9e5b-951b4b312edb",
+      "title": "Élet",
+      "subtitle": null,
+      "timestampString": "00:29:53",
+      "timestampInSeconds": 1793,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #118",
+        "youtubeId": "tsYYwq3fdTw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tsYYwq3fdTw/hqdefault.jpg",
+        "durationInMinutes": 239,
+        "releaseDate": 1490634596000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

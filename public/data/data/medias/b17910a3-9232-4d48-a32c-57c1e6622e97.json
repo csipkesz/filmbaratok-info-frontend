@@ -1,0 +1,45 @@
+{
+  "id": "b17910a3-9232-4d48-a32c-57c1e6622e97",
+  "title": "Jim & Andy: The Great Beyond - Featuring a Very Special, Contractually Obligated Mention of Tony Clifton",
+  "originalTitle": "Jim & Andy: The Great Beyond - Featuring a Very Special, Contractually Obligated Mention of Tony Clifton",
+  "overview": "",
+  "backdropPath": "/5ORjzDMq26GI82COSnJngXm5Kww.jpg",
+  "posterPath": "/kKzopOFXz9YfsCTqg3XpF0GoypX.jpg",
+  "releaseDate": "2017-09-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8879d09d-71c0-48f6-ab3d-271c160d5f79",
+      "title": "Jim & Andy: The Great Beyond - Featuring a Very Special, Contractually Obligated Mention of Tony Clifton",
+      "subtitle": null,
+      "timestampString": "03:16:45",
+      "timestampInSeconds": 11805,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #133",
+        "youtubeId": "HByKV2iRM34",
+        "thumbnailUrl": "https://i.ytimg.com/vi/HByKV2iRM34/hqdefault.jpg",
+        "durationInMinutes": 235,
+        "releaseDate": 1512135779000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

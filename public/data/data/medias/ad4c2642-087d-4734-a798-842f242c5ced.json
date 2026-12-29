@@ -1,0 +1,45 @@
+{
+  "id": "ad4c2642-087d-4734-a798-842f242c5ced",
+  "title": "Godzilla II – A szörnyek királya",
+  "originalTitle": "Godzilla: King of the Monsters",
+  "overview": "A Föld beteg, és az emberiség a betegség. De van egy gyógyszer, amely minden kórt elpusztít, és sok ezer éve itt él a világon láthatatlanul: a titánok törzse. Ezek az ősi szörnyek kegyetlenek, legyőzhetetlenek, hatalmasak és csodálatosak – ha egyszer elszabadulnak, mindent elpusztítanak, ami otthonuk ártalmára lehet. És most jönnek. Úgy érzik, az emberiség veszélyes: hát előbújnak földalatti fészkeikből, hogy egyszer és mindenkorra leszámoljanak velünk. Az ember önmagában gyenge. E mindent eldöntő, esélytelen csata során ahhoz kell segítségért fordulnia, akitől eddig rettegett: Godzillához.",
+  "backdropPath": "/mzRJpkWPjXdXak0WCc8ZxVH4hug.jpg",
+  "posterPath": "/q59NLsdbYY0TvPvTRIYsocXYAN6.jpg",
+  "releaseDate": "2019-05-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "17583369-ef6e-4e90-96ec-73ada95e277a",
+      "title": "Godzilla II – A szörnyek királya",
+      "subtitle": null,
+      "timestampString": "02:40:10",
+      "timestampInSeconds": 9610,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #169",
+        "youtubeId": "-bLznzpWJe8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-bLznzpWJe8/hqdefault.jpg",
+        "durationInMinutes": 317,
+        "releaseDate": 1559569793000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

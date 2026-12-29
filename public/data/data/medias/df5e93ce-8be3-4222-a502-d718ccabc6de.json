@@ -1,0 +1,28 @@
+{
+  "id": "df5e93ce-8be3-4222-a502-d718ccabc6de",
+  "title": "Weiner",
+  "originalTitle": "Weiner",
+  "overview": "",
+  "backdropPath": "/1TjFPOmvaL8TJfPt0J3neLKjNvt.jpg",
+  "posterPath": "/56p58BDYpSISNXhRDHfXBV0i7Zj.jpg",
+  "releaseDate": "2016-05-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "81bf0302-e3b0-4af1-9a91-1d09ef891f08",
+      "title": "Weiner",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Weiner",
+        "youtubeId": "iR2cccxLsnw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/iR2cccxLsnw/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1499580877000,
+        "participants": []
+      }
+    }
+  ]
+}

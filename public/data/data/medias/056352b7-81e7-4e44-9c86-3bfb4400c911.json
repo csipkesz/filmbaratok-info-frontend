@@ -1,0 +1,45 @@
+{
+  "id": "056352b7-81e7-4e44-9c86-3bfb4400c911",
+  "title": "Mayday",
+  "originalTitle": "Mayday",
+  "overview": "A sorozat bemutatja az utóbbi évtizedek néhány nagy légi katasztrófájának legizgalmasabb pillanatait, és pilóták, szakértők, valamint szemtanúk segítségével megpróbál választ találni a mindannyiunkat foglalkoztató kérdésre: miért kellett bekövetkeznie ezeknek a tragédiáknak?",
+  "backdropPath": "/vxGd8N7Vyfi49xhxZexEXQhRW7O.jpg",
+  "posterPath": "/jOEr2hyrVgawyckjd221enXQS8m.jpg",
+  "releaseDate": "2003-09-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "98aa21d8-d2b7-47e9-b1c5-658e3479f388",
+      "title": "Mayday",
+      "subtitle": null,
+      "timestampString": "01:37:10",
+      "timestampInSeconds": 5830,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #334",
+        "youtubeId": "wGwhgYM7L7I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wGwhgYM7L7I/hqdefault.jpg",
+        "durationInMinutes": 229,
+        "releaseDate": 1789561805000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "37a0321b-fb36-4515-a04e-0fd539712225",
+  "title": "Apostle",
+  "originalTitle": "Apostle",
+  "overview": "Egy férfi megpróbálja kiszabadítani húgát, akit foglyul ejtettek egy szekta tagjai.",
+  "backdropPath": "/tvGTSdLjKJgFHTcF4x9HSxoTIgW.jpg",
+  "posterPath": "/rd269f2Yftxxam3EOJPYVwrvjIJ.jpg",
+  "releaseDate": "2018-09-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "32bcb7ae-8d83-4862-9815-f6cc6a7913dc",
+      "title": "Apostle",
+      "subtitle": null,
+      "timestampString": "02:39:10",
+      "timestampInSeconds": 9550,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #154",
+        "youtubeId": "8kJ3-leKXJo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/8kJ3-leKXJo/hqdefault.jpg",
+        "durationInMinutes": 220,
+        "releaseDate": 1541001500000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

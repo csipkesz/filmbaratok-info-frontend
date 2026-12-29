@@ -1,0 +1,45 @@
+{
+  "id": "d96f1c95-b97e-4fa0-92ff-5b25ad8f9420",
+  "title": "X-Men : Apokalipszis",
+  "originalTitle": "X-Men: Apocalypse",
+  "overview": "X professzor, Magneto és Mistique még mindig kerülik egymást. De a sors újra úgy akarja, hogy útjaik keresztezzék egymást. Apokalipszis felébred a sírjában, körülnéz a világban és úgy dönt: hirtelen evolúciós ugrással alakítja át a 80-as éveket. Elindul, hogy összegyűjtse négy mutáns segédjét, a négy lovast: egyiküket Kairó utcáin, a másikat egy berlini pankrátorklubban, a harmadikat valahol Kelet-Európa mélyén találja meg. A negyedik lovas maga Magneto, aki Lengyelországban bujkálva, egy szeretett nő oldalán próbált normális életet élni. X professzor iskolája sok tehetséges fiatal mutánst képez ki. Az átmeneti nyugalom véget ér és senki sem maradhat semleges: hatalmas háború várható.",
+  "backdropPath": "/sTQNRqLbfCXolrb5CizAW1dj528.jpg",
+  "posterPath": "/k9sIh3PdLrcVn2oMCE0haMAtxea.jpg",
+  "releaseDate": "2016-05-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f193a7a9-e406-44fe-b757-53a7ddaf2395",
+      "title": "X-Men : Apokalipszis",
+      "subtitle": null,
+      "timestampString": "00:39:38",
+      "timestampInSeconds": 2378,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #99",
+        "youtubeId": "i9LKNH-nFAY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/i9LKNH-nFAY/hqdefault.jpg",
+        "durationInMinutes": 105,
+        "releaseDate": 1464062052000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

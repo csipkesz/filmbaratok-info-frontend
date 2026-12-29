@@ -1,0 +1,53 @@
+{
+  "id": "a30b8945-9d02-4bce-8b9e-050a00011674",
+  "title": "Elrabolt világ",
+  "originalTitle": "Captive State",
+  "overview": "Egy évtized telt el azóta, hogy az égből különös formájú űrhajók ereszkedtek a Földre, és a bennük érkező lények leigázták a bolygót. De nem baj. Chicago nyugodtabb, békésebb hely lett azóta. A bűnözés megszűnt, a munkanélküliség a nullához közelít, az emberi világot biztos kézzel kormányozzák azok, akikkel az átlagpolgár nem is találkozik. Vagy mindez hazugság? Vannak, akik szerint egyáltalán nem ilyen rózsás a helyzet, és meghirdetik a végső, mindent eldöntő bolygóközi szabadságharcot. Kevesen vannak, rosszul felszereltek, és csupán sejtik, hogy ki ellen harcolnak – ám mindenre elszántak. De sok ember van, akik nem értenek egyet velük: akik akár harcolni is hajlandók a világ új uraiért. Együttműködők és terroristák; kollaboránsok és forradalmárok között folyik a harc – a messziről jött lények csak akkor lépnek közbe, ha már nincs más megoldás.",
+  "backdropPath": "/xnz8kkRvqpzzDbRXONwVEjT78t7.jpg",
+  "posterPath": "/9JWBW1vlCop7iceeT1sksICAKkO.jpg",
+  "releaseDate": "2019-03-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3b4212dd-c5ab-4baf-867d-d2c2fbac4689",
+      "title": "Elrabolt világ",
+      "subtitle": null,
+      "timestampString": "02:11:42",
+      "timestampInSeconds": 7902,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #165",
+        "youtubeId": "RSBwJungF40",
+        "thumbnailUrl": "https://i.ytimg.com/vi/RSBwJungF40/hqdefault.jpg",
+        "durationInMinutes": 274,
+        "releaseDate": 1554109205000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "2a76611d-fc7e-4e5b-a680-5c7312c081ad",
+            "name": "Károly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

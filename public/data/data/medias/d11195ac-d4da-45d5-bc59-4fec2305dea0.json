@@ -1,0 +1,45 @@
+{
+  "id": "d11195ac-d4da-45d5-bc59-4fec2305dea0",
+  "title": "John Wick: 4. felvonás",
+  "originalTitle": "John Wick: Chapter 4",
+  "overview": "John Wick neve hallatán mindenki megborzong az alvilágban, hiszen tudják, ha a visszavonult bérgyilkost felbőszítik, akkor bizony képes az egész várost csatatérré változtatni és még az sem számít, ha egy egész hadsereget küldenek ellene. Wick számára a nyugodt élet továbbra sem adatik meg, ismét fel kell vennie a harcot, ha egyáltalán szeretné megélni a holnapot. Persze a rosszfiúk ezúttal sem tudják, kivel húztak ujjat.",
+  "backdropPath": "/7I6VUdPj6tQECNHdviJkUHD2u89.jpg",
+  "posterPath": "/kQWMSvX3wXfNPZV4a9zrNjYKcwp.jpg",
+  "releaseDate": "2023-03-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e1100c9f-c960-4b6c-a061-20a7888ce7f9",
+      "title": "John Wick: 4. felvonás",
+      "subtitle": null,
+      "timestampString": "02:00:45",
+      "timestampInSeconds": 7245,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #252",
+        "youtubeId": "BAb0S4ADaoM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/BAb0S4ADaoM/hqdefault.jpg",
+        "durationInMinutes": 219,
+        "releaseDate": 1680329169000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

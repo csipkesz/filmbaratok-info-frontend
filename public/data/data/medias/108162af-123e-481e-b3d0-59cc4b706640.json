@@ -1,0 +1,45 @@
+{
+  "id": "108162af-123e-481e-b3d0-59cc4b706640",
+  "title": "Elio",
+  "originalTitle": "Elio",
+  "overview": "Évszázadokon át az emberiség válaszok után kutatott a világegyetem felé tekintve – a Disney és a Pixar új filmjében, az Elióban az univerzum most válaszol! Az intergalaktikus kalamajka főhőse a hősszereptől idegenkedő Elio, akinek a képzelőereje nem ismer határokat. A fiút véletlenül felszippantja egy bolygóközi szervezet, amiben minden létező galaxis képviselteti magát. Eliót tévedésből a Föld nagykövetének tekintik, és mivel teljességgel felkészületlenül éri az így ránehezedő nyomás, muszáj lesz barátságot kötnie különc földönkívüli életformákkal, túlélnie néhány félelmetes próbatételt, és valahogyan rájönnie, minek is szánta őt a sors valójában.",
+  "backdropPath": "/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
+  "posterPath": "/sIyQU8uDZBjxtjd8lTqm7bt1Fjy.jpg",
+  "releaseDate": "2025-06-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b84cb6df-1763-41be-9756-06c55587d542",
+      "title": "Elio",
+      "subtitle": null,
+      "timestampString": "01:42:15",
+      "timestampInSeconds": 6135,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #305",
+        "youtubeId": "lzDte9B9xGc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/lzDte9B9xGc/hqdefault.jpg",
+        "durationInMinutes": 222,
+        "releaseDate": 1750949472000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "d021bda6-5177-410b-a672-3ab476bbaf41",
+            "name": "Ódor Kristóf"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

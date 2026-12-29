@@ -1,0 +1,41 @@
+{
+  "id": "27473197-a599-4e2d-a3b7-e4b5b12e26f1",
+  "title": "Álom . net",
+  "originalTitle": "Álom.net",
+  "overview": "Amik egy tinédzser életéből nem maradhatnak ki: szerelem, barátság és rivalizálás. Regina (Labancz Lilla) az iskola egyik legnépszerűbb, legaktívabb tanulója, aki csinos és gazdag is. Magyarországon elsőként megalapítja iskolája pompon-csapatát. Mi ez, ha nem egy hollywoodi álom? Ám egy nap villámcsapásként éri a hír, hogy egy titokzatos e-mailre hivatkozva eltanácsolják őt az iskolából. Az új iskola új barátokat, új kalandokat és persze új gondokat jelent.",
+  "backdropPath": null,
+  "posterPath": "/nt4da9cmGo0SOGijLrn2zfjesea.jpg",
+  "releaseDate": "2009-04-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7a651df7-7db4-4c7b-8a76-26285d53aabc",
+      "title": "Álom . net",
+      "subtitle": null,
+      "timestampString": "02:54:20",
+      "timestampInSeconds": 10460,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #270",
+        "youtubeId": "Hk6gv0cu8TY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Hk6gv0cu8TY/hqdefault.jpg",
+        "durationInMinutes": 222,
+        "releaseDate": 1705227394000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

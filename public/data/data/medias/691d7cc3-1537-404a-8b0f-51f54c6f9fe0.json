@@ -1,0 +1,45 @@
+{
+  "id": "691d7cc3-1537-404a-8b0f-51f54c6f9fe0",
+  "title": "A zátony",
+  "originalTitle": "The Shallows",
+  "overview": "Csak az óceán és egy szörfdeszka… Nancy imád magányosan siklani a hullámokon. Ám ezúttal hamar rá kell jönnie, hogy nincs teljesen egyedül: egy cápa eredt a nyomába. Magára marad egy bóján. A part alig húsz méternyire van, mégis elérhetetlen: a cápa ott köröz a bója körül, és támadni akar. Ha életben akar maradni, a lánynak le kell győznie a félelmét… és használnia kell az eszét.",
+  "backdropPath": "/5W160Z6MGl6xB7QomSwfdsRKVJx.jpg",
+  "posterPath": "/kLzXgdt8xhp8NBtI8LXwo3bPcAY.jpg",
+  "releaseDate": "2016-06-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "11eb9150-8ed5-4fb7-8c12-b94dc875b6e2",
+      "title": "A zátony",
+      "subtitle": null,
+      "timestampString": "01:54:38",
+      "timestampInSeconds": 6878,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #105",
+        "youtubeId": "73Hk03Cs0mQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/73Hk03Cs0mQ/hqdefault.jpg",
+        "durationInMinutes": 214,
+        "releaseDate": 1471773217000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "6b897130-8532-45d0-8125-8f42f0905711",
+  "title": "Több, mint sport",
+  "originalTitle": "We Are Marshall",
+  "overview": "Az amerikai foci nem a gyengék sportja: kíméletlenül a földbe döngöl. Az élet kegyetlen csapást mért a Huntington-i Marshall Egyetem focicsapatára: egy repülőgép-szerencsétlenség végzett az iskola teljes futballcsapatával. Sokan úgy vélik, innen nincs visszaút, de Jack Lengyel más véleményen van. Elvállalja azt a feladatot, amit senki más nem mert volna: újjászervezi a Marshall Egyetem futballcsapatát.",
+  "backdropPath": "/2aY1ZPtn0Nu0yBxdbG1oPtnpER3.jpg",
+  "posterPath": "/y6mHc34zvXwpQoBnBt4IZZILMgl.jpg",
+  "releaseDate": "2006-12-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "834a3daa-554a-429c-8a77-68449bc9d90c",
+      "title": "Több, mint sport",
+      "subtitle": null,
+      "timestampString": "03:54:08",
+      "timestampInSeconds": 14048,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #214",
+        "youtubeId": "aARrCL30caA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aARrCL30caA/hqdefault.jpg",
+        "durationInMinutes": 264,
+        "releaseDate": 1625845165000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

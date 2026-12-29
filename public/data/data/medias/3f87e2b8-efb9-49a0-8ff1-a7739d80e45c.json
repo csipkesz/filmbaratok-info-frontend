@@ -1,0 +1,45 @@
+{
+  "id": "3f87e2b8-efb9-49a0-8ff1-a7739d80e45c",
+  "title": "Veszélyes",
+  "originalTitle": "Dangerous",
+  "overview": "Dylan Forrester, egy bűnös múltú szociopata, a feltételes szabadlábra helyezését nyugodt körülmények közt szeretné tölteni, az antidepresszánsok és a különös pszichiátere segítségével. Egy nap azonban Dylan testvére, Sean Forrester professzor rejtélyes körülmények közt meghal. Dylan elhatározza, hogy utánajár az igazságnak. Eközben nemcsak az FBI ered a nyomába, hanem egy csapat felfegyverezett zsoldos is a színre lép, hogy megszerezzenek valamit, amit Dylan testvére rejtegetett. Dylannek a túléléshez minden taktikai képességére szüksége lesz.",
+  "backdropPath": "/kOHyzNW07zzSNFeKQ3YLyDFpbtN.jpg",
+  "posterPath": "/lAThaL4zG7jY7eEFf22xdXNACit.jpg",
+  "releaseDate": "2021-11-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a4579f93-118f-4593-b722-f9fabee0de72",
+      "title": "Veszélyes",
+      "subtitle": null,
+      "timestampString": "03:35:29",
+      "timestampInSeconds": 12929,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #227",
+        "youtubeId": "aLZRPLtke70",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aLZRPLtke70/hqdefault.jpg",
+        "durationInMinutes": 275,
+        "releaseDate": 1645191276000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

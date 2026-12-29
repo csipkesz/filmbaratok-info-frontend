@@ -1,0 +1,45 @@
+{
+  "id": "8dd463e1-e651-4184-98bc-d9deff9f6612",
+  "title": "Játssz a túlélésért",
+  "originalTitle": "Surviving the Game",
+  "overview": "Jack Mason, a kilátástalan helyzetben lévő csavargó öngyilkosságra készül. Az utolsó pillanatban azonban meggondolja magát, miután egy idegen állásajánlattal kínálja meg. A mindennapi meleg vacsoráért és 500 dolláért egy vadászcsoportot kell kalauzolnia valahol Amerika északnyugati partvidékén. A társaság kicsit hibbantnak látszik, ám a jó fizetségért Jack hajlandó elviselni őket. Másnap reggel a terepen azonban kiderül, hogy a társaságnak igazából nem kalauzra, hanem prédára van szüksége. Egy csavargó pedig, aki senkinek sem hiányzik, a legjobb választás lehet egy ilyen hálátlan szerepre.",
+  "backdropPath": "/fZIOrSUxZ6f1tODktqdICN3Ky1o.jpg",
+  "posterPath": "/6Tv1XO6sfTEgIkpaAmtmTeau2q6.jpg",
+  "releaseDate": "1994-04-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b015235c-bd4e-4514-bbd0-fa64760752ba",
+      "title": "Játssz a túlélésért",
+      "subtitle": null,
+      "timestampString": "02:59:23",
+      "timestampInSeconds": 10763,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #152",
+        "youtubeId": "1ER_tqoHZVM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/1ER_tqoHZVM/hqdefault.jpg",
+        "durationInMinutes": 208,
+        "releaseDate": 1537972086000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

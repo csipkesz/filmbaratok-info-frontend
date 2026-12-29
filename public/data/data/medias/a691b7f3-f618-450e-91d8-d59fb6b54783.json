@@ -1,0 +1,45 @@
+{
+  "id": "a691b7f3-f618-450e-91d8-d59fb6b54783",
+  "title": "Predator",
+  "originalTitle": "Predator",
+  "overview": "A különlegesen képzett kommandót egy dél-amerikai dzsungelbe vezénylik, hogy felkutassák és kimentsék bajba jutott társaikat - akik a környéken tűntek el és akik egy ideje nem adnak életjelet. A veszélyes terepen rutinosan mozognak a minden lehetséges veszélyre felkészült férfiak, ám az igazi fenyegetést nem a vadállatok, nem az embertelen éghajlat és környezet, de nem is fegyveres terroristák jelentik, hanem egy titokzatos, arctalan lény, akiről csak akkor vesznek tudomást, amikor már majdnem késő. A láthatatlan teremtmény sorra végez áldozataival, de nem a bosszú hajtja, hanem a puszta vadászszenvedély: egy másik bolygó lakója, aki azért látogatott a földre, hogy trófeákat gyűjtsön. A megfogyatkozott kommandó utolsó tagjai elkeseredett harcot vívnak az idegennel, aki erőben, ügyességben és technikai felszereltségben jóval az emberek felett áll, s így szinte lehetetlen legyőzni. Szinte...",
+  "backdropPath": "/YL3GPOiDcNraIJOVDCZsoOBoDy.jpg",
+  "posterPath": "/1pFpJjhrwpVsLIz7xidQ9fIyYvq.jpg",
+  "releaseDate": "1987-06-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "56398cfa-8ee2-4107-91b7-c3b62fff62c6",
+      "title": "Predator",
+      "subtitle": null,
+      "timestampString": "03:23:30",
+      "timestampInSeconds": 12210,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #107",
+        "youtubeId": "nil8BrN67hQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nil8BrN67hQ/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1475265113000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "53101d4f-6984-4ef4-a27b-4de90150805c",
+            "name": "Emese"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "ae6fdaeb-4c09-4f70-a556-80e6e36daa61",
+  "title": "Behálózva",
+  "originalTitle": "I.T.",
+  "overview": "Mike Regannek mindene megvan, amit csak ember kívánhat. Gyönyörű családja van s egy modern okos házban élik életüket. Cége forradalmasítani készül a repülő business-t, ám az egyik tanácsadójával csúnyán összevesznek. A vita igencsak elfajul, és nemsokára már Mike családja is veszélybe sodródik.",
+  "backdropPath": "/7ANVSRoyytu28zGOSXafMk0WbZM.jpg",
+  "posterPath": "/8RATFhbISOKiJaa4Z5VBr3PADE7.jpg",
+  "releaseDate": "2016-09-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "daf21b29-27c1-4963-a663-018dcefdb795",
+      "title": "Behálózva",
+      "subtitle": null,
+      "timestampString": "03:38:22",
+      "timestampInSeconds": 13102,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #236",
+        "youtubeId": "amde_-Gdpc4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/amde_-Gdpc4/hqdefault.jpg",
+        "durationInMinutes": 262,
+        "releaseDate": 1658250003000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

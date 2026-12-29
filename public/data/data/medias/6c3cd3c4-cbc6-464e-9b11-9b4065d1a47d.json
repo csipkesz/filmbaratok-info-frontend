@@ -1,0 +1,45 @@
+{
+  "id": "6c3cd3c4-cbc6-464e-9b11-9b4065d1a47d",
+  "title": "Strange Darling",
+  "originalTitle": "Strange Darling",
+  "overview": "",
+  "backdropPath": "/I4ofwq3XfmwXAETUs5pjubcMJ0.jpg",
+  "posterPath": "/kWNCRgt3ocv19bYO0sk7TRuZuFY.jpg",
+  "releaseDate": "2024-08-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4d6fdc4f-8d2e-47f4-877c-11e5c75c35ca",
+      "title": "Strange Darling",
+      "subtitle": null,
+      "timestampString": "03:53:16",
+      "timestampInSeconds": 13996,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #316",
+        "youtubeId": "tj6Fv2PRYFw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tj6Fv2PRYFw/hqdefault.jpg",
+        "durationInMinutes": 318,
+        "releaseDate": 1765639323000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

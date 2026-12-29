@@ -1,0 +1,41 @@
+{
+  "id": "9dd18184-7832-4eb1-a0aa-874b0e2212bf",
+  "title": "A hiányzó láncszem",
+  "originalTitle": "Missing Link",
+  "overview": "A karizmatikus Sir Lionel Frost a világ első számú nyomozójaként tekint magára a szörnyekkel kapcsolatos ügyek terén. Csakhogy a világ egészen másképp vélekedik róla. Hogy kivívja magának az elismerést, egy nagy kalandra indul, hogy bebizonyítsa egy legendás lény létezését.",
+  "backdropPath": "/l36ekUEEDLMAuL0YAU2Qxfq1i6X.jpg",
+  "posterPath": "/4MuD18OfvdMNc7JlOEyDyORKeB0.jpg",
+  "releaseDate": "2019-04-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6ab9a270-ea01-4c8d-ba80-007b24b6f37e",
+      "title": "A hiányzó láncszem",
+      "subtitle": null,
+      "timestampString": "01:13:45",
+      "timestampInSeconds": 4425,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #168",
+        "youtubeId": "_Gfw4jCabeA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/_Gfw4jCabeA/hqdefault.jpg",
+        "durationInMinutes": 156,
+        "releaseDate": 1557378988000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

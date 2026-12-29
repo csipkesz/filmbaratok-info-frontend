@@ -1,0 +1,75 @@
+{
+  "id": "40a2581f-5cf8-4708-a398-2f64ab73078f",
+  "title": "Sárkányok háza",
+  "originalTitle": "House of the Dragon",
+  "overview": "A 200 évvel a Trónok harca eseményei előtt játszódó sorozat a Targaryen-ház történetét meséli el.",
+  "backdropPath": "/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
+  "posterPath": "/nuT3JwAf2MaFXhmvh8EasUzkFUm.jpg",
+  "releaseDate": "2022-08-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "43ec9a0f-d577-44e9-905f-7e0bf8b74402",
+      "title": "Sárkányok háza (2. évad)",
+      "subtitle": "2. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Sárkányok háza (2. évad)",
+        "youtubeId": "-k-YOxB0bWo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-k-YOxB0bWo/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1724509105000,
+        "participants": []
+      }
+    },
+    {
+      "id": "5681888a-7612-4591-91c5-a495d5634419",
+      "title": "Sárkányok háza (1. évad)",
+      "subtitle": "1. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Sárkányok háza (1. évad)",
+        "youtubeId": "bnQvloCFZpE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/bnQvloCFZpE/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1666939781000,
+        "participants": [
+          {
+            "id": "2b1932a2-000d-4777-81d3-0cc46f5a76ac",
+            "name": "Shirin"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f52cf4da-2dc1-40b0-af22-2f83ff27a683",
+      "title": "Sárkányok háza (3. évad)",
+      "subtitle": "3. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Sárkányok háza (3. évad)",
+        "youtubeId": "67VmzDbtCwU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/67VmzDbtCwU/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1789302292000,
+        "participants": []
+      }
+    }
+  ]
+}

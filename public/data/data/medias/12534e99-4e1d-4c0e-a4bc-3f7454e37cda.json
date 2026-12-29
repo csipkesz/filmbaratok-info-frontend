@@ -1,0 +1,45 @@
+{
+  "id": "12534e99-4e1d-4c0e-a4bc-3f7454e37cda",
+  "title": "Corpus Christi",
+  "originalTitle": "Boże Ciało",
+  "overview": "Daniel, a karizmatikus huszonéves egy javítóintézet falai között talált rá Istenre. Büntetett előélete miatt nem fogadják be papnak. Egy fűrésztelepre megy dolgozni, ahol véletlenül papnak nézik, és ő szívesen ugrik be a helyi plébános szerepébe. Az ifjú prédikátor új nézőpontokat kínál a falunak, hogy megbirkózzanak a közösséget megosztó súlyos traumával, emiatt hamarosan rajongókkal és ellenségekkel is szembesülnie kell.",
+  "backdropPath": "/sVWUcBHwq2LQtDeqwXzI1uMpA3h.jpg",
+  "posterPath": "/dz6TAyMGmRPOIR9qcOjm0Hl1VTH.jpg",
+  "releaseDate": "2019-09-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f0d0eb2e-fbec-43c6-a37a-4cec0c77107b",
+      "title": "Corpus Christi",
+      "subtitle": null,
+      "timestampString": "03:01:40",
+      "timestampInSeconds": 10900,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #202",
+        "youtubeId": "E2b82odyb3w",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E2b82odyb3w/hqdefault.jpg",
+        "durationInMinutes": 223,
+        "releaseDate": 1608135119000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

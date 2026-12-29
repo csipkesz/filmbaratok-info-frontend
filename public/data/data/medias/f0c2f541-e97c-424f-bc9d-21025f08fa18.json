@@ -1,0 +1,41 @@
+{
+  "id": "f0c2f541-e97c-424f-bc9d-21025f08fa18",
+  "title": "Noé",
+  "originalTitle": "Noah",
+  "overview": "Az emberek bűnnel teli, elkorcsosult életét látva a Teremtő elhatározza, hogy elpusztítja a világot és újrateremti azt. E hatalmas feladatra egy embert tart érdemesnek, a családjával bolyongó Noét, aki a legnehezebb helyzetben sem ingott meg a hitében. A Teremtő figyelmezteti a közelgő katasztrófára és megparancsolja neki, hogy mentse meg az állatokat, építsen egy bárkát, hogy túléljék az özönvizet. Munkáját azonban hátráltatja a gonosz Thubal-Káin, aki csatlakozni akar hozzá a züllött seregével.",
+  "backdropPath": "/5z75Q6nqgwgYfpMB9fVHQcw9gMz.jpg",
+  "posterPath": "/9KmMikdOE83iJE9zpPZCiBpfPa8.jpg",
+  "releaseDate": "2014-03-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "202fe181-ed28-4156-98fe-0559b694bae8",
+      "title": "Noé",
+      "subtitle": null,
+      "timestampString": "00:25:02",
+      "timestampInSeconds": 1502,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #49",
+        "youtubeId": "KInB1pvzVo0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KInB1pvzVo0/hqdefault.jpg",
+        "durationInMinutes": 177,
+        "releaseDate": 1397986559000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "a11cd25b-b36d-46a0-a5e5-45ef5395c1c5",
+  "title": "Kanyar",
+  "originalTitle": "Curve",
+  "overview": "Mallory az esküvőjére tartva felvesz az autójába egy stoppost. Amikor a férfi késsel terrorizálni kezdi őt, a nő direkt autóbalesetet okoz, remélve, hogy így elmenekülhet. A felborult autóban azonban Mallory csapdába esik, és a túléléséért kell harcolnia a pszichopata ellen.",
+  "backdropPath": "/54WscT5majJBU3MbeHLc2BOywdZ.jpg",
+  "posterPath": "/6NbnmH9K0lPayUYGfnHCz2di5nF.jpg",
+  "releaseDate": "2015-08-31T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "66dc31de-c360-4458-bc3b-6d3bfee23512",
+      "title": "Kanyar",
+      "subtitle": null,
+      "timestampString": "02:30:05",
+      "timestampInSeconds": 9005,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #162",
+        "youtubeId": "Pm_3kToMJek",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Pm_3kToMJek/hqdefault.jpg",
+        "durationInMinutes": 231,
+        "releaseDate": 1550070901000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

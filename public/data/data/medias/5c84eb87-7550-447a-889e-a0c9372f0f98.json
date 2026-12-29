@@ -1,0 +1,41 @@
+{
+  "id": "5c84eb87-7550-447a-889e-a0c9372f0f98",
+  "title": "Fall",
+  "originalTitle": "Fall",
+  "overview": "A legjobb barátok, Becky és Hunter egy 600 méter magas rádiótorony tetején találják magukat, ahonnan életveszélyes út vezet lefelé.",
+  "backdropPath": "/hlxduUs8y9icWGMzYCDLcYHEQ2u.jpg",
+  "posterPath": "/jOOrOrb0YlmjOhPKdUgOOqSVRwA.jpg",
+  "releaseDate": "2022-08-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "37847534-5b7c-4e26-99d4-f2ae2de673e0",
+      "title": "Fall",
+      "subtitle": null,
+      "timestampString": "01:35:05",
+      "timestampInSeconds": 5705,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #240",
+        "youtubeId": "T9F8CwPjgqQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/T9F8CwPjgqQ/hqdefault.jpg",
+        "durationInMinutes": 249,
+        "releaseDate": 1664376879000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

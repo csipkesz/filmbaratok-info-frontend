@@ -1,0 +1,45 @@
+{
+  "id": "ffb7f383-58c8-4aa4-9797-8dea4ee1d3fb",
+  "title": "Sully",
+  "originalTitle": "Sully",
+  "overview": "Chesley \"Sully\" Sullenberger kapitány 2009. január 15-én New York fölött, egy madarakkal való ütközés után a Hudson folyóra tett le csodával határos módon egy utasszállító gépet, megmentve ezzel 155 ember életét. Az eset médiaszenzáció lett, ám a repülésügyi vizsgálat több szakmai hibára is rámutatott, ami miatt Sully kapitány végül nyugdíjba vonult.",
+  "backdropPath": "/8TqBYPUscAWzSVtOZv8dAp6UKXI.jpg",
+  "posterPath": "/r5hSNWW4jUTyzxXmQaXWFzJ15YR.jpg",
+  "releaseDate": "2016-09-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9883ce3f-26fe-4f2f-b21d-a3ac3157d828",
+      "title": "Sully",
+      "subtitle": null,
+      "timestampString": "00:26:48",
+      "timestampInSeconds": 1608,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #107",
+        "youtubeId": "nil8BrN67hQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nil8BrN67hQ/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1475265113000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "53101d4f-6984-4ef4-a27b-4de90150805c",
+            "name": "Emese"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

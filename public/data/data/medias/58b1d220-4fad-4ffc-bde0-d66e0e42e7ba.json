@@ -1,0 +1,45 @@
+{
+  "id": "58b1d220-4fad-4ffc-bde0-d66e0e42e7ba",
+  "title": "M3GAN",
+  "originalTitle": "M3GAN",
+  "overview": "Gemma - egy játékgyártó cég robotikai mérnöke -, mesterséges intelligencia segítségével kifejleszt egy életszerű babát, amely úgy van programozva, hogy érzelmileg kötődjön frissen árván maradt unokahúgához. De a baba programozása túl jól működik, túlzottan védi új barátját… félelmetes eredménnyel.",
+  "backdropPath": "/qd4EKTuudkws9lW76Dn9C0tnuVA.jpg",
+  "posterPath": "/d9nBoowhjiiYc4FBNtQkPY7c11H.jpg",
+  "releaseDate": "2022-12-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3f12c146-0ba2-46dc-ab7e-2800e850e056",
+      "title": "M3GAN",
+      "subtitle": null,
+      "timestampString": "01:29:50",
+      "timestampInSeconds": 5390,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #248",
+        "youtubeId": "VCD8rEWrtzs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VCD8rEWrtzs/hqdefault.jpg",
+        "durationInMinutes": 221,
+        "releaseDate": 1674626980000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

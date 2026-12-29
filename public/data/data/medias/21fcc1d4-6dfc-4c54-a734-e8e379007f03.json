@@ -1,0 +1,41 @@
+{
+  "id": "21fcc1d4-6dfc-4c54-a734-e8e379007f03",
+  "title": "Katonadolog",
+  "originalTitle": "Dog",
+  "overview": "Briggs, a folyton harc után ácsingózó, hedonista élvezetekben tobzódó ex-katona élete talán legfontosabb küldetésére készül. Útra kell kelnie Luluval, hogy időben odaérjenek az állat bevetésen meghalt gazdájának a temetésére – aki Briggs legjobb barátja is volt.",
+  "backdropPath": "/cGnaZm6EQOJESde3Vv4v53Zk4gN.jpg",
+  "posterPath": "/4NRIDojKsTLvbSZtbCfT5wOsG9p.jpg",
+  "releaseDate": "2022-02-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "81650c4d-5bbe-46a3-acd4-58d7b84c18e4",
+      "title": "Katonadolog",
+      "subtitle": null,
+      "timestampString": "01:00:00",
+      "timestampInSeconds": 3600,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #230",
+        "youtubeId": "RCepaQRbkuA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/RCepaQRbkuA/hqdefault.jpg",
+        "durationInMinutes": 119,
+        "releaseDate": 1648791357000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

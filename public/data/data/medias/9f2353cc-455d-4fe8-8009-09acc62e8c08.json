@@ -1,0 +1,45 @@
+{
+  "id": "9f2353cc-455d-4fe8-8009-09acc62e8c08",
+  "title": "Robbanás a Szuperexpresszen",
+  "originalTitle": "新幹線大爆破",
+  "overview": "Sürgős telefonhívás érkezik a nagysebességű vasúthálózati irányítóközpontba. A telefonáló azt állítja, hogy bombát helyezett el a Tokió felé tartó Hayabusa 60-as vonaton, amely azonnal felrobban, amint a vonat sebessége 100 km/óra alá csökken. A telefonáló 100 milliárd jent követel a bomba hatástalanításáért cserébe. A vasúti dolgozók kétségbeesetten futnak versenyt az idővel, miközben igyekeznek megakadályozni a robbanást. Vajon a Hayabusa 60-as képes lesz elkerülni ezt a katasztrófát?",
+  "backdropPath": "/zHP9pMtYuMZBluNZNBP9i5fX2US.jpg",
+  "posterPath": "/xuztwwofBgk1pIkoHOcezGSVi3d.jpg",
+  "releaseDate": "2025-10-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7418bd79-a637-4cd5-9dbd-1ce61d76c19f",
+      "title": "Robbanás a Szuperexpresszen",
+      "subtitle": null,
+      "timestampString": "03:13:49",
+      "timestampInSeconds": 11629,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #336",
+        "youtubeId": "zpHRhNv6BOA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/zpHRhNv6BOA/hqdefault.jpg",
+        "durationInMinutes": 257,
+        "releaseDate": 1792083609000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

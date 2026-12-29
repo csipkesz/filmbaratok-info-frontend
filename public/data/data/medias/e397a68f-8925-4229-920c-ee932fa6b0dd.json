@@ -1,0 +1,45 @@
+{
+  "id": "e397a68f-8925-4229-920c-ee932fa6b0dd",
+  "title": "Dunkirk",
+  "originalTitle": "Dunkirk",
+  "overview": "A II. világháború egyik legtragikusabb emléke lehetne, ám egy különleges mentőakció története lett belőle. 1940 májusának végén a diadalmasan előretörő német hadsereg bevonult Belgiumba, és a franciaországi Dunkerque közelében a tengerhez szorította a brit és francia katonákat. A legfeljebb 5 kilométeres szakaszon a szövetségesek több mint 300 000 embere szorult össze, és nem volt merre menekülniük. Az angol flottának különleges és váratlan akcióval, hatalmas veszteségek árán mégis sikerült véghezvinni a mentőakciót – és sikerrel juttatta ki a frontvonalból a szabad világ utolsó hadseregét.",
+  "backdropPath": "/pTwF9hLkqAtuOqXMdOyPwz4AgnI.jpg",
+  "posterPath": "/qqe7SdnqKdyuZ4txNo7UzszU8RR.jpg",
+  "releaseDate": "2017-07-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2245d8ac-f5f8-492f-a9af-73cbafbeab27",
+      "title": "Dunkirk",
+      "subtitle": null,
+      "timestampString": "00:39:36",
+      "timestampInSeconds": 2376,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #126",
+        "youtubeId": "oxUIpjJRf-Q",
+        "thumbnailUrl": "https://i.ytimg.com/vi/oxUIpjJRf-Q/hqdefault.jpg",
+        "durationInMinutes": 182,
+        "releaseDate": 1501690310000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

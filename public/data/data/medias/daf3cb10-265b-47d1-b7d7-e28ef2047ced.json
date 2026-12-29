@@ -1,0 +1,45 @@
+{
+  "id": "daf3cb10-265b-47d1-b7d7-e28ef2047ced",
+  "title": "Tőzsdecápák",
+  "originalTitle": "Wall Street",
+  "overview": "Gordon Gekkonak semmi sem drága, semmi sem értékes és csupán egyetlen dolog érdekli: a siker. Egy fiatal, nagyra törő alkalmazottjában felismeri ugyanezt a tulajdonságot és tanítványául fogadja őt. Bud Fox pedig mindent megtenne, hogy elleshesse a győzhetetlennek tűnő tőzsdemágus titkait. Eladja neki a lelkét. És mit kap cserébe? Ő azt hiszi, a boldogságot.",
+  "backdropPath": "/v46Uq29FXcl4huvu1Nh7tJ5qAjZ.jpg",
+  "posterPath": "/4EY1iG437U7jbFZnWz1aDqu7QLX.jpg",
+  "releaseDate": "1987-12-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a570fa74-c733-4865-88af-cd74db38b335",
+      "title": "Tőzsdecápák",
+      "subtitle": null,
+      "timestampString": "03:09:10",
+      "timestampInSeconds": 11350,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #162",
+        "youtubeId": "Pm_3kToMJek",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Pm_3kToMJek/hqdefault.jpg",
+        "durationInMinutes": 231,
+        "releaseDate": 1550070901000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

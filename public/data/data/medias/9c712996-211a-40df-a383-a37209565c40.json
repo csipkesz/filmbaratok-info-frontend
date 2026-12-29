@@ -1,0 +1,45 @@
+{
+  "id": "9c712996-211a-40df-a383-a37209565c40",
+  "title": "Jack Reacher: Nincs visszaút",
+  "originalTitle": "Jack Reacher: Never Go Back",
+  "overview": "Jack Reacher visszatér a maga sajátos igazságszolgáltatási módszereivel. Susan Turner hadnagyot, aki Reacher régi nyomozóegységének jelenlegi vezetője, letartóztatják hazaárulásért. Reachernek semmi sem állhat az útjába, amikor bizonyítani akarja a nő ártatlanságát, és fel akarja tárni az igazságot. Ehhez azonban le kell lepleznie egy nagyszabású kormányszintű összeesküvést, melyben katonák is benne vannak, akiket sorra meggyilkolnak. A nyomozás során Reacher olyan titokra bukkan, amely örökre megváltoztathatja az életét...",
+  "backdropPath": "/ww1eIoywghjoMzRLRIcbJLuKnJH.jpg",
+  "posterPath": "/qc4K22UXninYy4NlIL2AndFJUDF.jpg",
+  "releaseDate": "2016-10-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c8733a2c-6926-4468-8bef-69808c1db273",
+      "title": "Jack Reacher: Nincs visszaút",
+      "subtitle": null,
+      "timestampString": "01:12:35",
+      "timestampInSeconds": 4355,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #109",
+        "youtubeId": "J8Vj2ckmHM4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/J8Vj2ckmHM4/hqdefault.jpg",
+        "durationInMinutes": 132,
+        "releaseDate": 1477582510000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

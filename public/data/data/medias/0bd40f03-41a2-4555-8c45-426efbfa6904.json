@@ -1,0 +1,41 @@
+{
+  "id": "0bd40f03-41a2-4555-8c45-426efbfa6904",
+  "title": "Transformers Egy",
+  "originalTitle": "Transformers One",
+  "overview": "Ez a régóta várt eredettörténet bemutatja, hogyan lettek a TRANSFORMERS univerzum legikonikusabb karakterei, Orion Pax és D-16 bajtársakból esküdt ellenségekké, azaz Optimusz Fővezérré és Megatronná.",
+  "backdropPath": "/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
+  "posterPath": "/9LhZABAKVyyqQmuLw0UPTOmehAI.jpg",
+  "releaseDate": "2024-09-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d7366bf6-ef92-4ee1-8276-1ad68053bc94",
+      "title": "Transformers Egy",
+      "subtitle": null,
+      "timestampString": "01:43:40",
+      "timestampInSeconds": 6220,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #289",
+        "youtubeId": "25swweCqsZY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/25swweCqsZY/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1730401855000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

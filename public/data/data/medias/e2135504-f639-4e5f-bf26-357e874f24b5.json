@@ -1,0 +1,41 @@
+{
+  "id": "e2135504-f639-4e5f-bf26-357e874f24b5",
+  "title": "A nyughatatlan",
+  "originalTitle": "Walk the Line",
+  "overview": "1955-ben vézna gitáros sétált be a Sun lemezstúdió ajtaján. Ez a pillanat kitörölhetetlen nyomott hagyott az amerikai kultúrában. A gitáros akkordjai ritmusosan zötyögtek, mint a tehervonat, hangja pedig mély és sötét volt, akár az éjszaka. Erőt sugárzó, átható tekintetétől és énekétől libabőrős lett az ember. Dalai, melyek a szív fájdalmairól és az életben maradásról regéltek, merészek voltak és húsbavágóak és nem hasonlítottak semmilyen addig hallott dalra. Ezen a napon kezdődött Johnny Cash karrierje és ekkor lépett rá személyisége átalakulásának rögös útjára is.",
+  "backdropPath": "/pMBKzEotLUzk3NuQiyVjZEDlH70.jpg",
+  "posterPath": "/gpvb3vqH93oJEL0Ctstmpc8YrXt.jpg",
+  "releaseDate": "2005-09-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cf2b568b-c24a-4076-94fa-0ada450e60ff",
+      "title": "A nyughatatlan",
+      "subtitle": null,
+      "timestampString": "02:27:46",
+      "timestampInSeconds": 8866,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #71",
+        "youtubeId": "K9mj59Uot1I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/K9mj59Uot1I/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1428520974000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "45ecec34-49f5-4b83-a8ec-a77b7e094105",
+  "title": "Űrdongó",
+  "originalTitle": "Bumblebee",
+  "overview": "1987-ben ŰrDongó egy kaliforniai tengerparti kisváros roncstelepén rejtőzik el. Charlie éppen 18 éves lesz, és keresi a helyét a világban. Ő talál rá az ütött-kopott, lerobbant járgányra. Amikor életre kelti, hamar ráébred, hogy ez az autó nem csak egy közönséges Volkswagen Bogár...",
+  "backdropPath": "/17nDJQsGVim6oows2TlN98UacbO.jpg",
+  "posterPath": "/dRabXQP2mhEpEkPak0VxVtLVpfG.jpg",
+  "releaseDate": "2018-11-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0269da26-7ad8-4d22-83ad-5bb6614c20d0",
+      "title": "Űrdongó",
+      "subtitle": null,
+      "timestampString": "01:15:30",
+      "timestampInSeconds": 4530,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #158",
+        "youtubeId": "0hDBNbfAMGU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/0hDBNbfAMGU/hqdefault.jpg",
+        "durationInMinutes": 112,
+        "releaseDate": 1545678001000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          }
+        ]
+      }
+    }
+  ]
+}

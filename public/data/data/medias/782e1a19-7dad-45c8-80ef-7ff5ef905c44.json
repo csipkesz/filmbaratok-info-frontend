@@ -1,0 +1,41 @@
+{
+  "id": "782e1a19-7dad-45c8-80ef-7ff5ef905c44",
+  "title": "A bérgyilkos, aki nem is volt",
+  "originalTitle": "Hit Man",
+  "overview": "Egy jámbor professzor, aki felcsap kamubérgyilkosnak a rendőrség megbízásából, óriási slamasztikába kerül, amikor belebolondul egy ügyfelébe.",
+  "backdropPath": "/nv6F6tz7r61DUhE7zgHwLJFcTYp.jpg",
+  "posterPath": "/3gCmNyckhEhR2CvCFzp4TvlHhmJ.jpg",
+  "releaseDate": "2024-05-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4aa1c172-d359-4d75-b110-3541bad6a732",
+      "title": "A bérgyilkos, aki nem is volt",
+      "subtitle": null,
+      "timestampString": "01:46:10",
+      "timestampInSeconds": 6370,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #281",
+        "youtubeId": "ov4eiYi-ekw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ov4eiYi-ekw/hqdefault.jpg",
+        "durationInMinutes": 248,
+        "releaseDate": 1719661725000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

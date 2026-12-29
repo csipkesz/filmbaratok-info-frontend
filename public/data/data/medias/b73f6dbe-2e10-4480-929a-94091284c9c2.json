@@ -1,0 +1,41 @@
+{
+  "id": "b73f6dbe-2e10-4480-929a-94091284c9c2",
+  "title": "Bukós szakasz",
+  "originalTitle": "CHiPs",
+  "overview": "Kaliforniában mindig süt a nap. Valamint lopják az autókat, akadályozzák a mentősöket, míg mások túl gyorsan száguldoznak vagy lerobbannak a sztrádán, esetleg eltévednek, elvesznek, elrabolják őket… De azért van a sztrádarendőrség, hogy ilyen esetekben a helyszínre siessen. És azért van a sztrádarendőrség két leggyorsabb, legtöbbet dumáló, legbalhésabb motoros zsaruja, hogy mindig először érkezzen a helyszínre, és szükség szerint bevesse magát: szereljen, szeressen, üldözzön és nyomozzon…",
+  "backdropPath": "/nz88EJ2iL1h6K9mpji9RlhYnlWc.jpg",
+  "posterPath": "/8oBoYDNyi9BBJiRNt0zBieqCFJx.jpg",
+  "releaseDate": "2017-03-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d1007053-576a-443e-8b19-5ff7c6dd3bca",
+      "title": "Bukós szakasz",
+      "subtitle": null,
+      "timestampString": "02:25:40",
+      "timestampInSeconds": 8740,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #118",
+        "youtubeId": "tsYYwq3fdTw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tsYYwq3fdTw/hqdefault.jpg",
+        "durationInMinutes": 239,
+        "releaseDate": 1490634596000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

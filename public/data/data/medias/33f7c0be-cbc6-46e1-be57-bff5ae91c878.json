@@ -1,0 +1,45 @@
+{
+  "id": "33f7c0be-cbc6-46e1-be57-bff5ae91c878",
+  "title": "Dune: Második rész",
+  "originalTitle": "Dune: Part Two",
+  "overview": "Paul Atreides  egyesül a fremenekkel, miközben bosszút áll a családját elpusztító összeesküvők ellen. Paul választás előtt áll, Chani - élete szerelme - és az ismert univerzum sorsa között, és megpróbálja megakadályozni a szörnyű jövőt, amelyet csak ő láthat előre.",
+  "backdropPath": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+  "posterPath": "/md6VWaPq3uE5Ghw78BPabtjKFtK.jpg",
+  "releaseDate": "2024-02-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "83a5c8cf-1441-49c4-aa13-09fda19a1f80",
+      "title": "Dűne 2 [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "02:59:54",
+      "timestampInSeconds": 10794,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #274",
+        "youtubeId": "U5btDyv5pPk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/U5btDyv5pPk/hqdefault.jpg",
+        "durationInMinutes": 285,
+        "releaseDate": 1710534459000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

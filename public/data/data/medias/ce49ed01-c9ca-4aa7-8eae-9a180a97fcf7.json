@@ -1,0 +1,45 @@
+{
+  "id": "ce49ed01-c9ca-4aa7-8eae-9a180a97fcf7",
+  "title": "A csapda",
+  "originalTitle": "Trap",
+  "overview": "Egy apa koncertre viszi a kamaszlányát. A lánynak örök emlék, az apának néhány kellemes óra a gyerekével. Ennyi az egész? Egyáltalán nem. A stadionban ugyanis ott van a Hentes, a régóta keresett, mindig a zsaruk előtt járó, őrült sorozatgyilkos. Az FBI is tud róla. Körülvették az épületet, mindent bekameráztak, és feltett szándékuk, hogy senki sem távozhat alapos ellenőrzés nélkül. A csapda bezárult. A Hentes benne van. Néhány tízezer kamaszlánnyal meg a szüleikkel összezárva.",
+  "backdropPath": "/dCgrFY6uTqhEpyhe8MzP1oExyLt.jpg",
+  "posterPath": "/skkAoqhVY1vd0C6iUJHwMtGZJnF.jpg",
+  "releaseDate": "2024-07-31T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8406f12f-65d5-43f2-835c-dbd951c8b5ce",
+      "title": "A csapda [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "03:02:30",
+      "timestampInSeconds": 10950,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #284",
+        "youtubeId": "dLG-a7fBRaY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/dLG-a7fBRaY/hqdefault.jpg",
+        "durationInMinutes": 239,
+        "releaseDate": 1723568433000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

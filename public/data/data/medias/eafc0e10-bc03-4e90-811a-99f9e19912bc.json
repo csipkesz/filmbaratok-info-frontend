@@ -1,0 +1,45 @@
+{
+  "id": "eafc0e10-bc03-4e90-811a-99f9e19912bc",
+  "title": "Az aszfalt királyai",
+  "originalTitle": "Ford v Ferrari",
+  "overview": "Carroll Shelby és a vakmerő, brit születésű autóversenyző, Ken Miles együtt küzdenek meg a vállalati beavatkozással, a fizika törvényeivel és saját démonjaikkal, hogy megépíthessenek egy forradalmi versenyautót a Ford Motor Company részére, amivel legyőzhetik Enzo Ferrari autóit az 1966-os Le Mans-i 24 órás versenyen.",
+  "backdropPath": "/2vq5GTJOahE03mNYZGxIynlHcWr.jpg",
+  "posterPath": "/znHiuP6otmLPkrtsFG5ImTcOP9E.jpg",
+  "releaseDate": "2019-11-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "03ff67fb-dece-4eb8-bcec-8c4184cc6a3b",
+      "title": "Az aszfalt királyai",
+      "subtitle": null,
+      "timestampString": "01:40:28",
+      "timestampInSeconds": 6028,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #179",
+        "youtubeId": "xquBnjUaMAg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/xquBnjUaMAg/hqdefault.jpg",
+        "durationInMinutes": 206,
+        "releaseDate": 1574800160000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

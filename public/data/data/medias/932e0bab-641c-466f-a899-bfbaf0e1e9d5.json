@@ -1,0 +1,45 @@
+{
+  "id": "932e0bab-641c-466f-a899-bfbaf0e1e9d5",
+  "title": "A leleplezés napja",
+  "originalTitle": "Disclosure Day",
+  "overview": "Te hogy éreznéd magad, ha kiderülne, hogy nem vagyunk egyedül az univerzumban? Ha megtudnád, hogy nem vagyunk egyedül, ha valaki megmutatná, bebizonyítaná neked, az megrémítene? Nyáron az igazság feltárul hétmilliárd embernek. Közeledik… A leleplezés napja.",
+  "backdropPath": "/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
+  "posterPath": "/d7HowAWxG2TOPCkbIjk9gmHz7oC.jpg",
+  "releaseDate": "2026-06-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "153b8cf8-d7e8-4916-9491-3a4e9d21a28a",
+      "title": "A leleplezés napja [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "02:54:04",
+      "timestampInSeconds": 10444,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #329",
+        "youtubeId": "mMxJ3JAYZY4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/mMxJ3JAYZY4/hqdefault.jpg",
+        "durationInMinutes": 212,
+        "releaseDate": 1782846925000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

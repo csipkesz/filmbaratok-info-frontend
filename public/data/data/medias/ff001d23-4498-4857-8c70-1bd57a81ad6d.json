@@ -1,0 +1,41 @@
+{
+  "id": "ff001d23-4498-4857-8c70-1bd57a81ad6d",
+  "title": "Saló, avagy a Sodoma 120 napja",
+  "originalTitle": "Salò o le 120 giornate di Sodoma",
+  "overview": "Az utolsó Pasolini-film De Sade márki nyomán: négy fasiszta egy villában a legváltozatosabb szexuális kínzásoknak veti alá a foglyokat. \"A Saloval mindazokhoz fordulok, akik hozzám hasonlóan gyűlölik a Hatalmat, azért, amit az emberi testtel művel: dologgá aljasítja, s ezáltal az embert megfosztja a személyiségétől... Én különös hévvel gyűlölöm azt a hatalmat, amelytől most, 1975-ben szenvedek. Ez a hatalom olyan rettenetes eszközökkel manipulálja a testet, hogy még Hitlertől sincs mit irigyelnie: ...új, elidegenített és hazug értékrendet hirdet, a fogyasztó társadalom értékeit. Ma az megy végbe éppen, amit Marx az élő, valódi, korábbi kultúrák megsemmisítésének nevezett...\" (Pasolini)",
+  "backdropPath": "/agwkvkJTJrpRlheTn1Qe1qEgJh4.jpg",
+  "posterPath": "/8AuLm4bh6R86zwoHrFeHhX1hGG1.jpg",
+  "releaseDate": "1976-01-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "53943869-1e13-4959-89fc-c7eb118073f1",
+      "title": "Saló, avagy a Sodoma 120 napja",
+      "subtitle": null,
+      "timestampString": "02:06:24",
+      "timestampInSeconds": 7584,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #35",
+        "youtubeId": "iZP3HzNbpJk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/iZP3HzNbpJk/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1378351959000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

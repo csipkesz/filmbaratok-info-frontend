@@ -1,0 +1,49 @@
+{
+  "id": "3963a31d-1190-4427-9925-e25b8458c6f8",
+  "title": "Tőrbe ejtve - Az üveghagyma",
+  "originalTitle": "Glass Onion: A Knives Out Mystery",
+  "overview": "Benoit Blanc, a világhírű nyomozó Görögországba utazik, hogy felgöngyölítsen egy új rejtélyt, melyben egy milliárdos és az ő eklektikus baráti társasága szerepelnek.",
+  "backdropPath": "/dKqa850uvbNSCaQCV4Im1XlzEtQ.jpg",
+  "posterPath": "/1NnNIFy9vnqnRXfLXMsWQmbCkRM.jpg",
+  "releaseDate": "2022-11-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b56dccf8-01ef-4e7e-9bb5-c1bf3ec9e3d5",
+      "title": "Tőrbe ejtve - Az üveghagyma",
+      "subtitle": null,
+      "timestampString": "01:20:00",
+      "timestampInSeconds": 4800,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #247 (Évösszegző 2022)",
+        "youtubeId": "ObVMCxbxAMk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ObVMCxbxAMk/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1672944369000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

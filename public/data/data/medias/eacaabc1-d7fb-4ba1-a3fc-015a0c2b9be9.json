@@ -1,0 +1,45 @@
+{
+  "id": "eacaabc1-d7fb-4ba1-a3fc-015a0c2b9be9",
+  "title": "Jó srácok",
+  "originalTitle": "Good Boys",
+  "overview": "Mennyire alakulhat rosszul egy nap? Amikor meghívják élete első csókbulijába, a 12 éves Max bepánikol, mert nem tudja, hogy kell csókolózni. Valami útmutatásra szomjazva Max és a legjobb barátai, Thor és Lucas úgy döntenek, hogy bevetik Max apjának drónját – amihez Maxnek tilos hozzányúlnia –, és kilesik a szomszédban smároló tinédzser párt. Ám amikor a dolog bődületesen rosszra fordul, a drón tönkre megy, márpedig muszáj kicserélni, mielőtt Max apja hazaér a munkából. A srácok kétségbeesésükben ellógnak a suliból, és belevágnak eposzba illően gigászian rossz döntésekkel tarkított odüsszeiájukba, melyben véletlenül ellopott drogtól kezdve paintball csatán át a zsaruk és félelmetes tinilányok elől való menekülésig van minden, ami egy ilyen fergeteges vígjátékhoz kell.",
+  "backdropPath": "/lZbpGWA1P8k7P6MJXdMDDDS01z9.jpg",
+  "posterPath": "/raIeazaIVq7jbLhTRk1KPQHyfAN.jpg",
+  "releaseDate": "2019-08-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d66dd0aa-63fd-4bfd-b952-88e8aea440d0",
+      "title": "Jó srácok",
+      "subtitle": null,
+      "timestampString": "01:13:12",
+      "timestampInSeconds": 4392,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #174",
+        "youtubeId": "SKngLJZbCLc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SKngLJZbCLc/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1567606261000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "418e4f7d-0498-4397-9887-dbfa8a8838cf",
+  "title": "Novokain",
+  "originalTitle": "Novocaine",
+  "overview": "Amikor álmai nőjét elrabolják, a teljesen átlagos Nate azt az adottságát, hogy nem érez fájdalmat, váratlan szupererővé változtatja, hogy visszaszerezze a lányt.",
+  "backdropPath": "/lyBH2mFFU6qrHwD5QKotL2JnEb6.jpg",
+  "posterPath": "/rL983BHneFLqvimvuQX1soOCSKZ.jpg",
+  "releaseDate": "2025-03-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "02e1a401-e02e-4360-8829-1652e134c475",
+      "title": "Novokain",
+      "subtitle": null,
+      "timestampString": "01:15:50",
+      "timestampInSeconds": 4550,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #302",
+        "youtubeId": "3K4xdZiHI_w",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3K4xdZiHI_w/hqdefault.jpg",
+        "durationInMinutes": 235,
+        "releaseDate": 1747414746000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

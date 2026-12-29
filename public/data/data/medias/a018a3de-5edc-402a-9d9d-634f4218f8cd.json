@@ -1,0 +1,45 @@
+{
+  "id": "a018a3de-5edc-402a-9d9d-634f4218f8cd",
+  "title": "Argentina, 1985",
+  "originalTitle": "Argentina 1985",
+  "overview": "Egy ügyvédekből álló csapat az 1980-as években Argentína véres katonai diktatúrájának vezetőivel veszi fel a harcot az esélytelenek ellen, és versenyt fut az idővel.",
+  "backdropPath": "/gh1Rghpf3BIISHSAw9GsObG4TN3.jpg",
+  "posterPath": "/yYPTNDdfsUqKfn9sascbzHCIP1z.jpg",
+  "releaseDate": "2022-09-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "78f0a19c-5448-47c4-a98b-5fd7749f0e26",
+      "title": "Argentina, 1985",
+      "subtitle": null,
+      "timestampString": "02:49:57",
+      "timestampInSeconds": 10197,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #243",
+        "youtubeId": "gCWkf0UnSwY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gCWkf0UnSwY/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1668706204000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

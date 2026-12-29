@@ -1,0 +1,41 @@
+{
+  "id": "c3481234-0800-4dce-8637-9918ae11c959",
+  "title": "Elcserélt életek",
+  "originalTitle": "Changeling",
+  "overview": "1928 márciusának egyik szombat reggelén, Los Angelesben Christine Collins elbúcsúzik a kilencéves kisfiától, akit egyedül nevel, azután munkába megy. Este, amikor hazaér, a legszörnyűbb rémálma válik valóra: a kis Walternek nyoma veszett. Öt hónappal később a rendőrség bejelenti, hogy a kisfiú előkerült, és a nyomozást lezárták. Holott csak rábeszélték az asszonyt, hogy vigyen haza egy kisfiút, akiről pedig tudta, hogy nem az ő fia. Amikor Christine megpróbálja elérni a hatóságoknál, hogy folytassák a nyomozást, valóságos rágalomhadjárat indul ellene. Egyedül Briegleb tiszteletes személyében talál segítségre.",
+  "backdropPath": "/yWs9QUP2kamsnfdV4cloxLM5RUw.jpg",
+  "posterPath": "/me3IobrdVusgJFJC2HWbf2Ii9qr.jpg",
+  "releaseDate": "2008-10-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4eee88de-b67b-463a-aede-c44dcbebaffd",
+      "title": "Elcserélt életek",
+      "subtitle": null,
+      "timestampString": "01:45:57",
+      "timestampInSeconds": 6357,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #50",
+        "youtubeId": "3fU-zjKUKtc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3fU-zjKUKtc/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1399567403000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cca222be-f85e-416a-b8d7-5a1fafb9ea73",
+  "title": "Új világrend",
+  "originalTitle": "Nuevo orden",
+  "overview": "Egy felsőosztálybeli mexikói pár fényűző esküvője tragikus fordulatot vesz, amikor a társadalom peremén élők fellázadnak és kirobban a polgárháború. A menyasszony a zavargások által sújtott főváros legszegényebb negyedeibe is elmerészkedik, hogy próbálja menteni vagyonos családja és a kiszolgálószemélyzet életét. A közeli jövőben játszódó Új világrend meghökkentő disztópia a ma ismert politikai rendszer összeomlásáról.",
+  "backdropPath": "/rCQp2lOfGeiUnXxRk3B3FEq59rC.jpg",
+  "posterPath": "/aYZiusroHCoczOCBjXPLDFhQOyA.jpg",
+  "releaseDate": "2020-10-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "aa89c2cd-a37c-4586-81ff-70cacab3e30e",
+      "title": "Új világrend",
+      "subtitle": null,
+      "timestampString": "01:55:38",
+      "timestampInSeconds": 6938,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #214",
+        "youtubeId": "aARrCL30caA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aARrCL30caA/hqdefault.jpg",
+        "durationInMinutes": 264,
+        "releaseDate": 1625845165000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

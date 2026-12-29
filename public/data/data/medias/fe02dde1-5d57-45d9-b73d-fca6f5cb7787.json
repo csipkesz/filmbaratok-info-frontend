@@ -1,0 +1,45 @@
+{
+  "id": "fe02dde1-5d57-45d9-b73d-fca6f5cb7787",
+  "title": "A Madagaszkár pingvinjei",
+  "originalTitle": "The Penguins of Madagascar",
+  "overview": "A szuperkémek nem az égből pottyannak, hanem a tojásból bújnak elő. Íme, a nemzetközi kémvilág legtitkosabb, legizgalmasabb és legviccesebb madarai: Kapitány, Kowalski, Rico és Közlegény. A győzhetetlen csapat ezúttal rendkívüli kaland felé totyog: Dr. Octavius Vízagy világuralomra törő főgonosz keze egyre messzebbre ér el - talán mert nyolc van neki. A pingvinek kénytelenek egyesíti erőiket egy földalatti szervezettel, az Északi Széllel, hogy együtt szálljanak harcba a közös ellenség ellen.\n\nA két cég munkamódszerei meglehetősen különböznek, de ha le akarják győzni ravasz ellenségüket, akkor mégis vállt vállnak, szárnyat szügynek vetve kell harcolniuk. Különben a világ furcsa változásokon mehet keresztül.",
+  "backdropPath": "/tdDRR3qnwwicr2DJbaaF8CDW168.jpg",
+  "posterPath": "/2NSvLm0M4X8J4yf7RgeXTAzZJ5Q.jpg",
+  "releaseDate": "2008-11-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "08d0e020-be34-422b-a9a0-7ed24ac914af",
+      "title": "A Madagaszkár pingvinjei",
+      "subtitle": null,
+      "timestampString": "01:51:49",
+      "timestampInSeconds": 6709,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #63",
+        "youtubeId": "PgKECs1kHoY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/PgKECs1kHoY/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1418847403000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

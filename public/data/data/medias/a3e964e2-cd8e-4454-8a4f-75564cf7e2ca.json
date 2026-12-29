@@ -1,0 +1,45 @@
+{
+  "id": "a3e964e2-cd8e-4454-8a4f-75564cf7e2ca",
+  "title": "A hullám",
+  "originalTitle": "Die Welle",
+  "overview": "Egy átlagos gimnázium, egy átlagos osztály, itt a közelben, napjainkban. Egy projekthét keretében az osztálynak az autokrácia témáját kell feldolgoznia. Tanáruk, Rainer Wenger úgy dönt, hogy valami teljességgel szokatlan, az átlagostól eltérő dolgot csinál a projektből. Különös kísérletbe kezd az osztállyal: azt akarja, hogy saját bőrükön tapasztalják meg az autokráciát - csak néhány napig. Azonban ami első pillantásra új kezdetnek, újfajta szolidaritásnak és egyenlőségnek tűnik, szédületes gyorsasággal riasztó jelenségeket hoz felszínre. A csoport nyomást gyakorol a kívülállókra, egyes csoporttagok erőszakossá válnak, és van, akinek teljesen átalakul a személyisége. A Hullám - így nevezi magát a mozgalom - tagjai szeretnék átvenni az uralmat az iskola, sőt az egész város felett. Egyszóval: Wenger kísérlete \"kiválóan\" sikerül. És a tanár túlságosan későn parancsol megállj!-t. Megvalósul a fordított pedagógiai rémálom: mindenki engedelmeskedik!",
+  "backdropPath": "/bxQT6xCjejpGtgKl0QH8WUtrs33.jpg",
+  "posterPath": "/ycghSbjyf1MN9N4B9f3GriOYmxV.jpg",
+  "releaseDate": "2008-03-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "85d0cc23-066d-46f1-81e9-670ba11a7992",
+      "title": "A hullám",
+      "subtitle": null,
+      "timestampString": "03:07:55",
+      "timestampInSeconds": 11275,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #259",
+        "youtubeId": "pSiJphe8S5U",
+        "thumbnailUrl": "https://i.ytimg.com/vi/pSiJphe8S5U/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1690581661000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

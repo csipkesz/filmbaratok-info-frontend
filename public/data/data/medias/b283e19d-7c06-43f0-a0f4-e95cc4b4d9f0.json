@@ -1,0 +1,45 @@
+{
+  "id": "b283e19d-7c06-43f0-a0f4-e95cc4b4d9f0",
+  "title": "21 Bridges",
+  "originalTitle": "21 Bridges",
+  "overview": "Manhattan szigetén nyolc rendőrt holtan találnak. A New York-i rendőrség nyomozója a helyszínre érve blokádot rendel el, hogy a gyilkosoknak esélye se legyen elhagyni a szigetet. A Manhattan-be vezető hidakat eltorlaszolják, az alagutakat lezárják, a metrókat elterelik. A hajtóvadászat során egyre sötétebb titkokra derül fény, ami nem várt események sorát indítja el. A kialakuló káoszban, a nyomozó már maga sem tudja ki az, akit üldöz, és ki az, aki őt üldözi…",
+  "backdropPath": "/mH6KiDAhy6JZSmPzYBbvUvP207k.jpg",
+  "posterPath": "/fQojZDLd7zVjmGOTl2WtyHFKg7q.jpg",
+  "releaseDate": "2019-10-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "43a22b3b-49ee-4b26-a304-71040f3bef9f",
+      "title": "21 Bridges",
+      "subtitle": null,
+      "timestampString": "03:21:36",
+      "timestampInSeconds": 12096,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #202",
+        "youtubeId": "E2b82odyb3w",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E2b82odyb3w/hqdefault.jpg",
+        "durationInMinutes": 223,
+        "releaseDate": 1608135119000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

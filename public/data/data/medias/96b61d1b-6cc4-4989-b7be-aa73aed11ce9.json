@@ -1,0 +1,45 @@
+{
+  "id": "96b61d1b-6cc4-4989-b7be-aa73aed11ce9",
+  "title": "Képzeletbeli",
+  "originalTitle": "Imaginary",
+  "overview": "Amikor Jessica a családjával visszaköltözik gyermekkori otthonába, legfiatalabb mostohalánya, Alice kísérteties kötődést alakít ki egy Chauncey nevű plüss medvével, akit az alagsorban talál. Alice nyugtalanító játékba kezd Chauncey-val, ami egyre baljósabb és veszélyesebb lesz. Ahogy Alice viselkedése is egyre aggasztóbbá válik, Jessica ráébred, hogy Chauncey sokkal több, mint a kitömött játékmaci, akinek hitte.",
+  "backdropPath": "/TGsfNWkASegCfAn6ED1b08a9O6.jpg",
+  "posterPath": "/oyxAtmNtpxLZjpFfQUlUOtGoK3R.jpg",
+  "releaseDate": "2024-03-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3e745c49-9493-4615-a790-84498a54bfb9",
+      "title": "Képzeletbeli",
+      "subtitle": null,
+      "timestampString": "01:43:40",
+      "timestampInSeconds": 6220,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #274",
+        "youtubeId": "U5btDyv5pPk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/U5btDyv5pPk/hqdefault.jpg",
+        "durationInMinutes": 285,
+        "releaseDate": 1710534459000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

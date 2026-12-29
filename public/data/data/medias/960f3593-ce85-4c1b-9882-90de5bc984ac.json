@@ -1,0 +1,41 @@
+{
+  "id": "960f3593-ce85-4c1b-9882-90de5bc984ac",
+  "title": "Előre",
+  "originalTitle": "Onward",
+  "overview": "Ian és Barley, két tizenéves elf testvér apa nélkül nőtt fel. A lúzer, önbizalomhiányban szenvedő kisebbiknek a 16. születésnapján előkerül az a varázsbot, amit az apjuk hagyott rájuk, és aminek a segítségével visszahozhatnák őt 24 órára. Ám a varázslat nem egészen úgy sikerül, ahogy kellene, és a két tini egy rozoga furgonon elindul, hogy bejárják a mágikus világot, amiről azt hitték, már rég eltűnt. Amikor az anyjuk rájön, hogy a fiai leléptek, egy különc kívülállóval elindul megkeresni őket.",
+  "backdropPath": "/bcT8CaBIj086WVD7K529h78eujb.jpg",
+  "posterPath": "/k4g2iBKe6EyTt5yZmyGr8zcaB6Z.jpg",
+  "releaseDate": "2020-02-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4323f63d-fbf9-44de-810f-a5a8dd804f0c",
+      "title": "Előre",
+      "subtitle": null,
+      "timestampString": "01:48:50",
+      "timestampInSeconds": 6530,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #186",
+        "youtubeId": "LvzEUgrbuec",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LvzEUgrbuec/hqdefault.jpg",
+        "durationInMinutes": 214,
+        "releaseDate": 1584373994000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

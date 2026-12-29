@@ -1,0 +1,45 @@
+{
+  "id": "eefc6d62-077c-4ac0-bb28-b31149ba1d3d",
+  "title": "Halálsoron",
+  "originalTitle": "The Green Mile",
+  "overview": "Paul Edgecomb börtönőrként szolgál a Cold Mountain fegyház siralomházában a múlt század harmincas éveiben. Az E blokkban halálraítéltek várják, hogy végig menjenek a halálsoron - a folyosón, amely a villamosszékhez vezet. Edgecomb úgy gondolja, már semmilyen meglepetés sem érheti. Ám minden megváltozik, amikor új rab érkezik az E blokkba. Az óriás termetű fekete férfit, John Coffeyt az esküdtszék két fehér gyermek meggyilkolásáért ítélte halálra. A férfi azonban egyáltalán nem tűnik gyilkosnak, sőt, egészen különös képességekkel rendelkezik.",
+  "backdropPath": "/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
+  "posterPath": "/bYVylUcUSqfYrF4bjsNZWVLw3Ub.jpg",
+  "releaseDate": "1999-12-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "813509b5-96ad-44af-a6aa-5ec0a7f2ba8f",
+      "title": "Halálsoron",
+      "subtitle": null,
+      "timestampString": "02:56:30",
+      "timestampInSeconds": 10590,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #212",
+        "youtubeId": "mV_Pe_oXmww",
+        "thumbnailUrl": "https://i.ytimg.com/vi/mV_Pe_oXmww/hqdefault.jpg",
+        "durationInMinutes": 226,
+        "releaseDate": 1622736018000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

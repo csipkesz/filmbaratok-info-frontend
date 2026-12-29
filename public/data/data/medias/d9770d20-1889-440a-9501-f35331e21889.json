@@ -1,0 +1,79 @@
+{
+  "id": "d9770d20-1889-440a-9501-f35331e21889",
+  "title": "Anyám!",
+  "originalTitle": "mother!",
+  "overview": "Az idősödő költő és fiatal felesége egy nagy viktoriánus házban élnek vidéken. Egy nap egy idegen és felesége beköltöznek a házba, megzavarva a pár nyugodt életét...",
+  "backdropPath": "/2wS8pMZgvzq7kaZb5LHX54poQnA.jpg",
+  "posterPath": "/kvRjnFeU55JP2lpnwRO2yAgCf0L.jpg",
+  "releaseDate": "2017-09-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a198f885-0f66-4a2d-aeb0-82b31b72bb52",
+      "title": "Anyám!",
+      "subtitle": null,
+      "timestampString": "03:02:10",
+      "timestampInSeconds": 10930,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #131",
+        "youtubeId": "QymLKg2wvV4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/QymLKg2wvV4/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1509033085000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f75733e0-87d6-4283-829c-70410714778e",
+      "title": "Anyám! [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "03:17:50",
+      "timestampInSeconds": 11870,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #131",
+        "youtubeId": "QymLKg2wvV4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/QymLKg2wvV4/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1509033085000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

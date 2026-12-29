@@ -1,0 +1,45 @@
+{
+  "id": "6145df3d-6550-4c7d-8dc6-cb98753caf70",
+  "title": "Az ajándék",
+  "originalTitle": "The Gift",
+  "overview": "A fiatalság boldogság. Simon és Robyn nemrég házasodtak, most költöznek be szép új házukba, és már egy gyerekszobát is berendeznek. Azután találkoznak a férfi régi osztálytársával, akit az iskolában mindenki Gordónak csúfolt. Gordo látszólag már nem haragszik. Sőt, nagyon barátságos. Egyre többször látogatja meg az ifjú párt, egyre több ajándékot hoz. És egyre furcsábban viselkedik. Simon és Gordo nem voltak barátok. Egy húsz évvel ezelőtti borzasztó titok köti össze, és nem ereszti őket. Robyn nyomozni kezd: először az új ismerős, azután a férje után és olyasmire talál rá, amiről álmodni sem mert volna.",
+  "backdropPath": "/xjcDbk4qPWtGQPx5Z0cMu4kqlWM.jpg",
+  "posterPath": "/705BuvH6DxefGhcQHkOsKbHmjrS.jpg",
+  "releaseDate": "2015-07-31T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "aa829217-9aaf-4b85-9b59-16acc4f03d87",
+      "title": "Az ajándék",
+      "subtitle": null,
+      "timestampString": "01:04:46",
+      "timestampInSeconds": 3886,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #80",
+        "youtubeId": "z4DzygJMKgc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z4DzygJMKgc/hqdefault.jpg",
+        "durationInMinutes": 227,
+        "releaseDate": 1440780590000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

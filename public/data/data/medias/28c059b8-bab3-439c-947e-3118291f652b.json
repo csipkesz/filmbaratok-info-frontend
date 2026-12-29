@@ -1,0 +1,45 @@
+{
+  "id": "28c059b8-bab3-439c-947e-3118291f652b",
+  "title": "A szent hegy",
+  "originalTitle": "La montaña sagrada",
+  "overview": "",
+  "backdropPath": "/35uGiE6AFbZBUCqcYGPANLuuoMn.jpg",
+  "posterPath": "/pJcn7ChZBP1h6w97gprxg0h7lGQ.jpg",
+  "releaseDate": "1973-11-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f4e23441-5865-40f0-80cc-d5f7fd914633",
+      "title": "A szent hegy",
+      "subtitle": null,
+      "timestampString": "02:31:30",
+      "timestampInSeconds": 9090,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #157",
+        "youtubeId": "IAfkWR4qRU4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IAfkWR4qRU4/hqdefault.jpg",
+        "durationInMinutes": 222,
+        "releaseDate": 1545146746000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

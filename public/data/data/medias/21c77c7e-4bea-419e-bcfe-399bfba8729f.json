@@ -1,0 +1,41 @@
+{
+  "id": "21c77c7e-4bea-419e-bcfe-399bfba8729f",
+  "title": "És mi van Tomival?",
+  "originalTitle": "És mi van Tomival?",
+  "overview": "A pánikbetegség, a mozgáskorlátozott emberek élete és a modernkori rabszolgatartás után ismét érzékeny témát dolgoz fel Till Attila. Az És mi van Tomival? főhőse korábban alkoholista volt, a film pedig a szenvedélybetegségről való leszokás küzdelméről szól.",
+  "backdropPath": "/p6E5nPJVfUXQEyXcmBVEYo1LZx5.jpg",
+  "posterPath": "/jnzljsGIGgk0yvSKXv7XAiytAPQ.jpg",
+  "releaseDate": "2024-10-31T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0a83712e-997b-4e13-855c-54f7a55ed6de",
+      "title": "És mi van Tomival?",
+      "subtitle": null,
+      "timestampString": "01:10:15",
+      "timestampInSeconds": 4215,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #290",
+        "youtubeId": "SsQxsH7PCqY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SsQxsH7PCqY/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1731829298000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

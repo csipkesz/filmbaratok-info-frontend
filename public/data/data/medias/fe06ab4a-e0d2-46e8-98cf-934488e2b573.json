@@ -1,0 +1,41 @@
+{
+  "id": "fe06ab4a-e0d2-46e8-98cf-934488e2b573",
+  "title": "T-Men",
+  "originalTitle": "T-Men",
+  "overview": "",
+  "backdropPath": "/mAQ0hJfI7Q1UPHhEqIRIAXwSpZM.jpg",
+  "posterPath": "/gmFklBSJdi38WDjJUq0mXRXe2qt.jpg",
+  "releaseDate": "1947-12-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c24adc65-75ba-4d80-8118-724fb89b0245",
+      "title": "T-Men",
+      "subtitle": null,
+      "timestampString": "01:56:48",
+      "timestampInSeconds": 7008,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #92",
+        "youtubeId": "TLrrzuetTk0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/TLrrzuetTk0/hqdefault.jpg",
+        "durationInMinutes": 156,
+        "releaseDate": 1455295114000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

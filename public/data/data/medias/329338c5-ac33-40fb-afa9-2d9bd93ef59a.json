@@ -1,0 +1,28 @@
+{
+  "id": "329338c5-ac33-40fb-afa9-2d9bd93ef59a",
+  "title": "The amazing Bulk",
+  "originalTitle": "The Amazing Bulk",
+  "overview": "",
+  "backdropPath": "/uAfGMZr15MIfDSYZOKWeBmOLmMj.jpg",
+  "posterPath": "/mClp6KhHY42iDQIC5Spha8ozbvr.jpg",
+  "releaseDate": "2012-04-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f902806a-8c2d-443b-908d-68c5e5cdeca8",
+      "title": "The amazing Bulk",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "AUDIO_COMMENTARY",
+        "title": "Filmbarátok Audiokommentár: The amazing Bulk",
+        "youtubeId": "kAMhJbYph4c",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kAMhJbYph4c/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1631376035000,
+        "participants": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "47d574fe-5a12-4385-858c-5b9f95269a33",
+  "title": "Predator - A ragadozó (2018)",
+  "originalTitle": "The Predator",
+  "overview": "Az univerzum legveszedelmesebb ragadozói más fajok DNS-ét használva genetikailag módosították magukat, így most erősebbek, okosabbak és halálosabbak, mint bármikor. Mikor egy kisfiú tudtán kívül a Földre vonzza őket, csupán egy exkatonákból álló szedett-vedett csapat és egy morózus technikatanárnő állhat az emberiség pusztulásának útjába.",
+  "backdropPath": "/b96OdaJce7Zu70NYe8vmlfOQUUN.jpg",
+  "posterPath": "/mXtD5ZrTCFxP9vmlI0Nw0o77K9g.jpg",
+  "releaseDate": "2018-09-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7c7ca758-0257-4cef-a725-7ab7c47a36a8",
+      "title": "Predator - A ragadozó (2018)",
+      "subtitle": null,
+      "timestampString": "00:39:45",
+      "timestampInSeconds": 2385,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #151",
+        "youtubeId": "hcylcX_kgM0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hcylcX_kgM0/hqdefault.jpg",
+        "durationInMinutes": 234,
+        "releaseDate": 1537428229000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

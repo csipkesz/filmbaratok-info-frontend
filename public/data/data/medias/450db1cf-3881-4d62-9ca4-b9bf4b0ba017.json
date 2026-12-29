@@ -1,0 +1,45 @@
+{
+  "id": "450db1cf-3881-4d62-9ca4-b9bf4b0ba017",
+  "title": "Batman : A rém álarca",
+  "originalTitle": "Batman: Mask of the Phantasm",
+  "overview": "Gotham utcáit egy igazságtevő járja, aki a sötétben rejtőzik és sorban intézi el a maffia főnökeit, azonban a történet bonyolódik amikor ez az igazságtevő találkozik Batman-nel, iletve Bruce Wayne is találkozhat egy régi ismerősével...",
+  "backdropPath": "/cMUuAgVsMWOCawXonZ4D1dSMd6h.jpg",
+  "posterPath": "/qCffysVpSPyT0tgxdXV62vvR0z5.jpg",
+  "releaseDate": "1993-12-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "33ac77cc-80e7-4a54-91ac-86fc7dc8bdc6",
+      "title": "Batman : A rém álarca",
+      "subtitle": null,
+      "timestampString": "02:30:55",
+      "timestampInSeconds": 9055,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #83",
+        "youtubeId": "hnUVtArlE_k",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hnUVtArlE_k/hqdefault.jpg",
+        "durationInMinutes": 177,
+        "releaseDate": 1445005790000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "14a05f98-a0aa-43cd-a531-3f19772026ba",
+  "title": "Az Északi",
+  "originalTitle": "The Northman",
+  "overview": "Amleth herceg a férfivá válás küszöbén áll, amikor apját brutálisan meggyilkolja nagybátyja, aki elrabolja a fiú anyját. Évekkel később Amleth egyetlen célja, hogy megmentse anyját és megbosszulja apja halálát.",
+  "backdropPath": "/fMiEp00v8gGWEceL4QeLu6H6z69.jpg",
+  "posterPath": "/bVEnDxeW2ApsrRpaIrtyZddO1Yh.jpg",
+  "releaseDate": "2022-04-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "83346e33-dff2-420f-ae2a-fc4a1e4e496e",
+      "title": "Az Északi",
+      "subtitle": null,
+      "timestampString": "02:18:05",
+      "timestampInSeconds": 8285,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #233",
+        "youtubeId": "YF7Jep8cRvw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YF7Jep8cRvw/hqdefault.jpg",
+        "durationInMinutes": 256,
+        "releaseDate": 1654016337000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

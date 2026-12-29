@@ -1,0 +1,53 @@
+{
+  "id": "da531d01-c895-4743-9be4-56cd59a97359",
+  "title": "Solo: Egy Star Wars-történet",
+  "originalTitle": "Solo: A Star Wars Story",
+  "overview": "A történet a fiatal Han Solo és vuki társa, Csubakka megismerkedését és kalandjaik kezdetét mutatja be, köztük a Millennium Falcon kártyán való elnyerését Lando Calrissiantól. Han a Korélia nevű bolygón él, ahol van egy Qi’ra nevű barátnője. Gyakorlatilag rabszolgaként kell dolgozniuk. Mivel nincsenek hivatalos okmányaik, amivel elhagyhatnák a bolygót, Han szökést tervez, ami megvesztegetéssel majdnem sikerül, de barátnőjét az őrök visszarángatják. A vámtisztviselő a „Solo” családnevet adja neki, amikor Han azt mondja, hogy nincs családja, „egyedül” van (azaz „szólóban”).",
+  "backdropPath": "/7LZ0K4FsALrt7OeNIGOVLNuKQRU.jpg",
+  "posterPath": "/v6nAqRHTlOmKY5ZrLcziMMEPX86.jpg",
+  "releaseDate": "2018-05-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8c33d965-f651-451e-9ee8-34d5903ceecf",
+      "title": "Solo: Egy Star Wars-történet [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "03:21:55",
+      "timestampInSeconds": 12115,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #145",
+        "youtubeId": "oIN5otdDLXA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/oIN5otdDLXA/hqdefault.jpg",
+        "durationInMinutes": 299,
+        "releaseDate": 1528994767000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "ac5f29dd-4b9d-46d4-af55-4c37553752c3",
+            "name": "Gábor (Videodrome)"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

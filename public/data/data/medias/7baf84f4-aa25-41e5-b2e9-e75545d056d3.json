@@ -1,0 +1,41 @@
+{
+  "id": "7baf84f4-aa25-41e5-b2e9-e75545d056d3",
+  "title": "Űrkamionosok",
+  "originalTitle": "Space Truckers",
+  "overview": "Az idő sürgeti az űrkamion legénységét, így eltérnek a megszokott útvonaltól. Űrkalózok fogságába esnek, ráadásul a szállítmány is \"életjelt ad magáról\". Kezdetét veszi a halálos fogócska...",
+  "backdropPath": "/ArrbOtK8WcXueDNlz7HbkbAMHNb.jpg",
+  "posterPath": "/5DgwdKD3w4Qqm0I1KqTrse0YjfG.jpg",
+  "releaseDate": "1996-10-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "65270887-dcbb-41f2-b615-f9332aa10d0a",
+      "title": "Űrkamionosok",
+      "subtitle": null,
+      "timestampString": "02:16:30",
+      "timestampInSeconds": 8190,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #282",
+        "youtubeId": "gcFN31mIkUo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gcFN31mIkUo/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1720893631000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

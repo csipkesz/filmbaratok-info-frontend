@@ -1,0 +1,41 @@
+{
+  "id": "5078183e-7c81-42c4-83cd-00855a009905",
+  "title": "Éjféli etetés",
+  "originalTitle": "The Midnight Meat Train",
+  "overview": "Leon Kaufman fotográfus, akinek provokatív, a város éjszakai életét bemutató gyűjteménye felkelti egy híres galériatulajdonos, Susan Hoff érdeklődését is. Amikor a nő meglátogatja, arra bíztatja hogy próbáljon meg félelmetesebb, az emberi természet igazán sötét oldalát bemutató felvételeket készíteni - ha sikerül, következő kiállításán szívesen be is mutatja őket. A siker reményében Leon megszállottan elkezd anyagot gyűjteni, mígnem az útja Mahogany, a brutális éjszaki metrós gyilkos elé nem vezeti.",
+  "backdropPath": "/tcV7eCdGFN3RzB2ByWRrH5Xf7cU.jpg",
+  "posterPath": "/pON2U97mUEf5XVktnLOPBFJoW4C.jpg",
+  "releaseDate": "2008-08-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0d3f3732-1f97-4648-9404-0f2f5b7dc51b",
+      "title": "Éjféli etetés",
+      "subtitle": null,
+      "timestampString": "01:35:12",
+      "timestampInSeconds": 5712,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #71",
+        "youtubeId": "K9mj59Uot1I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/K9mj59Uot1I/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1428520974000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

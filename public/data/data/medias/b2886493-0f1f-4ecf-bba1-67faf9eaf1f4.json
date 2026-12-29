@@ -1,0 +1,41 @@
+{
+  "id": "b2886493-0f1f-4ecf-bba1-67faf9eaf1f4",
+  "title": "I am mother",
+  "originalTitle": "I Am Mother",
+  "overview": "Egy pusztító kihalási eseményt követően egy Mother nevű android egy elszigetelt bunkerben neveli a Daughter nevű kislányt és éleszti újra az emberiséget. Ahogy Daughter felnő, megkérdőjelezi Mother tanításait, és felfedez egy rejtett igazságot: Mother szervezte meg a kihalást és manipulálta Daughter életét, hogy létrehozzon egy új, „tökéletes” emberiséget. Elárulva és felvilágosodva Daughternek döntenie kell saját sorsáról és a megmaradt embriók sorsáról is.",
+  "backdropPath": "/xHL8KdLavIQ3kNrOk9S1av4Qxh.jpg",
+  "posterPath": "/xGdUiL7ZrlF2TKPZH6VaNH0SvFu.jpg",
+  "releaseDate": "2019-06-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cdecaf77-f429-4448-9469-f4cc4bf0e65f",
+      "title": "I am mother",
+      "subtitle": null,
+      "timestampString": "01:41:54",
+      "timestampInSeconds": 6114,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #171",
+        "youtubeId": "3KzIveF4J8o",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3KzIveF4J8o/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1562329911000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

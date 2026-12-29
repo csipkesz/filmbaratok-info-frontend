@@ -1,0 +1,45 @@
+{
+  "id": "658a0477-282d-4181-b880-5aa4400a5d0e",
+  "title": "Vadló Kilenc",
+  "originalTitle": "Wild Horse Nine",
+  "overview": "Röviddel az 1973-as chilei puccsot megelőzően két CIA-ügynököt küldenek a fővárosból, Santiagóból a Húsvét-szigetre. A hely emblematikus szobrai között a régi párosnak nem csak sötét múltjukkal és aktuális összeesküvésekkel kell megbirkóznia; egyikük összemelegedik két lázadó diáklánnyal, és ez bizony mindenki paradicsomi kiruccanását pokolivá fordíthatja.",
+  "backdropPath": "/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+  "posterPath": "/rkOCZLTnpJVUbQMhFmzxUrb5XZL.jpg",
+  "releaseDate": "2026-10-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c804f74e-d8eb-405b-be94-eb4594915381",
+      "title": "Vadló Kilenc",
+      "subtitle": null,
+      "timestampString": "01:26:20",
+      "timestampInSeconds": 5180,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #338",
+        "youtubeId": "4AkitPW8b2s",
+        "thumbnailUrl": "https://i.ytimg.com/vi/4AkitPW8b2s/hqdefault.jpg",
+        "durationInMinutes": 240,
+        "releaseDate": 1794944128000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

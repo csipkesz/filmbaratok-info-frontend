@@ -1,0 +1,41 @@
+{
+  "id": "ac18e186-d4de-4a92-a4f4-24c1ac9f5a39",
+  "title": "A vágyak szigete",
+  "originalTitle": "Fantasy Island",
+  "overview": "Valahol a Csendes-óceán egy elhagyott részén egy különleges intézmény működik egy csodálatos szigeten. Az itt dolgozóknak csupán egy feladatuk van: hogy aki a szigetre jön, annak megvalósuljon élete legelérhetetlenebb, legcsodásabb, legmerészebb álma. Mindenki csupán egyetlen lehetőséget kap, de aki eljut ide, az nem marad ki abból, amire vágyik – nincs határ, nincs korlát, nincs szabály.  A szigetet egy titokzatos tudós vezeti, aki minden érkezőhöz egyformán kedves, ám végül, mindenkivel egyformán szigorú. Mert az álmok valóra válhatnak – de rettenetes árat kell fizetni értük.",
+  "backdropPath": "/dzfiE2VHY362dGI62XfZ2iI87CT.jpg",
+  "posterPath": "/gHummzNnPraviTYaLStU1kRvMmL.jpg",
+  "releaseDate": "2020-02-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5479da1e-b7fc-4ed0-b20d-48bcac8fec77",
+      "title": "A vágyak szigete [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "02:12:22",
+      "timestampInSeconds": 7942,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #186",
+        "youtubeId": "LvzEUgrbuec",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LvzEUgrbuec/hqdefault.jpg",
+        "durationInMinutes": 214,
+        "releaseDate": 1584373994000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

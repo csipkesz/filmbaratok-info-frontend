@@ -1,0 +1,41 @@
+{
+  "id": "c299c273-4017-4a80-8c05-67a37ca064c9",
+  "title": "A Manderley-ház asszonya",
+  "originalTitle": "Rebecca",
+  "overview": "Hitchcock első Hollywoodban forgatott filmjében a néhány hónapja megözvegyült Max de Winter, angol földbirtokos valamelyik útja során egy szállodában megismerkedik egy vonzó hölggyel, akit azonnal feleségül vesz. Az új asszonynak azonban nem csak azzal kell szembenéznie, hogy a férfi még nem dolgozta fel imádott első felesége halálát, hanem azzal is, hogy új otthonának, a Manderley-kastélynak személyzete meg van győződve róla: Max de Winter ölte meg első feleségét, hogy új szerelmét a kastélyba hozhassa.",
+  "backdropPath": "/46p36NyMO6f25YtSqSYiwz4mKbW.jpg",
+  "posterPath": "/2WyBx0Ya0Hww99yxIcYtGGQ6Izi.jpg",
+  "releaseDate": "1940-03-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "95e7b3ca-f5ca-43bc-b3f8-c58dfecf884e",
+      "title": "A Manderley-ház asszonya",
+      "subtitle": null,
+      "timestampString": "01:53:20",
+      "timestampInSeconds": 6800,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #121",
+        "youtubeId": "-73qLSZm328",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-73qLSZm328/hqdefault.jpg",
+        "durationInMinutes": 130,
+        "releaseDate": 1494559801000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

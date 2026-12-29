@@ -1,0 +1,45 @@
+{
+  "id": "5ab9b129-19f7-40fe-a3b4-b6c12ec85ea5",
+  "title": "Icarus",
+  "originalTitle": "Icarus",
+  "overview": "Bryan Fogel arra vállalkozott, hogy utánajár az élsportolók doppingügyeinek. A dokumentumfilmnek induló projekt azonban hátborzongató fordulatot vesz, amikor egy orosz tudós kitálal. A modern élsport egyáltalán nem olyan tiszta, mint hinnénk. Szóba kerül egy megmagyarázatlanul maradt haláleset és a modern olimpiák történetének legnagyobb botránya is.",
+  "backdropPath": "/ambKXAJYrDPJK9wBJlIVVWbQbar.jpg",
+  "posterPath": "/x5azMi1KvZWbBbfjmGqpHNGqjH.jpg",
+  "releaseDate": "2017-01-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "33fb7477-b766-4fc6-93d8-33eda99012f0",
+      "title": "Icarus",
+      "subtitle": null,
+      "timestampString": "03:26:17",
+      "timestampInSeconds": 12377,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #128",
+        "youtubeId": "YoKRZAg1KR0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YoKRZAg1KR0/hqdefault.jpg",
+        "durationInMinutes": 252,
+        "releaseDate": 1505410953000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

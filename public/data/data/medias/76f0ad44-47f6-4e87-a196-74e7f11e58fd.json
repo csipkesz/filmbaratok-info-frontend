@@ -1,0 +1,49 @@
+{
+  "id": "76f0ad44-47f6-4e87-a196-74e7f11e58fd",
+  "title": "Eddie, a sas",
+  "originalTitle": "Eddie the Eagle",
+  "overview": "Ő a tipikus angol hős. Eddie nem igazán ügyes, sőt, első ránézésre kifejezetten kétballábasnak tűnik, viszont nagyon kedves. Mégis ő az egyetlen, aki síugróként a brit színeket képviseli az 1988-as Calgary téli olimpián. Ő lesz a brit sporttörténet egyik legnagyobb legendája: példa arra, hogy nem szabad feladni, hogy érdemes küzdeni és nem a győzelem a fontos? Bár az is nagyon jól tud esni. Eddie és edzője a lehetetlent vállalják és talán valóra is váltják. Egy egykor hatalmas nemzet tőlük várja, hogy újra igazán büszkék lehessenek.",
+  "backdropPath": "/jbcEWHYpnlZ1aiMCLcRyiIhwUwY.jpg",
+  "posterPath": "/neNBUXpdxlNZ3SaibFnY2FI5RU1.jpg",
+  "releaseDate": "2016-02-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8693066f-852e-4e30-8cd7-ab943df151b4",
+      "title": "Eddie, a sas",
+      "subtitle": null,
+      "timestampString": "02:03:05",
+      "timestampInSeconds": 7385,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #97",
+        "youtubeId": "544nF31uOsc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/544nF31uOsc/hqdefault.jpg",
+        "durationInMinutes": 219,
+        "releaseDate": 1461517994000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

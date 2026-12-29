@@ -1,0 +1,45 @@
+{
+  "id": "32159bb9-564a-4e23-b1e3-0ba2def14b93",
+  "title": "A kedvenc",
+  "originalTitle": "The Favourite",
+  "overview": "A 18. század eleje. Anglia háborúban áll a franciákkal. Ettől függetlenül a kacsafuttatás és az ananászfogyasztás virágzik. A törékeny Anna királynő foglalja el a trónt, nevében közeli barátja, Lady Sarah Malborough kormányozza az országot, s közben el is látja a betegeskedő uralkodót. Mikor egy új szolgáló, Abigail megérkezik az udvarba, bája és talpraesettsége révén Lady Sarah hamar szárnyai alá veszi – Abigail pedig csak az alkalmat keresi, hogy visszatérhessen arisztokrata életéhez. Ahogy a politika és a háború egyre inkább lefoglalja Sarah-t, Abigail szép lassan elfoglalja a helyét Anna mellett. Szárba szökkent barátsága a királynővel lehetőséget kínál számára, hogy megvalósítsa célját, és ebben se nő, se férfi, se politika, se nyúl nem gátolhatja meg.",
+  "backdropPath": "/iSskYDN193CJfTbSpFfscSwZ9Sx.jpg",
+  "posterPath": "/FJEPA5CpsdI0OTnZdGwITfiSHS.jpg",
+  "releaseDate": "2018-11-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2386720f-dde4-4f30-977f-b3bd07daa75c",
+      "title": "A kedvenc",
+      "subtitle": null,
+      "timestampString": "01:25:10",
+      "timestampInSeconds": 5110,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #162",
+        "youtubeId": "Pm_3kToMJek",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Pm_3kToMJek/hqdefault.jpg",
+        "durationInMinutes": 231,
+        "releaseDate": 1550070901000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

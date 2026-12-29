@@ -1,0 +1,45 @@
+{
+  "id": "d5f85c09-40a6-4e76-be1c-006c348c26d7",
+  "title": "The Pale Blue Eye / Halványkék szemek",
+  "originalTitle": "The Pale Blue Eye",
+  "overview": "West Point, 1830. Egy életunt detektívet bérelnek fel, hogy diszkréten nyomozzon egy kadét hátborzongató meggyilkolása ügyében. A kadétok hallgatási kódexétől akadályoztatva, felkéri az egyiküket, hogy segítsen megoldani az ügyet - egy fiatal férfit, akit a világ később Edgar Allan Poeként ismer meg.",
+  "backdropPath": "/exEXLc85nYPtztn1u3KJ8wU0uJX.jpg",
+  "posterPath": "/mael1chuoXy0dEieSrTNZjnFyha.jpg",
+  "releaseDate": "2022-12-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "db79ed18-379e-443c-84fa-f197111d1a44",
+      "title": "The Pale Blue Eye / Halványkék szemek",
+      "subtitle": null,
+      "timestampString": "02:10:30",
+      "timestampInSeconds": 7830,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #248",
+        "youtubeId": "VCD8rEWrtzs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VCD8rEWrtzs/hqdefault.jpg",
+        "durationInMinutes": 221,
+        "releaseDate": 1674626980000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

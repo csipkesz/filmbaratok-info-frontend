@@ -1,0 +1,45 @@
+{
+  "id": "c367ecf1-d098-4a56-ac2a-1c927e94d460",
+  "title": "21 Jump Street",
+  "originalTitle": "21 Jump Street",
+  "overview": "",
+  "backdropPath": "/gTN0SAdXsDUE6SFFRo8QsJgXDIg.jpg",
+  "posterPath": "/9w2y0146P5EjLw63FHGWRRpqQ6v.jpg",
+  "releaseDate": "1987-04-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "599932dc-1fd7-4d9f-bd3c-a950bde54ac2",
+      "title": "21 Jump Street",
+      "subtitle": null,
+      "timestampString": "01:58:38",
+      "timestampInSeconds": 7118,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #55",
+        "youtubeId": "QgGmQw_m1m8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/QgGmQw_m1m8/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1407941546000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

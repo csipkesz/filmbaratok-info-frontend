@@ -1,0 +1,45 @@
+{
+  "id": "e6ddd82f-28f7-479f-a26a-2e7093d943f3",
+  "title": "The boy behind the door",
+  "originalTitle": "The Boy Behind the Door",
+  "overview": "Miután Bobbyt és legjobb barátját, Kevint elrabolják és egy rejtélyes házba viszik a semmi közepén, Bobby-nak sikerül elmenekülnie. Amikor meghallja Kevint segítségért kiabálni, úgy érzi, hogy nem hagyhatja hátra a barátját.",
+  "backdropPath": "/imOkJziqCFpf0IVwvV8JSNAejqb.jpg",
+  "posterPath": "/6e53nMgW5pXBMCc6AMvnXLWspFJ.jpg",
+  "releaseDate": "2020-09-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6810d4ec-8f0f-4907-926d-0dd127f35eca",
+      "title": "The boy behind the door",
+      "subtitle": null,
+      "timestampString": "00:50:05",
+      "timestampInSeconds": 3005,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #223",
+        "youtubeId": "uKeMDPapOJE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uKeMDPapOJE/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1639837304000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "62374d34-f06c-48cf-adba-6a13465df106",
+  "title": "M - Egy város keresi a gyilkost",
+  "originalTitle": "M - Eine Stadt sucht einen Mörder",
+  "overview": "Berlin, 1930. Lohmann bűnügyi felügyelő egy diáklány gyilkosát keresi. A város csibészei is őt keresik. Meg is találják, és egy kasszafúró vezetésével a maguk bíróság elé állítják. Csupán a rendőrség felbukkanása menti meg a gyilkost a lincseléstől.",
+  "backdropPath": "/5Pk1rGAtyblh9Xaq72T7ARCQSDQ.jpg",
+  "posterPath": "/p4nZnWtFr941ES5Y5mnN7l506Go.jpg",
+  "releaseDate": "1931-05-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b27f0bc0-c011-4481-9d95-cb4f9c9a1e71",
+      "title": "M - Egy város keresi a gyilkost",
+      "subtitle": null,
+      "timestampString": "04:34:05",
+      "timestampInSeconds": 16445,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #187",
+        "youtubeId": "Jy2n7Zw18FQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Jy2n7Zw18FQ/hqdefault.jpg",
+        "durationInMinutes": 339,
+        "releaseDate": 1585709102000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "3d70d9d7-cabb-4c87-a5b0-e99fa1151a1f",
+  "title": "Resident Evil – Vendetta",
+  "originalTitle": "バイオハザード ヴェンデッタ",
+  "overview": "Chris Redfield, a BSAA rangos tisztje Leon S. Kennedy és Prof. Rebecca Chambers segítségére szorul az Alexander Institute of Biotechnology-tól. Együtt meg kell állítaniuk egy mániákus őrültet, aki bosszúból halálos vírust akar elszabadítni New Yorkban..",
+  "backdropPath": "/ijjRrrmQ4kVFkAqnpUNaWZ4h3yW.jpg",
+  "posterPath": "/A8p47qpEt4uia394FGrwuRIW5lN.jpg",
+  "releaseDate": "2017-05-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "211cf141-82e4-4284-971d-50380eca6d93",
+      "title": "Resident Evil – Vendetta",
+      "subtitle": null,
+      "timestampString": "03:01:33",
+      "timestampInSeconds": 10893,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #134",
+        "youtubeId": "gB5CFdGY70M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gB5CFdGY70M/hqdefault.jpg",
+        "durationInMinutes": 218,
+        "releaseDate": 1513874512000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

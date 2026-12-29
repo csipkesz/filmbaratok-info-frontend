@@ -1,0 +1,45 @@
+{
+  "id": "6fd8a242-874b-4918-bd78-f063cf3fb873",
+  "title": "Az éjszaka törvénye",
+  "originalTitle": "Live by Night",
+  "overview": "Boston, 1926: mindenből sok van, ami tilos - az alkohol, a gyilkosság, a bűn minden formája természetes Joe Coughlin egy magas rangú rendőr legkisebb fia boldogan veti bele magát a titkos szeszfőzdék, gengszterbandák és korrupt zsaruk világába, és a kisstílű tolvajból nemsokára a város egyik legsikeresebb rumcsempésze lesz. Bostonból Tampába, onnan Kubába vezet az útja - egyre mélyebbre merül a bűnbe, egyre gátlástalanabb és kegyetlenebb... de közben szerelmes lesz, és az talán megváltoztatja. Vagy rájön, hogy már nem érdemes változnia - hiszen úgysem hinnél el neki senki.",
+  "backdropPath": "/8OCo2aJRWcdnzKkzqplP1V0sgYU.jpg",
+  "posterPath": "/oOgLdnV30LIL6S75EBZBpzy9Fhm.jpg",
+  "releaseDate": "2016-12-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f892c21b-12a1-48c1-a67d-b51ac0936812",
+      "title": "Az éjszaka törvénye",
+      "subtitle": null,
+      "timestampString": "01:55:45",
+      "timestampInSeconds": 6945,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #115",
+        "youtubeId": "kbUqk0bddqo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kbUqk0bddqo/hqdefault.jpg",
+        "durationInMinutes": 231,
+        "releaseDate": 1485969786000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

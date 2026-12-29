@@ -1,0 +1,45 @@
+{
+  "id": "18361c50-14ea-4093-b90c-bf2da9d37cd2",
+  "title": "Miket nem beszélek",
+  "originalTitle": "I Swear",
+  "overview": "John Davidson igaz története. 15 évesen Tourette-szindrómával diagnosztizálták, társai őrültnek tartották. Olyan állapotba került és olyan problémákkal küzdött, amelyeknek csak kevesen voltak tanúi. Felnőttként kampányolt a Tourette-kórban szenvedőkért, 2019-ben pedig átvette az MBE-kitüntetést a királynőtől.",
+  "backdropPath": "/4mKczHAW4XPDXGk7V5k7Ui3dgUk.jpg",
+  "posterPath": "/zE71X0ZZpUZePKEGjZ0IyV7UHY.jpg",
+  "releaseDate": "2025-09-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ac6db030-6291-4b31-9762-b510d15feae0",
+      "title": "Miket nem beszélek",
+      "subtitle": null,
+      "timestampString": "02:32:40",
+      "timestampInSeconds": 9160,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #328",
+        "youtubeId": "f89B62DScOs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/f89B62DScOs/hqdefault.jpg",
+        "durationInMinutes": 253,
+        "releaseDate": 1781722805000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

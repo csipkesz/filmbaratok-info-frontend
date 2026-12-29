@@ -1,0 +1,41 @@
+{
+  "id": "e856f06d-9ebc-42f4-8822-04f208ddddd7",
+  "title": "Colossal",
+  "originalTitle": "Colossal",
+  "overview": "Gloria, a New Yorkban élő, munkanélküli party girl összeveszik az érzékeny barátjával, Timmel. Elhatározza, hogy abbahagyja az önpusztító életmódot, és visszatér a szülővárosába, hogy új életet kezdjen. Találkozik a gyermekkori barátjával, Oscarral, akinek van egy bárja és néhány ivós cimborája. Hiába a szándék, Gloria folytatja az ivást. Időközben a világ másik felén egy gigászi kolosszus megtámadja Szöul városát. Egy éjszaka Gloria rájön, hogy a tudatával képes irányítani a szörnyeteget.",
+  "backdropPath": "/1ddf2Kq1hC7SgV02E3pyLAC26lq.jpg",
+  "posterPath": "/aTM60MMX6zG7HYMlAxHdOw55l0t.jpg",
+  "releaseDate": "2017-04-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d935d445-4aad-4e7a-a030-d1ead13efc12",
+      "title": "Colossal",
+      "subtitle": null,
+      "timestampString": "01:50:08",
+      "timestampInSeconds": 6608,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #123",
+        "youtubeId": "bURb6dAUghs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/bURb6dAUghs/hqdefault.jpg",
+        "durationInMinutes": 147,
+        "releaseDate": 1497253469000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

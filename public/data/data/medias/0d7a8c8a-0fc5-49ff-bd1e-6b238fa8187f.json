@@ -1,0 +1,45 @@
+{
+  "id": "0d7a8c8a-0fc5-49ff-bd1e-6b238fa8187f",
+  "title": "Tűzgyűrű: Lázadás",
+  "originalTitle": "Pacific Rim: Uprising",
+  "overview": "Tíz év telt el azóta, hogy idegen dimenziókból lények, kaijuk érkeztek a Földre, s az óceánok mélyéről támadást indítottak az emberiség ellen. A Jaeger program, mely a kaijukkal harcoló óriásrobotokat felvértezte, azóta az emberi történelem legerősebb védelmi erejevé fejlődött. Miután az idegenek általi fenyegetés még mindig ott lóg a levegőben, újra olyan hősöket keresnek, akik fel tudják venni a harcot a pusztító ellenséggel.",
+  "backdropPath": "/oMaj75G2WFw66xI1TREg1hrToSg.jpg",
+  "posterPath": "/deMneQYuuyDqdvxwP4FccpHGSgp.jpg",
+  "releaseDate": "2018-03-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "bc4ee378-36e0-4430-8640-00f2938cfb1c",
+      "title": "Tűzgyűrű: Lázadás",
+      "subtitle": null,
+      "timestampString": "00:54:30",
+      "timestampInSeconds": 3270,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #142",
+        "youtubeId": "9S7p7P1Y2po",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9S7p7P1Y2po/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1525105433000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "1be41dd7-d063-4929-ae5d-27a9fc34a46f",
+  "title": "Shang-Chi és a tíz gyűrű legendája",
+  "originalTitle": "Shang-Chi and the Legend of the Ten Rings",
+  "overview": "Shang-Chi kénytelen szembenézni a múlt árnyékaival, miután azt gondolta, végleg maga mögött hagyta a Tíz Gyűrűt. Úgy tűnik azonban, hogy a szervezet nem ereszti őt.",
+  "backdropPath": "/zxWAv1A34kdYslBi4ekMDtgIGUt.jpg",
+  "posterPath": "/xRs8wGgMR72kyhDkMdSTgPXnfEP.jpg",
+  "releaseDate": "2021-09-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7ddd829f-b84f-4fcf-b81e-cfcea45cb4c0",
+      "title": "Shang-Chi és a tíz gyűrű legendája",
+      "subtitle": null,
+      "timestampString": "00:30:00",
+      "timestampInSeconds": 1800,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #218",
+        "youtubeId": "c2D577gQ6vU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/c2D577gQ6vU/hqdefault.jpg",
+        "durationInMinutes": 196,
+        "releaseDate": 1631901622000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

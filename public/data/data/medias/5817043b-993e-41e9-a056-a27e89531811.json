@@ -1,0 +1,41 @@
+{
+  "id": "5817043b-993e-41e9-a056-a27e89531811",
+  "title": "22 Jump Street",
+  "originalTitle": "22 Jump Street",
+  "overview": "A rossz rendőr is hasznos - ha tejfeles képű. A kopasz osztag tagjai különlegesek: olyan éretlenek, hogy feltűnés nélkül elvegyülhetnek a fiatalkorú bűnözők között. Jenko nem túl eszes, de legalább kemény, társa Schmidt még pufi is. A véletlen úgy hozta, hogy agyatlan módszereikkel valahogy sikerült lebuktatniuk egy középiskolai kábítószer-bandát, így főnökük, Dickson kapitány új bevetésre küldi őket. A páros ezúttal egy nagyon gyanús főiskola felé veszi az irányt.",
+  "backdropPath": "/kdyYOwpKvvD2fSbwfnMM2YPAzfq.jpg",
+  "posterPath": "/tsJqTA6vqUL7HZUpM2hw9TQjFLi.jpg",
+  "releaseDate": "2014-06-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5459c6b1-8558-49db-ac05-140c50911640",
+      "title": "22 Jump Street",
+      "subtitle": null,
+      "timestampString": "01:33:57",
+      "timestampInSeconds": 5637,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #56",
+        "youtubeId": "IGq19Ebu3DU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IGq19Ebu3DU/hqdefault.jpg",
+        "durationInMinutes": 199,
+        "releaseDate": 1409327568000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

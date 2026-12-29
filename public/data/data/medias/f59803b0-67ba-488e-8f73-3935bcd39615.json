@@ -1,0 +1,45 @@
+{
+  "id": "f59803b0-67ba-488e-8f73-3935bcd39615",
+  "title": "The outfit",
+  "originalTitle": "The Outfit",
+  "overview": "Leonard brit bevándorló és Chicagóban van egy ruhaszabászata. A sokat látott férfi az egyik legjobb a szakmájában, így a helyi gengszterek is hozzá járnak, ha éppen új kabátra, zakóra lenne szükségük. Részletkérdés, hogy ilyen-olyan piszkos ügyleteket is bonyolítanak az üzleten belül, de Leonard alkalmazkodik és szép csendben meghúzza magát. Egy este a maffiafőnök fia lőtt sebbel támolyog be Leonard boltjába, s ettől kezdve mindegyikük élete fenekestül felfordul.",
+  "backdropPath": "/jjXnYpRQMqzylAmYqKL7VFa3l9w.jpg",
+  "posterPath": "/k5bjcyjyXw96pyUotTaVic1pO4P.jpg",
+  "releaseDate": "2022-02-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "fd39612e-9ce8-4172-a895-876f785e4836",
+      "title": "The outfit",
+      "subtitle": null,
+      "timestampString": "02:22:22",
+      "timestampInSeconds": 8542,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #245",
+        "youtubeId": "thnBmMbVpOo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/thnBmMbVpOo/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1671033623000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

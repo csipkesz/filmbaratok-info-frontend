@@ -1,0 +1,45 @@
+{
+  "id": "83939e5e-4660-476b-8961-27dce182a515",
+  "title": "Dominó",
+  "originalTitle": "Domino",
+  "overview": "Egy koppenhágai rendőr társát egy titokzatos férfi meggyilkolja. A rendőr volt partnere szeretőjével kezd nyomozni az ügyben - mindketten küldetésként élik meg az elkövető levadászását. A hajsza közben akaratlanul egy CIA ügynök játszmájába csöppennek és egy nemzetközi macska-egér játszmában futnak versenyt az idővel. Már nem csak a bosszúvágy hajtja őket, a puszta túlélésért is küzdeniük kell.",
+  "backdropPath": "/oVW0qhssm5NsOqTEJgO9DRH2lYT.jpg",
+  "posterPath": "/xzWegKdeYkVzMIFBRmTWPEw1Dm4.jpg",
+  "releaseDate": "2019-05-31T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7a203274-7ba3-45d2-9ec0-f8a3e8d4ac97",
+      "title": "Dominó",
+      "subtitle": null,
+      "timestampString": "02:27:24",
+      "timestampInSeconds": 8844,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #170",
+        "youtubeId": "tw65hAXphtM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tw65hAXphtM/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1561124178000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

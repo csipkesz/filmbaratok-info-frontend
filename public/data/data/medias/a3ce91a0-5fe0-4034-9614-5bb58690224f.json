@@ -1,0 +1,45 @@
+{
+  "id": "a3ce91a0-5fe0-4034-9614-5bb58690224f",
+  "title": "A vágy villamosa",
+  "originalTitle": "A Streetcar Named Desire",
+  "overview": "Blanche labilis idegzetű asszony, aki feledni szeretné komor életét. Alkoholba fojtja bánatát és nővérénél, Stellánál keres menedéket. Sógora, Stanley Kowalsky, aki testiségével vonzza és egyben taszítja is, heves érzelmek kuszaságát váltja ki benne. Blanche abban reménykedik, hogy a szemérmes Mitch-csel sikerül közös jövőjüket felépítenie. Kowalsky azzal rombolja szét kapcsolatukat, hogy megerőszakolja Blanche-ot. Blanche lelkileg összetörve végül idegklinikán köt ki.",
+  "backdropPath": "/or90vNrOVnYwi07fYYpQ3pbnjxP.jpg",
+  "posterPath": "/1khIfrvmGv10oMApWGHFcOakB48.jpg",
+  "releaseDate": "1951-09-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d49e1a89-366c-4d1c-bda0-0c9b26825aef",
+      "title": "A vágy villamosa",
+      "subtitle": null,
+      "timestampString": "03:19:05",
+      "timestampInSeconds": 11945,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #166",
+        "youtubeId": "NaqCtn_eZNI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/NaqCtn_eZNI/hqdefault.jpg",
+        "durationInMinutes": 241,
+        "releaseDate": 1555772517000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

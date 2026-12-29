@@ -1,0 +1,45 @@
+{
+  "id": "8432ca46-e492-4a0f-b5c6-77954bc7889a",
+  "title": "A szív bajnokai",
+  "originalTitle": "The Blind Side",
+  "overview": "Michaelnek nehéz gyermekkora volt, Memphis utcáin nőtt fel. Egy napon azonban találkozik egy asszonnyal, Leigh Anne-nel és ez alapjaiban változtatja meg mindkettőjük életét. A jómódú, középosztálybeli, fehér bőrű házaspár ugyanis magához veszi a nagydarab, lézengő fekete bőrű kamaszt: a Tuohy család új fiúra, gyerekeik testvérre, Michael pedig otthonra lel. A fiú lassan oldódik fel az új környezetben, ám a sport révén rátalál önmagára. Michaelből az amerikaifoci egyik legnagyobb csillaga lesz. A Tuohy család története bizonyítja, hogy nemcsak anyagiakkal lehet másokon segíteni.",
+  "backdropPath": "/5P6hWD4zxAMntRuRnB4MmPLijNw.jpg",
+  "posterPath": "/2cSEfuFZf8ya2dN7iMM5WW0pjgu.jpg",
+  "releaseDate": "2009-11-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ae94f324-af12-4502-bda8-b61b0758030e",
+      "title": "A szív bajnokai",
+      "subtitle": null,
+      "timestampString": "02:49:18",
+      "timestampInSeconds": 10158,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #294",
+        "youtubeId": "MjMjFJlwupc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/MjMjFJlwupc/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1737058478000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

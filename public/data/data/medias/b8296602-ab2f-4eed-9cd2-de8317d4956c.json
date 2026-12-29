@@ -1,0 +1,41 @@
+{
+  "id": "b8296602-ab2f-4eed-9cd2-de8317d4956c",
+  "title": "Ben-Hur (2016)",
+  "originalTitle": "Ben-Hur",
+  "overview": "Judah Ben-Hur herceget mostohatestére, a római hadsereg tisztje, Messala igaztalanul megvádolja árulással. A férfit megfosztják címétől, elszakítják a családjától - és a nőtől, akit szeret - és rabszolgaságba kényszerítik. A tengeren töltött hosszú évek után Judah visszatér szülőföldjére, hogy bosszút álljon és megtalálja a megváltást.",
+  "backdropPath": "/5U7LDqZVcePH9YNbhuOhggUS6gn.jpg",
+  "posterPath": "/c9CoGrBA5yw8A7YBMz0hGzfzpNq.jpg",
+  "releaseDate": "2016-08-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a9125b44-5713-46b1-b3b0-d8d45bbb2c3c",
+      "title": "Ben-Hur (2016)",
+      "subtitle": null,
+      "timestampString": "01:05:12",
+      "timestampInSeconds": 3912,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #106",
+        "youtubeId": "HldVi4TfJ9Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/HldVi4TfJ9Y/hqdefault.jpg",
+        "durationInMinutes": 146,
+        "releaseDate": 1473495633000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

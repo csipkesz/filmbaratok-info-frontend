@@ -1,0 +1,45 @@
+{
+  "id": "1363a271-49ce-460a-b188-d49baf410d23",
+  "title": "Tériszony",
+  "originalTitle": "Fall 2: Deadpoint",
+  "overview": "Két barátnő új magasságok meghódítására készül Thaiföldön, ahol a kiszámíthatatlan terep, a környezetnek való magas fokú kiszolgáltatottság és a biztonságot nyújtó menedékek teljes hiánya minden eddiginél nagyobb kihívás elé állítja túlélési képességeiket.",
+  "backdropPath": "/nGau0KBOaRILSK5MqFcuTfv7GMl.jpg",
+  "posterPath": "/4sqZdz0gIFGjgRyjO83etDsU9lH.jpg",
+  "releaseDate": "2026-09-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "feb2f89b-a4e6-4abe-8bf2-807a7acaed76",
+      "title": "Tériszony",
+      "subtitle": null,
+      "timestampString": "02:12:20",
+      "timestampInSeconds": 7940,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #334",
+        "youtubeId": "wGwhgYM7L7I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wGwhgYM7L7I/hqdefault.jpg",
+        "durationInMinutes": 229,
+        "releaseDate": 1789561805000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

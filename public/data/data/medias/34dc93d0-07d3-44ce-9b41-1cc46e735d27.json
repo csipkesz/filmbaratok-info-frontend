@@ -1,0 +1,45 @@
+{
+  "id": "34dc93d0-07d3-44ce-9b41-1cc46e735d27",
+  "title": "Tiszta románc",
+  "originalTitle": "True Romance",
+  "overview": "Clarence, a képregénybolti eladó, aki amúgy az ázsiai akciófilmek megszállott rajongója, és Alabama, a múltjával leszámolni készülő call-girl egymásba szeret. Clarence - biztos, ami biztos - lerendezi kedvese túlságosan ragaszkodó stricijét, s a kisebb vérfürdőbe torkolló akció végén felkap egy kokainnal teli bőröndöt is. Útnak indulnak, hogy túladjanak a szajrén, csakhogy a nyomukban liheg a maffia, míg a célállomásnál a rendőrség vár rájuk. Ám pokoljárásuk végén, dacára a körülöttük tobzódó erőszaknak, ott mosolyog rájuk az elkerülhetetlen happy end.",
+  "backdropPath": "/1Uh8yuXlFcMDpVHWZJidjanT06e.jpg",
+  "posterPath": "/tOOKBfmVzdZBPNNryFYw6ArwR1B.jpg",
+  "releaseDate": "1993-09-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "84234ae4-4b0d-4e57-9817-ed105e3af29f",
+      "title": "Tiszta románc",
+      "subtitle": null,
+      "timestampString": "03:46:53",
+      "timestampInSeconds": 13613,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #114",
+        "youtubeId": "-MXopm_I1eY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-MXopm_I1eY/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1484786554000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

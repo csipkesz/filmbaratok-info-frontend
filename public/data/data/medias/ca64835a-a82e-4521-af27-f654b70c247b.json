@@ -1,0 +1,45 @@
+{
+  "id": "ca64835a-a82e-4521-af27-f654b70c247b",
+  "title": "Megfojtott virágok",
+  "originalTitle": "Killers of the Flower Moon",
+  "overview": "Amikor az 1920-as évek Oklahomájában, az Osage Nation földjén olajat fedeznek fel, az oszázs indiánokat egyenként gyilkolják meg – egészen addig, amíg az FBI közbe nem lép a rejtély megfejtése érdekében.",
+  "backdropPath": "/jwjCWMPWSQ7h3sqG4mqI7pMEZu0.jpg",
+  "posterPath": "/6cJuZds6dBfLgx8dn6VLoGhs6pQ.jpg",
+  "releaseDate": "2023-10-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a7212c00-c6e2-42a0-9650-36ab6540aab9",
+      "title": "Megfojtott virágok",
+      "subtitle": null,
+      "timestampString": "01:50:37",
+      "timestampInSeconds": 6637,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #265",
+        "youtubeId": "W7K_jzS7pPg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/W7K_jzS7pPg/hqdefault.jpg",
+        "durationInMinutes": 254,
+        "releaseDate": 1698781502000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

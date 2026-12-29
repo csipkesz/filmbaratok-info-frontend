@@ -1,0 +1,45 @@
+{
+  "id": "6ccdc3fc-00da-4c98-b1f9-c7886f4f6a8c",
+  "title": "An open secret",
+  "originalTitle": "An Open Secret",
+  "overview": "",
+  "backdropPath": "/iySTZNLl10GCzBLSLJrK3GHhsWO.jpg",
+  "posterPath": "/7NCM6k2r5mZDJPREhmZdCMGen35.jpg",
+  "releaseDate": "2014-11-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b57789e4-ceaf-4edb-8012-da525471284f",
+      "title": "An open secret",
+      "subtitle": null,
+      "timestampString": "02:32:17",
+      "timestampInSeconds": 9137,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #132",
+        "youtubeId": "L3ZeRV5UySI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/L3ZeRV5UySI/hqdefault.jpg",
+        "durationInMinutes": 193,
+        "releaseDate": 1510856171000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "316cff2f-4116-4994-aec1-842513658574",
+  "title": "Macskák",
+  "originalTitle": "Cats",
+  "overview": "A Jellicles-nek nevezett macska törzsnek évente el kell döntenie, melyikük születhet ujjá. Andrew Lloyd Webber közkedvelt musical-sikerének filmes adaptációja.",
+  "backdropPath": "/rXSDDbT43pcTjppu1qTxs1cOwla.jpg",
+  "posterPath": "/nqfEhuY4VlIK4Cln20XkZc4Swit.jpg",
+  "releaseDate": "2019-12-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4f1f89a6-4d00-4234-9a81-e92d5aaca90d",
+      "title": "Macskák",
+      "subtitle": null,
+      "timestampString": "03:18:15",
+      "timestampInSeconds": 11895,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #183",
+        "youtubeId": "uA5tRdykPyw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uA5tRdykPyw/hqdefault.jpg",
+        "durationInMinutes": 277,
+        "releaseDate": 1579802407000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

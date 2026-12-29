@@ -1,0 +1,41 @@
+{
+  "id": "b73f1c5c-6550-48b2-a14b-7b885e1fe2c7",
+  "title": "Csendes éj",
+  "originalTitle": "Silent Night",
+  "overview": "Nell, Simon és fiuk, Art készen állnak arra, hogy megszervezzék barátaik és szeretteik számára a tökéletes karácsonyi vacsorát. Minden ragyog a lakásban, a hangulat meghitt és családias. Az érkező vendégek azonban még csak nem is sejtik, hogy ez lesz életük utolsó vacsorája, hiszen ezen az összejövetelen mindenki meg fog halni...",
+  "backdropPath": "/nJYAAOk74VjPlwz34jWFh8MPw2r.jpg",
+  "posterPath": "/ffdB7GxTO01VWuTr0Y59MOn5wr0.jpg",
+  "releaseDate": "2021-12-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3f137a14-094d-47d2-a074-ebd5a0da9aae",
+      "title": "Csendes éj",
+      "subtitle": null,
+      "timestampString": "02:20:48",
+      "timestampInSeconds": 8448,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #270",
+        "youtubeId": "Hk6gv0cu8TY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Hk6gv0cu8TY/hqdefault.jpg",
+        "durationInMinutes": 222,
+        "releaseDate": 1705227394000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

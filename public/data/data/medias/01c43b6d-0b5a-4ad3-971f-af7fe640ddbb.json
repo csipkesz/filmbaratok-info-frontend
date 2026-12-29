@@ -1,0 +1,45 @@
+{
+  "id": "01c43b6d-0b5a-4ad3-971f-af7fe640ddbb",
+  "title": "A 13. emelet",
+  "originalTitle": "The Thirteenth Floor",
+  "overview": "Douglas Hall és Hannon Fuller professzor, két zseniális számítógép-programozó megalkotja a harmincas évek Los Angelesének virtuális világát. Amikor Fuller gyilkosság áldozatául esik, a tett elkövetésével Hallt vádolják, de gyanús a professzor állítólagos lánya is, aki egyszeriben feltűnik a színen. Douglasnak - hogy tisztázza magát - el kell utaznia a \"virtuális múltba\", és ott kell megtalálnia a valódi gyilkost.",
+  "backdropPath": "/nJ0jz1J3zNja31UEMeklhgFeMw5.jpg",
+  "posterPath": "/pIL8Q25oMspXy7DiZr6HS0aq0AG.jpg",
+  "releaseDate": "1999-04-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "53caad72-396f-42d4-aefe-7baf5d8f9fed",
+      "title": "A 13. emelet",
+      "subtitle": null,
+      "timestampString": "00:26:33",
+      "timestampInSeconds": 1593,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #285 (1999-es filmek)",
+        "youtubeId": "9AOI1V1MgRI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9AOI1V1MgRI/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1725038107000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "332ababa-51f1-47bb-a723-930920f74296",
+  "title": "10 Cloverfield Lane",
+  "originalTitle": "10 Cloverfield Lane",
+  "overview": "Egy nő egy szörnyű baleset után egy pincében tér magához, és attól fél, hogy elrabolták. \"Fogvatartója\", aki fel van készülve a világvégére, azt állítja, hogy megmentette a nő életét, mivel borzalmas támadás érte a Földet, és emiatt a külvilág már lakhatatlan...",
+  "backdropPath": "/dMERTVrObB7TkRVIFmcndR2sZFH.jpg",
+  "posterPath": "/z1sV4HAu4RVhakcDDNQpx1lsjSW.jpg",
+  "releaseDate": "2016-03-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d0d46ef5-529d-40b6-a9c7-b2584170818e",
+      "title": "10 Cloverfield Lane [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "03:18:23",
+      "timestampInSeconds": 11903,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #97",
+        "youtubeId": "544nF31uOsc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/544nF31uOsc/hqdefault.jpg",
+        "durationInMinutes": 219,
+        "releaseDate": 1461517994000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f1613546-0b0f-4619-8591-eb6cb8785d0a",
+      "title": "10 Cloverfield Lane",
+      "subtitle": null,
+      "timestampString": "03:06:00",
+      "timestampInSeconds": 11160,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #97",
+        "youtubeId": "544nF31uOsc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/544nF31uOsc/hqdefault.jpg",
+        "durationInMinutes": 219,
+        "releaseDate": 1461517994000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

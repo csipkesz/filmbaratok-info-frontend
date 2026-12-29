@@ -1,0 +1,41 @@
+{
+  "id": "7bd89e5c-30e9-4b92-a9d8-124aa6963ecd",
+  "title": "Vakáció",
+  "originalTitle": "Vacation",
+  "overview": "Ha kezd unalmassá válni a családi élet, fel kell kavarni az állóvizet. Rusty – két örökké veszekedő fiúgyermek apja – úgy érzi, valamit tennie kell végre a família boldogságért. Minden addigi szokást felrúgva a kezébe veszi az irányítást, és bejelenti: a család autóval indul nyaralni távoli céljuk felé – reméli, a közös autózás összerázza kicsit a családot. És össze is rázza. De nem kicsit. Út közben elképesztő kalandokon mennek keresztül, melyek során az életveszély a legkisebb baj. Sivatag, baleset, furcsa idegenek és még furcsább ismerősök között próbálja a meggyötört családfő a cél felé navigálni az egyre elgyötörtebb kompániát…",
+  "backdropPath": "/6y5ALiAai1JbLRb7ZlydNwEPu5a.jpg",
+  "posterPath": "/hgPhczTfemoqUA72yhj0em5eG0f.jpg",
+  "releaseDate": "2015-07-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "75e0e3bd-4208-47d8-9bb3-7307b944c32c",
+      "title": "Vakáció",
+      "subtitle": null,
+      "timestampString": "00:32:44",
+      "timestampInSeconds": 1964,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #81",
+        "youtubeId": "jxVu-FT-Qv8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/jxVu-FT-Qv8/hqdefault.jpg",
+        "durationInMinutes": 158,
+        "releaseDate": 1442306890000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

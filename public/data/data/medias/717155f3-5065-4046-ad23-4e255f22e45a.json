@@ -1,0 +1,49 @@
+{
+  "id": "717155f3-5065-4046-ad23-4e255f22e45a",
+  "title": "Kettes számú esküdt",
+  "originalTitle": "Juror #2",
+  "overview": "A történet egy gyilkossági tárgyalásról szól, az egyik esküdt megpróbálja megvédeni a vádlottat anélkül, hogy veszélybe sodorná magát, amikor rájön, hogy valójában ő a felelős az áldozat haláláért.",
+  "backdropPath": "/wHXyGLjYPm4bHNKFQPCfYWiTeSH.jpg",
+  "posterPath": "/10BP1XBJWnIrXUZIz7QeSwWzpRL.jpg",
+  "releaseDate": "2024-10-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2faf2df6-99e7-4ef7-bfb5-c15f4e1894cf",
+      "title": "Kettes számú esküdt",
+      "subtitle": null,
+      "timestampString": "01:14:14",
+      "timestampInSeconds": 4454,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #293 (Évösszegző 2024)",
+        "youtubeId": "iOhSHlbaR58",
+        "thumbnailUrl": "https://i.ytimg.com/vi/iOhSHlbaR58/hqdefault.jpg",
+        "durationInMinutes": 273,
+        "releaseDate": 1735592826000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

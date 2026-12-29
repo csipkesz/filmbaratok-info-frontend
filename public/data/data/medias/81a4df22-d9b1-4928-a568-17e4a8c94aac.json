@@ -1,0 +1,45 @@
+{
+  "id": "81a4df22-d9b1-4928-a568-17e4a8c94aac",
+  "title": "A bosszú",
+  "originalTitle": "İntikam",
+  "overview": "Egy jószívű, gyönyörű és rejtélyes nő költözik egy gazdag környékre, közvetlenül az Arsoy villa szomszédságába. Yagmur Özden-ként (Beren Saat) mutatkozik be, igazi neve azonban Derin Çelik, a hírhedt Adil Çelik lánya. Még kisgyerek volt, amikor az apját üzlettársai és \"barátai\" koholt vádak alapján börtönbe juttatták, őt magát pedig árvaházba küldték. A kislány sokáig abban a hiszemben élt, hogy apja bűnös, azonban amikor nagykorú lett, megtudta az igazságot. Ezután elhatározta, hogy bosszút áll azokon, akik tönkretették az apja életét.",
+  "backdropPath": "/vCl3ewtiFpPzej5S76hNID6ewPI.jpg",
+  "posterPath": "/vPYtw6iAM1o4mlM8I78QPjH3RAR.jpg",
+  "releaseDate": "2013-01-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c9ebc7c5-3917-4ed9-97e7-ec143cffa845",
+      "title": "A bosszú",
+      "subtitle": null,
+      "timestampString": "01:21:30",
+      "timestampInSeconds": 4890,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #143",
+        "youtubeId": "l804b8dtAzA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/l804b8dtAzA/hqdefault.jpg",
+        "durationInMinutes": 166,
+        "releaseDate": 1526485744000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

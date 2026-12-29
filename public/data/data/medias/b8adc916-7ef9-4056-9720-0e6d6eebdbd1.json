@@ -1,0 +1,45 @@
+{
+  "id": "b8adc916-7ef9-4056-9720-0e6d6eebdbd1",
+  "title": "The Toxic Avenger [2023]",
+  "originalTitle": null,
+  "overview": null,
+  "backdropPath": null,
+  "posterPath": null,
+  "releaseDate": null,
+  "topics": [
+    {
+      "id": "057ad28e-b211-49b7-a991-4714e470eba4",
+      "title": "The Toxic Avenger [2023]",
+      "subtitle": null,
+      "timestampString": "02:26:46",
+      "timestampInSeconds": 8806,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #323",
+        "youtubeId": "1Y8m-2qsHhw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/1Y8m-2qsHhw/hqdefault.jpg",
+        "durationInMinutes": 209,
+        "releaseDate": 1775020201000,
+        "participants": [
+          {
+            "id": "97cb4cd4-ffb5-49b6-88b5-37efb74927ac",
+            "name": "Zétény"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

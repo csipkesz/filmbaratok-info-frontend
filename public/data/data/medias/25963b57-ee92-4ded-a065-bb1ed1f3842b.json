@@ -1,0 +1,45 @@
+{
+  "id": "25963b57-ee92-4ded-a065-bb1ed1f3842b",
+  "title": "Szörny Egyetem",
+  "originalTitle": "Monsters University",
+  "overview": "A Szörny Rt.-ben Mike Wazowski és James P. Sullivan, vagyis Sulley elválaszthatatlan jó barátok, ám ez korántsem volt mindig így. Szörnyeink még az egyetemi évek alatt ismerkedtek össze, és már az első pillanattól fogva ki nem állhatták egymást, hiszen nem is különbözhettek volna jobban mind külsejük, mind pedig jellemük alapján. A Szörny Egyetem most feltárja hőseink rejtélyes múltját, és megtudhatjuk, hogy Mike és Sulley végül hogyan léptek túl a köztük lévő ellentéteken, és milyen kalandok során váltak végül a legjobb barátokká.",
+  "backdropPath": "/mIpCxBWNz6SHCQBe2K2PFr5MB7f.jpg",
+  "posterPath": "/2w0se63VKedzHzl2CMOkx4py09k.jpg",
+  "releaseDate": "2013-06-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7db869d0-9b21-4e60-be45-61b7c175bdf1",
+      "title": "Szörny Egyetem",
+      "subtitle": null,
+      "timestampString": "00:17:05",
+      "timestampInSeconds": 1025,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #32",
+        "youtubeId": "6P4PZX3FJGA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/6P4PZX3FJGA/hqdefault.jpg",
+        "durationInMinutes": 125,
+        "releaseDate": 1373643280000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "61bbeae2-b864-4e0c-927b-71087746b05e",
+            "name": "DreamerInstinct"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

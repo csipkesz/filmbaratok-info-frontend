@@ -1,0 +1,41 @@
+{
+  "id": "68ee9a04-55af-4156-a7a6-035c52fe029a",
+  "title": "Amikor kialszik a fény",
+  "originalTitle": "Lights Out",
+  "overview": "Amíg ég a villany, minden rendben van. De amikor elsötétül a ház, valaki életre kel, és szabadon járkál a szobákban. És kicsit sem barátságos… Martin apja rejtélyes körülmények között tűnt el, az anyja gyógyszereken él, ő pedig nem tud aludni – nagyon fél a sötétben. Egyedül a nővére hisz neki, hogy nem csak hiszti: ő is találkozott már az árnyékkal, aki csak addig erős, amíg sötét van.",
+  "backdropPath": "/bQt5iJCIIxTWe8fzAgoMafDaz31.jpg",
+  "posterPath": "/xGWCvWJ3k8TgRURNk2a5Jgup723.jpg",
+  "releaseDate": "2016-07-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "bd8f8d9b-328c-411c-86ca-815a761c4239",
+      "title": "Amikor kialszik a fény",
+      "subtitle": null,
+      "timestampString": "01:30:50",
+      "timestampInSeconds": 5450,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #104",
+        "youtubeId": "OY96XihUHYY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/OY96XihUHYY/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1469739871000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

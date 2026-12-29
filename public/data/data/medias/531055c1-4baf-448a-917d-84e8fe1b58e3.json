@@ -1,0 +1,41 @@
+{
+  "id": "531055c1-4baf-448a-917d-84e8fe1b58e3",
+  "title": "A nagy visszatérők",
+  "originalTitle": "The Comeback Trail",
+  "overview": "Max Barber producer új filmje hatalmas bukás a mozikban. Mivel emiatt az adósságát sem tudja visszafizetni, a hírhedt maffiafőnök, Reggie Fontaine  markába kerül. Max úgy próbálja menteni az irháját, hogy meggyőzi Reggie-t, finanszírozzon egy újabb forgatást. Ez azonban már nem a nézők kedvéért készül, csupán azért, hogy egy biztosítási csalással óriási összeget zsebeljenek be. A vén, részeges főszereplő, Duke Montana azonban áthúzza minden számításukat…",
+  "backdropPath": "/wRrhiUWQSrmCzuVRTUfrei6p3VY.jpg",
+  "posterPath": "/dKg58FasQXcI1d2cUwlGdOuLiN9.jpg",
+  "releaseDate": "2020-11-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1d6153cc-a9bb-4092-ac3f-86e8a6b2aae1",
+      "title": "A nagy visszatérők",
+      "subtitle": null,
+      "timestampString": "01:57:40",
+      "timestampInSeconds": 7060,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #213",
+        "youtubeId": "JtzuuNOeIxc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/JtzuuNOeIxc/hqdefault.jpg",
+        "durationInMinutes": 200,
+        "releaseDate": 1624372656000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

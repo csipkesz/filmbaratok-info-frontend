@@ -1,0 +1,45 @@
+{
+  "id": "4c3970d7-e42c-4cc9-bf54-b529fe68291b",
+  "title": "A Sunset Limited",
+  "originalTitle": "The Sunset Limited",
+  "overview": "A két New York-i férfi egyike fehér, a másik fekete. A fehér egyetemi professzor véget akart vetni az életének, ám öngyilkossági kísérletét a másik megakadályozta. A fekete felviszi magához a lepukkant lakásába, és megpróbál a lelkére beszélni. Furcsa helyzet, hiszen gyilkosságért ült, ám amikor megérintette a halál szele, Isten megszólította őt, és új célt, értelmet adott életének. Az ateista professzor viszont kiábrándult a világból, ön- és embergyűlölő lett. Különös vita bontakozik ki kettejük között az életről, Istenről, az emberekről.",
+  "backdropPath": "/iraunnwrss2DJy4xayyntWHaAZR.jpg",
+  "posterPath": "/p586R0x7g6mguSPFFIja9XLkXpw.jpg",
+  "releaseDate": "2011-02-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "554820c0-033f-4232-a345-0a331fa18fad",
+      "title": "A Sunset Limited",
+      "subtitle": null,
+      "timestampString": "02:22:03",
+      "timestampInSeconds": 8523,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #63",
+        "youtubeId": "PgKECs1kHoY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/PgKECs1kHoY/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1418847403000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

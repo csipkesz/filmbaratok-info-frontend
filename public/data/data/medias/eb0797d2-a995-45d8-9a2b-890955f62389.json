@@ -1,0 +1,49 @@
+{
+  "id": "eb0797d2-a995-45d8-9a2b-890955f62389",
+  "title": "A Gyűrűk Ura - A rohírok háborúja",
+  "originalTitle": "The Lord of the Rings: The War of the Rohirrim",
+  "overview": "183 évvel „A Gyűrűk Ura: A két torony” eseményei előtt: Pörölykezű Helm Rohan új, hatalmas királya Edorasban. Amikor királyságát a dúnföldiek fenyegetik, Edoras gyenge védművei miatt új, bevehetetlen erődítményt kezd építeni: a Kürtvárat a Helm-szurdokban. Véres csatára kerül sor, amely beíródik Középfölde történelemkönyvébe.",
+  "backdropPath": "/ie8OSgIHEl6yQiGJ90dsyBWOpQA.jpg",
+  "posterPath": "/cP1KrriBxC0VvBvxaoZ2QchnHqD.jpg",
+  "releaseDate": "2024-12-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ba12b79f-8ad8-465f-ad99-ed9e1f90cfe6",
+      "title": "A Gyűrűk Ura - A rohírok háborúja",
+      "subtitle": null,
+      "timestampString": "00:49:50",
+      "timestampInSeconds": 2990,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #293 (Évösszegző 2024)",
+        "youtubeId": "iOhSHlbaR58",
+        "thumbnailUrl": "https://i.ytimg.com/vi/iOhSHlbaR58/hqdefault.jpg",
+        "durationInMinutes": 273,
+        "releaseDate": 1735592826000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "6d069d82-0346-454e-9f12-67564a25d80b",
+  "title": "Okja",
+  "originalTitle": "Okja",
+  "overview": "A történet egy fiatal lányról, Mijáról szól, aki szembeszáll egy hatalmas multinacionális céggel, akik elrabolják kedvenc állatát, Okját.",
+  "backdropPath": "/x8PmjDi2mkAKznApIz78C9v3tvt.jpg",
+  "posterPath": "/pHlRr2MfjK77VIIAO7p0R4jhsJI.jpg",
+  "releaseDate": "2017-06-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "64baf994-8a75-4996-8f41-53249e3d3678",
+      "title": "Okja",
+      "subtitle": null,
+      "timestampString": "01:56:50",
+      "timestampInSeconds": 7010,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #125",
+        "youtubeId": "4TEl2okYMLY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/4TEl2okYMLY/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1500394983000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

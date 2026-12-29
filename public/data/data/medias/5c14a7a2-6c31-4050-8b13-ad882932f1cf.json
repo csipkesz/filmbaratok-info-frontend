@@ -1,0 +1,41 @@
+{
+  "id": "5c14a7a2-6c31-4050-8b13-ad882932f1cf",
+  "title": "A búcsú",
+  "originalTitle": "The Farewell",
+  "overview": "Egy kínai család tagjai rájönnek, hogy a nagymamának már csak hónapjai maradtak hátra. Úgy döntenek, nem árulják el neki a rossz hírt, és egy esküvő szervezésébe kezdenek, hogy elvonják az idős hölgy figyelmét a közelgő végzetes időpontról.",
+  "backdropPath": "/5INPBiKVRsyp9kgHfsC0cTfvKFH.jpg",
+  "posterPath": "/7ht2IMGynDSVQGvAXhAb83DLET8.jpg",
+  "releaseDate": "2019-07-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "90a37606-3c73-4ed6-a7c9-5f08af55da54",
+      "title": "A búcsú",
+      "subtitle": null,
+      "timestampString": "01:34:40",
+      "timestampInSeconds": 5680,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #186",
+        "youtubeId": "LvzEUgrbuec",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LvzEUgrbuec/hqdefault.jpg",
+        "durationInMinutes": 214,
+        "releaseDate": 1584373994000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

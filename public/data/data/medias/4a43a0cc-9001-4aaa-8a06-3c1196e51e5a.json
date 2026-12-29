@@ -1,0 +1,45 @@
+{
+  "id": "4a43a0cc-9001-4aaa-8a06-3c1196e51e5a",
+  "title": "Insidious - Köztünk járnak",
+  "originalTitle": "Insidious: Out of the Further",
+  "overview": "Gemma egy fiatal anya, aki kislányával visszaköltözik abba a házba, ahol felnőtt, ám a régi otthon falai között hamarosan baljós titkok ébrednek fel. Miközben egyre különösebb jelenségek veszik körül őket, Gemma ráébred, hogy képes átlépni a Túlvilágba, az elveszett lelkek sötét, lidérces birodalmába, amely régóta az Insidious-univerzum legfélelmetesebb helye. Amikor egy gonosz erő üldözni kezdi, kiderül, hogy képessége sokkal veszélyesebb, mint hitte: nemcsak beléphet ebbe a rémálomszerű világba, hanem vissza is hozhat onnan dolgokat a valóságba. Ahogy a démonok felismerik, milyen kaput jelent számukra Gemma ereje, megreped a határ az élők világa és a túlvilág között és az otthon, amelynek menedéket kellett volna nyújtania, egyre inkább a rémségek játszóterévé válik.",
+  "backdropPath": "/w2xDGa1252imRPgCbiY48AbkRBn.jpg",
+  "posterPath": "/qGJ1WZn9krOVKhbERIoZHd7k7fV.jpg",
+  "releaseDate": "2026-08-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "355d7488-5dc2-4beb-95e8-dcef1e2861b5",
+      "title": "Insidious - Köztünk járnak",
+      "subtitle": null,
+      "timestampString": "01:43:55",
+      "timestampInSeconds": 6235,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #333",
+        "youtubeId": "MkgpfCpaaI0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/MkgpfCpaaI0/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1788285606000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

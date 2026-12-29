@@ -1,0 +1,45 @@
+{
+  "id": "7415f9b9-3b95-467c-912b-c0f1e9430e14",
+  "title": "The Ritual",
+  "originalTitle": "The Ritual",
+  "overview": "A film középpontjában két katolikus pap áll: Theophilus Riesinger (Al Pacino), aki saját múltjával küzd, és Joseph Steiger (Dan Stevens), aki hitében megingott. Együtt próbálják megmenteni Emma Schmidtet (Abigail Cowen), egy fiatal nőt, akit démoni megszállottság gyötör. A papoknak félre kell tenniük nézeteltéréseiket és személyes démonjaikat, hogy szembenézzenek a gonosszal egy sor veszélyes ördögűzés során.  (Csillag Lajos)",
+  "backdropPath": "/yPXGTceIv5ApZ5SziDM8xqXb9Ko.jpg",
+  "posterPath": "/lLlqIJS8bSUJUEG9gUmnjo6c2r0.jpg",
+  "releaseDate": "2025-04-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ff5d2698-b6ae-41ff-99dd-576663d25d21",
+      "title": "The Ritual",
+      "subtitle": null,
+      "timestampString": "02:02:15",
+      "timestampInSeconds": 7335,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #140",
+        "youtubeId": "LQ8tU4s4F2M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LQ8tU4s4F2M/hqdefault.jpg",
+        "durationInMinutes": 184,
+        "releaseDate": 1521209750000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

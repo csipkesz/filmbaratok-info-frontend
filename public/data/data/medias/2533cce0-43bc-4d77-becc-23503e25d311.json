@@ -1,0 +1,41 @@
+{
+  "id": "2533cce0-43bc-4d77-becc-23503e25d311",
+  "title": "A védelmező 2",
+  "originalTitle": "The Equalizer 2",
+  "overview": "Egy titkos ügynöknek elege lett. Robert McCall azt hitte, visszavonulhat a harctól, de rá kell jönnie, hogy számára most kezdődnek az igazán veszélyes évek. Legyőzhetetlen, kemény és keserű: de ha azt látja, hogy az erősebbek a gyengébb ellen fordulnak, akkor közbelép, és nem érdekli a túlerő. Sosem alszik. Éjszaka egy nagyváros sötét utcáit járja és figyel. Ha pedig bajt szimatol valahol, már indul is…",
+  "backdropPath": "/z7noaCJ4KtmhwHw7QcNtnMMo4Qy.jpg",
+  "posterPath": "/hu5PezzlTPTVBcWqnhjQ6a9VcmT.jpg",
+  "releaseDate": "2018-07-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "bc8fd68a-3783-41f8-b0cb-91d7f88ca7a2",
+      "title": "A védelmező 2",
+      "subtitle": null,
+      "timestampString": "01:21:25",
+      "timestampInSeconds": 4885,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #151",
+        "youtubeId": "hcylcX_kgM0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hcylcX_kgM0/hqdefault.jpg",
+        "durationInMinutes": 234,
+        "releaseDate": 1537428229000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

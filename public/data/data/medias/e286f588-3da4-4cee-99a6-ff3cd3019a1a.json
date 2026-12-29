@@ -1,0 +1,45 @@
+{
+  "id": "e286f588-3da4-4cee-99a6-ff3cd3019a1a",
+  "title": "Pusztító",
+  "originalTitle": "Destroyer",
+  "overview": "Erin Bell, a Los Angeles-i Rendőrség nyomozója tizenhat évvel ezelőtt beépült a rettegett Silas bűnbandájába a kaliforniai sivatagban. Amikor a társaság egyik brutális balhéja rosszul sült el, Erin lebukott, Silas pedig elmenekült. Sok évvel később azonban újra felbukkan: merészebb és veszélyesebb, mint valaha, és újabb bankrablását tervez, Erin pedig eltökéli, hogy ezúttal nem hagyja kicsúszni a keze közül.",
+  "backdropPath": "/o2dRMwUUUg601AaFiPXBNwurAhM.jpg",
+  "posterPath": "/i9wLj9faYmOWNzVjt79IiSyxXqS.jpg",
+  "releaseDate": "2018-12-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "87ebfd3d-d6e1-43ba-945e-213420ec3819",
+      "title": "Pusztító",
+      "subtitle": null,
+      "timestampString": "01:53:59",
+      "timestampInSeconds": 6839,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #161",
+        "youtubeId": "c8SMgflP8R4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/c8SMgflP8R4/hqdefault.jpg",
+        "durationInMinutes": 262,
+        "releaseDate": 1548928591000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

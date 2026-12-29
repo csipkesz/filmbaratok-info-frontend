@@ -1,0 +1,45 @@
+{
+  "id": "287410ae-3b17-4bb6-8eee-2f243d56f454",
+  "title": "Aladdin",
+  "originalTitle": "Aladdin",
+  "overview": "A történet főszereplője Aladdin, aki korábban egyszerű csavargó volt, de miután megmentette a szultánt volt tanácsadója, Jafar tombolásától, nemcsak elnyerte a szultán lányának, Jasmine-nak a kezét, hanem a szultáni rendbe is bekerült. Mivel jól ismeri a bűnözők életét, ő vigyáz a császárság biztonságára is. A munkája során le kell győznie a különböző vad tolvajokat, gonosz varázslókat és borzalmas szörnyetegeket is.",
+  "backdropPath": "/jPyKuRjloYkjVWNPtXCrYxtg3Bu.jpg",
+  "posterPath": "/nlaiczW81kY46GBdfIcTrBIqr8I.jpg",
+  "releaseDate": "1994-02-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0b65e722-43e5-4a1c-a7c5-1bac4e434a9f",
+      "title": "Aladdin",
+      "subtitle": null,
+      "timestampString": "01:53:00",
+      "timestampInSeconds": 6780,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #169",
+        "youtubeId": "-bLznzpWJe8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-bLznzpWJe8/hqdefault.jpg",
+        "durationInMinutes": 317,
+        "releaseDate": 1559569793000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

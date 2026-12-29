@@ -1,0 +1,41 @@
+{
+  "id": "d9e7e437-914d-4048-933c-722f3d93f895",
+  "title": "Az ifjúság forrása / Fountain of youth",
+  "originalTitle": "Fountain of Youth",
+  "overview": "Az éles eszű kincsvadász csapatával életre szóló kalandra készül. Ám ahhoz, hogy minden csapdát kicselezhessen, kelleni fog egy még zseniálisabb ember segítsége, aki nem más, mint az elhidegült húga.",
+  "backdropPath": "/arGs8D4RfUfsk7vMiMjDi6Mtabv.jpg",
+  "posterPath": "/tKvYdPGEK6knR31KT0tUfhsz6Pk.jpg",
+  "releaseDate": "2025-05-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "239b68bf-a7df-4703-9b9d-c9439db38714",
+      "title": "Az ifjúság forrása / Fountain of youth",
+      "subtitle": null,
+      "timestampString": "03:07:04",
+      "timestampInSeconds": 11224,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #303",
+        "youtubeId": "4E-63IAlyvU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/4E-63IAlyvU/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1748626806000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "d021bda6-5177-410b-a672-3ab476bbaf41",
+            "name": "Ódor Kristóf"
+          }
+        ]
+      }
+    }
+  ]
+}

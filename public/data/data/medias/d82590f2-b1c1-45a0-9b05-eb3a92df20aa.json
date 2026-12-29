@@ -1,0 +1,45 @@
+{
+  "id": "d82590f2-b1c1-45a0-9b05-eb3a92df20aa",
+  "title": "Pókember - A pókverzumon át",
+  "originalTitle": "Spider-Man: Across the Spider-Verse",
+  "overview": "Miután Miles és Gwen Stacy újra találkozik, Brooklyn teljes munkaidős, barátságos hőse hirtelen a multiverzumban találja magát, ahol egy csomó Pókember van, akiknek a feladata a multiverzum létezésének védelme. Ám amikor a hősök összevesznek azon, hogy hogyan kezeljenek egy új fenyegetést, Miles szembekerül a többiekkel, és egyedül indul útnak, hogy megmentse azokat, akiket a legjobban szeret.",
+  "backdropPath": "/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+  "posterPath": "/u8tgy1g2pYI5bJbcWPEBkG46Rz.jpg",
+  "releaseDate": "2023-05-31T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "bc6ab5e2-b20f-483a-8300-93a6674e7b07",
+      "title": "Pókember - A pókverzumon át",
+      "subtitle": null,
+      "timestampString": "00:41:39",
+      "timestampInSeconds": 2499,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #256",
+        "youtubeId": "yK5fnD61khw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/yK5fnD61khw/hqdefault.jpg",
+        "durationInMinutes": 224,
+        "releaseDate": 1686942465000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

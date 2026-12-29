@@ -1,0 +1,45 @@
+{
+  "id": "3de9d1ab-daa4-4462-a231-aab884b7bffc",
+  "title": "Fallout",
+  "originalTitle": "Fallout",
+  "overview": "A minden idők egyik legsikeresebb videojátékán alapuló Fallout arról szól, hogy mit kaphatsz meg és mit nem egy olyan világban, ahol szinte már semmi sem maradt. Az apokalipszis után 200 évvel a luxusmenedékek kedves lakói kényszerűen visszatérnek a hihetetlenül bonyolult, meghökkentően furcsa és elképesztően erőszakos fenti világba.",
+  "backdropPath": "/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
+  "posterPath": "/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
+  "releaseDate": "2024-04-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9b714d2c-dbc6-41d3-88f2-853710c9daec",
+      "title": "Fallout (2. évad)",
+      "subtitle": "2. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Fallout (2. évad)",
+        "youtubeId": "vweR53-8ezc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/vweR53-8ezc/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1770532735000,
+        "participants": []
+      }
+    },
+    {
+      "id": "dfedcccd-c6b5-49dc-958d-773145d01b6a",
+      "title": "Fallout (1. évad)",
+      "subtitle": "1. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Fallout (1. évad)",
+        "youtubeId": "H3sVtPzc1hA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/H3sVtPzc1hA/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1718141404000,
+        "participants": []
+      }
+    }
+  ]
+}

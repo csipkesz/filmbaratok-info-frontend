@@ -1,0 +1,45 @@
+{
+  "id": "d37fe304-e51e-415b-a481-9bf38298b1d8",
+  "title": "Hősök szakasza",
+  "originalTitle": "Company of Heroes",
+  "overview": "A II. világháború utolsó nagy német offenzívája alatt egy szakasz amerikai katona az ellenséges vonalak mögött ragadt, ahol szörnyű felfedezésre bukkannak: Hitler egy minden elképzelést felülmúló pusztításra képes szuperbombát készít. A katonáknak hamarosan tudomására jut, hogy egy titkos küldetés keretében nemrég megpróbálták elfogni a német tudóst, aki a fegyverprogramért felelős, ám az akció kudarcba fulladt. Bár minden esély ellenük szól, a szakasz tagjai és az előző misszió egy túlélője úgy dönt, megkísérli végrehajtani a lehetetlent…",
+  "backdropPath": "/xBfz1YWWj5d7mv6h2iI7yPIZPWP.jpg",
+  "posterPath": "/nIHYdIWFoo9IairSmTdFv2HGxPQ.jpg",
+  "releaseDate": "2013-02-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ffb79678-f9e8-4fe8-ab96-580e96237cda",
+      "title": "Hősök szakasza",
+      "subtitle": null,
+      "timestampString": "02:29:35",
+      "timestampInSeconds": 8975,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #274",
+        "youtubeId": "U5btDyv5pPk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/U5btDyv5pPk/hqdefault.jpg",
+        "durationInMinutes": 285,
+        "releaseDate": 1710534459000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

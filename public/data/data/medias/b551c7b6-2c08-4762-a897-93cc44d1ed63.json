@@ -1,0 +1,45 @@
+{
+  "id": "b551c7b6-2c08-4762-a897-93cc44d1ed63",
+  "title": "Airplane",
+  "originalTitle": "Airplane!",
+  "overview": "Nagy az izgalom a repülőtér irányítótornyában, mindenki fejveszetten munkálkodik. Az egyik gép legénységét ugyanis leverte a lábáról valamiféle vírus, és az utasok kénytelenek egy volt veterán harci pilótára bízni az életüket. Az egyetlen probléma, hogy a fickó még nem heverte ki a háború okozta megpróbáltatásokat, és csak remélhető, hogy le tudja tenni a gépmadarat. Persze az utasok sem könnyítik meg igazán a helyzetet, mindenki más-más lelki avagy testi hibával van megáldva, ám a feladatot közösen kell megoldaniuk",
+  "backdropPath": "/wQyvrsNSTzFVEGgarZbFkFyIciy.jpg",
+  "posterPath": "/uhXLuXirJ7CT36YkOlxizeSIbZq.jpg",
+  "releaseDate": "1980-06-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9f4cbf8c-2875-4f77-b7c3-d8416adef98c",
+      "title": "Airplane",
+      "subtitle": null,
+      "timestampString": "02:11:14",
+      "timestampInSeconds": 7874,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #219",
+        "youtubeId": "h8nzJYoqTuY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/h8nzJYoqTuY/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1632931799000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

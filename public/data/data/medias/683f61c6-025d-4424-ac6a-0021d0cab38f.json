@@ -1,0 +1,37 @@
+{
+  "id": "683f61c6-025d-4424-ac6a-0021d0cab38f",
+  "title": "I,mint Ikarusz",
+  "originalTitle": "I… comme Icare",
+  "overview": "Megölik egy - valójában nem létező - ország köztársasági elnökét. A merényletet köztiszteletben álló, magas rangú emberekből alakult bizottság vizsgálja ki. Volney főügyész nem ért egyet a jelentésben foglaltakkal, és szembeszállva a hivatalos állásponttal, dacolva a közvéleménnyel, új nyomozást indít. Az állítólagos elkövetőt a merénylet után holtan találják. A valódi tanúk sorban tűnnek el, egy marad csak közülük, aki elvezet a nemzetközi bűnszervezet egy tagjáig, aki a titkosszolgálattal áll kapcsolatban.",
+  "backdropPath": "/w9IdCHryST0DuiYoiGs98m2Prnn.jpg",
+  "posterPath": "/1XxS91moWPGCeEyGtZyz9mEv7PE.jpg",
+  "releaseDate": "1979-12-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "905c300a-f677-442b-b05f-fa00bfab7545",
+      "title": "I,mint Ikarusz",
+      "subtitle": null,
+      "timestampString": "01:37:58",
+      "timestampInSeconds": 5878,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #52",
+        "youtubeId": "z5hnMqJSVxs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z5hnMqJSVxs/hqdefault.jpg",
+        "durationInMinutes": 121,
+        "releaseDate": 1403347391000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

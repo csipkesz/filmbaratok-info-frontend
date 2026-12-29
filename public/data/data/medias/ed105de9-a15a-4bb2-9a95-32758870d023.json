@@ -1,0 +1,28 @@
+{
+  "id": "ed105de9-a15a-4bb2-9a95-32758870d023",
+  "title": "Cinema, mon amour",
+  "originalTitle": "Cinema, Mon Amour",
+  "overview": "",
+  "backdropPath": null,
+  "posterPath": null,
+  "releaseDate": "2026-06-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cec4c6f6-1ca3-4209-ae93-278c012fd3b8",
+      "title": "Cinema, mon amour",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Cinema, mon amour",
+        "youtubeId": "-Ik0LKcE97Q",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-Ik0LKcE97Q/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1553449806000,
+        "participants": []
+      }
+    }
+  ]
+}

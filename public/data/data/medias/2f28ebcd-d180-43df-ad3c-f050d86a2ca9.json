@@ -1,0 +1,41 @@
+{
+  "id": "2f28ebcd-d180-43df-ad3c-f050d86a2ca9",
+  "title": "Street dreams",
+  "originalTitle": "Street Dreams",
+  "overview": "",
+  "backdropPath": "/qxUxCMfN64oew35HHpF2Axdlco2.jpg",
+  "posterPath": "/lu7BaXyDvZgAV2c7uWRo49Xk5bU.jpg",
+  "releaseDate": "2009-06-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9800be88-5d30-404f-859c-513d44a3d5b4",
+      "title": "Street dreams",
+      "subtitle": null,
+      "timestampString": "02:24:15",
+      "timestampInSeconds": 8655,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #155",
+        "youtubeId": "Htjp4x7Tcgg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Htjp4x7Tcgg/hqdefault.jpg",
+        "durationInMinutes": 165,
+        "releaseDate": 1542194035000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

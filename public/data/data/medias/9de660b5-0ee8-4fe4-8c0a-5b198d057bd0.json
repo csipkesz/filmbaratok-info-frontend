@@ -1,0 +1,41 @@
+{
+  "id": "9de660b5-0ee8-4fe4-8c0a-5b198d057bd0",
+  "title": "Holnap történt",
+  "originalTitle": "Holnap történt - A nagy bulvárfilm",
+  "overview": "Az ambiciózus újságírónő és fiatal partnere nyomozásba kezd a híres popdíva halálának ügyében. Persze senki és semmi nem az aminek látszik. Szerelem, intrika, féltékenység... a gyanú mindenkire ráterelődik.",
+  "backdropPath": "/qVJ3VnztWdjPhNZSVZ6TV4nfRSe.jpg",
+  "posterPath": "/x7AK8g7M4c7aJRSYr8hbnBN3YFO.jpg",
+  "releaseDate": "2009-02-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7aad6669-7a36-4b77-bedf-adc1b82254d0",
+      "title": "Holnap történt",
+      "subtitle": null,
+      "timestampString": "00:12:18",
+      "timestampInSeconds": 738,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #48",
+        "youtubeId": "fLYUOAN5_3c",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fLYUOAN5_3c/hqdefault.jpg",
+        "durationInMinutes": 56,
+        "releaseDate": 1396323815000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

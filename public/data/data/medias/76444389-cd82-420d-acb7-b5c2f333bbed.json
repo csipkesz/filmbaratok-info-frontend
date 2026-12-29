@@ -1,0 +1,45 @@
+{
+  "id": "76444389-cd82-420d-acb7-b5c2f333bbed",
+  "title": "Sound of Metal",
+  "originalTitle": "Sound of Metal",
+  "overview": "Egy metálzenekar dobosának azzal a szörnyű hírrel kell megküzdenie, hogy hamarosan elveszíti a hallását.",
+  "backdropPath": "/7b5R8FfGUzlxfhOkPpL3xyIeuyF.jpg",
+  "posterPath": "/gAmxjiNi9bUv4G2DNPirzc3Nj0Y.jpg",
+  "releaseDate": "2020-11-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5fa8df40-8088-46de-ab3e-95e795fccc0a",
+      "title": "Sound of Metal",
+      "subtitle": null,
+      "timestampString": "01:13:00",
+      "timestampInSeconds": 4380,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #204",
+        "youtubeId": "uCWG2Ku59nQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uCWG2Ku59nQ/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1610723034000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

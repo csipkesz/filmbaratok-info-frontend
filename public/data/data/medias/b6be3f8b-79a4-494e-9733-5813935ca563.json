@@ -1,0 +1,49 @@
+{
+  "id": "b6be3f8b-79a4-494e-9733-5813935ca563",
+  "title": "Postal",
+  "originalTitle": "Postal",
+  "overview": "Mit tehet az ember, ha élete semmit sem ér? A mázsás felesége mindenkivel megcsalja, a munkahelyén semmibe veszik, még a csövesek is leugatják? Ráadásul mind az arab terroristák, mind a városlakók (akik egy apokaliptikus szekta tagjai) rá vadásznak? Természetesen szemrebbenés nélkül legyilkol mindenkit.",
+  "backdropPath": "/hv4vkURVXnYDZ0VJiGN3titWrIw.jpg",
+  "posterPath": "/roC1vJnUuMrGuVOZjQ6StJcjGHW.jpg",
+  "releaseDate": "2007-10-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "edcdb3fd-e075-4a91-bcff-2e4e641a6ed8",
+      "title": "Postal",
+      "subtitle": null,
+      "timestampString": "03:18:50",
+      "timestampInSeconds": 11930,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #301 [Videojáték megfilmesítések Stökivel]",
+        "youtubeId": "b-yzUkXog24",
+        "thumbnailUrl": "https://i.ytimg.com/vi/b-yzUkXog24/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1745990091000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "d9ca80e6-b059-4305-892d-46da5b85c4ac",
+            "name": "Stöckert Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

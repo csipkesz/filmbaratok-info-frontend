@@ -1,0 +1,41 @@
+{
+  "id": "ddd5f5b2-75a3-4db4-879f-adc46f103b9b",
+  "title": "Floridai álom",
+  "originalTitle": "The Florida Project",
+  "overview": "A floridai Orlando a világ minden részéről érkező turisták mekkája. Minden igényt kielégítő hotelek, pazar vidámparkok és éjszakai bárok tarkítják, ahol minden turista szívesen költi el megtakarításait. Pár lépésre a mesébe illő üdülőkomplexumoktól azonban más világ rejtőzik. Brooklyn és hat éves cserfes barátai a turistaparadicsom árnyékában töltik a nyári szünidejüket, amit csodákkal és lehetőségekkel teli kalandként élnek meg, míg a körülöttük lévő felnőttek a mindennapi élet nehézségeivel birkóznak.",
+  "backdropPath": "/GOwNU7Z9G3ORjNxdZnURfuIGS6.jpg",
+  "posterPath": "/ettRo951l9t9NlCpmotB0yNoMGr.jpg",
+  "releaseDate": "2017-10-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e3fa0fdc-d7c7-4662-b829-e68cb31a7d91",
+      "title": "Floridai álom",
+      "subtitle": null,
+      "timestampString": "01:10:30",
+      "timestampInSeconds": 4230,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #137",
+        "youtubeId": "TmsK4Kf-Bj8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/TmsK4Kf-Bj8/hqdefault.jpg",
+        "durationInMinutes": 228,
+        "releaseDate": 1518110484000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

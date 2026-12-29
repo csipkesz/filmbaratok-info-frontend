@@ -1,0 +1,45 @@
+{
+  "id": "a05f1d9d-7125-433c-99b6-b54c90e7572c",
+  "title": "Ecc, pecc, ki lehetsz?",
+  "originalTitle": "See How They Run",
+  "overview": "London, az 1950-es években. A West Enden egy nagy sikerű színdarab filmváltozatát készítik elő, egészen addig, mígnem a hollywoodi rendező gyilkosság áldozatává válik. A sokat látott Stoppard felügyelő és a bizonyítási vágytól fűtött újonc, Stalker közrendőr kapják az ügyet, ám csakhamar egy olyan fejtörővel szembesülnek a fénylően mocskos színházvilág kulisszái között, ami tulajdon életükre is veszélyt jelent.",
+  "backdropPath": "/cn9GQzCaeYylEV2hymVR8bskRMJ.jpg",
+  "posterPath": "/llcKRdI1CtwfII0WeCccqbmUdgB.jpg",
+  "releaseDate": "2022-09-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b41db349-c5f7-45f7-938d-e1241171af2e",
+      "title": "Ecc, pecc, ki lehetsz?",
+      "subtitle": null,
+      "timestampString": "01:26:30",
+      "timestampInSeconds": 5190,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #241",
+        "youtubeId": "wkIRMrjPzTE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wkIRMrjPzTE/hqdefault.jpg",
+        "durationInMinutes": 228,
+        "releaseDate": 1665676839000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

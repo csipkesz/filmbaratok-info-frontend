@@ -1,0 +1,45 @@
+{
+  "id": "05561b60-a8d6-4181-b431-f5f6de6c2e60",
+  "title": "Finch",
+  "originalTitle": "Finch",
+  "overview": "Egy masszív napkitörés következtében az ózonréteg erősen megsérült, a Föld felszíne pedig lakhatatlanná vált. Az emberek többsége a föld alá menekült, s hasonlóképp tett főhősünk, Finch is, aki egyetlen élő társával, az ír terrier kutyussal, Goodyearrel éli túl a mindennapokat az őket körülvevő veszélyes és megtépázott világban.",
+  "backdropPath": "/uoc358GH6Yl7TufbUKHkETPu64B.jpg",
+  "posterPath": "/eEJtzD1F05xDipFEDY98CTH5yZn.jpg",
+  "releaseDate": "2021-11-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "439ae72b-30f3-47e1-81c7-147f21381fb3",
+      "title": "Finch",
+      "subtitle": null,
+      "timestampString": "03:27:15",
+      "timestampInSeconds": 12435,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #222",
+        "youtubeId": "KUigEmDa7Nc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KUigEmDa7Nc/hqdefault.jpg",
+        "durationInMinutes": 265,
+        "releaseDate": 1637694008000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

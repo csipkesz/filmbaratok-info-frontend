@@ -1,0 +1,41 @@
+{
+  "id": "5c61193d-7fdc-4fb4-bac7-5604f6688af4",
+  "title": "Kick-Ass 2",
+  "originalTitle": "Kick-Ass 2",
+  "overview": "Az érettségi közeledtével Dave úgy dönt, hogy megalapítja a világ első szuperhős csapatát Mindyvel. Ám sajnos amikor Mindy lebukik Kis Dögként, arra kényszerül, hogy visszavonuljon, és egymaga igazodjon el a gimis csajok könyörtelen világában. Mivel nincs kihez fordulnia, Dave csatlakozik az Örök Igazsághoz, melyet az ex-maffiózó Csillagsáv ezredes vezet.",
+  "backdropPath": "/dHBYguQvCDa00GMoidNYa7IOD8y.jpg",
+  "posterPath": "/jGrB8dwRpVbXDqsq1ZtC6HRfrfB.jpg",
+  "releaseDate": "2013-07-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b0d1947f-2887-420f-9731-f375e18e9ad9",
+      "title": "Kick-Ass 2",
+      "subtitle": null,
+      "timestampString": "00:26:56",
+      "timestampInSeconds": 1616,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #35",
+        "youtubeId": "iZP3HzNbpJk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/iZP3HzNbpJk/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1378351959000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

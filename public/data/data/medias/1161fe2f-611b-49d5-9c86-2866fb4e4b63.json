@@ -1,0 +1,41 @@
+{
+  "id": "1161fe2f-611b-49d5-9c86-2866fb4e4b63",
+  "title": "Nyers",
+  "originalTitle": "Grave",
+  "overview": "A családi hagyományt folytatva Justine (Garance Mallirier) nem csupán vegetáriánus, de ugyanabba a bentlakásos állatorvosi egyetemre iratkozik be, ahová most végzős nővére, Alexia (Ella Rumpf) és egykoron szülei is jártak. A magába húzódó lány hamarosan egy embert próbáló beavatási szertartáson esik át, melynek keretében egy darabka nyers húst is el kell fogyasztania, melyre teste először elutasítással és allergiás rohamokkal reagál, később azonban felébreszt benne valami mélyen szunnyadó vágyat, amely egyre többet és többet követel tőle.",
+  "backdropPath": "/46GikxYW84dRh71sWVY0eRQiHLX.jpg",
+  "posterPath": "/5RFndyEp9y3MqVNP4C1IMh1QkmH.jpg",
+  "releaseDate": "2017-03-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8407e09c-24e1-468a-94af-9a568f826501",
+      "title": "Nyers",
+      "subtitle": null,
+      "timestampString": "02:10:50",
+      "timestampInSeconds": 7850,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #120",
+        "youtubeId": "-3teFOfAauw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-3teFOfAauw/hqdefault.jpg",
+        "durationInMinutes": 251,
+        "releaseDate": 1493646027000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

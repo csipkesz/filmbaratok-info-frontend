@@ -1,0 +1,45 @@
+{
+  "id": "fabe356b-192c-494b-a7d4-35a8e98dd513",
+  "title": "Az Adam-projekt",
+  "originalTitle": "The Adam Project",
+  "overview": "Miután az időutazó vadászpilóta, Adam Reed kénytelen kényszerleszállást végezni 2022-ben, összeáll 12 éves önmagával, hogy együtt megmentsék a jövőt.",
+  "backdropPath": "/ewUqXnwiRLhgmGhuksOdLgh49Ch.jpg",
+  "posterPath": "/sMBVaUrpr7vboWFgbTSi4haGPVB.jpg",
+  "releaseDate": "2022-03-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f9ac9459-2b69-47ad-9462-2522513f901d",
+      "title": "Az Adam-projekt",
+      "subtitle": null,
+      "timestampString": "01:11:10",
+      "timestampInSeconds": 4270,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #229",
+        "youtubeId": "yp41gn4f4Wo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/yp41gn4f4Wo/hqdefault.jpg",
+        "durationInMinutes": 273,
+        "releaseDate": 1648126053000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

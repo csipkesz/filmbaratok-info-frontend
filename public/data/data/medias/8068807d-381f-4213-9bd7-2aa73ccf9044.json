@@ -1,0 +1,41 @@
+{
+  "id": "8068807d-381f-4213-9bd7-2aa73ccf9044",
+  "title": "Mission: Impossible - A végső leszámolás",
+  "originalTitle": "Mission: Impossible - The Final Reckoning",
+  "overview": "Két hónappal azután, hogy megszerezték a kulcsot a gonosz mesterséges intelligencia, az Entitás forráskódjához, az IMF ügynökei, Ethan Hunt és Grace Gabriel után nyomoznak, aki valaha az Entitás fő emberi közvetítője volt. Ehelyett Gabriel elfogja őket, elárulja, hogy az Entitás elhagyta őt, mert nem tudta megakadályozni, hogy ők megszerezzék a kulcsot és rákényszeríti Ethant, hogy szerezze meg a magmodult, az úgynevezett „Nyúl lábat”, amely az elsüllyedt orosz Szevasztopol tengeralattjárón található és amely Gabrielnek irányítást adna az Entitás forráskódja felett.",
+  "backdropPath": "/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
+  "posterPath": "/93hTl2sI7qzCMBoHUvRSmaaM6B5.jpg",
+  "releaseDate": "2025-05-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "346974de-29cc-486d-a5cf-5f00b0cf2560",
+      "title": "Mission: Impossible - A végső leszámolás [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "01:00:15",
+      "timestampInSeconds": 3615,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #303",
+        "youtubeId": "4E-63IAlyvU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/4E-63IAlyvU/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1748626806000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "d021bda6-5177-410b-a672-3ab476bbaf41",
+            "name": "Ódor Kristóf"
+          }
+        ]
+      }
+    }
+  ]
+}

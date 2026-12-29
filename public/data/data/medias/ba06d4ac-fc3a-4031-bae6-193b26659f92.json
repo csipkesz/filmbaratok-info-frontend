@@ -1,0 +1,45 @@
+{
+  "id": "ba06d4ac-fc3a-4031-bae6-193b26659f92",
+  "title": "A hihetetlenül zsugorodó ember",
+  "originalTitle": "The Incredible Shrinking Man",
+  "overview": "Egy különös sugárzás és egy rovarirtó együttes hatásának köszönhetően Scott Carey elképesztő módon zsugorodni kezd. A folyamat visszafordíthatatlannak látszik, s bár az orvosok próbálnak segíteni rajta, és felesége is mellette áll, hamarosan már pár centi magasan kell küzdenie az életben maradásért.",
+  "backdropPath": "/bd9lxQ4SgnNb6NPIph4pz5HGLpY.jpg",
+  "posterPath": "/vReYNuCJya07BWRyGHJc6LFrDBX.jpg",
+  "releaseDate": "1957-02-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "464053b5-4dd4-46d2-986e-fce431d07e92",
+      "title": "A hihetetlenül zsugorodó ember",
+      "subtitle": null,
+      "timestampString": "03:04:03",
+      "timestampInSeconds": 11043,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #88",
+        "youtubeId": "wEd9ZOCpPII",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wEd9ZOCpPII/hqdefault.jpg",
+        "durationInMinutes": 226,
+        "releaseDate": 1450458682000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

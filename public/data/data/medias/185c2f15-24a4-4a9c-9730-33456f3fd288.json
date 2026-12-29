@@ -1,0 +1,41 @@
+{
+  "id": "185c2f15-24a4-4a9c-9730-33456f3fd288",
+  "title": "Fegyverek",
+  "originalTitle": "Weapons",
+  "overview": "Egy kisvárosi iskolában rejtélyes esemény történik: egy reggel az egyik osztályterem üresen marad. A biztonsági kamerák felvételei szerint az előző éjjel az összes gyerek ugyanabban a pillanatban kelt fel, ment ki az utcára – és örökre eltűnt. Senki sem tudja, mi történt, a város lakói pedig döbbenten kutatnak a válaszok után.",
+  "backdropPath": "/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
+  "posterPath": "/uUOX2lv1O9LptSEbTm0OJC193Nj.jpg",
+  "releaseDate": "2025-08-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "00d5a603-c989-4451-863d-53371426db06",
+      "title": "Fegyverek [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "02:55:30",
+      "timestampInSeconds": 10530,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #308",
+        "youtubeId": "JX8Yhmv3ho0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/JX8Yhmv3ho0/hqdefault.jpg",
+        "durationInMinutes": 210,
+        "releaseDate": 1755468901000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

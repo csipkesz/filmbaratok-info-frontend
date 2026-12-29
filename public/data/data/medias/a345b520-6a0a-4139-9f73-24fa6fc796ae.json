@@ -1,0 +1,45 @@
+{
+  "id": "a345b520-6a0a-4139-9f73-24fa6fc796ae",
+  "title": "Becsületes tolvaj",
+  "originalTitle": "Honest Thief",
+  "overview": "Egy bankrabló rátalál élete szerelmére, ezért úgy dönt, hogy jó útra tér és becsületes életet él. A helyzet azonban bonyolódik, amikor egy korrupt FBI ügynöknek akarja feladni magát. Hamarosan már nemcsak a nevét kell tisztáznia, de a saját és szerelme élete is veszélybe kerül.",
+  "backdropPath": "/2M2JxEv3HSpjnZWjY9NOdGgfUd.jpg",
+  "posterPath": "/4Baml5vAzo2S1YklQ0CXO80ckqn.jpg",
+  "releaseDate": "2020-09-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9cb0528d-143f-412e-b6e9-e07c9316856f",
+      "title": "Becsületes tolvaj",
+      "subtitle": null,
+      "timestampString": "02:08:02",
+      "timestampInSeconds": 7682,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #199",
+        "youtubeId": "fQW3yV4nVGM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fQW3yV4nVGM/hqdefault.jpg",
+        "durationInMinutes": 264,
+        "releaseDate": 1603214829000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "04be5476-42a3-472b-92bd-9219531a4200",
+  "title": "Mad Max 2",
+  "originalTitle": "Mad Max 2",
+  "overview": "A távoli jövőben csupán kis elszigetelt csoportok élnek a végtelen sivatagban. Túlélésüknek két feltétele van: az olaj, és hogy meg tudják védeni magukat a környéken cirkáló motoros rablóbandáktól. Max, a magányos hős vállalja, hogy megvédi az egyik közösség olajszállítmányát, mert ha segít biztonságos helyre eljuttatni a tartálykocsijukat, annyi benzint kap, hogy elhagyhatja ezt a poklot.",
+  "backdropPath": "/MMSI9WzRmOdqXarevQ3Kqnytrx.jpg",
+  "posterPath": "/nn7zzIgYZskkG6kHur2rLfamoy5.jpg",
+  "releaseDate": "1981-12-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "535b38f8-f05d-4f5a-8ea0-0de698e99c84",
+      "title": "Mad Max 2",
+      "subtitle": null,
+      "timestampString": "02:36:00",
+      "timestampInSeconds": 9360,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #265",
+        "youtubeId": "W7K_jzS7pPg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/W7K_jzS7pPg/hqdefault.jpg",
+        "durationInMinutes": 254,
+        "releaseDate": 1698781502000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "c01e7879-0439-4c0f-b0e0-d32a8dd50512",
+  "title": "Öt éjjel Freddy pizzázójában",
+  "originalTitle": "Five Nights at Freddy's",
+  "overview": "A közelmúltban elbocsátott és a munkája miatt kétségbeesett fiatalember, Mike vállalja, hogy éjszakai biztonsági őrként dolgozzon egy elhagyott tematikus étteremben. De hamarosan rájön, hogy itt semmi sem az, aminek látszik.",
+  "backdropPath": "/7NRGAtu8E4343NSKwhkgmVRDINw.jpg",
+  "posterPath": "/8dCDjuRJwofNCWJzY2iM9GoE7vb.jpg",
+  "releaseDate": "2023-10-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f8821e0c-7075-45d6-b9da-2a95d21fb1f8",
+      "title": "Öt éjjel Freddy pizzázójában",
+      "subtitle": null,
+      "timestampString": "00:48:55",
+      "timestampInSeconds": 2935,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #266",
+        "youtubeId": "N4U228aSkd8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/N4U228aSkd8/hqdefault.jpg",
+        "durationInMinutes": 221,
+        "releaseDate": 1700081301000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

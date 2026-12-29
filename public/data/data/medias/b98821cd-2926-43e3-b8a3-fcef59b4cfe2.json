@@ -1,0 +1,45 @@
+{
+  "id": "b98821cd-2926-43e3-b8a3-fcef59b4cfe2",
+  "title": "Tűzgyújtó",
+  "originalTitle": "Firestarter",
+  "overview": "Andy és Vicky évek óta menekülnek, hogy elrejtsék lányukat egy titokzatos ügynökség elől, akik Charlie képességét fegyverként akarják használni.",
+  "backdropPath": "/lwFKeONjTUSbqaaGdJL8vJq2LK1.jpg",
+  "posterPath": "/h2gj2Tk0uTvYmX2dbf3ZIHqO9sX.jpg",
+  "releaseDate": "2022-05-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "25616c00-1c21-46df-8bde-c173b12e61f3",
+      "title": "Tűzgyújtó",
+      "subtitle": null,
+      "timestampString": "02:44:58",
+      "timestampInSeconds": 9898,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #233",
+        "youtubeId": "YF7Jep8cRvw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YF7Jep8cRvw/hqdefault.jpg",
+        "durationInMinutes": 256,
+        "releaseDate": 1654016337000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

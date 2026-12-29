@@ -1,0 +1,45 @@
+{
+  "id": "4dddf8b3-0b27-44f0-9b7f-0c3ceaa09db4",
+  "title": "Kill Bill",
+  "originalTitle": "Kill Bill: Vol. 1",
+  "overview": "A Menyasszony egykor hírhedt bérgyilkosnő volt, egy világklasszis női bérgyilkos-csapat tagja. Ám terhes lett és férjhez akart menni, de a főnök ezt nem hagyhatta. Az esküvője napján a csapat vezetője, Bill mindenkit lemészárol. A Menyasszony utolsó szavaival tudatja Bill-lel, hogy várandós és az ő gyerekét hordja szíve alatt. A nő nem hal bele a fejlövésbe, hanem ötévi kóma után véres bosszút esküszik főnöke és egykori csapattársai ellen. Senki nem tudhatja, mikor fog következni a listán. Csak egy biztos: Bill lesz az utolsó a sorban.",
+  "backdropPath": "/iffzIhuLAO38Po6sh1s6ZEVwlNL.jpg",
+  "posterPath": "/76iFVl00FBFdlrhKtYg5EYHFfDc.jpg",
+  "releaseDate": "2003-10-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f2f23173-d445-4f1f-b2f5-45ec5a4f5272",
+      "title": "Kill Bill",
+      "subtitle": null,
+      "timestampString": "00:45:55",
+      "timestampInSeconds": 2755,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #327",
+        "youtubeId": "UYCI_LATeS8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/UYCI_LATeS8/hqdefault.jpg",
+        "durationInMinutes": 221,
+        "releaseDate": 1780218018000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "c64ac0be-aeda-471c-9ca8-07a323332ed1",
+            "name": "Szabolcs"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

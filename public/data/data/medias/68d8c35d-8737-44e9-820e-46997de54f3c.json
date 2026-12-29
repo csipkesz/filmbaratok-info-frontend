@@ -1,0 +1,49 @@
+{
+  "id": "68d8c35d-8737-44e9-820e-46997de54f3c",
+  "title": "Dűne - Harmadik rész",
+  "originalTitle": "Dune: Part Three",
+  "overview": "Két évtized telt el azóta, hogy Paul Atreides megszerezte a birodalom trónját. Mindenre elszánt császár lett belőle, de amikor felbukkan egy régi szövetségese és a birodalomnak egy egészen új, rémisztő veszéllyel kell megküzdenie, ő is kénytelen szembenézni az eddigi tetteivel. Retteg, hogy összedől a birodalom. Felbukkan rég elveszettnek hitt szerelme. Egy titokzatos összeesküvés szippantja magába és valahol a homályban lázadás készülődik. Paul kénytelen megtanulni, hogy mi a hatalom ára.",
+  "backdropPath": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+  "posterPath": "/t6zqt1VyI70ls4Wvh7lYbySlAJc.jpg",
+  "releaseDate": "2026-12-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9467466b-e83d-4203-b3ab-347286465d3e",
+      "title": "Dűne - Harmadik rész [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "02:09:40",
+      "timestampInSeconds": 7780,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #341",
+        "youtubeId": "oNif1kBWmlM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/oNif1kBWmlM/hqdefault.jpg",
+        "durationInMinutes": 231,
+        "releaseDate": 1798483862000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "d021bda6-5177-410b-a672-3ab476bbaf41",
+            "name": "Ódor Kristóf"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

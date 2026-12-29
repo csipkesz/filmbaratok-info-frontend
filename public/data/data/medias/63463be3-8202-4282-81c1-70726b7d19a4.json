@@ -1,0 +1,45 @@
+{
+  "id": "63463be3-8202-4282-81c1-70726b7d19a4",
+  "title": "Egy nap",
+  "originalTitle": "Egy nap",
+  "overview": "Anna 40 körül van. Rohan. Van három gyereke, férje, munkája, anyagi szorongása. A pénzük fillérre, a napjaik percekre vannak beosztva. Anna odaér, megígér, elintéz, elhoz, fejben tart, órát tart. Anna nem éri utol a férjét. Szeretne beszélni vele. Úgy érzi, muszáj lenne. Úgy érzi, elveszti őt. És úgy érzi, nem térhet ki a mindig soron következő feladat elől. A hétköznapi, a masszívan monoton ütközik a törékennyel, a nem ismételhetővel.",
+  "backdropPath": "/AlOZspnOJyOLJzBpN53B9oq9u0I.jpg",
+  "posterPath": "/l60rKvduu1joKNAuLcyf2zyr1lT.jpg",
+  "releaseDate": "2018-10-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1a454f8b-a60c-429b-97db-27c3a32562b9",
+      "title": "Egy nap",
+      "subtitle": null,
+      "timestampString": "01:51:33",
+      "timestampInSeconds": 6693,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #156",
+        "youtubeId": "cklwRxW_tOo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/cklwRxW_tOo/hqdefault.jpg",
+        "durationInMinutes": 258,
+        "releaseDate": 1543425795000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

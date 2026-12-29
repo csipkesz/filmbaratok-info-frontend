@@ -1,0 +1,45 @@
+{
+  "id": "0458bc4e-6588-4a34-97b4-200637b2cdab",
+  "title": "Uncharted",
+  "originalTitle": "Uncharted",
+  "overview": "Nathan Drake és a kincsvadász, Victor \"Sully\" Sullivan útra kel, hogy visszaszerezzék az 500 éve elveszett Magellan vagyont. Santiago Moncada azt hiszi, hogy ő és családja a jogos örökösök. Ha Nate és Sully megfejtik a világ egyik legrégebbi rejtélyét, 5 milliárd dollár értékű kincset találnak, és talán Nate rég elveszett testvérét is...",
+  "backdropPath": "/fwrqW8Lp5VQuppFrODd4iJ8LySE.jpg",
+  "posterPath": "/rJHC1RUORuUhtfNb4Npclx0xnOf.jpg",
+  "releaseDate": "2022-02-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "14f3d950-1b1e-40ff-97c1-a1bb05dfbba3",
+      "title": "Uncharted",
+      "subtitle": null,
+      "timestampString": "02:09:25",
+      "timestampInSeconds": 7765,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #227",
+        "youtubeId": "aLZRPLtke70",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aLZRPLtke70/hqdefault.jpg",
+        "durationInMinutes": 275,
+        "releaseDate": 1645191276000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

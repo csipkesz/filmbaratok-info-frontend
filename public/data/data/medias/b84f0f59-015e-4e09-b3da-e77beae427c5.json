@@ -1,0 +1,41 @@
+{
+  "id": "b84f0f59-015e-4e09-b3da-e77beae427c5",
+  "title": "Jobb ma egy zsaru, mint holnap kettő",
+  "originalTitle": "The Hard Way",
+  "overview": "Nick Lang (Michael J. Fox), a népszerű filmsztár egy kemény New York-i zsaru szerepének eljátszására készül. Ezért John Moss (James Woods) New York-i nyomozó mellé szegődik. Moss nem repes az örömtől a hír hallatán. Ám főnöke határozott utasításásra kénytelen mindenhova magával vinni a színészt, aki tapasztalatlansága folytán rendre keresztülhúzza a zsaru számításait egy sorozatgyilkos után folytatott hajszában. A helyzet még rosszabbra fordul, amikor Lang Moss-hoz költözik, s ezért a zsarut faképnél hagyja a barátnője.",
+  "backdropPath": "/fvpDegC0EGBZCZPDHDineAL4P8F.jpg",
+  "posterPath": "/oDYxAqhwefXgaAQuV76UKTWLhW0.jpg",
+  "releaseDate": "1991-03-08T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3bb988c0-288f-4a6e-83cc-9e736a7c93a6",
+      "title": "Jobb ma egy zsaru, mint holnap kettő",
+      "subtitle": null,
+      "timestampString": "03:45:50",
+      "timestampInSeconds": 13550,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #240",
+        "youtubeId": "T9F8CwPjgqQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/T9F8CwPjgqQ/hqdefault.jpg",
+        "durationInMinutes": 249,
+        "releaseDate": 1664376879000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

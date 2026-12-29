@@ -1,0 +1,45 @@
+{
+  "id": "b880f294-ab92-46a1-86ff-1410ff1b13e0",
+  "title": "Gonosz halott - Ébredés",
+  "originalTitle": "Evil Dead Rise",
+  "overview": "Két nővér egy ősi könyvet talál, amely vérszomjas démonokat szabadít a világra, akik egy Los Angeles-i bérházban ámokfutásba kezdenek. A lányoknak a túlélésért kell küzdeniük, miközben szembenéznek ezzel a rémálommal.",
+  "backdropPath": "/7bWxAsNPv9CXHOhZbJVlj2KxgfP.jpg",
+  "posterPath": "/8WCMfZX3A7YefXD8vG0hzGMuYWJ.jpg",
+  "releaseDate": "2023-04-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "49723750-a303-43cb-90c4-a796dd38f988",
+      "title": "Gonosz halott - Ébredés",
+      "subtitle": null,
+      "timestampString": "01:55:00",
+      "timestampInSeconds": 6900,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #255",
+        "youtubeId": "z9qYgREOM9c",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z9qYgREOM9c/hqdefault.jpg",
+        "durationInMinutes": 258,
+        "releaseDate": 1685482206000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

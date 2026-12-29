@@ -1,0 +1,45 @@
+{
+  "id": "590004c3-8c84-4c1f-a90b-7d2ce066c051",
+  "title": "Mickey 17",
+  "originalTitle": "Mickey 17",
+  "overview": "Az emberélet olcsó. A bolygóközi expedíciók Eldobhatókat visznek magukkal, velük végeztetik el az életveszélyes feladatokat. A lényegüket lementik valahova: ha a testük elpusztul, újat adnak nekik, feltöltik a régi emlékekkel, és minden megy tovább, mintha mi sem történt volna. A rendszer tökéletes. De nincs tökéletes rendszer: Egyszer, amikor a halottnak hitt Eldobható helyett elkészítik az új klónt, a régi is visszatér a bázisra – de már nincs helye. Bujkálnia kell. És amikor a távoli, idegen bolygón nehezen küszködő bázis súlyos veszélybe kerül, szörnyű döntést kell hoznia.",
+  "backdropPath": "/9PRKAdrDvAdCfg3EcApLTfzGsEt.jpg",
+  "posterPath": "/3fVuQiAn0kQ7VgHQpqeH1g56vKq.jpg",
+  "releaseDate": "2025-02-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "76b9474e-689c-4a68-8fc0-34c3bd6317a9",
+      "title": "Mickey 17",
+      "subtitle": null,
+      "timestampString": "01:10:30",
+      "timestampInSeconds": 4230,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #298",
+        "youtubeId": "3I1VL7x6j0A",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3I1VL7x6j0A/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1742031565000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

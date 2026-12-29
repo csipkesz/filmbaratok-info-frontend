@@ -1,0 +1,41 @@
+{
+  "id": "e9474aa3-c429-4988-81dd-f09e2c1b401e",
+  "title": "Horrorra Akadva 5",
+  "originalTitle": "Scary Movie 5",
+  "overview": "A boldog házaspár, Dan és Jody furcsa és ijesztő természetfeletti aktivitást tapasztalnak a házukban, a jelenések pedig pontosan akkor kezdődtek, amikor hazavitték újszülött kisbabájukat, Aident a kórházból. Amikor azonban a borzasztó események kihatnak a házaspár munkahelyeire is, a szerelmeseknek rá kell döbbenniük, egy irtózatos démon ólálkodik a család körül. Eldöntik, hogy nem hagyják magukat, ezért különböző szakértők segítségével és házuk teljes bekamerázásával próbálnak utánajárni a kísértethistóriának. A fenyegetés egyre nagyobb, ezért gyorsan meg kell szabadulniuk a démontól, mielőtt túl késő lenne!",
+  "backdropPath": "/2eW8VlLXjUq4OKk8SYf5KTr91Kv.jpg",
+  "posterPath": "/nNaDQkpci3f0ETpSF062FGGNWQL.jpg",
+  "releaseDate": "2013-04-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "93cee753-6c7c-4e51-945e-2665d761343b",
+      "title": "Horrorra Akadva 5",
+      "subtitle": null,
+      "timestampString": "01:38:20",
+      "timestampInSeconds": 5900,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #35",
+        "youtubeId": "iZP3HzNbpJk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/iZP3HzNbpJk/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1378351959000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

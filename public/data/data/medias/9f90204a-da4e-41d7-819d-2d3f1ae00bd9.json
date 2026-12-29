@@ -1,0 +1,41 @@
+{
+  "id": "9f90204a-da4e-41d7-819d-2d3f1ae00bd9",
+  "title": "Veszélyzóna",
+  "originalTitle": "Brick Mansions",
+  "overview": "Detroit rendőrsége fallal vette körül a Téglatelep néven elhíresült paneldzsungelt. A külvilágtól elzárt városrészt a helyi gengszterek feje irányítja, aki a markában tart mindenkit. Amikor szállítás közben eltűnik egy katonai neutronbomba, a város vezetői egy profi zsarut küldenek a zárt falakon belülre, hogy beépüljön, megtalálja és semlegesítse a veszélyt egy helyi lázadó segítségével.",
+  "backdropPath": "/eT990B07JBhgomU5nLI2WS1WLTw.jpg",
+  "posterPath": "/xrrTjvreGOAtyPqV9zyiT05sfWt.jpg",
+  "releaseDate": "2014-04-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4ccd14a9-1bdc-4772-8d37-48529e2e6beb",
+      "title": "Veszélyzóna",
+      "subtitle": null,
+      "timestampString": "01:20:20",
+      "timestampInSeconds": 4820,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #50",
+        "youtubeId": "3fU-zjKUKtc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3fU-zjKUKtc/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1399567403000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

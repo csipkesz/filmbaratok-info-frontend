@@ -1,0 +1,45 @@
+{
+  "id": "5f38de7e-000c-41b2-a1e3-91833391dfa4",
+  "title": "A víz érintése",
+  "originalTitle": "The Shape of Water",
+  "overview": "A hidegháborús Amerikában járunk 1962-ben. Egy szigorított biztonsági fokozatú kormányzati laboratóriumban dolgozik teljes elszigeteltségben, magányosan Elisa és Zelda. Amikor felfedeznek egy titkosított kísérletet, mindkettejük élete örökre megváltozik. Egy kétéltű emberről van szó, akit fogolyként tartanak bezárva. Elisa beleszeret a teremtménybe és tervet készít, hogy segítsen neki megmenekülni.",
+  "backdropPath": "/abirSHwWgKajV3hXhaIR5lcCIXe.jpg",
+  "posterPath": "/jBGAzXfVzmFGikJLhRa5c4B9LSO.jpg",
+  "releaseDate": "2017-12-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9e056c65-e950-45fa-a0cb-ec72de73cca2",
+      "title": "A víz érintése",
+      "subtitle": null,
+      "timestampString": "00:07:20",
+      "timestampInSeconds": 440,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #139 (Oscar 2018)",
+        "youtubeId": "o7DTWukNCDc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/o7DTWukNCDc/hqdefault.jpg",
+        "durationInMinutes": 181,
+        "releaseDate": 1519882297000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

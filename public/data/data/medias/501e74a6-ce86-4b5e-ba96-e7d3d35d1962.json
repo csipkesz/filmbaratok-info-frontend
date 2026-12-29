@@ -1,0 +1,41 @@
+{
+  "id": "501e74a6-ce86-4b5e-ba96-e7d3d35d1962",
+  "title": "The Guest",
+  "originalTitle": "The Guest",
+  "overview": "David (Dan Stevens) katona, aki egy szép napon megjelenik a Peterson család házánál és azt állítja, hogy jó barátja volt a fiuknak, aki egy akció közben esett el. Miután a család befogadja a fiatal férfit, véletlen balesetek sora veszi kezdetét.",
+  "backdropPath": "/tooNIFHXIY3rBjCMLCET8yC8cIb.jpg",
+  "posterPath": "/gvlEFHu9FuYLmBZwsARTtuNIiDO.jpg",
+  "releaseDate": "2014-09-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "81292a01-55c6-4c2a-b25a-a73e0097054f",
+      "title": "The Guest",
+      "subtitle": null,
+      "timestampString": "01:17:15",
+      "timestampInSeconds": 4635,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #76",
+        "youtubeId": "wnZh6qcfn4E",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wnZh6qcfn4E/hqdefault.jpg",
+        "durationInMinutes": 128,
+        "releaseDate": 1435731107000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "02bc27cd-030e-49bd-8c98-b17db7bbc1cd",
+  "title": "A bűn éjszakája",
+  "originalTitle": "The Purge",
+  "overview": "Ha lenne egy éjszaka minden évben, amikor bármilyen bűnt elkövethetsz mindenféle következmény nélkül, mit tennél? Ez az új thriller egy család sorsát követi nyomon egy éjszaka folyamán, négy embert, akikről kiderül, meddig képesek elmenni, hogy megvédjék magukat, amikor a gonosz külvilág betör az otthonukba.",
+  "backdropPath": "/anFRs7Xi7u2nqqBpmhqvXINAPix.jpg",
+  "posterPath": "/nb0DONwVUynXfQumAmwkGdapSKL.jpg",
+  "releaseDate": "2013-05-31T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e952a9c9-3626-4156-a808-fe84f865f32b",
+      "title": "A bűn éjszakája",
+      "subtitle": null,
+      "timestampString": "00:40:41",
+      "timestampInSeconds": 2441,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #35",
+        "youtubeId": "iZP3HzNbpJk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/iZP3HzNbpJk/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1378351959000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

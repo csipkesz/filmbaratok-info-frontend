@@ -1,0 +1,41 @@
+{
+  "id": "1ef9bbe9-e103-4622-8f6b-23fa9696120a",
+  "title": "John Candy: Tökre bírom magam",
+  "originalTitle": "John Candy: I Like Me",
+  "overview": "Colin Hanks rendezésében és Ryan Reynolds produceri közreműködésével készült a John Candy: Tökre bírom magam. A dokumentumfilmben John Candy pályatársai és barátai mesélik el történetét saját szavaikkal, eddig sosem látott archív felvételeken, képeken és interjúkon keresztül. Megható portré minden idők egyik legkedveltebb színészének életéről, karrierjéről és túl korai elvesztéséről.",
+  "backdropPath": "/rSuqSerMzqMtgX7fX50Hl55ficF.jpg",
+  "posterPath": "/sHCEOuPwOMIkJUSJgIXTj4ZmBgc.jpg",
+  "releaseDate": "2025-09-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "549f6302-0192-463b-a93a-c56b8ae70beb",
+      "title": "John Candy: Tökre bírom magam",
+      "subtitle": null,
+      "timestampString": "02:32:25",
+      "timestampInSeconds": 9145,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #315 (Életrajzi dokumentumfilmek)",
+        "youtubeId": "pvQvVCuAEDI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/pvQvVCuAEDI/hqdefault.jpg",
+        "durationInMinutes": 229,
+        "releaseDate": 1764442162000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

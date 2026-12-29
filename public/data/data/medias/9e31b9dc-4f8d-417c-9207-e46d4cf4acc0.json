@@ -1,0 +1,45 @@
+{
+  "id": "9e31b9dc-4f8d-417c-9207-e46d4cf4acc0",
+  "title": "Fenevad",
+  "originalTitle": "Beast",
+  "overview": "Nate és két tizenéves lánya egy dél-afrikai vadrezervátumba utazik. Útjuk azonban hamarosan a túlélésért folytatott harcba fordul, amikor egy vérszomjas oroszlán üldözni kezdi őket.",
+  "backdropPath": "/pz7bGOUNJXyPKJ2GcJN6nhwBnCs.jpg",
+  "posterPath": "/9FqXqEsvMCCMhZShaJpcz1TlwmD.jpg",
+  "releaseDate": "2022-08-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "69bd7559-495d-48d2-9cfc-8d9ddbff9373",
+      "title": "Fenevad",
+      "subtitle": null,
+      "timestampString": "01:51:07",
+      "timestampInSeconds": 6667,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #238",
+        "youtubeId": "B0d915GjLlk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/B0d915GjLlk/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1661879000000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

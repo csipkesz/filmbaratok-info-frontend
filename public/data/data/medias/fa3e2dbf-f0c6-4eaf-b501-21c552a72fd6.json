@@ -1,0 +1,45 @@
+{
+  "id": "fa3e2dbf-f0c6-4eaf-b501-21c552a72fd6",
+  "title": "Az igazság bajnokai",
+  "originalTitle": "Retfærdighedens ryttere",
+  "overview": "Mathilde egy tragikus vonatbalesetben veszíti el édesanyját. Apja, Markus hivatásos katonaként hosszú éveket töltött távol otthonuktól, most hazatér egyedül maradt lányához. Hamarosan felkeresi Markust egy különös figura, Otto, aki szintén a vonaton utazott és állítja, hogy a baleset nem volt véletlen. A gyilkosságot egy koronatanú kiiktatására tervelték ki, aki az Igazság bajnokai nevű motorosbanda feje ellen tanúskodott volna, Markus felesége pedig csupán véletlen áldozata volt a merényletnek. A katona nem habozik, Ottoval és barátaival – akik a feladatra tökéletesen alkalmatlanok – bosszúhadjáratra indul, még ha ehhez a fél alvilággal le is kell számolnia.",
+  "backdropPath": "/7XZsVVnqTsMJXg3J4CHzeV2Lro9.jpg",
+  "posterPath": "/idRxzYGXcyUIxxZLd6Uoe9GFPVj.jpg",
+  "releaseDate": "2020-11-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "79212f2d-45d5-4eef-aac4-504f6053ab14",
+      "title": "Az igazság bajnokai",
+      "subtitle": null,
+      "timestampString": "01:15:16",
+      "timestampInSeconds": 4516,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #222",
+        "youtubeId": "KUigEmDa7Nc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KUigEmDa7Nc/hqdefault.jpg",
+        "durationInMinutes": 265,
+        "releaseDate": 1637694008000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

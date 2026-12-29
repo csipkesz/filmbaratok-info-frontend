@@ -1,0 +1,45 @@
+{
+  "id": "13699202-1bfa-400c-b302-4e07b668a06b",
+  "title": "Kopogás a kunyhóban",
+  "originalTitle": "Knock at the Cabin",
+  "overview": "Egy kislány a szüleivel egy elhagyatott kunyhóban vakációzna, azonban négy fegyveres idegen túszul ejti őket, és azt követelik a családtól, hogy hozzanak meg egy képtelen döntést az apokalipszis elkerülésének érdekében. A család a külvilággal szinte nem tud kommunikálni, így kell eldönteniük, mit hisznek el és mit nem, mielőtt mindennek vége.",
+  "backdropPath": "/sANUefL2v8VI6fSfK3gWAG3XBt4.jpg",
+  "posterPath": "/bxhdZQHzMMGNha5h8V7lW561ZbJ.jpg",
+  "releaseDate": "2023-02-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "971a6996-c97c-4967-befb-a25f81d40644",
+      "title": "Kopogás a kunyhóban [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "04:16:50",
+      "timestampInSeconds": 15410,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #249",
+        "youtubeId": "1greFyKaw1M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/1greFyKaw1M/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1676703823000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

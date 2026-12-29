@@ -1,0 +1,41 @@
+{
+  "id": "66fd3fe1-61e3-4042-9c55-e8631e3ffa60",
+  "title": "Egy szent szarvas meggyilkolása",
+  "originalTitle": "The Killing of a Sacred Deer",
+  "overview": "Steve, a karizmatikus sebész életében váratlanul feltűnik egy tinédzser. A fiú kezdetben megmagyarázhatatlan barátkozása, valamint érdeklődése az orvoslás iránt hamarosan értelmet nyer. A tinédzser ismerteti bosszújának tervét, melynek része a fiú anyja és a sebész férfi. Steve és családja élete fenekestül fordul fel a mind félelmetesebb fenyegetés és egyre intenzívebb pszichológiai terror hatására.",
+  "backdropPath": "/kJwQXgAk440l2vZOspUJee6inim.jpg",
+  "posterPath": "/h8vGbbzlUvT4C47R69YQrO0SCTl.jpg",
+  "releaseDate": "2017-10-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8be90c68-f077-4c1e-ac6b-5977c904f2d5",
+      "title": "Egy szent szarvas meggyilkolása",
+      "subtitle": null,
+      "timestampString": "00:44:50",
+      "timestampInSeconds": 2690,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #137",
+        "youtubeId": "TmsK4Kf-Bj8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/TmsK4Kf-Bj8/hqdefault.jpg",
+        "durationInMinutes": 228,
+        "releaseDate": 1518110484000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

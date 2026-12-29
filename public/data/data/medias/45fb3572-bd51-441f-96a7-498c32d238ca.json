@@ -1,0 +1,45 @@
+{
+  "id": "45fb3572-bd51-441f-96a7-498c32d238ca",
+  "title": "Csiszolatlan gyémánt / Uncut Gems",
+  "originalTitle": "Uncut Gems",
+  "overview": "Howard Ratner, a karizmatikus New York-i ékszerész mindig a következő nagy fogást keresi. Amikor egy sor kétes kockázatú fogadás az életre szóló nyereséget jelentheti számára, a mindent elsöprő győzelem érdekében Howard kénytelen borotvaélen táncolni a vállalkozása, a családja és agresszív ellenfelei között.",
+  "backdropPath": "/eGljNfNCrPhFYG2RXXmmE0OKu5.jpg",
+  "posterPath": "/rWG1Tqe0BpKZzpUgZVPSVXtnDU2.jpg",
+  "releaseDate": "2019-12-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cc7995ca-4748-4a3d-9f7d-f700b20ba70a",
+      "title": "Csiszolatlan gyémánt / Uncut Gems",
+      "subtitle": null,
+      "timestampString": "02:38:48",
+      "timestampInSeconds": 9528,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #185",
+        "youtubeId": "eq07jUces30",
+        "thumbnailUrl": "https://i.ytimg.com/vi/eq07jUces30/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1582698378000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

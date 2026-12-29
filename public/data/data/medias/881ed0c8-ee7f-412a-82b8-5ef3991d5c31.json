@@ -1,0 +1,45 @@
+{
+  "id": "881ed0c8-ee7f-412a-82b8-5ef3991d5c31",
+  "title": "A csempész",
+  "originalTitle": "The Mule",
+  "overview": "Earl nincs jó passzban. Elmúlt 80, nincs pénze, magányos és csődeljárás folyik ellene. Egészen természetes, hogy amikor valaki munkát ajánl neki, vállalja. Hiszen csak vezetnie kell – csak éppen az egyik mexikói kartell használja drogfutárnak. De teljesíti a feladatát...",
+  "backdropPath": "/h51DdjaDD2aPu1fLHsmpJaaJinS.jpg",
+  "posterPath": "/e9l3lG3TkwCIlnujYtPytauiMkB.jpg",
+  "releaseDate": "2018-12-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e85ab272-907e-48eb-bae3-5d65c893605d",
+      "title": "A csempész",
+      "subtitle": null,
+      "timestampString": "00:59:40",
+      "timestampInSeconds": 3580,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #161",
+        "youtubeId": "c8SMgflP8R4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/c8SMgflP8R4/hqdefault.jpg",
+        "durationInMinutes": 262,
+        "releaseDate": 1548928591000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

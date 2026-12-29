@@ -1,0 +1,41 @@
+{
+  "id": "bf042cfc-d334-4a37-9850-f3b5f105d496",
+  "title": "Troll 2",
+  "originalTitle": "Troll 2",
+  "overview": "Miután egy veszélyes új troll ámokfutásba kezd a szülőföldjükön, Nora, Andreas és Kris kapitány egy minden eddiginél veszélyesebb küldetésre indulnak.",
+  "backdropPath": "/lZYMXx74pWmbj5Q5jp1QaMvmuuR.jpg",
+  "posterPath": "/plyEn5uDNXXDYihF8Z7YOe2PVKE.jpg",
+  "releaseDate": "2025-11-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "26174822-29d4-4dfc-9d92-69d3f91a852a",
+      "title": "Troll 2",
+      "subtitle": null,
+      "timestampString": "01:34:36",
+      "timestampInSeconds": 5676,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #59",
+        "youtubeId": "xa1Ymms2_9c",
+        "thumbnailUrl": "https://i.ytimg.com/vi/xa1Ymms2_9c/hqdefault.jpg",
+        "durationInMinutes": 189,
+        "releaseDate": 1413978295000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

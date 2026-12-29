@@ -1,0 +1,41 @@
+{
+  "id": "a628a9a9-2db1-47c4-a886-3357c12eefa9",
+  "title": "Sisu",
+  "originalTitle": "Sisu",
+  "overview": "A sisu finn szó. Azt jelenti, hogy nem az a lényeg, ki milyen erős, hanem hogy nem szabad feladni. Aki nagyon akar valamit, az nem hal meg. Nem azért mert halhatatlan, hanem mert nem hajlandó rá. Aatami a kutyájával és a lovával él a végtelen pusztaságban: aranyásó. Amikor végre óriási aranyrögöket talál, az is csak azt bizonyítja, hogy nincs szerencséje. Hiszen a felperzselt Lappföldön van, az idő 1944, a környéken mindenütt aknák várják áldozataikat és a visszavonuló, barbár náci hordák már csak rabolni és gyilkolni akarnak. Ő mégis elindul a város felé. Viszi magával az aranyát. Akárhányan vadásznak rá, akárhányféleképpen próbálják lelőni, felrobbantani, agyonverni, vízbe fojtani, felakasztani vagy széjjeltépni, nem hajlandó meghalni. Akár egy hadsereggel is szembeszáll.",
+  "backdropPath": "/pBdQ4iorzRV2G38mdS6rzrmUfMA.jpg",
+  "posterPath": "/5Lxk0w2U8NCXGXPTBjMiw07FXfo.jpg",
+  "releaseDate": "2022-09-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "55c9c734-8b2c-4fc9-a19c-4e570a9ca9c1",
+      "title": "Sisu",
+      "subtitle": null,
+      "timestampString": "01:56:45",
+      "timestampInSeconds": 7005,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #258",
+        "youtubeId": "sLW3E8Fk1Lk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/sLW3E8Fk1Lk/hqdefault.jpg",
+        "durationInMinutes": 200,
+        "releaseDate": 1689285300000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

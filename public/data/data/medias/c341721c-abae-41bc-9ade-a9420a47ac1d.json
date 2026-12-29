@@ -1,0 +1,67 @@
+{
+  "id": "c341721c-abae-41bc-9ade-a9420a47ac1d",
+  "title": "Snowpiercer",
+  "originalTitle": "Snowpiercer",
+  "overview": "A fagyott Földön az emberiség utolsó túlélői az egész bolygót megkerülő gigantikus vonaton próbálják fenntartani az együttéléshez szükséges kényes egyensúlyt.",
+  "backdropPath": "/h8dzXytAPFkAHv1kZAN1SshXI68.jpg",
+  "posterPath": "/2nypUnPFVQjaKGNFU1Krlza6pDd.jpg",
+  "releaseDate": "2020-05-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "baf87dcb-01d6-449a-ab67-fa19f8f826ec",
+      "title": "Snowpiercer",
+      "subtitle": null,
+      "timestampString": "01:21:55",
+      "timestampInSeconds": 4915,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #52",
+        "youtubeId": "z5hnMqJSVxs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z5hnMqJSVxs/hqdefault.jpg",
+        "durationInMinutes": 121,
+        "releaseDate": 1403347391000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c16527fe-1569-4d49-a350-02bbe1393176",
+      "title": "Snowpiercer",
+      "subtitle": null,
+      "timestampString": "01:59:55",
+      "timestampInSeconds": 7195,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #49",
+        "youtubeId": "KInB1pvzVo0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KInB1pvzVo0/hqdefault.jpg",
+        "durationInMinutes": 177,
+        "releaseDate": 1397986559000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

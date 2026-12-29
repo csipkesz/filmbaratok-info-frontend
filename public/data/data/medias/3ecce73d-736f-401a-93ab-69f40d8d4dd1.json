@@ -1,0 +1,45 @@
+{
+  "id": "3ecce73d-736f-401a-93ab-69f40d8d4dd1",
+  "title": "Érdekvédelmi terület",
+  "originalTitle": "The Zone of Interest",
+  "overview": "Rudolf Höss, Auschwitz parancsnoka feleségével, Hedwiggel együtt megpróbál ideális életet teremteni családjuk számára a koncentrációs tábor közelében lévő rezidencián.",
+  "backdropPath": "/pnTSOKcYnvdpQNQElAtJM1rWOxH.jpg",
+  "posterPath": "/jex9yWOSCC5KtACteFpwJdY8elY.jpg",
+  "releaseDate": "2023-12-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3bb7dc90-ef6e-4a01-9df1-9bcf33776a65",
+      "title": "Érdekvédelmi terület",
+      "subtitle": null,
+      "timestampString": "00:30:20",
+      "timestampInSeconds": 1820,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #273",
+        "youtubeId": "ZOD86br7KhY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ZOD86br7KhY/hqdefault.jpg",
+        "durationInMinutes": 136,
+        "releaseDate": 1709069976000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "fb5a08c3-eb4c-4924-9445-4546d9ad5883",
+  "title": "Dungeons and Dragons: Betyárbecsület",
+  "originalTitle": "Dungeons & Dragons: Honor Among Thieves",
+  "overview": "Egy sármos tolvaj és különc kalandorokból álló bandája nagyszabású akciót terveznek egy elveszett ereklye megszerzéséért, de a dolgok veszélyesen kisiklanak, amikor a rossz emberekkel húznak ujjat…",
+  "backdropPath": "/AdBXP8e6K3FYdDrMx3Wr6WZqCYF.jpg",
+  "posterPath": "/veD7MOz89dekHN0XuX5GlRbK7KJ.jpg",
+  "releaseDate": "2023-03-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4e7575ad-c6b4-4dc0-968e-4fe866a63a40",
+      "title": "Dungeons and Dragons: Betyárbecsület",
+      "subtitle": null,
+      "timestampString": "02:54:35",
+      "timestampInSeconds": 10475,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #253",
+        "youtubeId": "qh8K0plyKrk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/qh8K0plyKrk/hqdefault.jpg",
+        "durationInMinutes": 284,
+        "releaseDate": 1682442009000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "db49070d-9d85-4b4a-b4ce-ba60d5d7ca3a",
+            "name": "ChatGPT"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

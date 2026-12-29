@@ -1,0 +1,41 @@
+{
+  "id": "5964650e-0703-4194-b9b1-b5215e4f1e91",
+  "title": "Csekély esély",
+  "originalTitle": "Long Shot",
+  "overview": "Charlotte gyönyörű, szuperintelligens, befolyásos nő, nem mellesleg az Amerikai Egyesült Államok külügyminisztere. Fred tehetséges újságíró, egy nagyra nőtt gyerek, aki susogós szerkójában élvezi az élet örömeit. Kettejükben az égvilágon semmi közös nincs… kivéve, hogy a 16 éves Charlotte egyszer vigyázott a kiskamasz Fredre, aki persze egyből belezúgott a szőke hercegnőbe.",
+  "backdropPath": "/jYnQgKYACzQ06gRf15hRbyRkQsp.jpg",
+  "posterPath": "/rvCKLn83CUB49Q1fk7nxSUt1B2i.jpg",
+  "releaseDate": "2019-05-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5e5e99b1-74b4-4a0d-9d0d-8ac4928db33b",
+      "title": "Csekély esély",
+      "subtitle": null,
+      "timestampString": "01:00:49",
+      "timestampInSeconds": 3649,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #171",
+        "youtubeId": "3KzIveF4J8o",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3KzIveF4J8o/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1562329911000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

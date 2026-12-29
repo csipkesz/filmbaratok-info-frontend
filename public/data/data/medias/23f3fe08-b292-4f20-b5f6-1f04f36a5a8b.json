@@ -1,0 +1,45 @@
+{
+  "id": "23f3fe08-b292-4f20-b5f6-1f04f36a5a8b",
+  "title": "Hiúságok máglyája",
+  "originalTitle": "The Bonfire of the Vanities",
+  "overview": "Peter Fallow a \"pillanat embere\" - sikeres, népszerű, gazdag. Hatalmas limuzin szállítja a tiszteletére rendezett fogadásra, a kíváncsi újságírók elől bújtatva a hátsó ajtón csempészik be a luxushotelba, ahol hatalmas taps köszönti a bálteremben. Mindez őt alig érdekli: az útjába eső nőkkel kikezd és egyfolytában vedeli a whiskyt és közben elmeséli nekünk, hogy is jutott ide, miként lett belőle a \"pillanat embere\".",
+  "backdropPath": "/uSInqX82oDeEHSDUwekneCJ2HLc.jpg",
+  "posterPath": "/u9BnQNyB8wwJMyXBErOIUdxCef2.jpg",
+  "releaseDate": "1990-12-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "af660874-a348-4cf9-bbdb-1fc5f37f9956",
+      "title": "Hiúságok máglyája",
+      "subtitle": null,
+      "timestampString": "03:23:05",
+      "timestampInSeconds": 12185,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #214",
+        "youtubeId": "aARrCL30caA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aARrCL30caA/hqdefault.jpg",
+        "durationInMinutes": 264,
+        "releaseDate": 1625845165000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

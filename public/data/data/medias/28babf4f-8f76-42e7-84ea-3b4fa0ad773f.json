@@ -1,0 +1,45 @@
+{
+  "id": "28babf4f-8f76-42e7-84ea-3b4fa0ad773f",
+  "title": "A Riviéra vadorzói",
+  "originalTitle": "Dirty Rotten Scoundrels",
+  "overview": "Lawrence Jamieson elegáns, kifinomult úriember, aki könnyedén elhiteti a turistákkal, hogy személyében egy száműzött uralkodót tisztelhetnek. Egy szép nap a vonaton ülve megismerkedik egy kisstílű szélhámossal, Freddy Bensonnal, aki szegény öreg nagyanyja javára gyűjt könyöradományokat. A baj csak az, hogy mindketten azonos helyen, a Riviéra exkluzív felségterületén szeretnének mindenkit megkopasztani. Ezt a gondot csak egyféleképp lehet megoldani: ha szövetkeznek egymással és ki-ki a maga módján, de mégis közös erővel fosztják ki a hiszékenyeket.",
+  "backdropPath": "/cDDH3WzL2qqpGB45NNolZhRJRBA.jpg",
+  "posterPath": "/aZxgRBcyG4Zz41SvASfXn3fapdq.jpg",
+  "releaseDate": "1988-12-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b5287382-8b48-463e-a864-b419be7f6d82",
+      "title": "A Riviéra vadorzói",
+      "subtitle": null,
+      "timestampString": "03:04:30",
+      "timestampInSeconds": 11070,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #156",
+        "youtubeId": "cklwRxW_tOo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/cklwRxW_tOo/hqdefault.jpg",
+        "durationInMinutes": 258,
+        "releaseDate": 1543425795000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

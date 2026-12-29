@@ -1,0 +1,41 @@
+{
+  "id": "fa7756cd-0fa0-4e33-b84c-b63b4893f5ac",
+  "title": "Marcel the shell with shoes on",
+  "originalTitle": "Marcel the Shell with Shoes On",
+  "overview": "A Marcel nevű puhatestűvel készített animációs rövidfilm nagyjátékfilmes adaptációja. Mikor szomszédaik hirtelen eltűnnek, Marcel, a kis csiga egyedül marad a nagymamájával. Egy látogató közzétesz egy filmet az interneten, amely Marcelnek rajongók millióit hozza és a reményt, hogy újra találkozhat rég elveszett családjával.",
+  "backdropPath": "/9BdKWHQP9bmWnAhziBAX7IUT9Gi.jpg",
+  "posterPath": "/xPqbAdtuHNJEbD0XmEpzlXKy1cw.jpg",
+  "releaseDate": "2022-06-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ada3499d-cb10-43e0-a07f-b5846e1d3eaf",
+      "title": "Marcel the shell with shoes on",
+      "subtitle": null,
+      "timestampString": "03:01:24",
+      "timestampInSeconds": 10884,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #240",
+        "youtubeId": "T9F8CwPjgqQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/T9F8CwPjgqQ/hqdefault.jpg",
+        "durationInMinutes": 249,
+        "releaseDate": 1664376879000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

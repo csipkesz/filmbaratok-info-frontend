@@ -1,0 +1,41 @@
+{
+  "id": "ba8dcc8d-b54a-4ad1-bdfd-073da2018ce7",
+  "title": "Frankenstein [2025]",
+  "originalTitle": "Frankenstein",
+  "overview": "Az Oscar-díjas Guillermo del Toro újraértelmezi Mary Shelley klasszikus meséjét a briliáns tudósról és szörnyű ambícióinak szüleményéről.",
+  "backdropPath": "/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
+  "posterPath": "/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
+  "releaseDate": "2025-10-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ad0bd752-be98-40e5-8fbc-d71d0d961542",
+      "title": "Frankenstein [2025]",
+      "subtitle": null,
+      "timestampString": "01:29:50",
+      "timestampInSeconds": 5390,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #314",
+        "youtubeId": "tV5E0wGOsV8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tV5E0wGOsV8/hqdefault.jpg",
+        "durationInMinutes": 217,
+        "releaseDate": 1763147106000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

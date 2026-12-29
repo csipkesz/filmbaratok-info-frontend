@@ -1,0 +1,45 @@
+{
+  "id": "bdae9182-9845-4f5a-ae11-ded462d25afc",
+  "title": "Ne oldozz el",
+  "originalTitle": "Never Let Go",
+  "overview": "Alexandre Aja túlélőhorrorjában a főszerepet alakító Halle Berry két ikerfia számára próbál védelmet nyújtani az erdő közepén lévő házukban. A legfontosabb, hogy mindig kapcsolatban maradjanak, akár egy kötél által, különben az őket évek óta rettegésben tartó gonosz szellem eljön értük. Az egyik fiú azonban megkérdőjelezi a szellem létezését, ami megtöri a hármuk közti köteléket és elkezdődik a harc a túlélésért.",
+  "backdropPath": "/l8OyAXEp5FKZWmDhqJMbiwAEvz.jpg",
+  "posterPath": "/zZHnU5y2I6JbgRSDBT3HxnzYkFK.jpg",
+  "releaseDate": "2024-09-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c71f161e-4026-48d7-aedd-97ff152280f0",
+      "title": "Ne oldozz el",
+      "subtitle": null,
+      "timestampString": "02:12:53",
+      "timestampInSeconds": 7973,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #288",
+        "youtubeId": "y8PRwmbTmMM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/y8PRwmbTmMM/hqdefault.jpg",
+        "durationInMinutes": 241,
+        "releaseDate": 1729192342000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "5f885afd-8913-484c-80d7-61f31c4a5e73",
+  "title": "Dolemite (1975)",
+  "originalTitle": "Dolemite",
+  "overview": "A börtönből frissen szabadult strici szabadítja meg a várost a bűnözőtől és a korrupt rendőröktől.",
+  "backdropPath": "/sytoeq1ScNHTbjUaAPRzshjtN63.jpg",
+  "posterPath": "/sc81lG0MdHq1UCY5b2B10c9wSKw.jpg",
+  "releaseDate": "1975-04-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "fc0bee1a-7c2e-4591-904b-b80aa3282b0e",
+      "title": "Dolemite (1975)",
+      "subtitle": null,
+      "timestampString": "02:19:30",
+      "timestampInSeconds": 8370,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #179",
+        "youtubeId": "xquBnjUaMAg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/xquBnjUaMAg/hqdefault.jpg",
+        "durationInMinutes": 206,
+        "releaseDate": 1574800160000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

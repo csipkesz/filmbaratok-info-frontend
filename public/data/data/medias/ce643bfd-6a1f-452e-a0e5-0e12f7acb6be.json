@@ -1,0 +1,45 @@
+{
+  "id": "ce643bfd-6a1f-452e-a0e5-0e12f7acb6be",
+  "title": "Star Trek (2009)",
+  "originalTitle": "Star Trek",
+  "overview": "Tökéletes ellentéte egymásnak Kirk és Spock. A bajkeverő iowai farmerfiú és a félig ember, félig vulkáni Spock az akadémián találkozik. A köztük lévő feszültség tovább növekszik, amikor beválogatják őket a Pike kapitány vezetésével első útjára készülő Enterprise csillaghajó legénységébe. A csillagflotta kadétjaként olyan veszélyes ellenséggel kell szembenézniük, amely a bolygók népeit egyesítő szövetséget, a Föderációt fenyegeti. A galaxis sorsa a két ifjú titán kezében van. Ha meg akarják akadályoznia a pusztulást, az ellentéteket félretéve össze kell fogniuk egymással.",
+  "backdropPath": "/cqXEwYFcwyKPZCKl1jAPaG3cMsl.jpg",
+  "posterPath": "/wI9aeZn00BQuI8HniF54R6yULrK.jpg",
+  "releaseDate": "2009-05-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5323d7b0-adbd-4627-bfa3-b4345bfb75d2",
+      "title": "Star Trek (2009)",
+      "subtitle": null,
+      "timestampString": "02:09:47",
+      "timestampInSeconds": 7787,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #65",
+        "youtubeId": "Nho9twpqK9c",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Nho9twpqK9c/hqdefault.jpg",
+        "durationInMinutes": 210,
+        "releaseDate": 1420868167000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "94c0fe8d-575d-4f4f-867f-e76c885e1e1d",
+  "title": "Hitman",
+  "originalTitle": "Hitman",
+  "overview": "Egy Interpol-ügynök hazamegy és egy bérgyilkost talál a szobájában. A 47-es rá vár. De mielőtt végezne áldozatával, elmondja, hogy került oda. Nigériától Moszkváig mérnöki precizitással kidolgozott gyilkosságok és menekülések jelzik a 47-es útját, miközben az Interpol embere mindig a sarkában maradt: de sosem érte utol az emberét. Átverések, árulások, kettős játszmák és gyilkosságok macska-egér játékába bonyolódva élnek évek óta. Lassacskán már abban sem biztosak, melyikük üldözi melyiküket. Most azonban eljött a végső leszámolás pillanata. Ám amikor titokzatos, közös múltjuk lezárulni látszik - hiszen egyikük mindjárt meghúzza a ravaszt - egy újabb fordulat ismét mindent megváltoztat.",
+  "backdropPath": "/sFAqIqo3ZvsXXLdwXYUEjB6owZu.jpg",
+  "posterPath": "/l8BxJ1TtO7bsanBo2ZZ3b9uyBTF.jpg",
+  "releaseDate": "2007-11-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d51cc869-5468-4cac-9368-9cbd94d41fc1",
+      "title": "Hitman",
+      "subtitle": null,
+      "timestampString": "01:19:56",
+      "timestampInSeconds": 4796,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #81",
+        "youtubeId": "jxVu-FT-Qv8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/jxVu-FT-Qv8/hqdefault.jpg",
+        "durationInMinutes": 158,
+        "releaseDate": 1442306890000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

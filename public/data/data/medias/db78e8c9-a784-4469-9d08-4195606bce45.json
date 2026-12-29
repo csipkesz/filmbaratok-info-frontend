@@ -1,0 +1,45 @@
+{
+  "id": "db78e8c9-a784-4469-9d08-4195606bce45",
+  "title": "Oscar (1991)",
+  "originalTitle": "Oscar",
+  "overview": "Angelo Provolone ismert és megbecsült tagja az alvilágnak. Alkohol-csempészésből igen szép vagyonra tett szert, gyönyörű házzal és csodaszép feleséggel büszkélkedhet. Egy napon haldokló apja megesketi fiát, hogy felhagy a törvényszegéssel, a bűnözéssel és jó útra tér. Csakhogy a bűnös élet nem akar szakítani vele. Sőt, minden összeesküszik ellene: felbukkan egy lány, aki Angelót apjaként tünteti fel. Megjelenik az érzékeny lelkű nyelvészprofesszor, dr. Poole, aki a nap végén, mint vőlegény távozik. A szexis szobalány a felfordulás közepén kilép, ám nem a megfelelő kofferral távozik.",
+  "backdropPath": "/6fAIKXVzkIil9NEyYuwvSivWvV9.jpg",
+  "posterPath": "/p19xue8ObelQpokf4TcgVttKUOF.jpg",
+  "releaseDate": "1991-04-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8aeeb66b-4a5d-4bd6-9291-a10cc14e3e3e",
+      "title": "Oscar (1991)",
+      "subtitle": null,
+      "timestampString": "02:14:04",
+      "timestampInSeconds": 8044,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #142",
+        "youtubeId": "9S7p7P1Y2po",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9S7p7P1Y2po/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1525105433000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

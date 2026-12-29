@@ -1,0 +1,45 @@
+{
+  "id": "1036a277-44b3-4950-a3a3-39becc814f5c",
+  "title": "A tenger dala",
+  "originalTitle": "Song of the Sea",
+  "overview": "A tenger dala csodálatos mese Benről és kishúgáról, Saoirse-ről, aki az utolsó fókatündér. A két testvér kalandos útra indul egy ősi, varázslatos legenda nyomában, hogy hazatérhessenek tengerparti otthonukba. A film az ír folklórból merített inspirációt: a mitológiai selkiek a tengerben fókaként élnek, de a szárazföldön emberré válnak.",
+  "backdropPath": "/mVLZvSe1Aa8CFKx0cInTamVZJrW.jpg",
+  "posterPath": "/qmQ568fdW3SvthYABAIGMhd7bCc.jpg",
+  "releaseDate": "2014-06-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "119eb6b7-f4fa-4906-8cf6-8cf7e553ce99",
+      "title": "A tenger dala",
+      "subtitle": null,
+      "timestampString": "02:14:38",
+      "timestampInSeconds": 8078,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #72",
+        "youtubeId": "Mkw8rsdw7bc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Mkw8rsdw7bc/hqdefault.jpg",
+        "durationInMinutes": 199,
+        "releaseDate": 1430242149000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

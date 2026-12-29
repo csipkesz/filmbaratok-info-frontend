@@ -1,0 +1,45 @@
+{
+  "id": "27e7dbe5-da38-403c-94db-b3d3d71b8cbd",
+  "title": "A Viszkis",
+  "originalTitle": "A Viszkis",
+  "overview": "Vagány volt, híres lett. Ő az, akit mindenki ismer, olyasmit mert, amit senki előtte, és aki mindig egy lépéssel a rendőrség előtt járt. És aki minden bankrablása előtt megivott egy pohár viszkit. Ambrus Attila félárván nő fel, zűrös kamaszkort és javítóintézeti éveket hagy maga mögött, amikor Erdélyből kalandos körülmények között Magyarországra szökik. De az új élet nehezebbnek bizonyul, mint a régi. Egy hokicsapat kapusa és szertárosa lesz, de továbbra sincs pénze, se barátnője... míg rá nem jön, miben jó igazán. Vakmerő, gyors és alapos. Egymás után fosztja ki a postákat, bankokat, utazási irodákat. Egyre nagyobbakat kaszál, egyre éhesebb a sikerre, egyre többet akar magának, és új szerelmének. De az utolsó balhéja kudarcba fullad, és végül a régóta nyomában lihegő makacs nyomozó kezei közé kerül, aki kíméletlenül szembesíti őt a tetteivel. Kettejük játszmája azonban korántsem zárul le a Viszkis elfogásával...",
+  "backdropPath": "/qLIcg7J94StYDFqTU5tPlQifNI.jpg",
+  "posterPath": "/7bGuxNsheIzRdtLzYHQ4XvfOgU3.jpg",
+  "releaseDate": "2017-11-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "18a61028-bb2f-49e9-999f-8c82af050851",
+      "title": "A Viszkis",
+      "subtitle": null,
+      "timestampString": "00:37:18",
+      "timestampInSeconds": 2238,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #133",
+        "youtubeId": "HByKV2iRM34",
+        "thumbnailUrl": "https://i.ytimg.com/vi/HByKV2iRM34/hqdefault.jpg",
+        "durationInMinutes": 235,
+        "releaseDate": 1512135779000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

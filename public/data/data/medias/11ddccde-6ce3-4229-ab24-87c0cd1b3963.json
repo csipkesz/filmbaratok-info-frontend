@@ -1,0 +1,53 @@
+{
+  "id": "11ddccde-6ce3-4229-ab24-87c0cd1b3963",
+  "title": "Egy lélegzetnyire",
+  "originalTitle": "Dans la brume",
+  "overview": "Párizst hatalmas földrengés rázza meg, ami után mérgező gázok törnek elő a föld alól. Az életben maradtak az épületek legfelső szintjein keresnek menedéket. Elvágva a külvilágtól, áram, víz és élelmiszer nélkül egy házaspár megpróbálja túlélni a katasztrófát és megmenteni lányukat, aki pár szinttel lejjebb ragadt, mivel egy betegség miatt születésétől fogva egy burokban él. Ahogy az idő telik, világossá válik, hogy nem fog senki a segítségükre jönni, így ha túl akarják élni, ki kell jutniuk a rejtélyes ködből…",
+  "backdropPath": "/y6Zh9ICQDjfwI4kChGzDmq9Ku7p.jpg",
+  "posterPath": "/dSfO27tgoXPSi51PiYGWINMez2q.jpg",
+  "releaseDate": "2018-04-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "14574eb5-e776-41ab-b91a-ab6fe5604247",
+      "title": "Egy lélegzetnyire",
+      "subtitle": null,
+      "timestampString": "01:14:00",
+      "timestampInSeconds": 4440,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #145",
+        "youtubeId": "oIN5otdDLXA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/oIN5otdDLXA/hqdefault.jpg",
+        "durationInMinutes": 299,
+        "releaseDate": 1528994767000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "ac5f29dd-4b9d-46d4-af55-4c37553752c3",
+            "name": "Gábor (Videodrome)"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "8c5e830c-6e25-4b03-bd63-8de265ff68f5",
+  "title": "Kimi",
+  "originalTitle": "Kimi",
+  "overview": "Egy agorafóbiás seattle-i műszaki dolgozó bűntényre utaló bizonyítékot fedez fel, és egy hatalmas összeesküvés kellős közepébe csöppen.",
+  "backdropPath": "/mruT954ve6P1zquaRs6XG0hA5k9.jpg",
+  "posterPath": "/okNgwtxIWzGsNlR3GsOS0i0Qgbn.jpg",
+  "releaseDate": "2022-02-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "525c40f9-5486-47b3-8aa5-21ae0daa3651",
+      "title": "Kimi",
+      "subtitle": null,
+      "timestampString": "01:08:40",
+      "timestampInSeconds": 4120,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #231",
+        "youtubeId": "GwvFCLoE8cY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/GwvFCLoE8cY/hqdefault.jpg",
+        "durationInMinutes": 252,
+        "releaseDate": 1650126613000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

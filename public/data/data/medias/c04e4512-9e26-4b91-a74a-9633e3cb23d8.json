@@ -1,0 +1,45 @@
+{
+  "id": "c04e4512-9e26-4b91-a74a-9633e3cb23d8",
+  "title": "Kutya csillagkép",
+  "originalTitle": "The Dog Stars",
+  "overview": "Hig valami okból túlélte az influenzajárványt, amely mindenkit elpusztított a környezetében. Meghalt a felesége, a barátai; egy elhagyatott repülőtér egyik hangárjában él kutyájával, Jasperrel és egy harcias, fegyvermániás, embergyűlölő férfival, Bangley-vel. Hig az 1956-os Cessnájával a reptér széléig merészkedik, eljár a hegyekbe horgászni, hogy úgy tegyen, mintha semmi nem változott volna. Ám amikor egy véletlen adást fog a gépének a rádióján, a hang reményt ébreszt benne, hogy létezik egy jobb élet – olyan, mint amilyen a régi élete volt – a repülőtéren túl. Mindent kockáztatva túlrepül azon a ponton, ahonnan még biztonságban vissza tudna térni a reptérre és követi a recsegő rádió-hangot. Amit talál, sokkal jobb és sokkal rosszabb, mint amit valaha remélni mert.",
+  "backdropPath": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+  "posterPath": "/A6rkQnt93JW0ioyu9x4ACe8Q3i1.jpg",
+  "releaseDate": "2026-08-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "53de9c98-568f-40e6-9f35-1cc862735bba",
+      "title": "Kutya csillagkép",
+      "subtitle": null,
+      "timestampString": "01:14:00",
+      "timestampInSeconds": 4440,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #334",
+        "youtubeId": "wGwhgYM7L7I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wGwhgYM7L7I/hqdefault.jpg",
+        "durationInMinutes": 229,
+        "releaseDate": 1789561805000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "925e6c9b-9efb-4367-852f-fa21d297ce47",
+  "title": "Horns",
+  "originalTitle": "Horns",
+  "overview": "A film alapjául Stephen King fiának nálunk is megjelent regénye szolgál, amelyben egy fiatalembert gyanúsítanak meg barátnője megölésével. Az eset után a férfi furcsa változásokat vesz észre magán, konkrétan szarvai nőnek, de ezzel együtt olyan képességet is kap többek között, amivel igazmondásra bírja az embereket. Nem is tétovázik tovább, elindul, hogy kiderítse az igazságot..",
+  "backdropPath": "/3ViifQeQyPI4Mq9PpLYDjVMAyyH.jpg",
+  "posterPath": "/9Bx9GU4IzVc8bKIDVAR6B00LmM8.jpg",
+  "releaseDate": "2013-09-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4bffa76e-8777-498f-8613-840a56be05b0",
+      "title": "Horns",
+      "subtitle": null,
+      "timestampString": "01:09:17",
+      "timestampInSeconds": 4157,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #59",
+        "youtubeId": "xa1Ymms2_9c",
+        "thumbnailUrl": "https://i.ytimg.com/vi/xa1Ymms2_9c/hqdefault.jpg",
+        "durationInMinutes": 189,
+        "releaseDate": 1413978295000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

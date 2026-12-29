@@ -1,0 +1,45 @@
+{
+  "id": "ca7dfa0d-c322-4f01-a002-39d09ad332ef",
+  "title": "One Cut of the dead",
+  "originalTitle": "カメラを止めるな！",
+  "overview": "Nagyot fordul a világ egy tehetségtelen rendezővel és csapatával, mikor zombi-filmjük forgatása közben igazi zombik támadnak rájuk.",
+  "backdropPath": "/oslUsPw3PUhDVK7a5soTvCAuaO7.jpg",
+  "posterPath": "/wFbAxK10CiJA1XxgJaEc16UeHTb.jpg",
+  "releaseDate": "2017-11-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "525a79c7-f657-4b6f-8169-155728234a49",
+      "title": "One Cut of the dead [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "01:13:25",
+      "timestampInSeconds": 4405,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #223",
+        "youtubeId": "uKeMDPapOJE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uKeMDPapOJE/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1639837304000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

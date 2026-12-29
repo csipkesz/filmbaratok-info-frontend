@@ -1,0 +1,45 @@
+{
+  "id": "ae98f23a-e1b1-46d6-85d6-925110aa5c90",
+  "title": "Katyn",
+  "originalTitle": "Katyń",
+  "overview": "Wajda filmje a második világháború alatt történt katyni mészárlás történetét meséli el, amikor a szovjetek több mint tizenötezer elfogott lengyel tisztet és civilt, köztük Wajda édesapját, ölték meg egy erdőben. Az 1940-ben meggyilkolt emberek holttesteit rejtő tömegsírokat a német hadsereg fedezte fel 1943-ban. A történet túlmutat a fogva tartott, kétségbeesett, életben maradásukban az utolsó pillanatig reménykedő katonák sorsán, velük egyenrangú, sőt hangsúlyosabb helyett kapnak a filmben feleségeik, testvéreik, szüleik, akik öt évig semmit sem tudtak és semmilyen hírt nem kaptak szeretteikről.",
+  "backdropPath": "/Pbr2ImzoDbE8CdGyencQpdEOdw.jpg",
+  "posterPath": "/jTjmCW1ymW3G29TQBVGthRMUKSG.jpg",
+  "releaseDate": "2007-09-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7ec9ef62-346f-4c7e-a0ad-86e923ff4e61",
+      "title": "Katyn",
+      "subtitle": null,
+      "timestampString": "03:36:20",
+      "timestampInSeconds": 12980,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #133",
+        "youtubeId": "HByKV2iRM34",
+        "thumbnailUrl": "https://i.ytimg.com/vi/HByKV2iRM34/hqdefault.jpg",
+        "durationInMinutes": 235,
+        "releaseDate": 1512135779000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

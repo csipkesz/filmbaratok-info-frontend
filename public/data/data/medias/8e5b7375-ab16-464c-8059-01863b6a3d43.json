@@ -1,0 +1,41 @@
+{
+  "id": "8e5b7375-ab16-464c-8059-01863b6a3d43",
+  "title": "Gallipoli",
+  "originalTitle": "Gallipoli",
+  "overview": "Mel Gibson lehengerlő alakítást nyújt Peter Weir rendező lenyűgöző történetében, mely két ausztrál katona barátságáról és kalandjairól szól 1915-ben. Kontinenseken és óceánokon kelnek át, piramisokat másznak meg és gyalog szelik át Egyiptom ősi sivatagát, hogy csatlakozzanak regimentjükhöz a végzetes gallipoli csatában. A történelem visszhangjai keverednek a barátok lebilincselő sorsával, amint részévé válnak az I. világháború legendás ütközetének Ausztrália és a Németországgal szövetkező törökök között. Ez a csata olyan az ausztráloknak, mint Alamo az amerikaiaknak...",
+  "backdropPath": "/vGW80WruxhWoAWsgE4t1ZHc15rV.jpg",
+  "posterPath": "/fjiFMeWXBwFzHusiDXfN2Fcsyrq.jpg",
+  "releaseDate": "1981-08-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c048da68-0e81-4dbd-a2a9-8043e0dd10e0",
+      "title": "Gallipoli",
+      "subtitle": null,
+      "timestampString": "01:36:45",
+      "timestampInSeconds": 5805,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #54",
+        "youtubeId": "z2MBRvmBR0k",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z2MBRvmBR0k/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1406308806000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

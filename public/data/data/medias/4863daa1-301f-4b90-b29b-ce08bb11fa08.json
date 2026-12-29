@@ -1,0 +1,45 @@
+{
+  "id": "4863daa1-301f-4b90-b29b-ce08bb11fa08",
+  "title": "Dumb: The Story of Big Brother Magazine",
+  "originalTitle": "Dumb: The Story of Big Brother Magazine",
+  "overview": "",
+  "backdropPath": "/82PDdypMxyWLt4wydEudGubGaVN.jpg",
+  "posterPath": "/9GZlYXKWs5o1YPKNPETOT9xg2zW.jpg",
+  "releaseDate": "2017-06-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7a914fda-41fd-4c08-80aa-77d8ff53d4be",
+      "title": "Dumb: The Story of Big Brother Magazine",
+      "subtitle": null,
+      "timestampString": "02:33:52",
+      "timestampInSeconds": 9232,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #140",
+        "youtubeId": "LQ8tU4s4F2M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LQ8tU4s4F2M/hqdefault.jpg",
+        "durationInMinutes": 184,
+        "releaseDate": 1521209750000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

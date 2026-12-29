@@ -1,0 +1,45 @@
+{
+  "id": "ab991e5d-837f-45f8-807d-e196d9ede24d",
+  "title": "Mielőtt felkel a nap",
+  "originalTitle": "Before Sunrise",
+  "overview": "Jesse, az amerikai srác, és Celine, a francia végzős diáklány a Budapestről Bécsbe tartó vonaton ismerkednek össze. A két fiatal kellemesen elbeszélget az út során, melynek következtében a fiú arra kéri a lányt, tartson vele a bécsi éjszakában. Celine belemegy a dologba és a két fiatal együtt tölti azt a néhány órát, amely a reggelig még hátravan. Kapcsolatuk végül elsöprő szerelemben teljesedik ki, csakhogy napkeltekor el kell válniuk.",
+  "backdropPath": "/qA2TyqPldTtoTVY3LKrNIG5g6bH.jpg",
+  "posterPath": "/zSXZ4PgLbUV2GkJo7Pi80ysQTzJ.jpg",
+  "releaseDate": "1995-01-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "274a94c1-76b4-4450-9dd9-85b25dbb611d",
+      "title": "Mielőtt felkel a nap",
+      "subtitle": null,
+      "timestampString": "00:49:39",
+      "timestampInSeconds": 2979,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #32",
+        "youtubeId": "6P4PZX3FJGA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/6P4PZX3FJGA/hqdefault.jpg",
+        "durationInMinutes": 125,
+        "releaseDate": 1373643280000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "61bbeae2-b864-4e0c-927b-71087746b05e",
+            "name": "DreamerInstinct"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

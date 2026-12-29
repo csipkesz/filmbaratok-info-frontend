@@ -1,0 +1,45 @@
+{
+  "id": "0011aa1e-d494-4da9-8ef8-20f759e7a825",
+  "title": "A kárhozat útja",
+  "originalTitle": "Road to Perdition",
+  "overview": "Michael Sullivan (Tom Hanks) tisztességes polgár és jó családapa, de fia egy nap rájön, hogy napközben bérgyilkosként dolgozik. Hamarosan Rooney (Paul Newman) is rájön, hogy a fiú szemtanúja volt egy gyilkosságnak. Bérgyilkosok indulnak apa és fia után, ők azonban nem adják meg magukat könnyen. Segítségül hívják Al Capone egyik emberét, de minden és mindenki ellenük fordul. És a nyomukba ered Maguire (Jude Law), a veszedelmes gyilkos.",
+  "backdropPath": "/cDDyZ2qtBzNAepdTbgxKfFcxREl.jpg",
+  "posterPath": "/uniGq7HlIVezjH1oQdLsJiD2roq.jpg",
+  "releaseDate": "2002-07-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7424d6cc-49e8-424a-80a2-4505ce867f78",
+      "title": "A kárhozat útja",
+      "subtitle": null,
+      "timestampString": "03:01:25",
+      "timestampInSeconds": 10885,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #232",
+        "youtubeId": "9TzGQXyouWk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9TzGQXyouWk/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1651670332000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

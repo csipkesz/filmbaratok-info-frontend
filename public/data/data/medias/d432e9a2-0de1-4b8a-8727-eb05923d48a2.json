@@ -1,0 +1,45 @@
+{
+  "id": "d432e9a2-0de1-4b8a-8727-eb05923d48a2",
+  "title": "Büntető ököl / Brawl in Cell Block 99",
+  "originalTitle": "Brawl in Cell Block 99",
+  "overview": "A korábbi bokszolót letartóztatják és börtönbe dugják, miután kábítószerfutárként dolgozott és lövöldözésbe keveredett a rendőrséggel. A fegyintézetben rengeteg ellensége tölti megérdemelt büntetését, akik egyáltalán nem kímélik és az erőszaktól sem riadnak vissza. A börtön hamarosan kész csatatérré válik...",
+  "backdropPath": "/ct2r3CqnA0KtMfib4AvfBU1W9M2.jpg",
+  "posterPath": "/ksi0K5uIODW6mRuqQTVALI0N5iU.jpg",
+  "releaseDate": "2017-09-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c37508ba-e1aa-413e-bebc-801f324e3b5c",
+      "title": "Büntető ököl / Brawl in Cell Block 99",
+      "subtitle": null,
+      "timestampString": "03:59:10",
+      "timestampInSeconds": 14350,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #169",
+        "youtubeId": "-bLznzpWJe8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-bLznzpWJe8/hqdefault.jpg",
+        "durationInMinutes": 317,
+        "releaseDate": 1559569793000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

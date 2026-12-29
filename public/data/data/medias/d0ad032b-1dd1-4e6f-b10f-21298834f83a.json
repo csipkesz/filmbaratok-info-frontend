@@ -1,0 +1,71 @@
+{
+  "id": "d0ad032b-1dd1-4e6f-b10f-21298834f83a",
+  "title": "Mission: Impossible – Titkos nemzet",
+  "originalTitle": "Mission: Impossible - Rogue Nation",
+  "overview": "Az Impossible Mission Force-t feloszlatták, Ethan így magára hagyott ügynök lett és a csapat ebben a helyzetben kerül szembe egy magasan képzett különleges ügynökökből álló hálózattal, a Szindikátussal. A rendkívül rátermett alakulat minden áron új világrendet akar létrehozni, és ezt terrortámadások egyre durvuló sorozatával szándékozik véghez vinni. Ethan összegyűjti csapatát és hozzájuk szegődik a szakadár brit ügynök, Ilsa Faust is, aki talán a tagja ennek az \"titkos nemzetnek\". Így néznek szembe az eddigi leglehetetlenebb küldetésükkel.",
+  "backdropPath": "/vYIUN5rrCncHFY8WvcuXQlM4hk5.jpg",
+  "posterPath": "/rCov1A001AJJKFDLAPSGCRvjI9c.jpg",
+  "releaseDate": "2015-07-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4a954513-70c1-4bb6-95f4-e90f4ad6c899",
+      "title": "Mission: Impossible – Titkos nemzet",
+      "subtitle": null,
+      "timestampString": "02:45:20",
+      "timestampInSeconds": 9920,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #80",
+        "youtubeId": "z4DzygJMKgc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z4DzygJMKgc/hqdefault.jpg",
+        "durationInMinutes": 227,
+        "releaseDate": 1440780590000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "8216a19f-a810-42c9-a380-8bdc4b292b80",
+      "title": "Mission: Impossible – Titkos nemzet",
+      "subtitle": null,
+      "timestampString": "00:32:40",
+      "timestampInSeconds": 1960,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #79",
+        "youtubeId": "MFtdt9e1-5Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/MFtdt9e1-5Y/hqdefault.jpg",
+        "durationInMinutes": 158,
+        "releaseDate": 1439397604000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

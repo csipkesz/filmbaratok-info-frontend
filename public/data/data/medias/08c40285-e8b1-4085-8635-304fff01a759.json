@@ -1,0 +1,45 @@
+{
+  "id": "08c40285-e8b1-4085-8635-304fff01a759",
+  "title": "Vészjelzés",
+  "originalTitle": "Blink Twice",
+  "overview": "Olyan ez, mint egy tündérmese. A csinos kis pincérnő (Naomie Ackie) véletlenül megismerkedik a híres és gazdag vállalkozóval (Channing Tatum), aki lazán meghívja a lányt a szigetére egy több napig tartó buliba: a szegény lányt és barátnőjét magánrepülőgép röpteti a luxusőrületbe.  De lehet, hogy nem is tündérmese ez, hanem egy rémsztori. Mert a társaság és sok furcsa tagja érdekes és szórakoztató, a pálmafák gyönyörűen susognak, a villa, az úszómedence, a jó italok és ínycsiklandó ételek mind lenyűgözőek...  ...de valami mégsem stimmel. És ami eleinte csak gyanús, az nem sokkal később már hátborzongató, azután rettentő és végül életveszélyes lesz. Ezen a szigeten semmi sem az, aminek látszik. De nincs róla kiút.",
+  "backdropPath": "/kEao7Bbs7qkuRgahdkKsyWTBaXO.jpg",
+  "posterPath": "/ah27pe4KID6oiamxdaxZk4JQmOe.jpg",
+  "releaseDate": "2024-08-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c34bae06-3372-4b67-94f5-da8b9d242776",
+      "title": "Vészjelzés",
+      "subtitle": null,
+      "timestampString": "00:55:33",
+      "timestampInSeconds": 3333,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #286",
+        "youtubeId": "ZbuQSmPb5sM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ZbuQSmPb5sM/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1726511195000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

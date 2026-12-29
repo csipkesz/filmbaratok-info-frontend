@@ -1,0 +1,41 @@
+{
+  "id": "9158a067-1aa9-4604-ae5e-404a9c850023",
+  "title": "Bíborhegy",
+  "originalTitle": "Crimson Peak",
+  "overview": "Egy családi tragédiát követően az ambiciózus írónő hányódik a gyerekkori barátja iránt érzett szerelem és egy rejtélyes idegen csábítása között. A múltja szellemei elől menekülve kiköt egy házban, amely lélegzik, vérzik… és emlékezik.",
+  "backdropPath": "/xXhuRXar7BfPUG7rog0C6pgLZlh.jpg",
+  "posterPath": "/yENfgzJr9KMLQuUSu7rL4kztKDt.jpg",
+  "releaseDate": "2015-10-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6ca14e27-bf09-4b43-827f-9974c6d86a09",
+      "title": "Bíborhegy",
+      "subtitle": null,
+      "timestampString": "01:28:00",
+      "timestampInSeconds": 5280,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #84",
+        "youtubeId": "s9vFywEHs8Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/s9vFywEHs8Y/hqdefault.jpg",
+        "durationInMinutes": 172,
+        "releaseDate": 1445961315000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "1e901b5f-2057-4f25-b545-5627665613b4",
+  "title": "Nő az ablakban",
+  "originalTitle": "The Woman in the Window",
+  "overview": "Az agorafóbiás gyermekpszichológus, Anna Fox lakása ablakából kémleli a környéket. Egy nap betoppan hozzá szemközti szomszédja, akivel hamar összebarátkozik. A nő azonban rövidesen eltűnik, Anna pedig bűntényre gyanakszik. Amit látott, és amit sejt, fenekestül felforgatja amúgy is korlátok közé szorult életét.",
+  "backdropPath": "/gUttUEqsrvaMlK5oL5TSQ54iE96.jpg",
+  "posterPath": "/o3QI6M5zTC9XyUvSanhXAwh0J2r.jpg",
+  "releaseDate": "2021-05-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "24ba90ed-c298-463e-80ea-980cf8ebb4a5",
+      "title": "Nő az ablakban",
+      "subtitle": null,
+      "timestampString": "01:41:00",
+      "timestampInSeconds": 6060,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #212",
+        "youtubeId": "mV_Pe_oXmww",
+        "thumbnailUrl": "https://i.ytimg.com/vi/mV_Pe_oXmww/hqdefault.jpg",
+        "durationInMinutes": 226,
+        "releaseDate": 1622736018000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

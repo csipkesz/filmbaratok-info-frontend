@@ -1,0 +1,45 @@
+{
+  "id": "189efc8d-3a96-4354-bdea-52206685d9c8",
+  "title": "Legénybúcsú",
+  "originalTitle": "Legénybúcsú",
+  "overview": "Alex és Simon mindketten háziorvosok és huszonegy éve elválaszthatatlanok. Most azonban Simon megnősül, így legjobb barátja egy igazán emlékezetes legénybúcsút szervez számára. A buli azonban minden lesz, csak nem szokványos: a Balaton partjától egy luxus golf resortig, pókerjátszmáktól vadnyugati kocsmákig sodródik a történet, miközben egy titokzatos széf, egy híres színésznő, egy rendőrnő, egy kommandós és Simon menyasszonya is bonyolítja az eseményeket. A kérdés csak az: vajon kibírja-e a barátság ezt a hétvégét – és lesz-e egyáltalán esküvő?",
+  "backdropPath": "/l4eO0DmXdoMLFRUO3Xhro39dxTd.jpg",
+  "posterPath": "/dJ1TVVdmGSEB9iSRYhD974gaj6v.jpg",
+  "releaseDate": "2025-12-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "10eb34bb-fc45-4361-a479-08c1dd08ec83",
+      "title": "Legénybúcsú [Spoileres]",
+      "subtitle": null,
+      "timestampString": "02:55:40",
+      "timestampInSeconds": 10540,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #207",
+        "youtubeId": "nRj4p0apAgo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nRj4p0apAgo/hqdefault.jpg",
+        "durationInMinutes": 247,
+        "releaseDate": 1614949852000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

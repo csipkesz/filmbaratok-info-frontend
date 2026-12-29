@@ -1,0 +1,45 @@
+{
+  "id": "3277c587-d69c-4041-bb82-ab776fc0edea",
+  "title": "Brian élete",
+  "originalTitle": "Life of Brian",
+  "overview": "Júdeában vagyunk, ott és akkor, amikor Jézus született. Vele szinte egy időben és egészen a közelében megszületik egy másik gyermek is, Brian. Róla a napkeleti bölcsek tévedésből azt hiszik, hogy ő a megváltó. Brian élete ettől a perctől kezdve tévedések és félreértések sorozata.",
+  "backdropPath": "/lOrM3OQhHlzEkpF7Ih3GghecrA8.jpg",
+  "posterPath": "/rvX2uldiR7ZDsD26T35CT951GFR.jpg",
+  "releaseDate": "1979-08-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "78d50351-4f20-4606-a1ee-08938678114e",
+      "title": "Brian élete",
+      "subtitle": null,
+      "timestampString": "02:33:40",
+      "timestampInSeconds": 9220,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #276",
+        "youtubeId": "ozdxgj2AwCk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ozdxgj2AwCk/hqdefault.jpg",
+        "durationInMinutes": 248,
+        "releaseDate": 1713292727000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

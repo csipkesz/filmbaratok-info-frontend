@@ -1,0 +1,45 @@
+{
+  "id": "d4a8d785-30d6-4e9c-8a6b-76ada645c280",
+  "title": "Tánc a sivatagban [Sirat]",
+  "originalTitle": "Sirāt",
+  "overview": "Egy apa fiával együtt útnak indul, hogy felkutassa eltűnt lányát a marokkói sivatagban. Egy rave-partin találkozik egy különleges baráti társasággal, és velük közösen kezdetét veszi a fájdalmon, csenden és eksztázison át vezető spirituális utazás.",
+  "backdropPath": "/kOUV5WbisWMg56d8eB45ZHEVxYq.jpg",
+  "posterPath": "/vyQaSp0PnGHd5o93OourwsogcfW.jpg",
+  "releaseDate": "2025-06-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6d4c92f1-4376-4129-af0b-c4dcfc07d822",
+      "title": "Tánc a sivatagban [Sirat]",
+      "subtitle": null,
+      "timestampString": "02:07:18",
+      "timestampInSeconds": 7638,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #323",
+        "youtubeId": "1Y8m-2qsHhw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/1Y8m-2qsHhw/hqdefault.jpg",
+        "durationInMinutes": 209,
+        "releaseDate": 1775020201000,
+        "participants": [
+          {
+            "id": "97cb4cd4-ffb5-49b6-88b5-37efb74927ac",
+            "name": "Zétény"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

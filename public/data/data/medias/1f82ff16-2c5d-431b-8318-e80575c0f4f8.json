@@ -1,0 +1,41 @@
+{
+  "id": "1f82ff16-2c5d-431b-8318-e80575c0f4f8",
+  "title": "Tesó",
+  "originalTitle": "Tesó",
+  "overview": "Adott a lakótelep. Abban Artin, a huszonhárom évesen is egy kiskamasz mentalitásával bíró, terepfüggő zenebuzi, és bátyja, Nate, a lyukból lyukba menekülő, szexőrült pornóíró. Aztán ott van még egynéhány tulajdontárgy: egy használt nagylakás, egy örökölt kislakás, meg egy használtan örökölt nő. De melyik kinek jut?",
+  "backdropPath": null,
+  "posterPath": "/vwrW5qCHRnDk0JBxFiIs9mS4JQs.jpg",
+  "releaseDate": "2003-05-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d59cac02-24f0-4027-aaa5-e20a6a2ecd95",
+      "title": "Tesó",
+      "subtitle": null,
+      "timestampString": "02:24:13",
+      "timestampInSeconds": 8653,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #149",
+        "youtubeId": "VBEVVw6KCTg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VBEVVw6KCTg/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1534514845000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

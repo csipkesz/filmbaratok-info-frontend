@@ -1,0 +1,41 @@
+{
+  "id": "d82145d9-a5eb-4838-b97c-e81566131bf2",
+  "title": "Senki 2",
+  "originalTitle": "Nobody 2",
+  "overview": "Ebben a következő fejezetben Hutch reméli, hogy maga mögött hagyhatja a káoszt, és élvezheti családjával a régóta szükséges vakációt. De bár ezúttal talán nem a bajt keresi, a bajnak megvan a módja, hogy megtalálja őt...",
+  "backdropPath": "/82C04rTiXYZ7c8XZv91Nu53w82Y.jpg",
+  "posterPath": "/6foKAzwxZ6afnKBp6TLAJEYFGSX.jpg",
+  "releaseDate": "2025-08-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "896ffa63-d59e-4b83-a6e3-7982d0d3dbc6",
+      "title": "Senki 2",
+      "subtitle": null,
+      "timestampString": "00:51:00",
+      "timestampInSeconds": 3060,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #309",
+        "youtubeId": "yH7NkqL8uXA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/yH7NkqL8uXA/hqdefault.jpg",
+        "durationInMinutes": 148,
+        "releaseDate": 1756490346000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

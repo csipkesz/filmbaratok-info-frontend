@@ -1,0 +1,45 @@
+{
+  "id": "c6cb79e2-f012-4a74-a739-b536fa6f0f46",
+  "title": "A gyilkos",
+  "originalTitle": "The Killer",
+  "overview": "Egy végzetes baleset után a bérgyilkos harcol megbízóival – és önmagával – egy nemzetközi bosszúhadjáraton, amit igyekszik nem személyes ügyként kezelni.",
+  "backdropPath": "/f9Atch0jlzcOT9RbF8UccqfNOpd.jpg",
+  "posterPath": "/yn5Or1y9hqWTSSTiZIv2yfjf9GA.jpg",
+  "releaseDate": "2023-10-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e945fe6a-1472-42a4-b11f-d589a83245a8",
+      "title": "A gyilkos",
+      "subtitle": null,
+      "timestampString": "01:35:10",
+      "timestampInSeconds": 5710,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #266",
+        "youtubeId": "N4U228aSkd8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/N4U228aSkd8/hqdefault.jpg",
+        "durationInMinutes": 221,
+        "releaseDate": 1700081301000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

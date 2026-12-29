@@ -1,0 +1,41 @@
+{
+  "id": "46bf989c-c1a4-4b59-b0db-688fc6eada83",
+  "title": "Until dawn",
+  "originalTitle": "Until Dawn",
+  "overview": "Egy véget nem érő rémálom – vagy ha véget ér, akkor csak kezdődik újra. Clover és barátai egy kietlen völgybe merészkednek, de nem csak városnézők. Egyáltalán nem. Egy évvel ezelőtt Clover húga, Melanie nyomtalanul eltűnt ezen a helyen. A csoportot még mindig kísérti az eltűnése, képtelenek elfogadni a múltat, válaszokat keresnek. De hamarosan a túlélés lesz az egyetlen céljuk. Amikor leszáll az éjszaka, egy elszigetelt turistaházban keresnek menedéket, csakhogy egy álarcos gyilkos vadászik rájuk, aki egyenként lemészárolja őket. Nincs menekvés. Mindegyikük szörnyű sorsra jut... Amíg fel nem ébrednek, és újra csapdába nem esnek ugyanabban az éjszakában. De ezúttal minden megváltozott. A gyilkos módszerei megváltoztak. A brutalitás fokozódik. Az őrület egyre mélyül. Nem kell sok idő, hogy rájöjjenek a szörnyű igazságra: az esélyeik fogytán vannak. És hajnalra csak egyikük juthat ki élve.",
+  "backdropPath": "/3xKJ0nyUTlySmMBCpOcsuSnFPI1.jpg",
+  "posterPath": "/fpVWBUhobRnjmqMsSGKFQxrDiK5.jpg",
+  "releaseDate": "2025-04-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0d264f6d-6609-4207-ba1f-7b75f1c6ef85",
+      "title": "Until dawn",
+      "subtitle": null,
+      "timestampString": "01:53:30",
+      "timestampInSeconds": 6810,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #303",
+        "youtubeId": "4E-63IAlyvU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/4E-63IAlyvU/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1748626806000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "d021bda6-5177-410b-a672-3ab476bbaf41",
+            "name": "Ódor Kristóf"
+          }
+        ]
+      }
+    }
+  ]
+}

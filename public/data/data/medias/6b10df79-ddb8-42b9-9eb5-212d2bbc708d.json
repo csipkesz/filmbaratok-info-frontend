@@ -1,0 +1,41 @@
+{
+  "id": "6b10df79-ddb8-42b9-9eb5-212d2bbc708d",
+  "title": "Casino Royale",
+  "originalTitle": "Casino Royale",
+  "overview": "Első küldetésére indul James Bond, az angol titkosszolgálat 007-es ügynöke. Feladata, hogy a montenegrói Casino Royale-ban sorra kerülő pókermérkőzésen legyőzze a terroristák bankárát. Le Chiffre ugyanis milliókkal tartozik a megbízóinak, és a hatalmas tétre menő pókerpartin akarja visszaszerezni a pénzt. Bondot eleinte bosszantja, hogy a gyönyörű Vesper Lynd személyében felvigyázót rendelnek ki mellé. Ám miután közösen túlélik Le Chiffre és bérgyilkosainak merényletsorozatát, beleszeret a lányba, és ez olyan bonyodalmakhoz vezet, melyek örökre átformálják az életét.",
+  "backdropPath": "/mXFmGlMCgTIOyHaGmQG1Hb6Rv2m.jpg",
+  "posterPath": "/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg",
+  "releaseDate": "2006-11-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "bfe65bcf-b155-4675-961e-a5240fc53637",
+      "title": "Casino Royale",
+      "subtitle": null,
+      "timestampString": "01:10:30",
+      "timestampInSeconds": 4230,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #112",
+        "youtubeId": "M7gzW5_pVZk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/M7gzW5_pVZk/hqdefault.jpg",
+        "durationInMinutes": 160,
+        "releaseDate": 1481731219000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

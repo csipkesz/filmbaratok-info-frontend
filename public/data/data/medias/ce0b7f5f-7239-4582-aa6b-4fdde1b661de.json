@@ -1,0 +1,45 @@
+{
+  "id": "ce0b7f5f-7239-4582-aa6b-4fdde1b661de",
+  "title": "Kis kedvencek titkos élete",
+  "originalTitle": "The Secret Life of Pets",
+  "overview": "Max, a házikedvenc pudli élete fenekestül felfordul, amikor gazdija hazahoz egy Duke nevű keverékkutyát. Minden ellentétüket félreteszik azonban, amikor rájönnek, hogy egy Hógolyó nevű cuki fehér nyuszi hadsereget készül toborozni a sorsára hagyott háziállatokból, hogy bosszút álljon a boldog, családban élő társaikon és azok gazdáin.",
+  "backdropPath": "/c1Ywtvlqls6tPBZ3BqbPtBwHyng.jpg",
+  "posterPath": "/nPmND6kInRR38gosmZlfVb4yiMn.jpg",
+  "releaseDate": "2016-06-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "274b1173-9bf0-47f4-9424-b20275c7bce3",
+      "title": "Kis kedvencek titkos élete",
+      "subtitle": null,
+      "timestampString": "02:09:40",
+      "timestampInSeconds": 7780,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #105",
+        "youtubeId": "73Hk03Cs0mQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/73Hk03Cs0mQ/hqdefault.jpg",
+        "durationInMinutes": 214,
+        "releaseDate": 1471773217000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

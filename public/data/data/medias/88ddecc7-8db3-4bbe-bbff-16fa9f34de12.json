@@ -1,0 +1,45 @@
+{
+  "id": "88ddecc7-8db3-4bbe-bbff-16fa9f34de12",
+  "title": "Jackass bemutatja: Rossz nagyapó",
+  "originalTitle": "Jackass Presents: Bad Grandpa",
+  "overview": "A 86 éves Irving elviselhetetlen öregúr, aki elképzelhetetlen párost alkot Billyvel, a nyolcéves unokájával. A nyolcvan év különbség dacára összebarátkoznak, majd nekivágnak az országútnak. Az út során Irving megmutatja, hogyan lehet belerántani az embereket a legabszurdabb helyzetekbe. A duó találkozik férfi sztriptíztáncosokkal, gyermek szépségverseny résztvevőivel, gyászolókkal, motoros bár mecénásaival, és egy csomó gyanútlan polgárral, akik nem sejtik, hogy rejtett kamerás komédia részeseivé válnak.",
+  "backdropPath": "/1rNQG7LOjZheSN1iLGGxaey2254.jpg",
+  "posterPath": "/sqjy5WTi7K9SIR4fUYq5N8ulOkA.jpg",
+  "releaseDate": "2013-10-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7b6d2ec5-75bb-4c18-82a1-0ea31116701b",
+      "title": "Jackass bemutatja: Rossz nagyapó",
+      "subtitle": null,
+      "timestampString": "00:20:56",
+      "timestampInSeconds": 1256,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #51",
+        "youtubeId": "E9iOfzIEJFU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E9iOfzIEJFU/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1401305269000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "5cae3764-d746-40e2-89cb-a74ddd6d3767",
+  "title": "Sweeney - A törvény ereje",
+  "originalTitle": "The Sweeney",
+  "overview": "Jack Regan társával, George Carterrel már régóta kemény bűnözők ellen küzd. Csapatuk bűnözőktől átvett módszerek alapján működik, s e módszerek nagyban eltérnek a rendőrségtől megszokott eljárásoktól. Általában erősen felfegyverkeznek, provokatívak, olykor aljasak, és legfőképpen igen hatékonyak. Mikor egy régi ellenfelük ismét Londonban garázdálkodik, Regan és Carter úgy dönt, bármi áron megállítják.",
+  "backdropPath": "/mfYG7D6fQdnKopR6DqnXyfkWG8W.jpg",
+  "posterPath": "/8RgstJSzm8uzwCpLGzREQ0RAEY4.jpg",
+  "releaseDate": "2012-09-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "eb9169cf-9142-478a-9969-a94acf03666b",
+      "title": "Sweeney - A törvény ereje",
+      "subtitle": null,
+      "timestampString": "02:29:39",
+      "timestampInSeconds": 8979,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #50",
+        "youtubeId": "3fU-zjKUKtc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3fU-zjKUKtc/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1399567403000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

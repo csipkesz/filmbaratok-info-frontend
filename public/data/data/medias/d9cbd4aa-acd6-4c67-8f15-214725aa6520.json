@@ -1,0 +1,45 @@
+{
+  "id": "d9cbd4aa-acd6-4c67-8f15-214725aa6520",
+  "title": "Asteroid City",
+  "originalTitle": "Asteroid City",
+  "overview": "Egy 1955 körüli amerikai sivatagi városban megrendezett, ifjúsági csillagász/űrkadét találkozó programját látványosan megzavarják a világot megváltoztató események.",
+  "backdropPath": "/dExUxMWt0UjS93waeCGYeDr1D7m.jpg",
+  "posterPath": "/hfo7pvL9Fys7rocfL4VOzw9qDEQ.jpg",
+  "releaseDate": "2023-06-08T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cad159fe-835c-4642-8920-59f0307e3db9",
+      "title": "Asteroid City",
+      "subtitle": null,
+      "timestampString": "02:35:15",
+      "timestampInSeconds": 9315,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #257",
+        "youtubeId": "Jm_IXtsLHnw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Jm_IXtsLHnw/hqdefault.jpg",
+        "durationInMinutes": 280,
+        "releaseDate": 1687629613000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

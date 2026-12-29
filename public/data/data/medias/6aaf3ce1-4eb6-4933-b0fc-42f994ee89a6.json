@@ -1,0 +1,45 @@
+{
+  "id": "6aaf3ce1-4eb6-4933-b0fc-42f994ee89a6",
+  "title": "Cinema Paradiso",
+  "originalTitle": "Nuovo Cinema Paradiso",
+  "overview": "Az apját a háborúban elvesztő Salvatore rajong a filmekért. Ha csak teheti, minden idejét a moziban tölti. A parányi Cinema Paradiso az otthona, a filmek a szülei. A vetítőterem és a gépház serdülőkorának legfontosabb helyszínei, ahol meghatározó élményekben van része. A folyton ott tüsténkedő fiú különös barátságot köt az életvidám középkorú mozigépésszel, Alfredoval, aki tanácsokkal látja el a szerelemről és az élet nagy dolgairól. Salvatore a Cinema Paradisoban dolgozik tanoncként addig a szomorú napig, amikor a mozit tűzvész pusztítja el.",
+  "backdropPath": "/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
+  "posterPath": "/nsOrziek6DDcdYyYOHUWtiQawKk.jpg",
+  "releaseDate": "1988-11-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3db48d82-11a7-4c80-aa59-a550e94eadc3",
+      "title": "Cinema Paradiso",
+      "subtitle": null,
+      "timestampString": "02:44:48",
+      "timestampInSeconds": 9888,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #156",
+        "youtubeId": "cklwRxW_tOo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/cklwRxW_tOo/hqdefault.jpg",
+        "durationInMinutes": 258,
+        "releaseDate": 1543425795000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

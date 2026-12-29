@@ -1,0 +1,41 @@
+{
+  "id": "8a2dfcd9-6cf0-4272-8460-f9798d90fea5",
+  "title": "Ördögűzés",
+  "originalTitle": "The Exorcism",
+  "overview": "Egy problémás múltú színész egy horrorfilm forgatása közben kezdi helyrehozni az életét. Mindeközben elidegenedett lánya azon tűnődik, hogy apja vajon visszacsúszik-e korábbi függőségeihez, vagy valami sokkal baljósabb dolog áll a háttérben.",
+  "backdropPath": "/93dDAqtrFQk5zeofDtQGExPlYjC.jpg",
+  "posterPath": "/bMULoVGRBy1lVCgCoXNRbUoX5Wq.jpg",
+  "releaseDate": "2024-05-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4db310ab-5d4a-48a6-956c-8d79b91a4840",
+      "title": "Ördögűzés",
+      "subtitle": null,
+      "timestampString": "01:45:06",
+      "timestampInSeconds": 6306,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #282",
+        "youtubeId": "gcFN31mIkUo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gcFN31mIkUo/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1720893631000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

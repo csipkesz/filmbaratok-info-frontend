@@ -1,0 +1,45 @@
+{
+  "id": "d63f3fd4-d3f9-4486-a679-8374940557c1",
+  "title": "A Fabelman család",
+  "originalTitle": "The Fabelmans",
+  "overview": "A fiatal Sammy Fabelman a második világháború utáni Arizonában nőtt fel és arra vágyik, hogy filmrendező legyen. Amikor eléri a serdülőkort, felbukkan egy megrázó családi titok, és azt kezdi kutatni, hogy a filmek ereje hogyan segíthet neki meglátni az igazságot.",
+  "backdropPath": "/xQyGkQ8ICa4lgifGr3oZjkm3AJ2.jpg",
+  "posterPath": "/7ugXf0WQdfvq7iUrpgdvbhRlZBH.jpg",
+  "releaseDate": "2022-11-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "96313369-b488-4f86-8a9c-0188ca037dd4",
+      "title": "A Fabelman család",
+      "subtitle": null,
+      "timestampString": "03:26:05",
+      "timestampInSeconds": 12365,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #249",
+        "youtubeId": "1greFyKaw1M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/1greFyKaw1M/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1676703823000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

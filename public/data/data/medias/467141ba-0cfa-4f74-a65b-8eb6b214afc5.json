@@ -1,0 +1,45 @@
+{
+  "id": "467141ba-0cfa-4f74-a65b-8eb6b214afc5",
+  "title": "STILL: Michael J. Fox élete",
+  "originalTitle": "STILL: A Michael J. Fox Movie",
+  "overview": "Egy kanadai katonai támaszpont alacsony srácából az 1980-as évek nemzetközi popkultúrájának kedvence lesz — ám hirtelen minden megváltozik, amikor egy sokkoló diagnózissal szembesül. Mi lesz, ha egy gyógyíthatatlan optimistának egy gyógyíthatatlan betegséggel kell megküzdenie?",
+  "backdropPath": "/wQiXDEzfU8pydakr5yZ01bhlN30.jpg",
+  "posterPath": "/cifLDio2R51vUnEor9I6b6SjRV.jpg",
+  "releaseDate": "2023-01-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d075cd10-58dc-483e-abbe-ec8a95fedbc5",
+      "title": "STILL: Michael J. Fox élete",
+      "subtitle": null,
+      "timestampString": "02:38:00",
+      "timestampInSeconds": 9480,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #255",
+        "youtubeId": "z9qYgREOM9c",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z9qYgREOM9c/hqdefault.jpg",
+        "durationInMinutes": 258,
+        "releaseDate": 1685482206000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

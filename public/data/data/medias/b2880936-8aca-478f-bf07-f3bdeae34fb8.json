@@ -1,0 +1,41 @@
+{
+  "id": "b2880936-8aca-478f-bf07-f3bdeae34fb8",
+  "title": "Nagyon különleges ügyosztály",
+  "originalTitle": "Police Squad!",
+  "overview": "Leslie Nielsen, a pókerarcú komikus, a Csupasz pisztoly sorozat félemetesen kétbalkezes Drebin felügyelőjeként lett világhírű. Ezúttal a \"Nagyon különleges ügyosztály\" rettegett nyomozójaként bonyolítja túl az ügyeket.",
+  "backdropPath": "/1u4GWKCitJWWkBWU3FP4cBG6non.jpg",
+  "posterPath": "/bNP3gp2t3wUH7riiCycPt47nfAK.jpg",
+  "releaseDate": "1982-03-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "506eed74-e716-4ae6-bf48-040b05239db3",
+      "title": "Nagyon különleges ügyosztály (sorozat)",
+      "subtitle": null,
+      "timestampString": "02:38:12",
+      "timestampInSeconds": 9492,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #56",
+        "youtubeId": "IGq19Ebu3DU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IGq19Ebu3DU/hqdefault.jpg",
+        "durationInMinutes": 199,
+        "releaseDate": 1409327568000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

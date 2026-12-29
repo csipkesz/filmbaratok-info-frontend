@@ -1,0 +1,45 @@
+{
+  "id": "07f5714a-e612-4599-8fdb-ec8ba706d371",
+  "title": "Twisters",
+  "originalTitle": "Twisters",
+  "overview": "A viharszezon felerősödésével az egykori viharvadász, Kate Carter és a vakmerő közösségimédia-sztár, Tyler Owens útjai találkoznak, amikor soha nem látott félelmetes jelenségek szabadulnak fel. A páros és versengő csapataik egyenesen Oklahoma központja felett összefutó viharrendszerek útjában találják magukat életük harcában.",
+  "backdropPath": "/58D6ZAvOKxlHjyX9S8qNKSBE9Y.jpg",
+  "posterPath": "/a80zStRu5Tcbvdf7DCkUbxtuJ2Y.jpg",
+  "releaseDate": "2024-07-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b381c16a-9b52-4710-96cc-a131779d799d",
+      "title": "Twisters",
+      "subtitle": null,
+      "timestampString": "00:43:40",
+      "timestampInSeconds": 2620,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #283",
+        "youtubeId": "jv6k7bsDWQo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/jv6k7bsDWQo/hqdefault.jpg",
+        "durationInMinutes": 210,
+        "releaseDate": 1722538833000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

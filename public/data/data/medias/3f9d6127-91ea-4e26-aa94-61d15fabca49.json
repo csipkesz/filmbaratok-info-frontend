@@ -1,0 +1,41 @@
+{
+  "id": "3f9d6127-91ea-4e26-aa94-61d15fabca49",
+  "title": "Palackposta",
+  "originalTitle": "Flaskepost fra P",
+  "overview": "Skóciában egy palackba zárt üzenetet sodor partra a tenger. A foszladozó papíron már alig olvashatók a vérrel írt sorok, amelyben egy testvérpár kér segítséget. A vizsgálódó helyi rendőrök kiderítik, hogy a palackot Dániában dobták vízbe, 1996-ban. Így kerül az ügy a koppenhágai rendőrség döglött aktákkal foglalkozó Q-ügyosztályára, Carl Morck nyomozó asztalára. Carl, valamint segítői, Assad és Rose gyorsan rájönnek arra, hogy a levelet egy bizonyos Poul Holt írta, akit öccsével együtt raboltak el tizenhárom évvel ezelőtt, ám az eltűnésüket annak idején nem jelentették. De élnek, élhetnek-e még, s ha igen, vajon hol?",
+  "backdropPath": "/vDSDu2okecJy1gcmPf26bJBMhhV.jpg",
+  "posterPath": "/gnJrMSsBAkJ1PT3L0Kg0mOiKvtT.jpg",
+  "releaseDate": "2016-03-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f0368710-6d6e-46ea-b25a-ffc07837397f",
+      "title": "Palackposta",
+      "subtitle": null,
+      "timestampString": "01:20:56",
+      "timestampInSeconds": 4856,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #106",
+        "youtubeId": "HldVi4TfJ9Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/HldVi4TfJ9Y/hqdefault.jpg",
+        "durationInMinutes": 146,
+        "releaseDate": 1473495633000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

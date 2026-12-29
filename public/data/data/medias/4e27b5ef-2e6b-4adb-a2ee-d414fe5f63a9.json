@@ -1,0 +1,49 @@
+{
+  "id": "4e27b5ef-2e6b-4adb-a2ee-d414fe5f63a9",
+  "title": "1917",
+  "originalTitle": "1917",
+  "overview": "Javában zajlik az I. világháború, amikor két fiatal brit katonát egy lehetetlennek tűnő küldetéssel bíznak meg: az ellenséges vonalon kell áthatolniuk, hogy egy üzenetet kézbesítsenek bajtársaiknak. Egy napjuk van, hogy célhoz érjenek, különben 1600 társuk, köztük egyikük testvére is odavész. A két bátor harcos hihetetlen elszántsággal indul neki a német frontnak…",
+  "backdropPath": "/2lBOQK06tltt8SQaswgb8d657Mv.jpg",
+  "posterPath": "/hktsjxE1F6myI1PZVTor0QZgrat.jpg",
+  "releaseDate": "2019-12-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e6aedf77-1eef-40a8-9f5e-d648c1a58056",
+      "title": "1917",
+      "subtitle": null,
+      "timestampString": "00:58:42",
+      "timestampInSeconds": 3522,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #184",
+        "youtubeId": "yDKXFhvljd4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/yDKXFhvljd4/hqdefault.jpg",
+        "durationInMinutes": 257,
+        "releaseDate": 1581012388000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

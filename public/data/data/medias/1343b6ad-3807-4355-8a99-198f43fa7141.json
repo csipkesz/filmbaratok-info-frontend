@@ -1,0 +1,45 @@
+{
+  "id": "1343b6ad-3807-4355-8a99-198f43fa7141",
+  "title": "Pulykavadászat",
+  "originalTitle": "Turkey Shoot",
+  "overview": "A sztori szerint fogolytáborba hurcolják az állam ellenségeit, mindenkit, aki más gondolkodású és itt az őrök kényük-kedvük szerint kínozhatják vagy épp megölhetik őket. A Táborigazgató Thatcher összehív egy elit társaságot, akik prédának kiválasztják főbb szereplőinket, és innentől kezdve nem nehéz kitalálni, mi is történik...",
+  "backdropPath": "/3AsTO6kaw0tvsstBQTgVvqqaeKS.jpg",
+  "posterPath": "/94jgl2RSsaUXOT01MlqeaHJD4Bn.jpg",
+  "releaseDate": "1982-03-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cd83cc30-191b-4a03-b99f-901498c8ec9f",
+      "title": "Pulykavadászat",
+      "subtitle": null,
+      "timestampString": "01:38:23",
+      "timestampInSeconds": 5903,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #157",
+        "youtubeId": "IAfkWR4qRU4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IAfkWR4qRU4/hqdefault.jpg",
+        "durationInMinutes": 222,
+        "releaseDate": 1545146746000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

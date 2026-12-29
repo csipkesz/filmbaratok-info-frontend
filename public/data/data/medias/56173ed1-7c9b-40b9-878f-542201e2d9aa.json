@@ -1,0 +1,45 @@
+{
+  "id": "56173ed1-7c9b-40b9-878f-542201e2d9aa",
+  "title": "X-Men: Az eljövendõ múlt napjai",
+  "originalTitle": "X-Men: Days of Future Past",
+  "overview": "A mutánsok köztünk élnek. Ez így volt a múltban is és így lesz a jövőben is. Legfeljebb nem ebben a sorrendben. Az alternatív jövőt, a mutánsok és emberek közti háború újabb fejezetét bemutató filmben az X-Men-mozik mindkét generációja játszik: a több, egymást keresztező idősíkon bonyolódó történetben Xaiver professzor tanítványainak nemcsak az emberekkel és az emberekben örök ellenséget látó mutánsokkal kell megküzdeniük - immár robotokat is bevetnek ellenük. A sok mutánsnak és a sok harcnak egyetlen célja van: megakadályozni egy - a jövőben készülő - katasztrófát. Erre csak egyféleképpen van lehetőség: meg kell változtatni a múltat.",
+  "backdropPath": "/3czpqXzFy5UcNuD1AubecRLWkwD.jpg",
+  "posterPath": "/yQQg2WMrMYrOGumc70X6y4aFo43.jpg",
+  "releaseDate": "2014-05-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1b96325c-d483-4f06-bade-8f6109b0fdb1",
+      "title": "X-Men: Az eljövendõ múlt napjai",
+      "subtitle": null,
+      "timestampString": "01:30:00",
+      "timestampInSeconds": 5400,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #51",
+        "youtubeId": "E9iOfzIEJFU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E9iOfzIEJFU/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1401305269000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

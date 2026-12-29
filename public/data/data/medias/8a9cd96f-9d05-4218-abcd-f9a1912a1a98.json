@@ -1,0 +1,45 @@
+{
+  "id": "8a9cd96f-9d05-4218-abcd-f9a1912a1a98",
+  "title": "Viszem a bankot",
+  "originalTitle": "Quick Change",
+  "overview": "Grimm tudja, hogyan kell elegánsan és ötletesen, ráadásul áldozatok nélkül bankot rabolni. Két társával, Phyllisszel és Loomisszal az évszázad legszenzációsabb bankrablását hajtják végre, és már rég a repülõtérre tartanak, amikor a rendõrség ráébred: a bűnözõk a szemük láttára órák óta kisétáltak. Csakhogy a trió a városi közlekedés áldozatává válik, és a menekülésre szánt idõ rohamosan csökken, a rendõrök pedig már a sarkukban lihegnek.",
+  "backdropPath": "/fVKTOZwkLer18dG3piAzSPWFlY5.jpg",
+  "posterPath": "/kYy729VV09dI6idGa23cKHqBEgi.jpg",
+  "releaseDate": "1990-07-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9f8ce961-f25d-458c-885d-9be06d9c4da0",
+      "title": "Viszem a bankot",
+      "subtitle": null,
+      "timestampString": "02:32:18",
+      "timestampInSeconds": 9138,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #130",
+        "youtubeId": "gU3ro-u6uQ4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gU3ro-u6uQ4/hqdefault.jpg",
+        "durationInMinutes": 174,
+        "releaseDate": 1507212990000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "882a0b42-0a7a-436b-82df-e7d764983ead",
+  "title": "Joker: Kétszemélyes téboly",
+  "originalTitle": "Joker: Folie à Deux",
+  "overview": "Az Arkham Elmegyógyintézet legőrültebb lakója, Arthur Fleck (Joaquin Phoenix) kiszabadul a rács mögül, és nincs egyedül. Vele tart egy nő (Lady Gaga), aki maga sem a kiegyensúlyozottság szobra. Gotham City sötét, mocskos utcáin újra elszabadul a káosz és az erőszak. Pedig ők csak azt akarták, amit a város összes „normális” lakója: szerelmet, megértést és lángokat. De az ő útjuk nem normális út…",
+  "backdropPath": "/AVWlQpVhpudyFsSh3OQIieHHYf.jpg",
+  "posterPath": "/6IjQj3HSQdFyqrdEFtaU1e7zl82.jpg",
+  "releaseDate": "2024-10-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1ce033df-cf56-4e38-af3a-5a819fa96ce3",
+      "title": "Joker: Kétszemélyes téboly",
+      "subtitle": null,
+      "timestampString": "01:02:20",
+      "timestampInSeconds": 3740,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #288",
+        "youtubeId": "y8PRwmbTmMM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/y8PRwmbTmMM/hqdefault.jpg",
+        "durationInMinutes": 241,
+        "releaseDate": 1729192342000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

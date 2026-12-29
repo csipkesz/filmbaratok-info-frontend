@@ -1,0 +1,45 @@
+{
+  "id": "811147a4-e43e-443a-93d2-9c411f5b457a",
+  "title": "A tizenhármak",
+  "originalTitle": "Thirteen Lives",
+  "overview": "Az igaz történet alapján, amelyre az egész világ felfigyelt, a „Tizenhárom élet” izgalmas film egy fiú focicsapat kimentéséről a thaiföldi Tham Luang barlangból, ahonnan a heves esőzések és a veszélyes áradás miatt nem tudtak kijönni.",
+  "backdropPath": "/tHR34A5n0my4maACNdLpWGd6QYq.jpg",
+  "posterPath": "/dGrgSLEwk9dhQyNwaNJhCOgNext.jpg",
+  "releaseDate": "2022-07-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "aeda1f83-580f-40c5-8068-3e9315652d03",
+      "title": "A tizenhármak",
+      "subtitle": null,
+      "timestampString": "02:17:09",
+      "timestampInSeconds": 8229,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #237",
+        "youtubeId": "c2QWiknBzts",
+        "thumbnailUrl": "https://i.ytimg.com/vi/c2QWiknBzts/hqdefault.jpg",
+        "durationInMinutes": 246,
+        "releaseDate": 1660371499000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "b40dc93b-5226-4587-bada-a148d99d7d3d",
+  "title": "Chip és Dale: A Csipet Csapat",
+  "originalTitle": "Chip 'n Dale: Rescue Rangers",
+  "overview": "Újra visszatértek mindenki kis kedvenc nyomozói, a Csipet Csapat. Chip és Dale újra hatalmas kihívásokkal és kalandokkal néznek szembe. A Disney élőszereplős változatában John Mulaney és Andy Samberg kölcsönözték hangjukat hőseinknek.",
+  "backdropPath": "/qK7Ssnrfvrt65F66A1thvehfQg2.jpg",
+  "posterPath": "/hJvvkrlq9zBCUME88EZed8D2mET.jpg",
+  "releaseDate": "2022-05-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "79a367e1-766a-4b34-9587-9e4aca910688",
+      "title": "Chip és Dale: A Csipet Csapat",
+      "subtitle": null,
+      "timestampString": "02:04:23",
+      "timestampInSeconds": 7463,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #234",
+        "youtubeId": "IyLcC8Sig7I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IyLcC8Sig7I/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1655823277000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "f7a75d87-ebc2-472a-af85-8c1fab34c24a",
+  "title": "Mentés másképp",
+  "originalTitle": "Mentés másképp",
+  "overview": "A könyvelésbe beleszürkült Márknak meg kell mentenie Dórát a depressziótól. Márk a saját maga által kifejlesztett Alternatív Terápia módszerével elindítja a lány kezelését. Úgy kezdi manipulálni a lány életét, hogy az nem tud róla ezzel próbálkozva terelni őt a boldogság felé.",
+  "backdropPath": "/ijEzDqxMNDwz3JiVGLChOUNMAYO.jpg",
+  "posterPath": "/liUPcRlQLLIseUdAzLz9V4MtqvD.jpg",
+  "releaseDate": "2021-08-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "25e3321b-516f-4a0d-a745-636976d376d8",
+      "title": "Mentés másképp",
+      "subtitle": null,
+      "timestampString": "01:29:09",
+      "timestampInSeconds": 5349,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #218",
+        "youtubeId": "c2D577gQ6vU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/c2D577gQ6vU/hqdefault.jpg",
+        "durationInMinutes": 196,
+        "releaseDate": 1631901622000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

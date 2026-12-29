@@ -1,0 +1,45 @@
+{
+  "id": "d6e2e12d-502c-4992-a11a-e6170c828fb8",
+  "title": "Acéllövedék",
+  "originalTitle": "Full Metal Jacket",
+  "overview": "Igazi szupercsapatot láthatunk akció közben Stanley Kubrick kitűnő filmjében, amelynek tárgya a vietnami háború és az a folyamat, amely során a katonák lassan elvesztik emberi mivoltukat és gyilkológépekké válnak. Hőseink egy kőkemény kiképzőtábor kellős közepén találják magukat, ahol egy állati kegyetlenségű őrmester veszi őket kezelésbe, aki pitbullagyával pusztán háborús nyersanyagot lát a kiképzendő újoncokban.  Az Acéllövedék nem babazsúrokon való vetítésre készült: a cselekmény durva, a történet erős, a párbeszédek humora gyilkos. És mint oly kevés film, Kubrick alkotása - mutassa bár épp a kíméletlen alapkiképzést vagy a hue-i csata rémálmát - minden pillanatában telibe talál.",
+  "backdropPath": "/3k2TRmqMjgt7tcwkYwZQdctnty3.jpg",
+  "posterPath": "/7oH1gB9Vcc1bOkBakbS7Yo9YtyX.jpg",
+  "releaseDate": "1987-06-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6c6f85b3-f911-4102-b849-69d9cbe5cedd",
+      "title": "Acéllövedék",
+      "subtitle": null,
+      "timestampString": "02:09:40",
+      "timestampInSeconds": 7780,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #172",
+        "youtubeId": "ahOskajDN8o",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ahOskajDN8o/hqdefault.jpg",
+        "durationInMinutes": 250,
+        "releaseDate": 1564145413000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

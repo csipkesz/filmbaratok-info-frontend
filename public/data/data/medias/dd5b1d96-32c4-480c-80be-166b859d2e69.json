@@ -1,0 +1,41 @@
+{
+  "id": "dd5b1d96-32c4-480c-80be-166b859d2e69",
+  "title": "Száll a kakukk fészkére",
+  "originalTitle": "One Flew Over the Cuckoo's Nest",
+  "overview": "McMurphy, a kisstílű bűnöző a börtön helyett elmegyógyintézetbe záratja magát. Hamarosan rájön: a műintézmény lakói -akik ellentétben vele, nem tettetésből kerültek ide- semmivel sem bolondabbak nála, annál inkább bolond a világ, amely idejuttatta őket. McMurphy hamar elveszti a kívülállás páncélját, ezért megpróbál segíteni társain, akiken látja: az orvostudomány köntösébe bújtatott érzéketlenség és álszent gyógyítás - valójában fegyelmezni, idomítani akarás - csak rontja állapotukat.",
+  "backdropPath": "/vMylmakO2K9cZexNUze8wa9muJp.jpg",
+  "posterPath": "/sP9ClE7184WD0kUvCxnRGIKqwIz.jpg",
+  "releaseDate": "1975-11-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f8444bd9-aa5e-41e1-a720-59583b83f52e",
+      "title": "Száll a kakukk fészkére",
+      "subtitle": null,
+      "timestampString": "02:47:48",
+      "timestampInSeconds": 10068,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #262",
+        "youtubeId": "vHivX-OmQEI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/vHivX-OmQEI/hqdefault.jpg",
+        "durationInMinutes": 199,
+        "releaseDate": 1695357459000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

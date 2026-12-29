@@ -1,0 +1,41 @@
+{
+  "id": "1a364de1-079c-43b5-aa6f-a5fecbf8a3c2",
+  "title": "Az apáca",
+  "originalTitle": "The Nun",
+  "overview": "Van, akinek egy életen át sikerül elkerülnie a démonokat, és van, akinek az a foglalkozása, hogy szembenézzen velük. 1952-ben küldöttség érkezik  Rómából az isten háta mögötti fogarasföldi kolostorba. Borzasztó dolgok történtek a szomorú falak között, a klastrom félhomályos, hideg és barátságtalan folyosóin. A jövevények bíznak benne, hogy hamar hazatérhetnek biztonságos, napfényes világukba. Valami rosszra készültek, de nem ennyire rosszra. Amivel itt találkoznak, az olyan ősi és olyan gonosz, hogy talán még a hit ereje sem tudja megóvni őket. Valak ő, a sátán küldötte.",
+  "backdropPath": "/cMnVmutb5mVgIBeiMOncAbwNjvG.jpg",
+  "posterPath": "/j7bCUWRiNJjavVQskzC5G4Eo9gO.jpg",
+  "releaseDate": "2018-09-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0d4933d6-8e72-4eb1-8aed-03351edad07f",
+      "title": "Az apáca",
+      "subtitle": null,
+      "timestampString": "01:02:34",
+      "timestampInSeconds": 3754,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #151",
+        "youtubeId": "hcylcX_kgM0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hcylcX_kgM0/hqdefault.jpg",
+        "durationInMinutes": 234,
+        "releaseDate": 1537428229000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

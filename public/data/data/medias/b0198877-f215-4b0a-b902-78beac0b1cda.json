@@ -1,0 +1,41 @@
+{
+  "id": "b0198877-f215-4b0a-b902-78beac0b1cda",
+  "title": "Marty Supreme",
+  "originalTitle": "Marty Supreme",
+  "overview": "A szélhámosból lett pingpongbajnok Marty Reisman útja a manhattani fogadásoktól a 22 bajnoki cím megnyeréséig. Marty rekordot állított be azzal, hogy 67 évesen ő lett a legidősebb, aki országos versenyt nyert a sportágban.",
+  "backdropPath": "/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
+  "posterPath": "/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg",
+  "releaseDate": "2025-12-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "02356e34-cbfa-45e4-bc66-fbe2b557005b",
+      "title": "Marty Supreme",
+      "subtitle": null,
+      "timestampString": "01:41:20",
+      "timestampInSeconds": 6080,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #320",
+        "youtubeId": "JOlQcUNht4E",
+        "thumbnailUrl": "https://i.ytimg.com/vi/JOlQcUNht4E/hqdefault.jpg",
+        "durationInMinutes": 181,
+        "releaseDate": 1771072699000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

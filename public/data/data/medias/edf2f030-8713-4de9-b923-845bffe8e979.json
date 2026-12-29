@@ -1,0 +1,41 @@
+{
+  "id": "edf2f030-8713-4de9-b923-845bffe8e979",
+  "title": "Bohém rapszódia",
+  "originalTitle": "Bohemian Rhapsody",
+  "overview": "Freddie Mercury fittyet hányt a sztereotípiákra és ellenszegült a konvencióknak, így vált belőle a világ egyik legkedveltebb zenésze. Tanúi lehetünk a zenekar üstökösszerű felemelkedésének meghatározó dalaik és forradalmi hangzásuk révén, Mercury féktelen életvitelének a bandára gyakorolt hatásainak, és dicső visszatérésüknek a Live Aiden, ahol a már súlyos betegséggel küzdő Mercuryvel az élen a rocktörténelem egyik legnagyszerűbb koncertjét adják. A Queen nem csupán zenekar, hanem egy család is volt, s máig megihletik a kívülállókat, az álmodozókat és a zene szerelmeseit.",
+  "backdropPath": "/dcvbs8z0GEXslC1kCT77x19XDeR.jpg",
+  "posterPath": "/c1pWxoJuLRnhVLZNLgCiLXEjBys.jpg",
+  "releaseDate": "2018-10-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "273e9d3a-81b4-4a6f-abfe-f72490c61683",
+      "title": "Bohém rapszódia",
+      "subtitle": null,
+      "timestampString": "00:52:24",
+      "timestampInSeconds": 3144,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #155",
+        "youtubeId": "Htjp4x7Tcgg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Htjp4x7Tcgg/hqdefault.jpg",
+        "durationInMinutes": 165,
+        "releaseDate": 1542194035000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

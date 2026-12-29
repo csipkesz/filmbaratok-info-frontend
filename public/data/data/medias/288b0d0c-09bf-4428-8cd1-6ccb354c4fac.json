@@ -1,0 +1,45 @@
+{
+  "id": "288b0d0c-09bf-4428-8cd1-6ccb354c4fac",
+  "title": "Fekete Pillangó",
+  "originalTitle": "Black Butterfly",
+  "overview": "Paul az egykor szebb napokat látott író egy újabb könyvén dolgozik a hegyek közt megbújó házban. Egy nap felvesz az autójába egy vándort. Jack felajánlja, hogy néhány dolgot rendbe hoz, így néhány napra nála marad. A fiatal Jack inspirálja az írásban, s nem mellesleg úgy tűnik, súlyos titkot hordoz. Lassanként rájönnek, hogy egyikük sem az, mint akinek a másik hitte.",
+  "backdropPath": "/tQBJu83JWyP9tEQ4iGLdiErDwnY.jpg",
+  "posterPath": "/1v3LGxhAzLAkjPTKXaizlkWoz6q.jpg",
+  "releaseDate": "2017-05-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "eb7995d7-a698-4593-a231-e61755b36b7b",
+      "title": "Fekete Pillangó",
+      "subtitle": null,
+      "timestampString": "01:18:45",
+      "timestampInSeconds": 4725,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #340",
+        "youtubeId": "KWxPdCU-W4Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KWxPdCU-W4Y/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1797445249000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

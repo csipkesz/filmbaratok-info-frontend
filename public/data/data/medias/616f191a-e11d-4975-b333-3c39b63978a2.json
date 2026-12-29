@@ -1,0 +1,41 @@
+{
+  "id": "616f191a-e11d-4975-b333-3c39b63978a2",
+  "title": "Kontakt",
+  "originalTitle": "Relay",
+  "overview": "Tom élvonalbeli a szakmájában: jövedelmező kifizetéseket vezényel le korrupt vállalatok és az őket leleplezéssel fenyegető személyek között. Személyazonosságát titokban tartja aprólékos szervezőmunkája révén, és mindig követi bevett szabályrendszerét. Ám attól kezdve, hogy üzenet érkezik egy potenciális ügyféltől, akinek az élete is veszélyben forog, a szabályok egyre-másra változnak meg.",
+  "backdropPath": "/1ZnEOaOUj2e2Fq6Y7wo9KeH5rS6.jpg",
+  "posterPath": "/zi4pvq1HJYj851svkeqJCmCrMTH.jpg",
+  "releaseDate": "2025-08-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cf2aabca-fdb4-4916-bed3-6eaac54f380e",
+      "title": "Kontakt",
+      "subtitle": null,
+      "timestampString": "02:37:58",
+      "timestampInSeconds": 9478,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #311",
+        "youtubeId": "Q-eXASxeAjo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Q-eXASxeAjo/hqdefault.jpg",
+        "durationInMinutes": 217,
+        "releaseDate": 1759337946000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

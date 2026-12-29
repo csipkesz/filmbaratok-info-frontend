@@ -1,0 +1,41 @@
+{
+  "id": "faeda712-9e31-4c9a-a533-afd6cb0fea9c",
+  "title": "Gotti",
+  "originalTitle": "Gotti",
+  "overview": "A szegény olasz-amerikai családból való John Gotti lenyűgöző személyiségével és szókimondó stílusával a New York-i Gambino bűnszervezet tagja lesz, majd egy véres puccsal át is veszi az irányítását. Miközben szerető apa és férj, aki mindent megtesz a családjáért, kegyetlen és könyörtelen gengszterként híresül el a városban, akit tisztelnek és rettegnek az emberek. A legnagyobb és legerősebb szervezetté változtatja a Gambinokat még ha ezért át is kell gázolnia törvényen és emberen egyaránt.",
+  "backdropPath": "/2ONQC1jV5ucuNmbJjd4JtGx5NFp.jpg",
+  "posterPath": "/2vWxWTDxJf7Iz2Qkjvj5IUerIsq.jpg",
+  "releaseDate": "2018-06-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0f714a68-e182-4844-b41a-95bd4190dfd1",
+      "title": "Gotti",
+      "subtitle": null,
+      "timestampString": "01:00:20",
+      "timestampInSeconds": 3620,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #146",
+        "youtubeId": "sfip_5w7OMc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/sfip_5w7OMc/hqdefault.jpg",
+        "durationInMinutes": 163,
+        "releaseDate": 1530162133000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

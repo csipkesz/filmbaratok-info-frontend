@@ -1,0 +1,41 @@
+{
+  "id": "3fe53922-992a-4f6e-8ceb-c7d297cf3bda",
+  "title": "A nő",
+  "originalTitle": "Her",
+  "overview": "Mindenki igazi társra vágyik. Olyanra, aki figyel, aki megért, aki segít, és aki szeret. Theodore nagyon lassan heveri ki a válását, egyedül él, és nem barátkozik könnyen. Napközben egy számítógépen dolgozik, esténként egy másik számítógépen játszik - és unalmában letölt egy új programot: egy intelligens operációs rendszert. És minden megváltozik. Az egzotikus hangú rendszer, vagyis Samantha felforgatja addig túl egyforma napait. Mindent tud, mindent ért, és egyre közelebb kerül Theodore-hoz. Olyan közel, hogy a férfi néha már úgy érzi: Samantha testestül-lelkestül az övé.",
+  "backdropPath": "/1YnZchmaGc8dchgRPDpR1KGrixA.jpg",
+  "posterPath": "/eomPdYQFsy9a0Xvw2hwUXZkbf7b.jpg",
+  "releaseDate": "2013-12-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7d61cbea-054c-4c9b-9eb7-237f66d5f73a",
+      "title": "A nő",
+      "subtitle": null,
+      "timestampString": "00:30:07",
+      "timestampInSeconds": 1807,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #45",
+        "youtubeId": "9hNSnIZK61I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9hNSnIZK61I/hqdefault.jpg",
+        "durationInMinutes": 145,
+        "releaseDate": 1392563971000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

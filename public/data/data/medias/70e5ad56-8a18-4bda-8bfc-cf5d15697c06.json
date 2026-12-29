@@ -1,0 +1,45 @@
+{
+  "id": "70e5ad56-8a18-4bda-8bfc-cf5d15697c06",
+  "title": "My Dinner with Hervé",
+  "originalTitle": "My Dinner with Hervé",
+  "overview": "Egy vad Los Angeles-i éjszaka alatt valószínűtlen barátság alakul ki az újságíró Danny Tate és a színész Hervé Villechaize, a világ leghíresebb törpéje között. Felidéződik Hervé élete, aki népszerű tévésztár volt, ám az élete tönkrement.",
+  "backdropPath": "/e3dXTbyk1I0IzislF8TLD5dOe5S.jpg",
+  "posterPath": "/sb7Pr5mS4l37gWOWcwVaFNclhZh.jpg",
+  "releaseDate": "2018-10-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5cbf518b-9aa5-4a09-834b-26a293b957f3",
+      "title": "My Dinner with Hervé",
+      "subtitle": null,
+      "timestampString": "03:02:08",
+      "timestampInSeconds": 10928,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #154",
+        "youtubeId": "8kJ3-leKXJo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/8kJ3-leKXJo/hqdefault.jpg",
+        "durationInMinutes": 220,
+        "releaseDate": 1541001500000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

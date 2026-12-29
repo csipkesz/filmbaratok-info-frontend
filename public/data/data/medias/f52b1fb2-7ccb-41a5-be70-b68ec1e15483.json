@@ -1,0 +1,41 @@
+{
+  "id": "f52b1fb2-7ccb-41a5-be70-b68ec1e15483",
+  "title": "Hullaadás",
+  "originalTitle": "Thanksgiving",
+  "overview": "Azt követően, hogy egy Black Friday-vásár tragédiába torkollik, egy rejtélyes, a Hálaadás szimbólumaként elhíresült figura álcája mögé bújó gyilkos kezdi terrorizálni a Massachusetts állambeli Plymouth lakosságát, vagyis azt a helyet, ahonnan az ünnep ered. Ahogy egyesével hullanak az emberek, a szimpla bosszúhadjáratnak tűnő esetek mögül elősejlik egy nagyobb, ádázabb terv is, ami az ünnep köré fonódik. Időben leleplezi a város lakossága a tettest, vagy mind egy elborult hálaadási vacsora vendégei lesznek?",
+  "backdropPath": "/ktHEdqmMWC1wdfPRMRCTZe2OISL.jpg",
+  "posterPath": "/72G2KSg81g1RguzNpSzml1lOntk.jpg",
+  "releaseDate": "2023-11-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a48c1f68-d38c-4385-a06f-d24e6c90ad82",
+      "title": "Hullaadás",
+      "subtitle": null,
+      "timestampString": "01:51:42",
+      "timestampInSeconds": 6702,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #270",
+        "youtubeId": "Hk6gv0cu8TY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Hk6gv0cu8TY/hqdefault.jpg",
+        "durationInMinutes": 222,
+        "releaseDate": 1705227394000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

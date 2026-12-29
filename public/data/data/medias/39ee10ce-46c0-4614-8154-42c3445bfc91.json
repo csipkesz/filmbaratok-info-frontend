@@ -1,0 +1,41 @@
+{
+  "id": "39ee10ce-46c0-4614-8154-42c3445bfc91",
+  "title": "Primetime",
+  "originalTitle": "Primetime",
+  "overview": "Chris Hansen amerikai újságíró és televíziós műsorvezető, aki leginkább az NBC Dateline című műsorának To Catch a Predator című reality sorozatáról ismert. A műsorban Hansen és stábja kiskorúnak kiadva magukat felnőttekkel léptek kapcsolatba az interneten, akik szexuális jellegű találkozóra készültek a fiatalokkal. A találkozókat rejtett kamerákkal rögzítették, majd Hansen személyesen szembesítette a megjelent férfiakat, így egyfajta bűnüldöző, leleplező újságírói szerepet töltött be. A műsor a 2000-es években rendkívül ismertté vált, és komoly társadalmi, etikai, illetve jogi vitákat váltott ki.",
+  "backdropPath": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+  "posterPath": "/fzVfKWH25gTY2I7MLAJX0MtJoRi.jpg",
+  "releaseDate": "2026-09-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cc666c81-7081-4fbe-ab4c-21c6f82768fd",
+      "title": "Primetime",
+      "subtitle": null,
+      "timestampString": "01:17:00",
+      "timestampInSeconds": 4620,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #339",
+        "youtubeId": "2EWeJXax8Go",
+        "thumbnailUrl": "https://i.ytimg.com/vi/2EWeJXax8Go/hqdefault.jpg",
+        "durationInMinutes": 201,
+        "releaseDate": 1796158895000,
+        "participants": [
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

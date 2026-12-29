@@ -1,0 +1,41 @@
+{
+  "id": "bc1e3151-d30f-4169-a042-afaa53d7c241",
+  "title": "Superhero movie",
+  "originalTitle": "Superhero Movie",
+  "overview": "Rick Riker (Drake Bell) kész istencsapása, de hát mit lehet várni egy olyan sráctól, akit Albert nagybácsi (Leslie Nielsen) nevelt fel. Azon a napon, amikor feldúlja az állatkert kísérleti laboratóriumát, egy mutáns szitakötő a nyakába harap, s ettől gyökeresen megváltozik az élete. Szuperhőssé válik, és a nagy segítségben romba dönt mindent.",
+  "backdropPath": "/d6E8KUsRleStQKXWLGYsHsegIoj.jpg",
+  "posterPath": "/pSCDq43Hyixj7sMePkqjZ7F2ad8.jpg",
+  "releaseDate": "2008-03-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "208647b9-8d4c-43f4-a9ca-a684e0a85f7f",
+      "title": "Superhero movie",
+      "subtitle": null,
+      "timestampString": "02:40:50",
+      "timestampInSeconds": 9650,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #282",
+        "youtubeId": "gcFN31mIkUo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gcFN31mIkUo/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1720893631000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

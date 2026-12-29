@@ -1,0 +1,41 @@
+{
+  "id": "d11f9924-549a-4df7-be93-638495be0e9e",
+  "title": "Hős6os",
+  "originalTitle": "Big Hero 6",
+  "overview": "A brilliáns robotikazseni, Hiro Hamada egy bűnhálózat nyomára bukkan, amely San Fransokyo high-tech városát a totális megsemmisüléssel fenyegeti. Legjobb barátja és társa, egy Baymax vévre hallgató robot segítségével Hiro összefog egy hősies egyénekből álló, ám teljesen kezdő bűnüldözőcsapattal, hogy közös erővel szembeszálljanak a gonosszal, és megmentsék a várost.",
+  "backdropPath": "/4s2d3xdyqotiVNHTlTlJjrr3q0H.jpg",
+  "posterPath": "/sXMFtmMcDnPbYVMMNvzOdkcpBUZ.jpg",
+  "releaseDate": "2014-10-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a95d5ef0-8e8f-4a1a-86ae-c7fa6631c1f6",
+      "title": "Hős6os",
+      "subtitle": null,
+      "timestampString": "01:20:55",
+      "timestampInSeconds": 4855,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #64",
+        "youtubeId": "vMZFtpkoCfs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/vMZFtpkoCfs/hqdefault.jpg",
+        "durationInMinutes": 229,
+        "releaseDate": 1420013879000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

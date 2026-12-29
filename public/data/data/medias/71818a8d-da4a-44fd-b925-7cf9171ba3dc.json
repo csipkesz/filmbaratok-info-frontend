@@ -1,0 +1,45 @@
+{
+  "id": "71818a8d-da4a-44fd-b925-7cf9171ba3dc",
+  "title": "Action Point - Extrém vidámpark",
+  "originalTitle": "Action Point",
+  "overview": "D.C. tervez és építtet magának és barátainak egy vidámparkot, ahol minimális a biztonság, de maximális az élvezet. Ahhoz, hogy a park minél népszerűbb lehessen, D.C. úgy dönt, további, teljesen új látnivalókkal bővíti a vidámparkot.",
+  "backdropPath": "/3ldiRRggT4CC38jEE4gqVgTUhVM.jpg",
+  "posterPath": "/kCMVThlj8y0IgS1f23faFgl9hoW.jpg",
+  "releaseDate": "2018-06-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6d8804e7-e9cb-4eac-81a7-387142d6b36a",
+      "title": "Action Point - Extrém vidámpark",
+      "subtitle": null,
+      "timestampString": "02:46:24",
+      "timestampInSeconds": 9984,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #166",
+        "youtubeId": "NaqCtn_eZNI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/NaqCtn_eZNI/hqdefault.jpg",
+        "durationInMinutes": 241,
+        "releaseDate": 1555772517000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

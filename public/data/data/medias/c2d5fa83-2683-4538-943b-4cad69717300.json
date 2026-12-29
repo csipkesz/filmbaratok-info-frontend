@@ -1,0 +1,41 @@
+{
+  "id": "c2d5fa83-2683-4538-943b-4cad69717300",
+  "title": "Nyomorultak",
+  "originalTitle": "Les Misérables",
+  "overview": "Franciaország, 1815. Jean Valjean 19 év után végre visszanyeri szabadságát. Ám a frissiben jött szabadsággal nem könnyű élni, és Jean Valjean gyűlöletének, indulatainak semmi sem szab gátat.",
+  "backdropPath": "/dsNVoQ2HSOK1YVoFF5X3ATSONnl.jpg",
+  "posterPath": "/hoMtOKiLhd1txHBQQvQkPhdb9JE.jpg",
+  "releaseDate": "2000-09-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3ca90f91-eca5-4e19-8969-8a9689836d2d",
+      "title": "Nyomorultak",
+      "subtitle": null,
+      "timestampString": "00:52:33",
+      "timestampInSeconds": 3153,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #190",
+        "youtubeId": "w7oFnCSc3u4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/w7oFnCSc3u4/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1590603790000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

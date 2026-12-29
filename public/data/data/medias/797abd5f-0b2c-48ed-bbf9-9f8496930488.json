@@ -1,0 +1,45 @@
+{
+  "id": "797abd5f-0b2c-48ed-bbf9-9f8496930488",
+  "title": "A vörös ügynök",
+  "originalTitle": "Red Joan",
+  "overview": "A festői angol faluban élő idős hölgy, Joan ajtajában egy nap megjelennek a belügyminisztérium munkatársa, és hazaárulással vádolják meg az asszonyt. A kihallgatása során Joan visszaemlékszik egyetemi éveire a harmincas évek Cambridge-ében: viharos szerelmeinél csak az atombomba kifejlesztésében való részvétele volt izgalmasabb.Több mint egy fél évszázaddal ezután, napjainkban derül csak ki, hogy a titkos egyetemi laboratóriumból valaki információt juttatott el a Szovjetunió kémeinek: vajon olyan ártatlan-e a szelíd nyugdíjas könyvtárosnő, mint amilyennek tűnik? A film megtörtént események nyomán készült.",
+  "backdropPath": "/eyAv397zDUSRv8Y8BP4IBZDmQIE.jpg",
+  "posterPath": "/pj50TsrZaNeVOD7M9fICqoFAKwL.jpg",
+  "releaseDate": "2018-09-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7ed5bd32-cca9-4b68-ada0-5c564450ef11",
+      "title": "A vörös ügynök",
+      "subtitle": null,
+      "timestampString": "03:37:28",
+      "timestampInSeconds": 13048,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #169",
+        "youtubeId": "-bLznzpWJe8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-bLznzpWJe8/hqdefault.jpg",
+        "durationInMinutes": 317,
+        "releaseDate": 1559569793000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

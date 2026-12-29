@@ -1,0 +1,41 @@
+{
+  "id": "8b0c9bc5-a8b0-48ee-ac5e-61190f858f2b",
+  "title": "Utóhatás",
+  "originalTitle": "Aftermath",
+  "overview": "Az építőipari munkás, Roman Melnik feleségét és várandós lányát várja Kijevből. A reptéren azonban a legszörnyűbb hír fogadja: egy szerencsétlen balesetben a repülőjük összeütközött egy másikkal és lezuhant. Megtörtént események alapján.",
+  "backdropPath": "/9HcXzYUnnwyFu9WSEM2IOxd2VhC.jpg",
+  "posterPath": "/yja3nTmWMHNK6W5mJuQ5kusSqcK.jpg",
+  "releaseDate": "2017-02-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "91cd0739-28d7-44b3-9dad-5be0b5409a2c",
+      "title": "Utóhatás",
+      "subtitle": null,
+      "timestampString": "01:10:59",
+      "timestampInSeconds": 4259,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #123",
+        "youtubeId": "bURb6dAUghs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/bURb6dAUghs/hqdefault.jpg",
+        "durationInMinutes": 147,
+        "releaseDate": 1497253469000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

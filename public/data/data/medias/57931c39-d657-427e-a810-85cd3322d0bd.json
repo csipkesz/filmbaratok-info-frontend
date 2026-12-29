@@ -1,0 +1,45 @@
+{
+  "id": "57931c39-d657-427e-a810-85cd3322d0bd",
+  "title": "The outsider",
+  "originalTitle": "The Outsider",
+  "overview": "Amikor egy alattomos természetfeletti erő egy fiatal fiú félelmetes gyilkosságának látszólag egyértelmű kivizsgálásához vezet, akkor egy tapasztalt rendőr és egy  nyomozó megkérdőjelez mindent, amiben eddig hittek.",
+  "backdropPath": "/lmlsqpAfDZnZumcFhbsTrOy9uNZ.jpg",
+  "posterPath": "/6zjs8uDnp0MV76CD2XnyB57FdNi.jpg",
+  "releaseDate": "2020-01-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "52cea69a-bf9b-48d1-8798-54a853f1f896",
+      "title": "The outsider",
+      "subtitle": null,
+      "timestampString": "01:59:40",
+      "timestampInSeconds": 7180,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #141",
+        "youtubeId": "gWd3V1HCpWA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gWd3V1HCpWA/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1522558409000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

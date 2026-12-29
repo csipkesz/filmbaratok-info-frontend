@@ -1,0 +1,37 @@
+{
+  "id": "3528e7a2-2428-41ac-b3f1-3585a18bae0c",
+  "title": "A vasöklű férfi",
+  "originalTitle": "The Man with the Iron Fists",
+  "overview": "A feudalista Kínában játszódó történet középpontjában egy kis falu kovácsa áll, aki acélöklöket kovácsol magának, hogy képes legyen megvédeni saját, és falubeli társainak életét. Vajon egyedül is megbirkózik a feladattal vagy kénytelen lesz társakat is maga mellé állítani?",
+  "backdropPath": "/bTeyNpG9PczQbgeQuSndkMuLlna.jpg",
+  "posterPath": "/l5vPBWnsUOepD5tqbhJTp5k1x4q.jpg",
+  "releaseDate": "2012-11-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9e93f18a-00d9-4a4f-afe3-4f2200feabf8",
+      "title": "A vasöklű férfi",
+      "subtitle": null,
+      "timestampString": "01:02:23",
+      "timestampInSeconds": 3743,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #33",
+        "youtubeId": "IomFNhWRQNA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IomFNhWRQNA/hqdefault.jpg",
+        "durationInMinutes": 148,
+        "releaseDate": 1375255137000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

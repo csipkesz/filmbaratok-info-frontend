@@ -1,0 +1,41 @@
+{
+  "id": "04f3bc82-ed50-4eb3-a30a-d4488ddf556b",
+  "title": "Nebraska",
+  "originalTitle": "Nebraska",
+  "overview": "Bruce Dern alakítja azt az idős férfit, aki kap egy hazánkban sem ismeretlen marketinglevelet, amely szerint nyerhet egymillió dollárt, ha előfizet egy magazinra - meg persze, ha kihúzzák a számát. Az erősen alkoholizáló férﬁ rákattan a dologra, és személyesen akarja felvenni a nyereményét, a fia pedig vele tart. Persze mindenki tudja, hogy szó sincs semmiféle pénzről, de hát nem is erről szól a nagy utazás, hanem a szeretetről, az önfeláldozásról és a grandiózus életigenlésről.",
+  "backdropPath": "/yePsFcldyZ6VnxaBr8ZbVEaOt4W.jpg",
+  "posterPath": "/2QGh4e2ryJDLKGuzks9b3YDnto4.jpg",
+  "releaseDate": "2013-09-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "fe5ba1e5-8824-489c-8a17-82d7c3b56d2d",
+      "title": "Nebraska",
+      "subtitle": null,
+      "timestampString": "00:23:18",
+      "timestampInSeconds": 1398,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #46 (Oscar 2014)",
+        "youtubeId": "BjIg8Ny1Bfg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/BjIg8Ny1Bfg/hqdefault.jpg",
+        "durationInMinutes": 145,
+        "releaseDate": 1393580650000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

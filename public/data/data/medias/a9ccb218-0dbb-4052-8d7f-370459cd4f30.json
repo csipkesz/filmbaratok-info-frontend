@@ -1,0 +1,45 @@
+{
+  "id": "a9ccb218-0dbb-4052-8d7f-370459cd4f30",
+  "title": "Zsivány Egyes – Egy Star Wars történet",
+  "originalTitle": "Rogue One: A Star Wars Story",
+  "overview": "A galaxis szerte dúló háborúban a sors nem mindennapi hősöket hoz össze, hogy egy csaknem lehetetlen feladatra vállalkozva ellopják a Birodalom pusztító fegyverének, a Halálcsillagnak tervrajzait. A béke és a szabadság utolsó reménysugarába kapaszkodva válnak részeseivé a galaxist fenekestül felforgató elnyomás elleni küzdelemnek.",
+  "backdropPath": "/6t8ES1d12OzWyCGxBeDYLHoaDrT.jpg",
+  "posterPath": "/bS9eHYPnIf5zhiAIc9QL00QKHoW.jpg",
+  "releaseDate": "2016-12-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "60f08ff1-290d-4d89-82ca-d043acbb5dcf",
+      "title": "Zsivány Egyes – Egy Star Wars történet [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "00:49:45",
+      "timestampInSeconds": 2985,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #113",
+        "youtubeId": "CqQ2YmFVvVo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/CqQ2YmFVvVo/hqdefault.jpg",
+        "durationInMinutes": 233,
+        "releaseDate": 1483005908000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

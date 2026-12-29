@@ -1,0 +1,45 @@
+{
+  "id": "d5afde8b-9f77-4038-8057-609fcdbc5a87",
+  "title": "Számkivetett",
+  "originalTitle": "Cast Away",
+  "overview": "Chuck Noland (Tom Hanks) karrierje csúcsán álló topmenedzsert az ünnepek előtti utolsó szolgálati útján szörnyű baleset éri. Senki sem éli túl a viharba keveredett gép lezuhanását, csak ő marad életben, valahol Malajzia felé a szétszórt szigetek világában. Barátnője, Kelly (Helen Hunt) hiába várja vissza, a hatóságok szerint nem élte túl senki a szerencsétlenséget. Chuck minden érzékét latba veti a trópusi szigeten az életben maradásért. Lassan feltalálja magát és önellátóvá válik. Nem hagyja magán eluralkodni a kezdeti kétségbeesést, tovább reménykedik. Négy évig tart ősemberi kalandja. Tutajt tud magának építeni és felhúzza rá a véletlenül partra sodort vitorladarabot. Az óceánon hánykolódva találnak rá. A visszatérés sokkoló hatású. Az otthoni civilizáció már rég kivetette magából.",
+  "backdropPath": "/oCFVYPXI4IfhtF3GapU2jkDicDI.jpg",
+  "posterPath": "/hB9xJdh6O1fnwBM8UZ0hnuOBvfd.jpg",
+  "releaseDate": "2000-12-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c5ad0d76-f39e-4af8-a95d-7017b5d145c0",
+      "title": "Számkivetett [SPOILERS]",
+      "subtitle": null,
+      "timestampString": "03:50:18",
+      "timestampInSeconds": 13818,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #227",
+        "youtubeId": "aLZRPLtke70",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aLZRPLtke70/hqdefault.jpg",
+        "durationInMinutes": 275,
+        "releaseDate": 1645191276000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

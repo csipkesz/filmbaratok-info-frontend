@@ -1,0 +1,45 @@
+{
+  "id": "06b75afc-96e8-4040-9895-558ac31ae211",
+  "title": "A dzsungel könyve",
+  "originalTitle": "ジャングルブック・少年モーグリ",
+  "overview": "",
+  "backdropPath": "/eXU5ujVMs2nuN9CKhyEMZ7iAKxE.jpg",
+  "posterPath": "/whmYmdUePnShMdlnznUhFHqKcR1.jpg",
+  "releaseDate": "1989-10-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "44bed70a-6191-4420-8db1-cc53d57d8fe8",
+      "title": "A dzsungel könyve",
+      "subtitle": null,
+      "timestampString": "01:28:45",
+      "timestampInSeconds": 5325,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #98",
+        "youtubeId": "5mDA3_R1VRw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/5mDA3_R1VRw/hqdefault.jpg",
+        "durationInMinutes": 152,
+        "releaseDate": 1463075301000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

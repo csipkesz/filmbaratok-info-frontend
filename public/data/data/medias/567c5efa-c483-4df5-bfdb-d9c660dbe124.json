@@ -1,0 +1,45 @@
+{
+  "id": "567c5efa-c483-4df5-bfdb-d9c660dbe124",
+  "title": "Utolsó éjszaka a Sohóban",
+  "originalTitle": "Last Night in Soho",
+  "overview": "Eloise szenvedélye a divattervezés. Rejtélyes módon képes belépni a hatvanas évekbe, ahol találkozik bálványával, egy káprázatos feltörekvő énekessel. Ám az 1960-as évek Londonja nem teljesen az, aminek tűnik: olyan, mintha az idő szétesne, és ennek megvannak a maga baljós következményei...",
+  "backdropPath": "/nPWy5KISy7BbUOQcg588dflKzTL.jpg",
+  "posterPath": "/fIXLJ0jMu0NkNOaFm7ccjQ2ATeh.jpg",
+  "releaseDate": "2021-10-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "32cd9fd7-b6c3-4b90-8ff7-97d0e5877355",
+      "title": "Utolsó éjszaka a Sohóban",
+      "subtitle": null,
+      "timestampString": "01:33:50",
+      "timestampInSeconds": 5630,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #222",
+        "youtubeId": "KUigEmDa7Nc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KUigEmDa7Nc/hqdefault.jpg",
+        "durationInMinutes": 265,
+        "releaseDate": 1637694008000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

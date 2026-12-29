@@ -1,0 +1,62 @@
+{
+  "id": "67978086-4223-4ff9-a1dc-5fa05823e3cb",
+  "title": "365 nap: Ma",
+  "originalTitle": "365 dni: Ten dzień",
+  "overview": "Laura és Massimo újra együtt, és tüzesebbek mint eddig bármikor. De az újraegyesült pár életét megbonyolítják Massimo családi kötelékei és egy rejtélyes férfi, aki belép Laura életébe, hogy bármi áron elnyerje szívét és bizamát.",
+  "backdropPath": "/zBG5Mg29NH9xxpWMMG7BIvKwYhL.jpg",
+  "posterPath": "/vAuSkDgKvu8ZrncYDNpIMj7SdZd.jpg",
+  "releaseDate": "2022-04-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6601d670-9fce-4da3-81d3-e738dfd70405",
+      "title": "365 nap : Ma",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "AUDIO_COMMENTARY",
+        "title": "Filmbarátok Audiokommentár: 365 nap : Ma",
+        "youtubeId": "jUrW_8QKJSg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/jUrW_8QKJSg/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1651568274000,
+        "participants": []
+      }
+    },
+    {
+      "id": "fe8c2859-bfec-4b2b-a6c4-bad42dfc5b5a",
+      "title": "365 nap: Ma",
+      "subtitle": null,
+      "timestampString": "02:51:15",
+      "timestampInSeconds": 10275,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #233",
+        "youtubeId": "YF7Jep8cRvw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YF7Jep8cRvw/hqdefault.jpg",
+        "durationInMinutes": 256,
+        "releaseDate": 1654016337000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

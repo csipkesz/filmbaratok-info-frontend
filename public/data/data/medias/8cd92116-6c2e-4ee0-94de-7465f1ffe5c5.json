@@ -1,0 +1,41 @@
+{
+  "id": "8cd92116-6c2e-4ee0-94de-7465f1ffe5c5",
+  "title": "Neon Démon",
+  "originalTitle": "The Neon Demon",
+  "overview": "Jesse, a feltörekvő modell Los Angelesbe költözik, hogy valóra váltsa az álmát. A divatvilág azonban nem várt módon szippantja be, ráadásul egy csoport varázslatos modell között nem várt konfliktusba keveredik. Mindannyian szenvedélyesen vágynak a kifutó sikerére és ezért szemmel láthatóan bármit hajlandók lennének megtenni. Jesse-nek azonban siker mellett meg kell küzdenie a fotósok fantáziajeleneteivel, a lakásába behatoló ismeretlenekkel és a mind furcsábban viselkedő kollégáival is.",
+  "backdropPath": "/1MH5dmUWHlIPvrlHdjoF7sYA2RC.jpg",
+  "posterPath": "/2dmxPzNEfT1rIdj8hZphi3Mhgc8.jpg",
+  "releaseDate": "2016-06-08T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "38d1dd29-73ad-4e1e-8e82-005a2c3ca3c0",
+      "title": "Neon Démon",
+      "subtitle": null,
+      "timestampString": "01:43:28",
+      "timestampInSeconds": 6208,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #104",
+        "youtubeId": "OY96XihUHYY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/OY96XihUHYY/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1469739871000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

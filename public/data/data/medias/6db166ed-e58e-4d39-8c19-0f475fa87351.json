@@ -1,0 +1,45 @@
+{
+  "id": "6db166ed-e58e-4d39-8c19-0f475fa87351",
+  "title": "Lavina",
+  "originalTitle": "Turist",
+  "overview": "Egy svéd család úgy dönt, hogy a francia Alpokban tölt pár napot, hogy kiélvezzék a síparadicsom adta gyönyöröket. Minden remekül alakul, egészen addig, amíg egy hatalmas lavina elsöpri a síparadicsom nagy részét, miközben épp egy pályaszéli étteremben pihen a család. Az anya első gondolata, hogy gyermekeit megóvja. Férje után üvölt segítségért, azonban ő saját bőrét mentve fut a lavina elől. Annak ellenére, hogy a család túléli a katasztrófát, az igazi dráma akkor kezdődik, amikor Thomas, az édesapa és a feleség is szembesül a férfi gyávaságával. Thomas mindent megpróbál, hogy visszaállítsa magát az apa és a férj szerepébe.",
+  "backdropPath": "/oZp8CLwvRXgBAYGhn8P0pKOD4Ho.jpg",
+  "posterPath": "/7Oj7E3eLO70Ip0GRMpUmCAS1gN.jpg",
+  "releaseDate": "2014-08-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b22efa7f-f1c4-456a-810c-8fd870be4743",
+      "title": "Lavina",
+      "subtitle": null,
+      "timestampString": "02:13:54",
+      "timestampInSeconds": 8034,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #166",
+        "youtubeId": "NaqCtn_eZNI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/NaqCtn_eZNI/hqdefault.jpg",
+        "durationInMinutes": 241,
+        "releaseDate": 1555772517000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

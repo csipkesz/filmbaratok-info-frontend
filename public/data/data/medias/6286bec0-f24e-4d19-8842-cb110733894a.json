@@ -1,0 +1,45 @@
+{
+  "id": "6286bec0-f24e-4d19-8842-cb110733894a",
+  "title": "Meg 2 – Az árok",
+  "originalTitle": "Meg 2: The Trench",
+  "overview": "A merész kutatócsoport felfedező merülése az óceán legmélyebb mélységébe káoszba torkollik, amikor egy rosszindulatú bányászati művelet veszélyezteti küldetésüket, és nagy téttel járó harcra kényszeríti őket a túlélésért.",
+  "backdropPath": "/5mzr6JZbrqnqD8rCEvPhuCE5Fw2.jpg",
+  "posterPath": "/eE8jl6frI7B5PU9WlrnUl9kzfhU.jpg",
+  "releaseDate": "2023-08-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c08c294e-f03b-4bc4-9e7c-6878411ffc75",
+      "title": "Meg 2 – Az árok [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "01:18:00",
+      "timestampInSeconds": 4680,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #260",
+        "youtubeId": "zYQ9QEagtZM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/zYQ9QEagtZM/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1691817511000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

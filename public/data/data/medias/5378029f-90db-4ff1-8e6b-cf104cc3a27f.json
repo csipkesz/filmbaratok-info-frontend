@@ -1,0 +1,41 @@
+{
+  "id": "5378029f-90db-4ff1-8e6b-cf104cc3a27f",
+  "title": "Rosszfiúk 2",
+  "originalTitle": "The Bad Guys 2",
+  "overview": "Mindenki kedvenc bűnözői visszatértek, és ezúttal társaságot kaptak. Az állatbűnözőkből álló, őrült csapat tagjai keményen próbálkoznak, hogy jók legyenek, de ehelyett egy nagy tétekkel teli, világkörüli rablásba keverednek, amelyet egy új, lányokból álló bűnözői csapat tervez.",
+  "backdropPath": "/jvpkBenB6hv19WWYVlaiow8zklq.jpg",
+  "posterPath": "/c0vuuCfz2Jd3nEOdPSntayOT0Gu.jpg",
+  "releaseDate": "2025-07-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a4ea82d1-4e00-4a5f-9b8c-4bafd9f5d8e0",
+      "title": "Rosszfiúk 2",
+      "subtitle": null,
+      "timestampString": "01:08:50",
+      "timestampInSeconds": 4130,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #308",
+        "youtubeId": "JX8Yhmv3ho0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/JX8Yhmv3ho0/hqdefault.jpg",
+        "durationInMinutes": 210,
+        "releaseDate": 1755468901000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

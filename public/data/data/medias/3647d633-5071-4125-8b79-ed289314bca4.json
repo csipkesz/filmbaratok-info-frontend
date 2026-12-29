@@ -1,0 +1,75 @@
+{
+  "id": "3647d633-5071-4125-8b79-ed289314bca4",
+  "title": "Paterson",
+  "originalTitle": "Paterson",
+  "overview": "A film egy Paterson nevű buszsofőrről szól, aki már régóta járja a szintén Paterson névre keresztelt new jersey-i kisváros utcáit. A település sajátos lakói és a mindennapi történések arra ihletik Patersont, hogy az utcai padon eltöltött ebédidejében verseket írjon. A férfi felesége azonban teljes ellentéte urának: a pörgés és a változások éltetik őt, minden napnak új tervekkel indul neki. Ennek ellenére tökéletes a harmónia kettejük között.",
+  "backdropPath": "/5Bk7kYSKAuNrxI5BXpDqlsln2P0.jpg",
+  "posterPath": "/rTBPfp7M7IfMd9EP0ISbtKXvtOK.jpg",
+  "releaseDate": "2016-11-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "433dee29-5004-479f-aab1-ad600fe1365c",
+      "title": "Paterson",
+      "subtitle": null,
+      "timestampString": "01:52:35",
+      "timestampInSeconds": 6755,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #118",
+        "youtubeId": "tsYYwq3fdTw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tsYYwq3fdTw/hqdefault.jpg",
+        "durationInMinutes": 239,
+        "releaseDate": 1490634596000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9a62049-b429-420f-ac6e-3c7746503b61",
+      "title": "Paterson",
+      "subtitle": null,
+      "timestampString": "00:48:40",
+      "timestampInSeconds": 2920,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #134",
+        "youtubeId": "gB5CFdGY70M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gB5CFdGY70M/hqdefault.jpg",
+        "durationInMinutes": 218,
+        "releaseDate": 1513874512000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "d4d2c72e-4965-489e-bf78-d82a37c7b7f3",
+  "title": "A Blank on the map [1971]",
+  "originalTitle": "A Blank on the Map",
+  "overview": "",
+  "backdropPath": null,
+  "posterPath": "/ev4K29nAVe3YVRJoqp3GJNDbDmr.jpg",
+  "releaseDate": "1971-12-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0d894218-0fd6-4d12-90f6-aca7a3c4bdaa",
+      "title": "A Blank on the map [1971]",
+      "subtitle": null,
+      "timestampString": "02:32:33",
+      "timestampInSeconds": 9153,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #327",
+        "youtubeId": "UYCI_LATeS8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/UYCI_LATeS8/hqdefault.jpg",
+        "durationInMinutes": 221,
+        "releaseDate": 1780218018000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "c64ac0be-aeda-471c-9ca8-07a323332ed1",
+            "name": "Szabolcs"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

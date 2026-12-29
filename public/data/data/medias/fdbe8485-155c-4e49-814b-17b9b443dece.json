@@ -1,0 +1,45 @@
+{
+  "id": "fdbe8485-155c-4e49-814b-17b9b443dece",
+  "title": "A cipőbűvölő",
+  "originalTitle": "The Cobbler",
+  "overview": "Egy magányos New York-i cipész hirtelen ráeszmél, hogy elment mellette az élet. Amikor rálel a családi örökségre, amely mágikus módon lehetővé teszi, hogy mások (cipőjébe) helyébe kerüljön, minden megváltozik.",
+  "backdropPath": "/ysSUDoBeG5oIz7e4vkTtsuGBXfe.jpg",
+  "posterPath": "/dd8FcUv27Akpo53T86QTPgkMZW1.jpg",
+  "releaseDate": "2014-09-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b705eaab-3787-4ebc-8fa8-7f6ba7c81a84",
+      "title": "A cipőbűvölő",
+      "subtitle": null,
+      "timestampString": "01:22:32",
+      "timestampInSeconds": 4952,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #73",
+        "youtubeId": "CojqY6DJFQM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/CojqY6DJFQM/hqdefault.jpg",
+        "durationInMinutes": 197,
+        "releaseDate": 1431625186000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

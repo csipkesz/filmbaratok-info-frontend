@@ -1,0 +1,49 @@
+{
+  "id": "be50256d-ae92-4082-ad4a-4edc9783f9be",
+  "title": "Hardcore Henry",
+  "originalTitle": "Hardcore Henry",
+  "overview": "A Hardcore Henry egész történetét belső nézőpontból látjuk: Henry nem emlékszik semmire. Leginkább azért, mert felesége épp most hozta vissza a halálból. Elmondja Henry-nek, hogy hívják, ám ocsúdni sincs ideje, öt perccel később már lőnek rá, feleségét pedig elrabolják. Henry Moszkvában a fél alvilággal találja szembe magát, és mindenki holtan akarja látni. A túlélési ösztön mellett Henry-t a bosszú hajtja: célja az ellenség legyőzése mellett a felesége kiszabadítása.",
+  "backdropPath": "/agxzi8QIXWnZgLxwHck8wdjfYk7.jpg",
+  "posterPath": "/vgYykkyq71Qx32ZjL0i20YvmZyN.jpg",
+  "releaseDate": "2015-09-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c1f2f395-232f-463e-a486-42ff1f50286d",
+      "title": "Hardcore Henry",
+      "subtitle": null,
+      "timestampString": "01:22:18",
+      "timestampInSeconds": 4938,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #97",
+        "youtubeId": "544nF31uOsc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/544nF31uOsc/hqdefault.jpg",
+        "durationInMinutes": 219,
+        "releaseDate": 1461517994000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

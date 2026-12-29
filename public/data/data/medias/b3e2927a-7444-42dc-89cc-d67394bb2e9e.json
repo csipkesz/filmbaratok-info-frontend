@@ -1,0 +1,41 @@
+{
+  "id": "b3e2927a-7444-42dc-89cc-d67394bb2e9e",
+  "title": "Áradás",
+  "originalTitle": "Straume",
+  "overview": "Egy magányos macska, akit egy nagy árvíz elűzött, egy hajón talál menedéket különböző fajokkal, és együtt kell megküzdeniük az átalakult világhoz való alkalmazkodás kihívásaival.",
+  "backdropPath": "/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
+  "posterPath": "/yvCDgdlKAm48q41OMywCNXuUvDU.jpg",
+  "releaseDate": "2024-08-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b103b427-067f-4b53-b4ca-1871b589882d",
+      "title": "Áradás",
+      "subtitle": null,
+      "timestampString": "01:00:30",
+      "timestampInSeconds": 3630,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #296",
+        "youtubeId": "2X4YekH4jj4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/2X4YekH4jj4/hqdefault.jpg",
+        "durationInMinutes": 189,
+        "releaseDate": 1739562524000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "95cf4611-c8d8-4d0b-9fd1-7e5202b42439",
+  "title": "Lego Ninjago",
+  "originalTitle": "The Lego Ninjago Movie",
+  "overview": "Ninjago csöpp szigetét rejtélyes ellenség ostromolja. Még szerencse, hogy hat legyőzhetetlennek tűnő nindzsa minden éjszaka harcba száll, és meghökkentő fegyverarzenálja segítségével visszaveri az ellenséget. De kik lehetnek ők? Senki sem tudja. És nem is sejti, hogy az éjszakai szuperharcosok nappal egész másfajta ellenséggel küszködnek. Ugyanis osztálytársak a helyi gimiben, és a középiskolások egyszerű, ám sok küzdelemmel teli hétköznapjait próbálják túlélni.",
+  "backdropPath": "/6BQis8u6Q8U5J4EHqdyRRIE0njI.jpg",
+  "posterPath": "/iwM0k2PGEfvvZcNMHjqgzblmrZG.jpg",
+  "releaseDate": "2017-09-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1eead836-a8a3-4316-a7b5-bbeb47a9c50b",
+      "title": "Lego Ninjago",
+      "subtitle": null,
+      "timestampString": "01:54:28",
+      "timestampInSeconds": 6868,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #130",
+        "youtubeId": "gU3ro-u6uQ4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gU3ro-u6uQ4/hqdefault.jpg",
+        "durationInMinutes": 174,
+        "releaseDate": 1507212990000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

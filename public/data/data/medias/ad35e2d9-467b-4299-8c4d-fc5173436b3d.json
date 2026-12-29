@@ -1,0 +1,45 @@
+{
+  "id": "ad35e2d9-467b-4299-8c4d-fc5173436b3d",
+  "title": "Beszélj hozzám",
+  "originalTitle": "Talk to Me",
+  "overview": "Egy fiatal társaság hozzájut egy titokzatos bebalzsamozott kézhez, amely segítségével kapcsolatba lehet lépni a szellemekkel. Ha valaki megfogja a kezet és kimondja, „Beszélj hozzám!”, azzal átmenetileg összekapcsolja a szellemvilágot a való világunkkal. A félelmetes játékszer az esti bulik fő attrakciójává lép elő, a fiatalok a közösségi médiában rajonganak az új izgalomért. Ám egy alkalommal egyikük túl sokáig engedi megszállni magát, és ezzel félelmetes természetfeletti erőket szabadít el.",
+  "backdropPath": "/46Os8U0DEPmI0OnvKDxucl6SLVZ.jpg",
+  "posterPath": "/t7SXSS54Mn8eVB5yJZRjMPjIB4u.jpg",
+  "releaseDate": "2023-07-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "54dd04b9-3b7f-486c-9516-143e4c396272",
+      "title": "Beszélj hozzám",
+      "subtitle": null,
+      "timestampString": "00:50:14",
+      "timestampInSeconds": 3014,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #260",
+        "youtubeId": "zYQ9QEagtZM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/zYQ9QEagtZM/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1691817511000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "dfa4f139-1834-485a-9f74-8b9edd10465f",
+  "title": "The green knight",
+  "originalTitle": "The Green Knight",
+  "overview": "Sir Gawain, Artúr önfejű unokaöccse vakmerő kalandra indul, hogy legyőzze a gigászi, smaragdbőrű Zöld Lovagot. Gaiwan útját szellemek, óriások, tolvajok és útonállók szegélyezik, de eltökéltsége és kitartása, bizonyításvágya a családja és a királyság számára nem ismer határokat.",
+  "backdropPath": "/7WpsIjnr6iErOuLV1uiGeCz1uoD.jpg",
+  "posterPath": "/xcc6529QLJol6Tf5QOSCy8aCJQQ.jpg",
+  "releaseDate": "2021-07-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b02cc304-c0ce-4a8f-86b4-f0f568c1b5aa",
+      "title": "The green knight",
+      "subtitle": null,
+      "timestampString": "01:37:47",
+      "timestampInSeconds": 5867,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #218",
+        "youtubeId": "c2D577gQ6vU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/c2D577gQ6vU/hqdefault.jpg",
+        "durationInMinutes": 196,
+        "releaseDate": 1631901622000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

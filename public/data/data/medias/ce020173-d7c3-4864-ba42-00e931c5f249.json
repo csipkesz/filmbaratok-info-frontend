@@ -1,0 +1,41 @@
+{
+  "id": "ce020173-d7c3-4864-ba42-00e931c5f249",
+  "title": "A rajongó",
+  "originalTitle": "The Fan",
+  "overview": "A népszerű baseball-játékos tudja, hogy rendkívül kiterjedt a rajongótábora, de azt álmában sem gondolta, hogy egyikük ölni is képes lenne érte. Pedig a férfi mindig ott ül az arctalan tömegben, megszállott tekintettel követi kedvenc játékosa minden mozdulatát, és beteg elméjében egyre határozottabb körvonalakat kezd ölteni A TERV. A meccsek után a férfi minden idejét azzal tölti, minden energiáját arra fordítja, hogy megközelítse, megérintse, megszólítsa bálványát. De ha az csalódást okoz, akár le is dőlhet a bálvány, vagy éppen ledöntheti valaki...",
+  "backdropPath": "/dISWllRkiQ1l5Nbn5JMZbz6RHoh.jpg",
+  "posterPath": "/oJDGSCDafJQVia7DtlmnEpAIrYN.jpg",
+  "releaseDate": "1996-08-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "eb47f331-c452-4bfd-bfc3-bc5df97cb694",
+      "title": "A rajongó",
+      "subtitle": null,
+      "timestampString": "03:15:15",
+      "timestampInSeconds": 11715,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #271",
+        "youtubeId": "vCypCwFTSIU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/vCypCwFTSIU/hqdefault.jpg",
+        "durationInMinutes": 227,
+        "releaseDate": 1706733909000,
+        "participants": [
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

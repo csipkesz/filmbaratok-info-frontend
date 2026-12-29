@@ -1,0 +1,41 @@
+{
+  "id": "4aaef58a-cb10-4cc4-9904-f0c42bcd04e4",
+  "title": "Searching for Sugar Man",
+  "originalTitle": "Searching for Sugar Man",
+  "overview": "A hatvanas évek végén két producer az egyik detroiti bárban felfigyelt egy zenészre, megfogták őket a szívhezszóló dalai, prófétikus szövegei. Készítettek vele egy albumot, és biztosak voltak benne, hogy óriási karriert fog befutni. A kedvező fogadtatás ellenére a zenész eltűnt a homályban, a pletykák színpadi öngyilkosságról szóltak. A zenéje azonban eljutott Dél-Afrikába, ahol két évtized alatt Rodriguez ikonná vált. Két dél-afrikai rajongója elhatározza, hogy kideríti, mi történt vele.",
+  "backdropPath": "/8RafTGqYqAN9FJzvC75USKmJCso.jpg",
+  "posterPath": "/ucM98HuBHSWmn44oiE83hIDc6VB.jpg",
+  "releaseDate": "2012-06-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e13c7779-1907-49ff-a781-84169fd3809d",
+      "title": "Searching for Sugar Man",
+      "subtitle": null,
+      "timestampString": "02:02:24",
+      "timestampInSeconds": 7344,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #43",
+        "youtubeId": "WupIquHhCt0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/WupIquHhCt0/hqdefault.jpg",
+        "durationInMinutes": 164,
+        "releaseDate": 1389645501000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

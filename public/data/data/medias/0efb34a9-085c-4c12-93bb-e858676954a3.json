@@ -1,0 +1,41 @@
+{
+  "id": "0efb34a9-085c-4c12-93bb-e858676954a3",
+  "title": "A híd túl messze van",
+  "originalTitle": "A Bridge Too Far",
+  "overview": "Market Garden hadművelet, 1944. szeptember. A szövetségesek megkíséreltek elfoglalni több stratégiailag fontos hidat Hollandiában a német vonalak áttörésének reményében.",
+  "backdropPath": "/1oRug23GWxgyQmqQGbX7ke974lp.jpg",
+  "posterPath": "/aCEOI7f6kWQS9CJ2PLO1Z9uGJFi.jpg",
+  "releaseDate": "1977-06-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8201e44d-eda2-4d33-ab40-31f268c39d2c",
+      "title": "A híd túl messze van",
+      "subtitle": null,
+      "timestampString": "02:01:50",
+      "timestampInSeconds": 7310,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #146",
+        "youtubeId": "sfip_5w7OMc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/sfip_5w7OMc/hqdefault.jpg",
+        "durationInMinutes": 163,
+        "releaseDate": 1530162133000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

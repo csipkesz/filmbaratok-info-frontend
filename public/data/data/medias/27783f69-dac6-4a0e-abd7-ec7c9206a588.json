@@ -1,0 +1,41 @@
+{
+  "id": "27783f69-dac6-4a0e-abd7-ec7c9206a588",
+  "title": "McMilliók",
+  "originalTitle": "McMillion$",
+  "overview": "Az 1990-es években, a McDonald’s Monopoly játékkal kapcsolatos elképesztő csalássorozat hihetetlen, de valós története. Megszólalnak az ügy egykori résztvevői, beleértve a nyerteseket és az FBI ügynököket, akik lebuktatták a csalókat.",
+  "backdropPath": "/jfBxBOGZX1hqpVHvLM3J571PPAy.jpg",
+  "posterPath": "/eXATbfNSUJTyA3XLMumosVHzLJ2.jpg",
+  "releaseDate": "2020-02-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d20c81fe-1d67-4c96-bd5c-738435abccfd",
+      "title": "McMilliók",
+      "subtitle": null,
+      "timestampString": "02:31:28",
+      "timestampInSeconds": 9088,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #186",
+        "youtubeId": "LvzEUgrbuec",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LvzEUgrbuec/hqdefault.jpg",
+        "durationInMinutes": 214,
+        "releaseDate": 1584373994000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

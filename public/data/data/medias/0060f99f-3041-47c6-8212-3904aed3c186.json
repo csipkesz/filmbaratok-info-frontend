@@ -1,0 +1,45 @@
+{
+  "id": "0060f99f-3041-47c6-8212-3904aed3c186",
+  "title": "Alelnök",
+  "originalTitle": "Vice",
+  "overview": "Dick Cheney, minden idők egyik legbefolyásosabb alelnökének élettörténete, aki szerény washingtoni bürokratából George W. Bush alelnökéig küzdötte fel magát - és aki úgy formálta át az Egyesült Államokat és a Földet, hogy annak hatásait a mai napig érezzük.",
+  "backdropPath": "/aHcNu3tYihvkL45CrXTFY4YfrfF.jpg",
+  "posterPath": "/nASal9EpU9CgMN4vmJOnUhrNMk8.jpg",
+  "releaseDate": "2018-12-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "013f4555-1904-4a0f-91cc-be87a57c4b1e",
+      "title": "Alelnök",
+      "subtitle": null,
+      "timestampString": "00:29:45",
+      "timestampInSeconds": 1785,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #163 (Oscar)",
+        "youtubeId": "eQI9z_VhYj4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/eQI9z_VhYj4/hqdefault.jpg",
+        "durationInMinutes": 244,
+        "releaseDate": 1550837351000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "5288c092-cc57-4751-8402-637f637631bf",
+  "title": "Csak egy kis pánik",
+  "originalTitle": "Analyze This",
+  "overview": "Egy keresztapa esetében a gyengeség, a pánikbetegség rosszabb a halálnál. Pedig New York soron következő donjából hirtelen elszállt a merészség. Éjszaka izzadtságban fürdik, nappal remeg, reszket, és a sírás kerülgeti. Ám a szerencse elé vet egy halk szavú, szemüveges pszichológust. A maffiafőnök gorillái kíséretében bekopog a rendelésre, és ráparancsol a rémült doktorra, hogy kezelje őt. A pszichológus inkább menekülne, de hát profikkal van dolga. Nem tehet mást, nekilát, hogy a keresztapát megszabadítsa a gátlásaitól.",
+  "backdropPath": "/oas0DvvhhaMncvn805LjepxeoZh.jpg",
+  "posterPath": "/pszd19LQxmpTbQRBo6g6bFvZSId.jpg",
+  "releaseDate": "1999-03-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ef061d10-5b6a-40da-becf-c169fd0da4b4",
+      "title": "Csak egy kis pánik",
+      "subtitle": null,
+      "timestampString": "03:32:40",
+      "timestampInSeconds": 12760,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #147",
+        "youtubeId": "VFKKYddusFg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VFKKYddusFg/hqdefault.jpg",
+        "durationInMinutes": 235,
+        "releaseDate": 1531561740000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

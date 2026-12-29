@@ -1,0 +1,71 @@
+{
+  "id": "6648bf90-c4a5-4455-807c-dca1638c8e6e",
+  "title": "A nagy balhé",
+  "originalTitle": "The Sting",
+  "overview": "Johnny Hooker piti kis tolvaj, aki a társával együtt évek óta jól begyakorolt trükkel fosztogatja a gyanútlan járókelőket a harmincas években. Amikor véletlenül a maffia pénzszállítóját zsebelik ki, ez egyikük életébe kerül. A veszélyben forgó Johnny a befolyásos barátjához, Henry Gondorffhoz menekül. Arra kéri, segítsen neki bosszút állni a barátja gyilkosán. Gondorff és Hooker egy gondosan kidolgozott terv szerint húzza csőbe Doyle Lonnegant, a nagyhatalmú maffiafőnököt. A kolosszális átveréssel nemcsak bosszút állnak rajta, de az utolsó dollárjától is megszabadítják.",
+  "backdropPath": "/1r9lH3DaSWKGyvZaoo6BF5STOk5.jpg",
+  "posterPath": "/eBkNN2SRu190lulYFF3HkuOyPhJ.jpg",
+  "releaseDate": "1973-12-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0e625328-7073-42fb-b4a7-455c1b85a04c",
+      "title": "A nagy balhé",
+      "subtitle": null,
+      "timestampString": "01:42:38",
+      "timestampInSeconds": 6158,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #43",
+        "youtubeId": "WupIquHhCt0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/WupIquHhCt0/hqdefault.jpg",
+        "durationInMinutes": 164,
+        "releaseDate": 1389645501000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "85ad2874-b9c6-496d-a86a-81c7cf874df6",
+      "title": "A nagy balhé",
+      "subtitle": null,
+      "timestampString": "01:27:20",
+      "timestampInSeconds": 5240,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #44",
+        "youtubeId": "_NwJoO7yxrE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/_NwJoO7yxrE/hqdefault.jpg",
+        "durationInMinutes": 137,
+        "releaseDate": 1391206083000,
+        "participants": [
+          {
+            "id": "5517704f-0eaf-4e27-9a47-0403dd659f3f",
+            "name": "Émi"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

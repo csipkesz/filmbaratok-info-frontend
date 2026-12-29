@@ -1,0 +1,41 @@
+{
+  "id": "5b00fd66-b63d-47fd-b5da-df148ad447d2",
+  "title": "A hangya és a darázs",
+  "originalTitle": "Ant-Man and the Wasp",
+  "overview": "Scott Lang, azaz a Hangya próbál egyensúlyozni két élete közt: miközben szuperhősként a lehetetlent is képes véghezvinni, családapaként is helyt kell állnia a magánéletében. Közben egy új küldetésre kell indulnia, de ezúttal nem egyedül, hanem Hope van Dyne oldalán. Ő Dr. Hank Pym lánya, aki Darázsként szintúgy szupererőre tett szert. A küldetés során titkokat tárhatnak fel a saját múltjukból.",
+  "backdropPath": "/iYdgEUE2W2aJkgqfSjf1x3gFfuV.jpg",
+  "posterPath": "/aXyA7J1ujizCPwbNVlwp1GOtdph.jpg",
+  "releaseDate": "2018-07-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3b0e9fb9-fc61-4c2a-b168-b6292c1c4996",
+      "title": "A hangya és a darázs",
+      "subtitle": null,
+      "timestampString": "00:49:28",
+      "timestampInSeconds": 2968,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #148",
+        "youtubeId": "keV4hpdXcYo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/keV4hpdXcYo/hqdefault.jpg",
+        "durationInMinutes": 206,
+        "releaseDate": 1533062167000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

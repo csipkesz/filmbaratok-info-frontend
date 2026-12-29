@@ -1,0 +1,41 @@
+{
+  "id": "dde0088e-371a-4787-a8db-a68c245b2fbf",
+  "title": "Gladiátor 2",
+  "originalTitle": "Gladiator II",
+  "overview": "Az ötszörös Oscar-díjas Gladiátor folytatása. A cselekmény néhány évvel később játszódik: Lucius, a császár húgának, Lucillának fia felnőtt. Semmi sem nyűgözte le jobban, mint Maximus hőstette.  Az egykori hadvezér, aki gladiátorok ellen kényszerült harcolni, megmentette Luciust és édesanyját, miközben bosszút akart állni saját családja meggyilkolásáért. Lucius méltónak akarja bizonyítani magát nagy példaképéhez, aki az arénában halt meg...",
+  "backdropPath": "/tOqIwliWMovSIZ9DyvHcHI7p2im.jpg",
+  "posterPath": "/ldQtvtZMKPVYF8wpmZLz1TwBxNb.jpg",
+  "releaseDate": "2024-11-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ddb0afe0-8bf7-44ba-978b-2eccdde3756a",
+      "title": "Gladiátor 2",
+      "subtitle": null,
+      "timestampString": "00:39:15",
+      "timestampInSeconds": 2355,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #291",
+        "youtubeId": "kkat0CorCLw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kkat0CorCLw/hqdefault.jpg",
+        "durationInMinutes": 178,
+        "releaseDate": 1732811077000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "8361e8fe-e836-4356-93ec-d5e955e82e14",
+  "title": "Halloween",
+  "originalTitle": "Halloween",
+  "overview": "Halloween éjjele - a Mindenszentekről Halottak napjára virradó éjszaka. Michael Myers, a mániákus gyilkos ekkor tör ki az elmegyógyintézet falai közül, hogy visszatérjen egykori rémtettének színterére. A maszk mögé rejtőző, bomlott agyú férfi útját halottak szegélyezik...",
+  "backdropPath": "/jvnKem7L2SI61jRFxmc2C9Hxlzy.jpg",
+  "posterPath": "/iEsi1fKpiz2oRchgtbS4Ghvdz7M.jpg",
+  "releaseDate": "1978-10-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "921450c3-fb7e-4eb1-bd3e-a70911469630",
+      "title": "Halloween",
+      "subtitle": null,
+      "timestampString": "02:10:15",
+      "timestampInSeconds": 7815,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #154",
+        "youtubeId": "8kJ3-leKXJo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/8kJ3-leKXJo/hqdefault.jpg",
+        "durationInMinutes": 220,
+        "releaseDate": 1541001500000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a96a6eeb-f985-4d6e-b82e-7e4ceed59f01",
+      "title": "Halloween",
+      "subtitle": null,
+      "timestampString": "00:59:35",
+      "timestampInSeconds": 3575,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #61",
+        "youtubeId": "lu3n5Wpq2k0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/lu3n5Wpq2k0/hqdefault.jpg",
+        "durationInMinutes": 185,
+        "releaseDate": 1415901482000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

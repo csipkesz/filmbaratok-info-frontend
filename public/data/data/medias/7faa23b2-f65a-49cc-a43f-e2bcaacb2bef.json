@@ -1,0 +1,41 @@
+{
+  "id": "7faa23b2-f65a-49cc-a43f-e2bcaacb2bef",
+  "title": "Silent Hill: Visszatérés",
+  "originalTitle": "Return to Silent Hill",
+  "overview": "James megtört, miután véget ért kapcsolata élete szerelmével, Maryvel. Egy rejtélyes levél a lánytól azonban visszahívja őt Silent Hillbe, ahol egy ismeretlen gonosz által átalakított, egykor felismerhető várost talál. Miközben James kétségbeesetten keresi Maryt, félelmetes lényekkel találkozik, és elkezdi megfejteni a várossal történt rejtélyt. Ám ahogy egyre mélyebbre ereszkedik a sötétségbe, a felfedezett titkok egy szörnyű igazsághoz vezetnek, és James azon kapja magát, hogy próbálja megmenteni egyetlen igaz szerelmét.",
+  "backdropPath": "/v0NEB75SZjxY8GS3ho8WeEvjIT3.jpg",
+  "posterPath": "/l2WQ7XWn3dDjwgpRQ0gS0gblutB.jpg",
+  "releaseDate": "2026-01-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "385f7d6c-85a2-48b6-9549-749871700fc4",
+      "title": "Silent Hill: Visszatérés",
+      "subtitle": null,
+      "timestampString": "01:26:00",
+      "timestampInSeconds": 5160,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #321",
+        "youtubeId": "ASzT3k0iUdk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ASzT3k0iUdk/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1772128964000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "124b6e87-c018-40f7-99c3-6e86a8365a67",
+  "title": "The King tide",
+  "originalTitle": "The King Tide",
+  "overview": "",
+  "backdropPath": "/ms3xr7VJMuNJmI2sKn0UI2VygpD.jpg",
+  "posterPath": "/hyl8EoIza5wJJjfaaJHB4o1VzNv.jpg",
+  "releaseDate": "2024-04-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "91bd4617-5994-4ce4-9ec4-47a4f6f4cb02",
+      "title": "The King tide",
+      "subtitle": null,
+      "timestampString": "03:38:20",
+      "timestampInSeconds": 13100,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #340",
+        "youtubeId": "KWxPdCU-W4Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KWxPdCU-W4Y/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1797445249000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

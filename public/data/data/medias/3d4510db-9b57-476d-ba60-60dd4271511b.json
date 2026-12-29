@@ -1,0 +1,45 @@
+{
+  "id": "3d4510db-9b57-476d-ba60-60dd4271511b",
+  "title": "Antisocial",
+  "originalTitle": "Antisocial",
+  "overview": "Öt egyetemista szilveszteri házibulira készül. Fogalmuk sincs róla, hogy odakint világszintű járvány üti fel a fejét. Mivel senki másra nem számíthatnak, elbarikádozzák magukat. Telefonjaik, laptopjaik és más elektromos kütyüik segítségével próbálnak meg rájönni a katasztrófa okára. Számos infót és videót átböngésznek a nyomozás közben, végignézik, amint kitör a káosz. Vajon biztonságban vannak? Kiben bízhatnak? A valóság lassan egy elmosódott paca csak körülöttük, amikor rájönnek, mi volt a vírus forrása, mitől betegszenek meg az emberei... és akkor már nincs visszaút.",
+  "backdropPath": "/jOcK7YjtvRMwIxGoIBt153wsKRy.jpg",
+  "posterPath": "/lo5Rxsmcad179eK4Xv30ya8AaJ1.jpg",
+  "releaseDate": "2013-07-31T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9d86e8a5-bfb8-4c3a-8c95-f16f21e52d80",
+      "title": "Antisocial",
+      "subtitle": null,
+      "timestampString": "03:17:10",
+      "timestampInSeconds": 11830,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #88",
+        "youtubeId": "wEd9ZOCpPII",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wEd9ZOCpPII/hqdefault.jpg",
+        "durationInMinutes": 226,
+        "releaseDate": 1450458682000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

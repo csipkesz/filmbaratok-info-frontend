@@ -1,0 +1,41 @@
+{
+  "id": "edf8c1d2-420e-402b-9d6f-9c6f4dc9d114",
+  "title": "Borgman",
+  "originalTitle": "Borgman",
+  "overview": "Egy erdei, földbe vájt kunyhóban élő férfit majdnem levadász egy társaság, de ő bemenekül a városba, ahol becsenget egy családhoz. Azok beengedik és a férfi nem csak hogy ott marad, de már szürreálisnak is nevezhető játékaival átveszi a család feletti uralmat.",
+  "backdropPath": "/d6ZaqMPzteFbvUvIZce9cTYUcn.jpg",
+  "posterPath": "/xQCoLXOYZ0yFKD208OXsaD2HtSX.jpg",
+  "releaseDate": "2013-08-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "71413444-22ca-4370-9dc0-c82c01767935",
+      "title": "Borgman",
+      "subtitle": null,
+      "timestampString": "01:59:40",
+      "timestampInSeconds": 7180,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #50",
+        "youtubeId": "3fU-zjKUKtc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3fU-zjKUKtc/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1399567403000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "5b5430bd-78d2-41c5-ad65-1d3d5d6cb401",
+  "title": "Lepattintva",
+  "originalTitle": "Forgetting Sarah Marshall",
+  "overview": "A zeneszerző Peter és a szexi sorozatsztár Sarah hosszú évek óta barátok. Kapcsolatuk meglehetősen egyoldalú, minden Sarah körül forog. Most pedig ennek is vége, a lány kiteszi Peter szűrét. Az összetört szívű fickó képtelen túltenni magát a dolgon, nemcsak nőcsábásznak nem válik be, az állásából is majdnem kirúgják. Végül a barátja tanácsára Hawaii szigetére utazik kikapcsolódni. Balszerencséjére a volt barátnője is ugyanabban a szállodában piheni ki a fáradalmakat legújabb szerzeményével, a menő angol rockerrel. Petert kezdetben bosszantja a dolog, ám megismerkedik a szálloda alkalmazottjával, a gyönyörű Rachellel.",
+  "backdropPath": "/xe0kqei6uS5qzcSEb2bmokld0YN.jpg",
+  "posterPath": "/1LOnYNj2tL54vMnvMnEUIUU8B6C.jpg",
+  "releaseDate": "2008-04-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d5d1e5be-4d40-4ba5-a8cd-f18a044317b9",
+      "title": "Lepattintva",
+      "subtitle": null,
+      "timestampString": "02:00:00",
+      "timestampInSeconds": 7200,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #145",
+        "youtubeId": "oIN5otdDLXA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/oIN5otdDLXA/hqdefault.jpg",
+        "durationInMinutes": 299,
+        "releaseDate": 1528994767000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "ac5f29dd-4b9d-46d4-af55-4c37553752c3",
+            "name": "Gábor (Videodrome)"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

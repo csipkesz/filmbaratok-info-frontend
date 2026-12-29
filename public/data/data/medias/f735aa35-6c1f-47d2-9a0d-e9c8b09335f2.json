@@ -1,0 +1,58 @@
+{
+  "id": "f735aa35-6c1f-47d2-9a0d-e9c8b09335f2",
+  "title": "365 nap",
+  "originalTitle": "365 dni",
+  "overview": "Massimo Torricellinek, a szicíliai maffia fiatal és jóképű vezérének nincs más választása, mint átvenni a szervezet vezetését az apja meggyilkolása után. Laura egy varsói luxusszálloda értékesítési igazgatója. Sikeres karriert tudhat magáénak, de magánélete mentes a szenvedélytől. A nő tesz egy utolsó kísérletet, hogy megmentse a kapcsolatát. Keményfejű párjával, Martinnal és néhány barátjával együtt Szicíliába utaznak. Csakhogy az utazás váratlan fordulatot vesz, amikor Massimo, a sziget legveszélyesebb embere elrabolja, és 365 napig fogságban tartja őt, mely idő alatt a nő gyengéd érzelmeket kezd el táplálni a maffiózó iránt.  Közép-európai Netflix korhatár: 17 évtől.  Magyar korhatár: 18+.",
+  "backdropPath": "/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
+  "posterPath": "/3ncM6ZqQFZaqvKu2G97zti0RxTx.jpg",
+  "releaseDate": "2020-02-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "220505f4-4af9-4fbc-b1a9-5293806b9bb7",
+      "title": "365 nap",
+      "subtitle": null,
+      "timestampString": "00:41:45",
+      "timestampInSeconds": 2505,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #195",
+        "youtubeId": "ub7UnLmmwMA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ub7UnLmmwMA/hqdefault.jpg",
+        "durationInMinutes": 217,
+        "releaseDate": 1597415274000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ff824cd8-0438-49de-9187-eba7619bba32",
+      "title": "365 nap (freddyD kiadás)",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "AUDIO_COMMENTARY",
+        "title": "Filmbarátok Audiokommentár: 365 nap (freddyD kiadás)",
+        "youtubeId": "ipEEV-cZQOY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ipEEV-cZQOY/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1597415293000,
+        "participants": []
+      }
+    }
+  ]
+}

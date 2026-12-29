@@ -1,0 +1,45 @@
+{
+  "id": "53e7f316-fc88-48f4-8a17-03dc828008dc",
+  "title": "Sonic, a sündisznó 3",
+  "originalTitle": "Sonic the Hedgehog 3",
+  "overview": "Sonic, Knuckles és Tails újra összeállnak egy új, hatalmas ellenféllel, Shadow-val, a titokzatos gonosztevővel, akinek olyan ereje van, amilyennel eddig még nem találkoztak. Mivel képességeik minden tekintetben felülmúlják őket, a Team Sonic csapatának egy szokatlan összefogást kell keresnie annak reményében, hogy megállítsák Shadowt és megvédjék a bolygót.",
+  "backdropPath": "/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
+  "posterPath": "/b1PesfFtzR1Et0bRwwvNRQZBSmz.jpg",
+  "releaseDate": "2024-12-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7c293346-234d-4e93-ab6e-1e7b7d70c66f",
+      "title": "Sonic, a sündisznó 3",
+      "subtitle": null,
+      "timestampString": "00:38:05",
+      "timestampInSeconds": 2285,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #294",
+        "youtubeId": "MjMjFJlwupc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/MjMjFJlwupc/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1737058478000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

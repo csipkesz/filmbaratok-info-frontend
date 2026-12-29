@@ -1,0 +1,75 @@
+{
+  "id": "7a394996-3874-4772-b20f-eb3097868cf7",
+  "title": "Testről és lélekről",
+  "originalTitle": "Testről és lélekről",
+  "overview": "Endrének, a vágóhíd visszafogott természetű, lebénult bal kezű gazdasági igazgatójának és Máriának, a nagyon szigorú és autisztikus viselkedésű új minőségellenőrnek minden éjjel közös álma van, havas tájban ismerkedő szarvaspárként. Ezt csak akkor veszik észre, amikor a munkahelyi pszichológusnő hall róla mind a kettőtől és azt hiszi, hogy gúnyt űznek belőle.",
+  "backdropPath": "/s5BvDOLava3Z8NjAOnT0Xe96iLS.jpg",
+  "posterPath": "/lQzXyB1kQBb5uYYDPSge8U68SaN.jpg",
+  "releaseDate": "2017-03-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3d64f429-9ede-458f-a375-64ee41b20ac7",
+      "title": "Testről és lélekről",
+      "subtitle": null,
+      "timestampString": "03:21:20",
+      "timestampInSeconds": 12080,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #138",
+        "youtubeId": "nNL55zk0j6I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nNL55zk0j6I/hqdefault.jpg",
+        "durationInMinutes": 255,
+        "releaseDate": 1519187400000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "46e83947-f166-4f59-9d27-97db40a7ed12",
+      "title": "Testről és lélekről",
+      "subtitle": null,
+      "timestampString": "01:12:48",
+      "timestampInSeconds": 4368,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #120",
+        "youtubeId": "-3teFOfAauw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-3teFOfAauw/hqdefault.jpg",
+        "durationInMinutes": 251,
+        "releaseDate": 1493646027000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

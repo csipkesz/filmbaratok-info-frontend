@@ -1,0 +1,41 @@
+{
+  "id": "ef907b8a-7c27-4f0b-a7d5-f23a8d1cfdab",
+  "title": "Futni mentem",
+  "originalTitle": "Futni mentem",
+  "overview": "A film főszereplője egy anya (Udvaros Dorottya), aki férje halála után elhatározza, hogy teljesíti annak utolsó kívánságát, és lányaival (Lovas Rozi, Tenki Réka, Trill Beatrix) váltóban lefutja a maratont. Apró probléma, hogy egyikük sincs fizikálisan és mentálisan felkészülve a futásra. Az anya és lányai mellett ráadásul a rokonokat és barátokat is váratlanul éri a nők lehetetlennek tűnő vállalkozása.",
+  "backdropPath": "/iNA964wOcIfJzOHeQRw1iZdc56z.jpg",
+  "posterPath": "/cSs0BYbP37e7LIUaQ0JjXeaPp0k.jpg",
+  "releaseDate": "2024-11-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1ed25a76-7238-46ec-8581-88ee850a423c",
+      "title": "Futni mentem",
+      "subtitle": null,
+      "timestampString": "01:42:55",
+      "timestampInSeconds": 6175,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #291",
+        "youtubeId": "kkat0CorCLw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kkat0CorCLw/hqdefault.jpg",
+        "durationInMinutes": 178,
+        "releaseDate": 1732811077000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

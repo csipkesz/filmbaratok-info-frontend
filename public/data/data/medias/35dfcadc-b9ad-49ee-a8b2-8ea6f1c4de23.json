@@ -1,0 +1,45 @@
+{
+  "id": "35dfcadc-b9ad-49ee-a8b2-8ea6f1c4de23",
+  "title": "A számolás joga",
+  "originalTitle": "Hidden Figures",
+  "overview": "Az ötvenes évek vége: az Egyesült Államok elképesztő hajszával igyekszik legyőzni az űrversenyben Oroszországot. De már úgy tűnik, pénz, ész és elszántság mind kevés lehet… amikor találnak néhány kiaknázatlan, kihasználatlan lángeszet, akiket addig senkinek nem jutott eszébe használni. Hiszen többszörösen gyanúsak: nők és feketék. A három nő igazi emberi kompjúter: senki nem érti, hogyan képesek megcsinálni azokat a számításokat, amiket végeznek, de rakétasebességgel emelkednek a NASA ranglétráján, ott, ahol a kor legnagyobb tudósai dolgoznak. A cél: John Glennt feljuttatni az űrbe… és azután haza is hozni.",
+  "backdropPath": "/rfkIeCaIHhN3K5wjJJqKmfUjYp8.jpg",
+  "posterPath": "/kMlrCzI3powhSs2YwOf4IjJdaGN.jpg",
+  "releaseDate": "2016-12-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f7497c17-0a40-4045-8879-ecbb4c24ea31",
+      "title": "A számolás joga",
+      "subtitle": null,
+      "timestampString": "01:32:35",
+      "timestampInSeconds": 5555,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #115",
+        "youtubeId": "kbUqk0bddqo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kbUqk0bddqo/hqdefault.jpg",
+        "durationInMinutes": 231,
+        "releaseDate": 1485969786000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

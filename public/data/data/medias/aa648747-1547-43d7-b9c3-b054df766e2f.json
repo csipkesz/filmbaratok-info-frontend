@@ -1,0 +1,45 @@
+{
+  "id": "aa648747-1547-43d7-b9c3-b054df766e2f",
+  "title": "High-Rise",
+  "originalTitle": "High-Rise",
+  "overview": "Egy toronyház lakóinak élete egy váratlan esemény miatt kicsúszik az irányításuk alól.",
+  "backdropPath": "/gK5Z4LcT0QWwtFnxpkqXVlIuSSi.jpg",
+  "posterPath": "/tNBHTOdIoeT5PMnt4TJpTm1nohG.jpg",
+  "releaseDate": "2015-11-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "fd01673b-7004-452f-8b2f-2580d6783360",
+      "title": "High-Rise",
+      "subtitle": null,
+      "timestampString": "03:00:45",
+      "timestampInSeconds": 10845,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #251",
+        "youtubeId": "sMMPgkRN14I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/sMMPgkRN14I/hqdefault.jpg",
+        "durationInMinutes": 273,
+        "releaseDate": 1678475107000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

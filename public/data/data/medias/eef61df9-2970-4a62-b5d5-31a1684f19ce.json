@@ -1,0 +1,45 @@
+{
+  "id": "eef61df9-2970-4a62-b5d5-31a1684f19ce",
+  "title": "Zöld könyv - Útmutató az élethez",
+  "originalTitle": "Green Book",
+  "overview": "Tony Lip nem egy bonyolult fickó, aki szereti inkább az öklével elsimítani a konfliktusokat. Amikor egy kis mellékes melót ajánlanak neki, örömmel elvállalja. Ám a feladatról kiderül, hogy nem olyan egyszerű, amilyennek tűnik: egy neves afroamerikai zongorista sofőrje lesz ugyanis, aki az amerikai Délre indul turnéra - oda, ahol nem szívesen látják az olyanokat, mint ő. A két férfi stílusa, neveltetése és életvitele merőben másmilyen - ám a hosszú út során rájönnek, hogy annyira azért mégsem különböznek.",
+  "backdropPath": "/5En0fmDagt3Pk8d7P3uTwfeQceg.jpg",
+  "posterPath": "/caCezzKD0V0UM2bIP3vNQmMAKTp.jpg",
+  "releaseDate": "2018-11-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5191ca30-7b4d-4a38-8b8b-fbe26b7c1a6b",
+      "title": "Zöld könyv - Útmutató az élethez",
+      "subtitle": null,
+      "timestampString": "00:07:44",
+      "timestampInSeconds": 464,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #163 (Oscar)",
+        "youtubeId": "eQI9z_VhYj4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/eQI9z_VhYj4/hqdefault.jpg",
+        "durationInMinutes": 244,
+        "releaseDate": 1550837351000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

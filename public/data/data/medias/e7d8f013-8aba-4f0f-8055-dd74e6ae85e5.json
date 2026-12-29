@@ -1,0 +1,41 @@
+{
+  "id": "e7d8f013-8aba-4f0f-8055-dd74e6ae85e5",
+  "title": "Kilakoltatás",
+  "originalTitle": "Kilakoltatás",
+  "overview": "Richárd, az elszánt bírósági végrehajtó-tanonc, és Ilona néni - akinek esze ágában sincs elhagyni a házát - heroikus küzdelme egy napba sűrítve. Megtörtént események alapján.",
+  "backdropPath": "/zr8OoKyESCAgInVFpavPyf5KZYj.jpg",
+  "posterPath": "/vOggvAPXYUGCYvVDIU6mmM8vJrf.jpg",
+  "releaseDate": "2022-03-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "942864f5-5efa-4313-a962-87909e00a1fe",
+      "title": "Kilakoltatás",
+      "subtitle": null,
+      "timestampString": "00:56:45",
+      "timestampInSeconds": 3405,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #231",
+        "youtubeId": "GwvFCLoE8cY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/GwvFCLoE8cY/hqdefault.jpg",
+        "durationInMinutes": 252,
+        "releaseDate": 1650126613000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

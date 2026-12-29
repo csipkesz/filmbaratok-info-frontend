@@ -1,0 +1,49 @@
+{
+  "id": "a21852de-6c14-4129-a387-1df40fa96314",
+  "title": "A pápa ördögűzője",
+  "originalTitle": "The Pope's Exorcist",
+  "overview": "A filmben Amorth felhatalmazást kap a pápától, hogy ördögűzést hajtson végre, és feltár egy jelentős összeesküvést a Vatikánon belül.Ahogy Amorth a vizsgálata során halad előre, felfedez egy évszázados összeesküvést, amelyben ugyanaz a démon vesz részt, akivel korábban a katolikus egyház is találkozott.",
+  "backdropPath": "/3oqmk6mNWPatBKcjOOJLp5WW9zN.jpg",
+  "posterPath": "/1HU2qyNzdUWKH02fG5gvROKU0eU.jpg",
+  "releaseDate": "2023-04-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ee8d793a-39e6-4f82-9d2e-499387638a29",
+      "title": "A pápa ördögűzője",
+      "subtitle": null,
+      "timestampString": "01:23:25",
+      "timestampInSeconds": 5005,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #253",
+        "youtubeId": "qh8K0plyKrk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/qh8K0plyKrk/hqdefault.jpg",
+        "durationInMinutes": 284,
+        "releaseDate": 1682442009000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "db49070d-9d85-4b4a-b4ce-ba60d5d7ca3a",
+            "name": "ChatGPT"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

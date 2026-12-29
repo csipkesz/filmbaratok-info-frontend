@@ -1,0 +1,71 @@
+{
+  "id": "ca67ac91-0a03-4623-b474-d566f8624acd",
+  "title": "Blackfish",
+  "originalTitle": "Blackfish",
+  "overview": "A Blackfish című dokumentumfilm egy akváriumban dolgozó nő halálát járja körbe. A negyven éves nővel 2010-ben végzett egy gyilkos bálna, akinek az idomárja volt.",
+  "backdropPath": "/tCW0uGWwfZzRkupNFdI0yUo4A0w.jpg",
+  "posterPath": "/g4n4hFXTRKYqUqm3Je599BGbcRC.jpg",
+  "releaseDate": "2013-06-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7d9b7382-cfb5-4809-b959-134981934871",
+      "title": "Blackfish",
+      "subtitle": null,
+      "timestampString": "01:08:54",
+      "timestampInSeconds": 4134,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #44",
+        "youtubeId": "_NwJoO7yxrE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/_NwJoO7yxrE/hqdefault.jpg",
+        "durationInMinutes": 137,
+        "releaseDate": 1391206083000,
+        "participants": [
+          {
+            "id": "5517704f-0eaf-4e27-9a47-0403dd659f3f",
+            "name": "Émi"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "8cec14de-e328-4363-81f0-a1e071e6d8e8",
+      "title": "Blackfish",
+      "subtitle": null,
+      "timestampString": "02:07:33",
+      "timestampInSeconds": 7653,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #50",
+        "youtubeId": "3fU-zjKUKtc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3fU-zjKUKtc/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1399567403000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

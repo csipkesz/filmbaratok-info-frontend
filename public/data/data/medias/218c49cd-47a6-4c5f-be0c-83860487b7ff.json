@@ -1,0 +1,45 @@
+{
+  "id": "218c49cd-47a6-4c5f-be0c-83860487b7ff",
+  "title": "Kobra",
+  "originalTitle": "Cobra",
+  "overview": "Az igazi neve Cobretti. De azoknak, akik ismerik és azoknak, akik azt kívánják, bárcsak ne ismernék, ő egyszerűen csak Kobra. Ha a bűn betegség, Kobra a legjobb gyógyszer ellene.Kobra a nagyváros utcáin edződött specialista: azokra az ügyekre szakosodott, amelyekről a többiek azt állítják, hogy lehetetlen őket megoldani és vagy nem merik, vagy nem akarják leleplezni az igazi tettest. Kobra neve hallatán hideg rázza még a legagyafúrtabb bűnözőt is, hiszen szokatlan, eredeti módszerei, elszántsága, célratörése még saját kollégáit is gyakran őrületbe kergeti. De most, amikor elszabadult a bűn a nagyvárosban, a rendőrség Kobrát küldi az ártatlan áldozatokat sorozatban gyilkoló, bestiálisan kegyetlen ismeretlen bűnöző nyomába. De vajon ez a gyilkos egyedül hajtja végre tetteit, vagy mások is beleártották magukat az ügybe?",
+  "backdropPath": "/zPDpHMdbbE4O0TxVkMcgD6j2ImR.jpg",
+  "posterPath": "/jNHYvh60x5sgnB4q78n2sFExUU7.jpg",
+  "releaseDate": "1986-05-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "dad046ce-c55a-4673-8da8-e986186f9cfe",
+      "title": "Kobra",
+      "subtitle": null,
+      "timestampString": "01:57:15",
+      "timestampInSeconds": 7035,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #333",
+        "youtubeId": "MkgpfCpaaI0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/MkgpfCpaaI0/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1788285606000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

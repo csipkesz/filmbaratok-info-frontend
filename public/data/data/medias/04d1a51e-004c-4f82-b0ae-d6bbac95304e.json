@@ -1,0 +1,62 @@
+{
+  "id": "04d1a51e-004c-4f82-b0ae-d6bbac95304e",
+  "title": "Jackass 3",
+  "originalTitle": "Jackass 3D",
+  "overview": "Az immár trilógiává bővült széria legfőbb vonzereje, hogy a szereplők törnek-zúznak, falnak mennek, borulnak, meztelenkednek, és minél nagyobb a fejetlenség, annál boldogabbak. Ha kíváncsi vagy rá, milyen érzés motorcsónakkal átugratni a kerti sövényen, vagy amikor pofán vágnak egy tízkilós hallal, netán milyen lehet bungee jumpingolni egy toi-toi vécében - akkor ez a te filmed. De nem szabad kihagyni, ha kíváncsi vagy, milyen érzés beülni egy utasszállító repülőgép sugárhajtóműve mögé, vagy mit éreznél, ha te lennél a vadkacsa, akire vadásznak.",
+  "backdropPath": "/2RmJI0jfXMFF0br3pXQsHiy3lgh.jpg",
+  "posterPath": "/uPirN07su7LFixyZyLrNMMQ9u1E.jpg",
+  "releaseDate": "2010-10-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4da63b1c-8c0d-421f-8e2a-457b795d497d",
+      "title": "Jackass 3",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "AUDIO_COMMENTARY",
+        "title": "Filmbarátok Audiokommentár: Jackass 3",
+        "youtubeId": "X5HrkW_HwIo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/X5HrkW_HwIo/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1608135225000,
+        "participants": []
+      }
+    },
+    {
+      "id": "7c73bc86-b5b8-4fef-9d30-06cf46942d0b",
+      "title": "Jackass 3",
+      "subtitle": null,
+      "timestampString": "01:27:15",
+      "timestampInSeconds": 5235,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #202",
+        "youtubeId": "E2b82odyb3w",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E2b82odyb3w/hqdefault.jpg",
+        "durationInMinutes": 223,
+        "releaseDate": 1608135119000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "367e512f-0ec5-4587-8e9e-9b8c0d3ddbd8",
+  "title": "A hitetlen",
+  "originalTitle": "The Believer",
+  "overview": "Danny Balint egy szélsőségesen rasszista skinhead-banda tagja, aki társai közül talán a legradikálisabban fogalmazza meg antiszemita nézeteit. Hamarosan a szekta egyik kulcsfigurája, hangadója lesz. Senkinek még csak meg sem fordul a fejében, hogy Danny súlyos titkot őriz: ő maga is zsidó származású!",
+  "backdropPath": "/poWdvGi83EKQjhAZAF9meQSS5yL.jpg",
+  "posterPath": "/oyEi3m7cAZpHQ2f0R5pkC9P1D5N.jpg",
+  "releaseDate": "2001-08-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e8ee3c9f-3e21-4f9b-b7bd-5bcde3d79073",
+      "title": "A hitetlen",
+      "subtitle": null,
+      "timestampString": "04:00:14",
+      "timestampInSeconds": 14414,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #236",
+        "youtubeId": "amde_-Gdpc4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/amde_-Gdpc4/hqdefault.jpg",
+        "durationInMinutes": 262,
+        "releaseDate": 1658250003000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

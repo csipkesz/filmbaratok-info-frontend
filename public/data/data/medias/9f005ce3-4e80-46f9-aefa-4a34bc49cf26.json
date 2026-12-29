@@ -1,0 +1,41 @@
+{
+  "id": "9f005ce3-4e80-46f9-aefa-4a34bc49cf26",
+  "title": "Happy, a flúgos golfos 2",
+  "originalTitle": "Happy Gilmore 2",
+  "overview": "Tekintsünk vissza Happy Gilmore golfkarrierjére a Tour Championship megnyerése után.  A nagysikerű 1996-os kultikus vígjáték folytatása, melyben Happy Gilmore még nem számolt le a golffal – távolról sem. Adam Sandler lobbanékony legendája visszatér pár ütésre, hogy valóra váltsa a gyereke álmát.",
+  "backdropPath": "/dRgfr6i95s4qEZkdtWdJP495E75.jpg",
+  "posterPath": "/4sha09PEIqpCXLu5cj5GFgpULic.jpg",
+  "releaseDate": "2025-07-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "910a72b3-5646-4ebd-963d-938ff2da1edd",
+      "title": "Happy, a flúgos golfos 2",
+      "subtitle": null,
+      "timestampString": "01:41:00",
+      "timestampInSeconds": 6060,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #308",
+        "youtubeId": "JX8Yhmv3ho0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/JX8Yhmv3ho0/hqdefault.jpg",
+        "durationInMinutes": 210,
+        "releaseDate": 1755468901000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

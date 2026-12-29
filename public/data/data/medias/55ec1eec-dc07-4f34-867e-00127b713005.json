@@ -1,0 +1,41 @@
+{
+  "id": "55ec1eec-dc07-4f34-867e-00127b713005",
+  "title": "Alfa",
+  "originalTitle": "Alfa",
+  "overview": "Amikor a frissen vizsgázott tőzsdeügynök Adam megtudja, hogy meghalt az apja, gyermekkori barátaival együtt egy pusztító világba cseppen. Az apa temetésén felbukkan Adam bátyja, Jakob, aki a rendőri pályát választotta, miután maga mögött hagyta a múltat.",
+  "backdropPath": "/zUKgt6Rd3pIhedUXDBXOoYpdwze.jpg",
+  "posterPath": "/k9Cf6echtKIWxWc7Rb7XKiZJ652.jpg",
+  "releaseDate": "2020-08-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0716f6eb-cec6-4744-a9d1-6c93d39a3d82",
+      "title": "Alfa",
+      "subtitle": null,
+      "timestampString": "01:54:15",
+      "timestampInSeconds": 6855,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #151",
+        "youtubeId": "hcylcX_kgM0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hcylcX_kgM0/hqdefault.jpg",
+        "durationInMinutes": 234,
+        "releaseDate": 1537428229000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

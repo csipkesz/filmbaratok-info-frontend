@@ -1,0 +1,49 @@
+{
+  "id": "103d81a2-49f7-4044-8930-9a395101a3dd",
+  "title": "Oats Studios - Volume 1 - Zygote",
+  "originalTitle": "Zygote",
+  "overview": "A bányában rekedt túlélők kétségbeesetten próbálnak minél tovább életben maradni, és rejtekhelyre lelni valami elől, ami...",
+  "backdropPath": "/4umJhUsj8ppev0TA0J0CVJaXeO1.jpg",
+  "posterPath": "/lowSe0hdmFdtEuIA6aOVfkPjk1c.jpg",
+  "releaseDate": "2017-07-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "317ae3fc-5e34-4297-9560-38a3a20b1ddf",
+      "title": "Oats Studios - Volume 1 - Zygote",
+      "subtitle": null,
+      "timestampString": "03:15:10",
+      "timestampInSeconds": 11710,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #127",
+        "youtubeId": "XWuPbD-kRic",
+        "thumbnailUrl": "https://i.ytimg.com/vi/XWuPbD-kRic/hqdefault.jpg",
+        "durationInMinutes": 241,
+        "releaseDate": 1503602035000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "fc92e9a1-4e7c-4821-acb9-7d74fbbe4a23",
+  "title": "Jurassic World: Újjászületés",
+  "originalTitle": "Jurassic World Rebirth",
+  "overview": "Öt évvel a Jurassic World Világuralom eseményei után a titkos műveletek szakértője, Zora Bennett megbízást kap egy képzett csapat vezetésére egy szigorúan titkos küldetésen, hogy biztosítsa a világ három legmasszívabb dinoszauruszának genetikai anyagát. Amikor Zora akciója kereszteződik egy civil családdal, akiknek csónakázási expedíciója felborult, mindannyian egy szigeten rekednek, ahol szembesülnek egy baljós, sokkoló felfedezéssel, amelyet évtizedek óta rejtegetnek a világ elől.",
+  "backdropPath": "/zNriRTr0kWwyaXPzdg1EIxf0BWk.jpg",
+  "posterPath": "/phr4ib5Y7D2OTB5FxjwoKNnsCad.jpg",
+  "releaseDate": "2025-06-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1cd79c90-0623-4d81-8932-58f263927b50",
+      "title": "Jurassic World: Újjászületés",
+      "subtitle": null,
+      "timestampString": "03:48:45",
+      "timestampInSeconds": 13725,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #306",
+        "youtubeId": "fhwjWo2MiYI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fhwjWo2MiYI/hqdefault.jpg",
+        "durationInMinutes": 272,
+        "releaseDate": 1752602894000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

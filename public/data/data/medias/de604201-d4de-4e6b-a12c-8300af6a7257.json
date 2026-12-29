@@ -1,0 +1,45 @@
+{
+  "id": "de604201-d4de-4e6b-a12c-8300af6a7257",
+  "title": "Wildwood - A tiltott Vadon",
+  "originalTitle": "Wildwood",
+  "overview": "Amikor a hetedikes Prue kistestvérét egy gyanútlan pillanatban varjúsereg ragadja magával, a lány levakarhatatlan osztálytársával, Curtisszel útra kel, hogy kiszabadítsa a foglyul ejtett kisgyereket. Küldetésük egy Portland melletti rejtélyes erdőbe, a tiltott Vadon mélyére vezet. Miközben beszélő állatokkal, különös szövetségesekkel és hatalomra törő ellenfelekkel találkoznak, Prue ráébred, hogy testvére megmentése sokkal több családi küldetésnél: döntéseivel egy teljes világ jövőjét határozhatja meg.",
+  "backdropPath": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+  "posterPath": "/oXX1ofAZvJHzElgvV58JwvJ2tl.jpg",
+  "releaseDate": "2026-10-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "bddc7cff-5afe-433a-a2ee-4962b0337112",
+      "title": "Wildwood - A tiltott Vadon",
+      "subtitle": null,
+      "timestampString": "01:00:33",
+      "timestampInSeconds": 3633,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #338",
+        "youtubeId": "4AkitPW8b2s",
+        "thumbnailUrl": "https://i.ytimg.com/vi/4AkitPW8b2s/hqdefault.jpg",
+        "durationInMinutes": 240,
+        "releaseDate": 1794944128000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

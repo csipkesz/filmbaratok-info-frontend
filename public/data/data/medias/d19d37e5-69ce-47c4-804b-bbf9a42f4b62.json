@@ -1,0 +1,41 @@
+{
+  "id": "d19d37e5-69ce-47c4-804b-bbf9a42f4b62",
+  "title": "Turbo Kid",
+  "originalTitle": "Turbo Kid",
+  "overview": "Egy poszt-apokaliptikus pusztaságot, képregény rajongó felveszi a személyiséget a kedvenc hőse, hogy megmentse a lelkes barátja és harcolni egy zsarnoki Overlord elen.",
+  "backdropPath": "/21fNILK2g4tzsY6IHWXc7Plujne.jpg",
+  "posterPath": "/ArUqADkwycYtNVuXSoSXVrdJ8iJ.jpg",
+  "releaseDate": "2015-07-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2b5347ce-a779-44f8-b5a1-5e0d0721db6e",
+      "title": "Turbo Kid",
+      "subtitle": null,
+      "timestampString": "01:21:20",
+      "timestampInSeconds": 4880,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #112",
+        "youtubeId": "M7gzW5_pVZk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/M7gzW5_pVZk/hqdefault.jpg",
+        "durationInMinutes": 160,
+        "releaseDate": 1481731219000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

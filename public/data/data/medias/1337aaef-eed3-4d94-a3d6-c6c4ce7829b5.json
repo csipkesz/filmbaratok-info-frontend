@@ -1,0 +1,45 @@
+{
+  "id": "1337aaef-eed3-4d94-a3d6-c6c4ce7829b5",
+  "title": "Lady Bird",
+  "originalTitle": "Lady Bird",
+  "overview": "Christine „Lady Bird” McPherson teljesen olyan, mint a szeretettől túláradó, megrögzötten makacs és határozott anyja, Marion, akivel örökös harcban áll. Marion nővér, és fáradhatatlanul dolgozik, hogy ellássa családját, miután Lady Bird apja elveszíti az állását. A kaliforniai Sacramentóban vagyunk 2002-ben. Az amerikai gazdaság szeszélyes változásai közepette játszódó történet érzékeny tükröt tart a kapcsolatoknak - melyek formálnak minket - a hiteknek, melyek meghatároznak minket és a páratlan szépségű helynek, amelyet otthonnak nevezünk.",
+  "backdropPath": "/gDcu0DkF7atjWbJtfpw43yZrNoq.jpg",
+  "posterPath": "/vjob1Z1kNTWDKyJSaJuAgwNZjGm.jpg",
+  "releaseDate": "2017-09-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0e72cda1-0f3c-4ff2-ae00-7ca115a4dda0",
+      "title": "Lady Bird",
+      "subtitle": null,
+      "timestampString": "00:37:00",
+      "timestampInSeconds": 2220,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #139 (Oscar 2018)",
+        "youtubeId": "o7DTWukNCDc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/o7DTWukNCDc/hqdefault.jpg",
+        "durationInMinutes": 181,
+        "releaseDate": 1519882297000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

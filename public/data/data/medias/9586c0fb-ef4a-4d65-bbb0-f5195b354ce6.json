@@ -1,0 +1,41 @@
+{
+  "id": "9586c0fb-ef4a-4d65-bbb0-f5195b354ce6",
+  "title": "Feszült helyzet",
+  "originalTitle": "A House of Dynamite",
+  "overview": "Miután kilövésre kerül egy azonosítatlan rakéta az Egyesült Államokra, kezdetét veszi a hajsza, hogy kiderüljön, ki a felelős, és milyen válaszban részesüljön.",
+  "backdropPath": "/5SVRVwBfHCIkffiq0MmbdvnHWSz.jpg",
+  "posterPath": "/3pYnrPt08kInu7faOH1dyzX2Ttt.jpg",
+  "releaseDate": "2025-10-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4206e6bb-1dcc-4734-8ad4-1abc749a7ef8",
+      "title": "Feszült helyzet",
+      "subtitle": null,
+      "timestampString": "02:15:40",
+      "timestampInSeconds": 8140,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #313",
+        "youtubeId": "hdAN5nf2KLo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hdAN5nf2KLo/hqdefault.jpg",
+        "durationInMinutes": 179,
+        "releaseDate": 1761828306000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

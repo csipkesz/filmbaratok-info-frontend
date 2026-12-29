@@ -1,0 +1,45 @@
+{
+  "id": "95c5029d-64c0-4491-874b-d7d0397fe0c7",
+  "title": "Enemy / Ellenség",
+  "originalTitle": "Enemy",
+  "overview": "Adam Bell egy zaklatott történelemprofesszor, akit jóformán semmi sem érdekel, még csodaszép barátnője sem. Egy szép napon kollégája ajánlására megnéz egy filmet, amelyben felfigyel egy férfire, aki az ő kiköpött mása. Adam nyomozni kezd, majd nem sokkal később meg is találja alteregóját, Anthony Clairt, ám kettejük találkozása nem várt következményekkel jár.",
+  "backdropPath": "/teT1Mo9hZkNCDQ6DFBr5eMJwOpz.jpg",
+  "posterPath": "/bLeuQpZHnGRBRTvI8qINjtWMker.jpg",
+  "releaseDate": "2014-03-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "01d1d941-59c4-4f02-8ffc-77997b015b69",
+      "title": "Enemy / Ellenség",
+      "subtitle": null,
+      "timestampString": "01:46:00",
+      "timestampInSeconds": 6360,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #82",
+        "youtubeId": "g8wdyUhhVtI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/g8wdyUhhVtI/hqdefault.jpg",
+        "durationInMinutes": 170,
+        "releaseDate": 1443630602000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

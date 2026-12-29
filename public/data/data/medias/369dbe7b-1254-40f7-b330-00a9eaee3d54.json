@@ -1,0 +1,45 @@
+{
+  "id": "369dbe7b-1254-40f7-b330-00a9eaee3d54",
+  "title": "Jason Bourne",
+  "originalTitle": "Jason Bourne",
+  "overview": "Miután Jason Bourne korábban nem csak a memóriáját, hanem a barátnőjét is elveszítette és hadjáratot indított az őt üldöző CIA-val szemben, Nicki Parson segítségével eltűnik a térképről. De nem sokáig tart a nyugalma, már ugyan tudja, hogy ki ő, de azt nem, kik teremtették meg. Megpróbál utánajárni a múltjában rejlő titkoknak",
+  "backdropPath": "/7mHeyU0a538bgguOeF57I8ZroSk.jpg",
+  "posterPath": "/f9vK0KevGgCBElOwoX4r4vftG96.jpg",
+  "releaseDate": "2016-07-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "df57acc6-3e6e-4095-8475-369d9cc0d88b",
+      "title": "Jason Bourne",
+      "subtitle": null,
+      "timestampString": "01:27:37",
+      "timestampInSeconds": 5257,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #105",
+        "youtubeId": "73Hk03Cs0mQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/73Hk03Cs0mQ/hqdefault.jpg",
+        "durationInMinutes": 214,
+        "releaseDate": 1471773217000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "6aa17c05-3e93-41df-8517-89b07ba0e05a",
+  "title": "Midway",
+  "originalTitle": "Midway",
+  "overview": "1942 elején Amerika és Japán a tengeren méri össze erejét. Nimitz tengernagyot komolyan aggasztja, hogy az utóbbi időben komoly veszteségeket szenvedtek, és csak három repülőgép-anyahajójuk van ütőképes állapotban. A titkosszolgálati jelentések mind azt valószínűsítik, hogy Midway-nél várható a japán támadás és Nimitz megpróbál minden rendelkezésére álló eszközt összeszedni, hogy szembeszállhasson az ellenséggel. A japán haditengerészet vezetője, Yamamoto admirális nagyon bízik a sikerben, hiszen ő is tudja, hogy több, mint négyszeres a túlerejük. De azt még a japánok is aggasztónak tartják, hogy egységeik között gyakori a kommunikációs probléma és nincs elég információjuk az amerikai hajók mozgásáról.",
+  "backdropPath": "/2QCwYIcWkRcGMNSqHFrbdppZgX6.jpg",
+  "posterPath": "/3oS3LcW2RHDEf4BJBeuxWbFCiAX.jpg",
+  "releaseDate": "1976-06-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "71c5b859-1010-4334-89c2-7362006b1f9b",
+      "title": "Midway",
+      "subtitle": null,
+      "timestampString": "01:26:25",
+      "timestampInSeconds": 5185,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #179",
+        "youtubeId": "xquBnjUaMAg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/xquBnjUaMAg/hqdefault.jpg",
+        "durationInMinutes": 206,
+        "releaseDate": 1574800160000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

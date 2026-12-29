@@ -1,0 +1,41 @@
+{
+  "id": "ac3f0da7-b8aa-4c9d-a6b4-2a5eab5733fb",
+  "title": "Capone",
+  "originalTitle": "Capone",
+  "overview": "Az egykor kegyetlen üzletember és szeszcsempész, Alfonse Capone vasszigorral uralta Chicago városát, aki az amerikai történelem leghírhedtebb és legfélelmetesebb gengszterévé vált. Negyvenhét évesen, közel egy évtizednyi börtönélet után a demencia elhatalmasodott Alfonse elméjén, a múlt kísértő és erőszakos emlékei azonban rendre megelevenedtek számára.",
+  "backdropPath": "/x7iqHlTbFpZDOMZJHNxfQsG7E13.jpg",
+  "posterPath": "/4dIo9k7aoJDi6OHK62YBAH3skOZ.jpg",
+  "releaseDate": "2020-06-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b5a8f726-124d-4bb6-b41c-ce2387152535",
+      "title": "Capone",
+      "subtitle": null,
+      "timestampString": "01:48:20",
+      "timestampInSeconds": 6500,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #190",
+        "youtubeId": "w7oFnCSc3u4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/w7oFnCSc3u4/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1590603790000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

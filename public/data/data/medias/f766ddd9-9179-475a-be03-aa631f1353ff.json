@@ -1,0 +1,41 @@
+{
+  "id": "f766ddd9-9179-475a-be03-aa631f1353ff",
+  "title": "The Square",
+  "originalTitle": "The Square",
+  "overview": "A sikeres múzeumigazgató, Christian tökéletes életének gépezetébe egyszer csak porszem kerül: egy ügyesen kitervelt átverés révén fényes nappal zsebelik ki a múzeum előtti forgalmas téren. Christian nem hagyja annyiban a dolgot, és bosszúhadjáratra indul a feltételezett tolvajok ellen. Közben egy erőszakos amerikai újságírónővel is bonyolult viszonyba kezd. Komikus, majd egyre abszurdabb és kínosabb helyzetek során kezd szétfoszlani látszólagos magabiztossága és irigylésre méltó élete.",
+  "backdropPath": "/bYZM4DoHrmzY3oq2qrcXAYQmLNp.jpg",
+  "posterPath": "/1HmQlj16E6NPtTupdJLuUXD2CyG.jpg",
+  "releaseDate": "2017-08-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5a2fea5c-02bd-43c3-8ef6-eb76c53e0b9c",
+      "title": "The Square",
+      "subtitle": null,
+      "timestampString": "01:57:27",
+      "timestampInSeconds": 7047,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #45",
+        "youtubeId": "9hNSnIZK61I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9hNSnIZK61I/hqdefault.jpg",
+        "durationInMinutes": 145,
+        "releaseDate": 1392563971000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

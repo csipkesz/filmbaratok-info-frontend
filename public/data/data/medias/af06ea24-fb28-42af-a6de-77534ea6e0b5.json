@@ -1,0 +1,41 @@
+{
+  "id": "af06ea24-fb28-42af-a6de-77534ea6e0b5",
+  "title": "Pénznyelő",
+  "originalTitle": "The Money Pit",
+  "overview": "A fiatal házaspár, Walter Fielding és Anna Crowley új lakást szeretnének maguknak, ám pénzük az nem sok, úgyhogy nem fűznek nagy reményeket az akcióhoz. De meglepő módon hihetetlen szerencsések és hihetetlenül alacsony áron jutnak egy gyönyörű házhoz. Ám abban a pillanatban, amikor beköltöznek, elindul a lavina és a lakás a szó szoros értelmében szinte atomjaira esik.",
+  "backdropPath": "/2C2kUFxhs5u2G9xeg4KQ0FZvFFA.jpg",
+  "posterPath": "/jq7OfIA9i9iWvR0JI6RRd35wkyB.jpg",
+  "releaseDate": "1986-03-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0ddf92e7-edaf-4508-b060-7a9f621a823d",
+      "title": "Pénznyelő",
+      "subtitle": null,
+      "timestampString": "02:24:20",
+      "timestampInSeconds": 8660,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #190",
+        "youtubeId": "w7oFnCSc3u4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/w7oFnCSc3u4/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1590603790000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

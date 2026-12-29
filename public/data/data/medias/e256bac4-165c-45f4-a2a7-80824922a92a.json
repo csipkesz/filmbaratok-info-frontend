@@ -1,0 +1,41 @@
+{
+  "id": "e256bac4-165c-45f4-a2a7-80824922a92a",
+  "title": "Szövetségesek",
+  "originalTitle": "Allied",
+  "overview": "Max Vatant, a hírszerzőtisztet 1942-ben Észak-Afrikában összehozza a sors a francia ellenálló Marianne Beausejourral egy veszélyes küldetés során, az ellenséges vonalak mögött. Amikor Londonban újra találkoznak, kapcsolatukra baljós árnyékként vetül a háború emberfeletti nyomása...",
+  "backdropPath": "/cdR0qwyaMfuZRfTYEixUmRnmdop.jpg",
+  "posterPath": "/tNL7OpzXkTUrMSba0D48bK6bvAH.jpg",
+  "releaseDate": "2016-11-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "455ce6a3-348b-451e-ad1a-a36cc0cc19be",
+      "title": "Szövetségesek",
+      "subtitle": null,
+      "timestampString": "00:38:55",
+      "timestampInSeconds": 2335,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #112",
+        "youtubeId": "M7gzW5_pVZk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/M7gzW5_pVZk/hqdefault.jpg",
+        "durationInMinutes": 160,
+        "releaseDate": 1481731219000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

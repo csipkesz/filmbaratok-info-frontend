@@ -1,0 +1,41 @@
+{
+  "id": "5a46a94e-6546-433f-8bbe-f395732a330d",
+  "title": "Hellraiser [2022]",
+  "originalTitle": "Hellraiser",
+  "overview": "Clive Barker korszakalkotó Hellraiser filmjének újragondolásában egy fiatal nőnek szembe kell néznie a bátyja eltűnéséért felelős rejtélyes rejtvénydoboz mögött álló szadista, természetfeletti erőkkel.",
+  "backdropPath": "/3r3tZgKTw1554hcFoUfydLHE38w.jpg",
+  "posterPath": "/viYdqfm6lLQSU8f2jMOQdr6tWP5.jpg",
+  "releaseDate": "2022-09-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "87df6e19-ae4a-4799-bc03-c49c00a8110e",
+      "title": "Hellraiser [2022]",
+      "subtitle": null,
+      "timestampString": "01:27:50",
+      "timestampInSeconds": 5270,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #242",
+        "youtubeId": "aT0O2kW4N38",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aT0O2kW4N38/hqdefault.jpg",
+        "durationInMinutes": 223,
+        "releaseDate": 1667206800000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

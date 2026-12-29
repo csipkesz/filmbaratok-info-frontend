@@ -1,0 +1,45 @@
+{
+  "id": "0e99682f-247c-4ad8-afa4-c08c7be4d841",
+  "title": "Beszélnünk kell Kevinrõl",
+  "originalTitle": "We Need to Talk About Kevin",
+  "overview": "Eva feladja karrierjét és szakmai ambícióit, hogy életet adjon Kevinnek. Az anya és gyermeke közti viszony már a kezdetektől bonyolultan alakul. Mikor Kevin tizenöt éves lesz, egy egészen elképesztő és az egész közösség számára feledhetetlen dolgot művel. Eva saját érzéseivel, a bánattal és a felelősséggel küzd. Szerette valaha egyáltalán a gyerekét? Kevin hibája vajon mennyiben volt az ő hibája, ha másképp neveli, máshogy alakulnak a dolgok?",
+  "backdropPath": "/k7lwdrpZ92BDahx6TLdkPE65cpJ.jpg",
+  "posterPath": "/AdOmKRbCD2CISmptCHIHEy3hlLd.jpg",
+  "releaseDate": "2011-09-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9704ecd2-5de4-4e5d-924c-1422b2178135",
+      "title": "Beszélnünk kell Kevinrõl",
+      "subtitle": null,
+      "timestampString": "00:34:08",
+      "timestampInSeconds": 2048,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #51",
+        "youtubeId": "E9iOfzIEJFU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E9iOfzIEJFU/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1401305269000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

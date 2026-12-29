@@ -1,0 +1,41 @@
+{
+  "id": "3fc4399e-f571-42bd-af38-4b140a808aaf",
+  "title": "Polgárháború",
+  "originalTitle": "Civil War",
+  "overview": "A közeljövőben, a polgárháború által feldúlt Egyesült Államokban, háborús újságírók egy csoportja próbál túlélni miközben beszámol az igazságról.",
+  "backdropPath": "/t2SXZ7KLriaLyf5QT8Iar6fSOGp.jpg",
+  "posterPath": "/oCzzgAJcl52ntF0RZrW6hvPk93d.jpg",
+  "releaseDate": "2024-04-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f2e22311-0c22-412b-85f6-e5410cf41a83",
+      "title": "Polgárháború",
+      "subtitle": null,
+      "timestampString": "01:50:30",
+      "timestampInSeconds": 6630,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #277",
+        "youtubeId": "VVHLdlqq_xY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VVHLdlqq_xY/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1714501831000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

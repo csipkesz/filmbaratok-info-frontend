@@ -1,0 +1,49 @@
+{
+  "id": "869140fd-cad0-4f20-a1f4-6fc0a85381aa",
+  "title": "Senki többet",
+  "originalTitle": "La migliore offerta",
+  "overview": "Virgil Oldman az egyik vezető aukciós ház világhírű antik műértője. Ám amennyire otthonosan mozog a műtárgyak világában, annyira magányos az emberi kapcsolataiban. A hatvanharmadik születésnapján azután felhívja a Claire nevű rejtélyes nő, és a segítségét kéri a családja birtokában lévő művészeti gyűjtemény eladásában. Virgilt egyre inkább elbűvöli a különös lány, aki csak vastag falakon és nehéz ajtókon keresztül halandó kommunikálni vele. Sajátos kapcsolatuk örökre megváltoztatja az életét.",
+  "backdropPath": "/4EdN5rIT43xcqi4IVRrhxiDOz6z.jpg",
+  "posterPath": "/iKQBo65KX6A79TFv5lzjNVfYqjq.jpg",
+  "releaseDate": "2013-01-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "99be9dbf-9c54-45f6-926c-b863a3f24c4f",
+      "title": "Senki többet",
+      "subtitle": null,
+      "timestampString": "05:04:00",
+      "timestampInSeconds": 18240,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #187",
+        "youtubeId": "Jy2n7Zw18FQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Jy2n7Zw18FQ/hqdefault.jpg",
+        "durationInMinutes": 339,
+        "releaseDate": 1585709102000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

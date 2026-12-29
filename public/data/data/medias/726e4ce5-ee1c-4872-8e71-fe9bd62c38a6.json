@@ -1,0 +1,41 @@
+{
+  "id": "726e4ce5-ee1c-4872-8e71-fe9bd62c38a6",
+  "title": "A bestia",
+  "originalTitle": "Anjo Mau",
+  "overview": "",
+  "backdropPath": "/285rIXbeW5cpbFmZDrCr2XpmDWl.jpg",
+  "posterPath": "/hN9pF4XjjpUE6Ik1VFdCB9baWyv.jpg",
+  "releaseDate": "1997-09-08T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "16c8b637-4f35-4f08-a689-6cd43918def1",
+      "title": "A bestia",
+      "subtitle": null,
+      "timestampString": "01:26:10",
+      "timestampInSeconds": 5170,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #119",
+        "youtubeId": "y4ke6vT4qms",
+        "thumbnailUrl": "https://i.ytimg.com/vi/y4ke6vT4qms/hqdefault.jpg",
+        "durationInMinutes": 111,
+        "releaseDate": 1491032632000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

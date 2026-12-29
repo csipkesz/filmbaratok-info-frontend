@@ -1,0 +1,45 @@
+{
+  "id": "17fa9c18-bba4-43bd-8ed1-e784722fd59b",
+  "title": "The night eats the world",
+  "originalTitle": "La nuit a dévoré le monde",
+  "overview": "Egy éjszakai buli után egy fiatal férfi felébred és a zombik által uralt Párizsban találja magát.",
+  "backdropPath": "/pSkrHRFAC8ZC6b04L7Z2PA0aIq3.jpg",
+  "posterPath": "/mep2WKvwC7VCnYmWu4VEC5DwMOF.jpg",
+  "releaseDate": "2018-03-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "676164f2-d6c7-463d-a269-ab8418369b49",
+      "title": "The night eats the world",
+      "subtitle": null,
+      "timestampString": "01:34:05",
+      "timestampInSeconds": 5645,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #202",
+        "youtubeId": "E2b82odyb3w",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E2b82odyb3w/hqdefault.jpg",
+        "durationInMinutes": 223,
+        "releaseDate": 1608135119000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

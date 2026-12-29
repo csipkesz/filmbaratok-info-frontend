@@ -1,0 +1,45 @@
+{
+  "id": "609875d8-f502-4f45-9bcb-f30af2f58184",
+  "title": "A majom",
+  "originalTitle": "The Monkey",
+  "overview": "Amikor az ikertestvérek, Bill és Hal megtalálják apjuk régi cintányéros majomjátékát a padláson, szörnyű halálesetek sorozata kezdődik. A testvérek úgy döntenek, hogy kidobják a játékot, és folytatják az életüket. Az évek során eltávolodnak egymástól, ám felnőtt korukban titokzatos halálesetek sorozata kezdődik újra. A fivéreknek össze kell fogniuk a majom végső megsemmisítésére, mielőtt mindenkit elveszítenek, aki a szívüknek kedves.",
+  "backdropPath": "/cjZ7No0DX2L3ielLSoUOMYPw7C.jpg",
+  "posterPath": "/gXyCAQevthfv1yEm6i6YndHODqO.jpg",
+  "releaseDate": "2025-02-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2e9a49ca-16e3-441b-9f6f-4a7238a5d87f",
+      "title": "A majom",
+      "subtitle": null,
+      "timestampString": "00:49:32",
+      "timestampInSeconds": 2972,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #298",
+        "youtubeId": "3I1VL7x6j0A",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3I1VL7x6j0A/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1742031565000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

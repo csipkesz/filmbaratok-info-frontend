@@ -1,0 +1,45 @@
+{
+  "id": "8a72fac1-cb68-446b-a4d5-63968703c816",
+  "title": "Húzós éjszaka az El Royale-ban",
+  "originalTitle": "Bad Times at the El Royale",
+  "overview": "Hét titkokkal terhelt idegen találkozik a kaliforniai Tahoe-tó mellett, egy sötét múltú, lelakott hotelben. Egy végzetes éjszaka folyamán mindenkinek jut egy utolsó esély a megváltására... mielőtt végleg elszabadul a pokol.",
+  "backdropPath": "/gb3TVVZNNxVGNfS1NxGaiWZfwnW.jpg",
+  "posterPath": "/kMrtaMVvgaojXLsmDs1hMXFXXcq.jpg",
+  "releaseDate": "2018-10-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "608c4a23-f90a-4f9c-95c6-ff1d982c060d",
+      "title": "Húzós éjszaka az El Royale-ban",
+      "subtitle": null,
+      "timestampString": "01:52:55",
+      "timestampInSeconds": 6775,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #154",
+        "youtubeId": "8kJ3-leKXJo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/8kJ3-leKXJo/hqdefault.jpg",
+        "durationInMinutes": 220,
+        "releaseDate": 1541001500000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

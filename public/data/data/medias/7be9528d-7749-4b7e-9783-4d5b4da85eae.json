@@ -1,0 +1,45 @@
+{
+  "id": "7be9528d-7749-4b7e-9783-4d5b4da85eae",
+  "title": "Post Mortem",
+  "originalTitle": "Post Mortem",
+  "overview": "",
+  "backdropPath": "/bTabinLqfkO40FTPEFqEMrpMOIR.jpg",
+  "posterPath": "/Avz1wpIGcxrWvGozwffVq5dAtWn.jpg",
+  "releaseDate": "2007-01-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2d405d15-55cd-4eba-859e-374fa682495b",
+      "title": "Post Mortem",
+      "subtitle": null,
+      "timestampString": "03:45:30",
+      "timestampInSeconds": 13530,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #222",
+        "youtubeId": "KUigEmDa7Nc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KUigEmDa7Nc/hqdefault.jpg",
+        "durationInMinutes": 265,
+        "releaseDate": 1637694008000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

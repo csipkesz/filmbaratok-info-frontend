@@ -1,0 +1,49 @@
+{
+  "id": "ee411902-ee67-4316-a090-f9f8cc8ba693",
+  "title": "Doctor Strange",
+  "originalTitle": "Doctor Strange",
+  "overview": "Miután karrierje tönkremegy, a zseniális, de arrogáns sebész új életet kap, amikor egy varázsló a szárnyai alá veszi és kiképzi, hogy megvédje a világot a gonosztól.",
+  "backdropPath": "/kkoiH8ZWxJ9WSAjOadGtuHUQxbm.jpg",
+  "posterPath": "/8lup3iqiWJKLwqr0GokbcP3AcVs.jpg",
+  "releaseDate": "2016-10-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9ea15617-0469-4e90-a1d7-5af2db5a9783",
+      "title": "Doctor Strange",
+      "subtitle": null,
+      "timestampString": "01:41:45",
+      "timestampInSeconds": 6105,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #110",
+        "youtubeId": "8krx-cw6vdg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/8krx-cw6vdg/hqdefault.jpg",
+        "durationInMinutes": 260,
+        "releaseDate": 1479296565000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "dff6aaf1-7528-487c-aa4d-4c5ede0432f2",
+  "title": "Fortune-hadművelet: A nagy átverés",
+  "originalTitle": "Operation Fortune: Ruse de Guerre",
+  "overview": "A nemzetközi hírszerző ügynökség beszervezi Orson Fortune MI6-ügynököt, hogy megakadályozza egy új fegyvertechnológia eladását, amely a világrend megbomlásával fenyeget.",
+  "backdropPath": "/sNnPbPopZxGO3s7Hd5qcqoMyLXl.jpg",
+  "posterPath": "/u2WvouPFFjdYQUtLShPuztDWBy4.jpg",
+  "releaseDate": "2023-01-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "809d70bf-405a-40fe-a974-1e541a8152c8",
+      "title": "Fortune-hadművelet: A nagy átverés",
+      "subtitle": null,
+      "timestampString": "01:18:00",
+      "timestampInSeconds": 4680,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #248",
+        "youtubeId": "VCD8rEWrtzs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VCD8rEWrtzs/hqdefault.jpg",
+        "durationInMinutes": 221,
+        "releaseDate": 1674626980000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "232aff86-16ac-4b11-9b1f-96f20c523e3b",
+  "title": "A galaxis őrzői",
+  "originalTitle": "Guardians of the Galaxy",
+  "overview": "Peter Quill ellop egy titokzatos gömböt, amelynek megszerzése szerepel a gonosz Ronan világuralmi tervei között is. Ezért hajtóvadászatot indít Quill után, akinek minden erejére szüksége lesz, ha épp bőrrel akarja megúszni a kalandot. Ennek érdekében kényszerű szövetséget köt négy különös alakkal - Mordály, az állig felfegyverzett mosómedve, Groot, egy élő fára emlékeztető lény, a veszedelmes bérgyilkosnő, Gamora, és a bosszúszomjas Drax, a Pusztító alkotják a Galaxis őrzőit. Amikor Quill rájön, hogy a titokzatos gömbnek mekkora ereje van és milyen veszélyt jelent az univerzumra nézve, elkeseredett végső összecsapásra hívja társait, a tét pedig óriási, mivel az egész galaxis sorsa múlik rajtuk.",
+  "backdropPath": "/uLtVbjvS1O7gXL8lUOwsFOH4man.jpg",
+  "posterPath": "/sn90qKa4YqfaMRdhEm0RbRtRhP6.jpg",
+  "releaseDate": "2014-07-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b60e1505-4f01-4faa-a487-05a8b1b8c4ac",
+      "title": "A galaxis őrzői",
+      "subtitle": null,
+      "timestampString": "01:34:52",
+      "timestampInSeconds": 5692,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #57",
+        "youtubeId": "NItQ0G4BTsQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/NItQ0G4BTsQ/hqdefault.jpg",
+        "durationInMinutes": 177,
+        "releaseDate": 1410890684000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b6cb92c6-e78f-4b64-af7a-1e17fd446217",
+      "title": "A galaxis őrzői",
+      "subtitle": null,
+      "timestampString": "01:02:45",
+      "timestampInSeconds": 3765,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #56",
+        "youtubeId": "IGq19Ebu3DU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IGq19Ebu3DU/hqdefault.jpg",
+        "durationInMinutes": 199,
+        "releaseDate": 1409327568000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

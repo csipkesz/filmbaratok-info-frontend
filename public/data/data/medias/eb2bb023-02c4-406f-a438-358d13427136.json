@@ -1,0 +1,45 @@
+{
+  "id": "eb2bb023-02c4-406f-a438-358d13427136",
+  "title": "Fellini-Satyricon",
+  "originalTitle": "Fellini – satyricon",
+  "overview": "Az elegáns stílusú antik szerző, Petronius műve alapján készített film Fellini víziója a hajdan hatalmas Róma mindennapjairól. Arról a császári Rómáról, amely egyszerre volt minden bűn melegágya és az új erkölcs bölcsője. Két Néró császár korabeli siheder, Encolpius és Ascyltus kalandjait követhetjük nyomon. A szerelemféltésből induló történet földrészeken és mítoszokon vezet keresztül, újjáteremtve a ránk maradt freskók csodálatos világát.",
+  "backdropPath": "/kPdvXDdXIbuKKAt9gEy13FNYgbm.jpg",
+  "posterPath": "/84tVKCma0yGvh4Hq3uZWiZ8kTCl.jpg",
+  "releaseDate": "1969-09-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cb567521-599a-4904-8534-6d3d4748c89e",
+      "title": "Fellini-Satyricon",
+      "subtitle": null,
+      "timestampString": "03:31:40",
+      "timestampInSeconds": 12700,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #288",
+        "youtubeId": "y8PRwmbTmMM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/y8PRwmbTmMM/hqdefault.jpg",
+        "durationInMinutes": 241,
+        "releaseDate": 1729192342000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "3b639088-7f35-497d-8b51-1385c2cd0189",
+  "title": "Alien: Covenant",
+  "originalTitle": "Alien: Covenant",
+  "overview": "A galaxis egy távol bolygója felé tartó űrhajó, a Covenant legénysége felfedez egy csodás bolygót, egy eddig ismeretlen Paradicsomot. Ám az új világ igazából sötét és veszélyes - egyetlen lakója a szintetikus David, a szomorú végű Prometheus-expedíció utolsó túlélője.",
+  "backdropPath": "/agdo4KNe15yYQWyieUITpp4hppC.jpg",
+  "posterPath": "/cKyY6lksSG2RpxerENJ1TpOtS96.jpg",
+  "releaseDate": "2017-05-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "691811a6-a49c-4f52-a9ed-95b1f098de24",
+      "title": "Alien: Covenant",
+      "subtitle": null,
+      "timestampString": "02:15:45",
+      "timestampInSeconds": 8145,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #122",
+        "youtubeId": "-MTE2KExAs0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-MTE2KExAs0/hqdefault.jpg",
+        "durationInMinutes": 192,
+        "releaseDate": 1495810296000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

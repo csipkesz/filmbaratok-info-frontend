@@ -1,0 +1,45 @@
+{
+  "id": "822b834d-6afd-4b2f-850f-b449ea4b8658",
+  "title": "Death Note (2017)",
+  "originalTitle": "Death Note",
+  "overview": "Light Truner, a visszahúzódó gimnazista tinédzser ölébe hullik a Halállista névre hallgató, természetfeletti erővel rendelkező jegyzetfüzet, melybe ha beleírja valaki nevét - akinek nem csak a nevét, de az arcát is ismeri -, akkor az az illető meghal. A jegyzetfüzettel jön annak eredeti birtokosa és megalkotója, Ryuk, a haláldémon is (Willem Dafoe hátborzongató hangján megszólalva), aki ugyan nem szól bele abba, hogy Light mire használja a füzetet, de azért terelgeti őt az úton. Azon az úton, amely ugyan - a klisével élve - jó szándékkal van kikövezve, végül a pokolba vezet.",
+  "backdropPath": "/nDAbr3NSkkOMIkFrQ3ycVxzgaMc.jpg",
+  "posterPath": "/hMLy5G1Mn6XSuHXjPCLiBp3FoRX.jpg",
+  "releaseDate": "2017-08-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d9f958b0-542d-4078-a30e-ba6fe7128967",
+      "title": "Death Note (2017)",
+      "subtitle": null,
+      "timestampString": "02:49:40",
+      "timestampInSeconds": 10180,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #128",
+        "youtubeId": "YoKRZAg1KR0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YoKRZAg1KR0/hqdefault.jpg",
+        "durationInMinutes": 252,
+        "releaseDate": 1505410953000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

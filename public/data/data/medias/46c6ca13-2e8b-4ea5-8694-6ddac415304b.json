@@ -1,0 +1,41 @@
+{
+  "id": "46c6ca13-2e8b-4ea5-8694-6ddac415304b",
+  "title": "Ádám almái",
+  "originalTitle": "Adams æbler",
+  "overview": "Az újnáci Adamot 12 hét közmunkára ítélik. A büntetést a jólelkű pap, Iván közösségében kell letöltenie. A csupa furcsa alakból álló társaság kíváncsian tekint a jövevényre, akinek célja felforgató jellegű - a paplak kertjének büszkeségét, az almafát veszi célba, almatortát akar sütni. Ám hiába Ádám eltökéltsége, az almafa termése ki van téve a madarak és a kukacok támadásainak, ráadásul villám is sújtja. Ivan úgy véli, az ördög packázik velük, Adam szerint mindez Isten műve, hiszen a gonosz talán nem is létezik.",
+  "backdropPath": "/iVnsOj0MtVE1lzfillNAPqCdhpR.jpg",
+  "posterPath": "/lBQYQwhWXUf6JkXQbvRg790SkS9.jpg",
+  "releaseDate": "2005-04-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "aaa9d356-1c66-4d21-9358-6365ac09e0de",
+      "title": "Ádám almái",
+      "subtitle": null,
+      "timestampString": "02:29:23",
+      "timestampInSeconds": 8963,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #321",
+        "youtubeId": "ASzT3k0iUdk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ASzT3k0iUdk/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1772128964000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

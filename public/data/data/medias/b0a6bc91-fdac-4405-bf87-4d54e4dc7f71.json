@@ -1,0 +1,41 @@
+{
+  "id": "b0a6bc91-fdac-4405-bf87-4d54e4dc7f71",
+  "title": "Monolith",
+  "originalTitle": "Monolith",
+  "overview": "",
+  "backdropPath": "/iY5y6Cj5AMUKqeNdroJayIeZSzY.jpg",
+  "posterPath": "/gyI1M8toCUr6xlVnVqXOdATg9gY.jpg",
+  "releaseDate": "2016-05-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "98b26a0a-e2f2-42fe-a686-c558d8b8f8be",
+      "title": "Monolith",
+      "subtitle": null,
+      "timestampString": "02:06:38",
+      "timestampInSeconds": 7598,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #123",
+        "youtubeId": "bURb6dAUghs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/bURb6dAUghs/hqdefault.jpg",
+        "durationInMinutes": 147,
+        "releaseDate": 1497253469000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

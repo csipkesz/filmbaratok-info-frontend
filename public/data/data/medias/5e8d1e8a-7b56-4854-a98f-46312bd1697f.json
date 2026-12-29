@@ -1,0 +1,41 @@
+{
+  "id": "5e8d1e8a-7b56-4854-a98f-46312bd1697f",
+  "title": "Venom – Az utolsó menet",
+  "originalTitle": "Venom: The Last Dance",
+  "overview": "Eddie Brock (Tom Hardy) nagyjából boldogan élt. Volt barátnője, munkája… aztán úgy alakult, hogy egy űrből érkezett, pusztító étvágyú szörny érkezett a földre és pont őt választotta gazdatestnek. Azóta Eddie magányos, meggyötört… és legyőzhetetlen. Ha bajba kerül, a benne rejtőző szörny előbújik belőle és kérlelhetetlenül felzabálja a támadókat. Meg egy kis rendetlenséget csinál közben. De lehet, hogy van olyan ellenség, ami a szupererős Venomnak is sok – a saját bolygójáról, a saját fajtársai rátalálnak, megérkeznek a földre és persze nincs bennük kímélet. Az egész bolygót könnyedén elpusztíthatják. Venom azonban már inkább a földiek pártján van. Harcba száll a fajtársai ellen - de ahova ő megy, oda Eddie-nek is mennie kell. És ha ő halálos veszélybe kerül, akkor Eddie-nek is bőven van félnivalója.",
+  "backdropPath": "/3V4kLQg0kSqPLctI5ziYWabAZYF.jpg",
+  "posterPath": "/sRhv9KYAn9EvfshBofxzj9IXuIy.jpg",
+  "releaseDate": "2024-10-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "20e93eb8-bf55-47e3-aa47-dd359b1516cf",
+      "title": "Venom – Az utolsó menet",
+      "subtitle": null,
+      "timestampString": "01:22:40",
+      "timestampInSeconds": 4960,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #289",
+        "youtubeId": "25swweCqsZY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/25swweCqsZY/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1730401855000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

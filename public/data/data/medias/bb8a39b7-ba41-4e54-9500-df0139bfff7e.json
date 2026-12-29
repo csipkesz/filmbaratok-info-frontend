@@ -1,0 +1,45 @@
+{
+  "id": "bb8a39b7-ba41-4e54-9500-df0139bfff7e",
+  "title": "Mad Max",
+  "originalTitle": "Mad Max",
+  "overview": "A pusztuló városok között kergetik egymást az útonálló bandák, a félelmet nem ismerő, öngyilkosjelölt autóversenyzők és a rendőrök. Amikor az egyik motorosbanda tagja az üldözés során az életét veszti, barátai, élükön egy karizmatikus pszichopatával, Toecutterrel, elmennek a holttestért. A bosszúra szomjazó társaság megtámad mindenkit, aki az útjába kerül. Az eset kivizsgálására Max és társa kap megbízást, akiknek sikerül is a banda egyik tagját letartóztatni, ám már a következő napon szabadon is engedik. A rendőrkapitány, aki már belefásult a bűnözők elleni eredménytelen küzdelembe, szabad kezet ad beosztottjainak. Hiába minden, a rendőrök nem jutnak eredményre, sőt ők szenvednek újabb vereséget: Max társával brutálisan végeznek a banda tagjai. Max kénytelen engedni felesége unszolásának, kilép a rendőrség kötelékéből és családja társaságában nekiindul, hogy új életet kezdjen...",
+  "backdropPath": "/oQIBypbvcAwtTVu26G81Xxhd57x.jpg",
+  "posterPath": "/icqq1Knr8Atl9zQaM2fgB5wHdZm.jpg",
+  "releaseDate": "1979-04-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "274bfe0d-231e-46e6-b6e7-b16c878fbd35",
+      "title": "Mad Max [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "01:47:30",
+      "timestampInSeconds": 6450,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #263",
+        "youtubeId": "NClyKPWf8XU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/NClyKPWf8XU/hqdefault.jpg",
+        "durationInMinutes": 174,
+        "releaseDate": 1695962100000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

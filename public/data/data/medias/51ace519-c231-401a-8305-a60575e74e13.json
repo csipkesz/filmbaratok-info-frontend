@@ -1,0 +1,41 @@
+{
+  "id": "51ace519-c231-401a-8305-a60575e74e13",
+  "title": "A hőlégballon",
+  "originalTitle": "Ballon",
+  "overview": "1979. Német Demokratikus Köztársaság. 1 hőlégballon, 2 000 méteres magasság, négy gyermek, négy felnőtt, 28 perc – két család eszement terve. A nyolc fős társaság a hidegháború idején kettészakított Európa keleti felén rekedt, és szabadságáról álmodozik. Elképzelésük szerint – amely bár őrültnek tűnik, kivitelezni talán mégsem lehetetlen – egy hőlégballont építenek, amivel átjuthatnak a Berlini Fal felett. S bár a kezdeti kudarcokon ügyesen túlteszik magukat, idővel a STASI (Állambiztonsági Minisztérium) is megneszel valamit...",
+  "backdropPath": "/sKK1fb08uCcTc0w6PlVsx3BXJdg.jpg",
+  "posterPath": "/hlZxulQJiyN2haQ9IIkqgNWtkTo.jpg",
+  "releaseDate": "2018-09-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ced4eb65-08fc-452f-a92e-e5ea05722913",
+      "title": "A hőlégballon",
+      "subtitle": null,
+      "timestampString": "00:46:33",
+      "timestampInSeconds": 2793,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #168",
+        "youtubeId": "_Gfw4jCabeA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/_Gfw4jCabeA/hqdefault.jpg",
+        "durationInMinutes": 156,
+        "releaseDate": 1557378988000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

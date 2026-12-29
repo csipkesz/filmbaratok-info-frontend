@@ -1,0 +1,41 @@
+{
+  "id": "56bb1583-f833-49e5-8870-2fa22e99cdee",
+  "title": "Zúzógép",
+  "originalTitle": "The Smashing Machine",
+  "overview": "A Zúzógép egy dráma, amely Mark Kerr, a legendás MMA-harcos története alapján készült, aki a UFC korszakában, karrierje csúcsán, a korlátok nélkül harcolt. Küzd a függőséggel, a győzelemmel, a szerelemmel és a barátsággal a 2000-es években.",
+  "backdropPath": "/hTCr9dDf0EcBGZSUaY0YCeBjBr5.jpg",
+  "posterPath": "/1ioV9Dvq61FbS1Z01K0WOkdjjRg.jpg",
+  "releaseDate": "2025-10-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b09527d1-1e71-46ed-8e87-46e9c4da7dd2",
+      "title": "Zúzógép",
+      "subtitle": null,
+      "timestampString": "01:45:22",
+      "timestampInSeconds": 6322,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #318",
+        "youtubeId": "97jsp1z7nD4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/97jsp1z7nD4/hqdefault.jpg",
+        "durationInMinutes": 190,
+        "releaseDate": 1768489534000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

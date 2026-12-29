@@ -1,0 +1,41 @@
+{
+  "id": "8d0df2c6-8d5c-4569-b298-1737e041621b",
+  "title": "Dom Hemingway",
+  "originalTitle": "Dom Hemingway",
+  "overview": "Dom Hemingway (Jude Law) nagymenő széftörő, aki laza, szórakoztató, szabad szájú és veszedelmes. Tizenkét börtönben töltött év után ismét London utcáira szabadul - végig tartotta a száját, ez pedig nincs ingyen: be akarja gyűjteni, amivel ezért tartoznak neki. Legjobb barátjával, a hű és kitartó Dickie-vel (Richard E. Grant) az oldalán Dom meglátogatja a maffiafőnök Mr. Fontaine-t (Demián Bichir), hogy megkapja a jutalmát. De Domot az itallal és droggal újratöltött egója meggyőzi, hogy amit elvesztett, azt nem pótolhatja semmi.",
+  "backdropPath": "/kBenhxySFb2NhRJjCVLRCiTqYPr.jpg",
+  "posterPath": "/lLbWWiXnJnfpfIjFURgnn5ApnaT.jpg",
+  "releaseDate": "2013-11-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6b4caddc-2724-407e-bdf7-948b9bd25d12",
+      "title": "Dom Hemingway",
+      "subtitle": null,
+      "timestampString": "03:15:00",
+      "timestampInSeconds": 11700,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #195",
+        "youtubeId": "ub7UnLmmwMA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ub7UnLmmwMA/hqdefault.jpg",
+        "durationInMinutes": 217,
+        "releaseDate": 1597415274000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

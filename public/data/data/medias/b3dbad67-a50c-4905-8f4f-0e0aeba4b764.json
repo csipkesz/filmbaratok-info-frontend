@@ -1,0 +1,45 @@
+{
+  "id": "b3dbad67-a50c-4905-8f4f-0e0aeba4b764",
+  "title": "Victoria",
+  "originalTitle": "Victoria",
+  "overview": "A fiatal Viktória angol királynő fiatalkori időszakát ismerhetjük meg a sorozat révén, amikor 18 évesen koronáták a birodalom uralkodójává. Ebben az időszakban ismerte meg későbbi férjét, Albert herceget is - ezt is elmeséli nekünk a sorozat.",
+  "backdropPath": "/srlPdxE5rmanfs5W09LLp8KU1VA.jpg",
+  "posterPath": "/lLYzsr8xKlS6PPbNJ7y0O4okBis.jpg",
+  "releaseDate": "2016-08-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e3f9b315-9958-4939-a1ea-32c015e78f02",
+      "title": "Victoria",
+      "subtitle": null,
+      "timestampString": "02:14:50",
+      "timestampInSeconds": 8090,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #83",
+        "youtubeId": "hnUVtArlE_k",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hnUVtArlE_k/hqdefault.jpg",
+        "durationInMinutes": 177,
+        "releaseDate": 1445005790000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

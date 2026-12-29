@@ -1,0 +1,28 @@
+{
+  "id": "cdce3dde-f4bd-4d6b-8931-e6b29c7b366c",
+  "title": "Larry",
+  "originalTitle": "Larry",
+  "overview": "",
+  "backdropPath": "/wbQaosRBRiWb6cySdUAuLiWMiCH.jpg",
+  "posterPath": "/2EYW4wq4xhkRzjzqf5WmT41l78j.jpg",
+  "releaseDate": "2022-07-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f6752b17-7a48-4112-8a1c-78d92a1ee692",
+      "title": "Larry",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Larry",
+        "youtubeId": "R0eAHuHzLNk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/R0eAHuHzLNk/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1672471073000,
+        "participants": []
+      }
+    }
+  ]
+}

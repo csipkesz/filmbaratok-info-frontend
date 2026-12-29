@@ -1,0 +1,45 @@
+{
+  "id": "f54bd20a-a23b-4076-b6d6-cdeb0477e00a",
+  "title": "Pokémon - Pikachu, a detektív",
+  "originalTitle": "Pokémon Detective Pikachu",
+  "overview": "Tim a legendás zsaru fia valaha Pokémon-edző akart lenni. De sem rendőr nem lett belőle, sem sportember – és nem is nagyon bánja.  Ám abban a világban, amelyben emberek és pokémonok együtt élnek, nem lehet megúszni a kalandot. Amikor bűntény történik, egy különös lény keresi fel Timet. Azt állítja magáról, hogy legendás nyomozó. Hogy nagy kalandor. Hogy legyőzhetetlen hős. De kicsi, sárga, villámalakú farka van, és a srácon kívül mindenki úgy hallja, hogy csupán egyetlen szót ismételget: Piká! Piká! A neve: Pikachu.  Tim az eltűnt apját keresi. A Pikachu szeretné bebizonyítani a világnak, hogy ő kiváló detektív. Egy teljesen valószínűtlen páros együtt vág neki a nyomozásnak, és bebizonyítják, hogy ember és pokémon akár jó barátok is lehetnek.",
+  "backdropPath": "/yXybBEC45p84D0Ky7GmQQYrclVr.jpg",
+  "posterPath": "/rEUvJus1UBXbtO4iAFk6W76B2SL.jpg",
+  "releaseDate": "2019-05-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "45b1b422-d692-4af1-99f0-9e4e443403ea",
+      "title": "Pokémon - Pikachu, a detektív",
+      "subtitle": null,
+      "timestampString": "01:38:49",
+      "timestampInSeconds": 5929,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #169",
+        "youtubeId": "-bLznzpWJe8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-bLznzpWJe8/hqdefault.jpg",
+        "durationInMinutes": 317,
+        "releaseDate": 1559569793000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

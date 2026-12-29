@@ -1,0 +1,41 @@
+{
+  "id": "4d45aa5d-62d6-4484-a36d-b3c3629fa316",
+  "title": "Macskafogó",
+  "originalTitle": "Macskafogó",
+  "overview": "Az egerek sorsa megpecsételődött. Az X bolygón a vérszomjas macskák semmibe veszik a jogot, és az egértársadalom felszámolására törekednek. De megcsillan egy reménysugár, az egerek főtudósa feltalálja a megoldást. A titkos szolgálat azonnal aktiválja legjobb ügynökét, Grabovszkyt, hogy még időben célba jusson a tervrajz.",
+  "backdropPath": "/hvIKsPloN4QxfHiJSBOSwh09FDQ.jpg",
+  "posterPath": "/z2OKuFQyX0tEz55EiMdAqbDWpdi.jpg",
+  "releaseDate": "1986-10-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ca13f789-7175-4ccd-aa39-5c62f8a38160",
+      "title": "Macskafogó",
+      "subtitle": null,
+      "timestampString": "03:20:40",
+      "timestampInSeconds": 12040,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #151",
+        "youtubeId": "hcylcX_kgM0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hcylcX_kgM0/hqdefault.jpg",
+        "durationInMinutes": 234,
+        "releaseDate": 1537428229000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

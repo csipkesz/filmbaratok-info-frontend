@@ -1,0 +1,45 @@
+{
+  "id": "c3e1bebe-89df-4b47-9ddc-d73222a8f7c6",
+  "title": "Amerikába jöttem",
+  "originalTitle": "Coming to America",
+  "overview": "Akeem herceg, a kis afrikai ország uralkodójelöltje dúsgazdag ember. Mindene megvan amit csak akarhat, ám úgy érzi üres az élete, mert nincs olyan nő, akibe bele tudna szeretni. A hercegnek pedig feleség kell, méghozzá olyan, aki sem nem a pénzéért, sem nem a hatalmáért megy hozzá. Ezért utazik hűséges barátjával, Semmivel Amerikába, ahol egy gyorsbüfében helyezkednek el takarítónak. A bajok akkor kezdődnek amikor kiderül, hogy a két férfi még soha életében nem látott felmosóvödröt és rongyot.",
+  "backdropPath": "/vsCIw7ARCKQVPT2K2hkkFVl7yo5.jpg",
+  "posterPath": "/jop5zooXtAOCzvM3yBlYJPrnbNi.jpg",
+  "releaseDate": "1988-06-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7ef5aa7b-76d4-44ea-8d91-10ed32168d31",
+      "title": "Amerikába jöttem",
+      "subtitle": null,
+      "timestampString": "01:07:58",
+      "timestampInSeconds": 4078,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #208",
+        "youtubeId": "VmpaZBFyHfg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VmpaZBFyHfg/hqdefault.jpg",
+        "durationInMinutes": 205,
+        "releaseDate": 1616583355000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

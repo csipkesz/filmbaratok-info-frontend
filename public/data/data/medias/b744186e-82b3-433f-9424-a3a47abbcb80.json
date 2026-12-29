@@ -1,0 +1,41 @@
+{
+  "id": "b744186e-82b3-433f-9424-a3a47abbcb80",
+  "title": "Shelby Oaks",
+  "originalTitle": "Shelby Oaks",
+  "overview": "A rejtélyes helyszínekről forgató Paranormal Paranoids nevű Youtube-csatorna Shelby Oaksba látogat, amelyet évekkel korábban rejtélyes körülmények között hagytak el lakói. Egyesek szerint egy átok miatt, mások szerint a folyamatosan romló föld miatt, de biztosat senki sem tud. A Paranormal Paranoids stábja is részese lett ennek a rejtélynek: a tagok soha nem tértek vissza a forgatásról. Mia, az egyik eltűnt stábtag testvére tizenkét éve megszállottan keresi nővérét, lassan pedig ráébred, hogy gyerekkoruk képzeletbeli démona állhat az eltűnés mögött.",
+  "backdropPath": "/jOuu4mEBOuJVb6CkkmRDpjnrZed.jpg",
+  "posterPath": "/nQe8bJ6zVMEANH4BilvqlTQtV8N.jpg",
+  "releaseDate": "2025-10-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c51ada3b-5f2f-4516-87e9-c8109de42856",
+      "title": "Shelby Oaks",
+      "subtitle": null,
+      "timestampString": "01:08:40",
+      "timestampInSeconds": 4120,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #314",
+        "youtubeId": "tV5E0wGOsV8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tV5E0wGOsV8/hqdefault.jpg",
+        "durationInMinutes": 217,
+        "releaseDate": 1763147106000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

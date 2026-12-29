@@ -1,0 +1,41 @@
+{
+  "id": "ee4f4401-7f8c-4f95-9fbc-fb67007bec90",
+  "title": "Virunga",
+  "originalTitle": "Virunga",
+  "overview": "",
+  "backdropPath": "/6KDpjoCxlNapSzqUdagloiQqljh.jpg",
+  "posterPath": "/b59YdJZyRUu04hnWdmmz4kPjbTF.jpg",
+  "releaseDate": "2014-04-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "10e31bd2-ec3d-48fc-bb81-8f50b2d619fa",
+      "title": "Virunga",
+      "subtitle": null,
+      "timestampString": "01:42:30",
+      "timestampInSeconds": 6150,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #121",
+        "youtubeId": "-73qLSZm328",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-73qLSZm328/hqdefault.jpg",
+        "durationInMinutes": 130,
+        "releaseDate": 1494559801000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

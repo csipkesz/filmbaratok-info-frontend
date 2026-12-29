@@ -1,0 +1,45 @@
+{
+  "id": "cf81a377-82c4-4aec-9b78-af34b1fec5f6",
+  "title": "Shadow in the cloud",
+  "originalTitle": "Shadow in the Cloud",
+  "overview": "A titokzatos csomagot szállító Maude Garrett egy olyan B-17-esen kap helyet, amin nem ő az egyetlen olyan utas, akire a legénység nem számított. Egy gremlin is rejtőzik a repülőn.",
+  "backdropPath": "/aHYUj0hICtWZ5tPiCIm6pWUcjYK.jpg",
+  "posterPath": "/2tMZX6CfKN8Haeay0Ry7zB3jLL8.jpg",
+  "releaseDate": "2021-01-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3b7992e6-9091-4e1d-b87a-57d765ee080d",
+      "title": "Shadow in the cloud",
+      "subtitle": null,
+      "timestampString": "01:28:30",
+      "timestampInSeconds": 5310,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #204",
+        "youtubeId": "uCWG2Ku59nQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uCWG2Ku59nQ/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1610723034000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

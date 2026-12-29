@@ -1,0 +1,49 @@
+{
+  "id": "78a4a5b8-9763-4742-aac8-0c7438dc0c6f",
+  "title": "Deadpool 2",
+  "originalTitle": "Deadpool 2",
+  "overview": "Mikor egy szuperkatona érkezik gyilkos küldetéssel, Deadpool rákényszerül, hogy olyasmikre legyen tekintettel, mint a barátság, a család, és arra, hogy mit is jelent tulajdonképpen hősnek lenni – s mindeközben ötven árnyalatúra rúgja a szürke hátsókat. Merthogy: ha az ember a jóért harcol, időnként be kell piszkolnia a kezét.",
+  "backdropPath": "/3P52oz9HPQWxcwHOwxtyrVV1LKi.jpg",
+  "posterPath": "/p89SWit8y4glPsHBzzF4KMC1iu1.jpg",
+  "releaseDate": "2018-05-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "10021739-af68-4843-b60d-931b2b4413b2",
+      "title": "Deadpool 2",
+      "subtitle": null,
+      "timestampString": "01:28:00",
+      "timestampInSeconds": 5280,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #144",
+        "youtubeId": "7oPd5jzdemY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/7oPd5jzdemY/hqdefault.jpg",
+        "durationInMinutes": 182,
+        "releaseDate": 1527255570000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

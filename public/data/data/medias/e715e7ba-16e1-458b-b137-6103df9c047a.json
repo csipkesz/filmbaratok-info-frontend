@@ -1,0 +1,45 @@
+{
+  "id": "e715e7ba-16e1-458b-b137-6103df9c047a",
+  "title": "Rebel Ridge",
+  "originalTitle": "Rebel Ridge",
+  "overview": "Egy egykori tengerészgyalogos szembeszáll a korrupcióval egy kisvárosban, amikor a helyi hatóságok igazságtalanul elkobozzák az unokatestvére óvadékára szánt pénzt.",
+  "backdropPath": "/cyKH7pDFlxIXluqRyNoHHEpxSDX.jpg",
+  "posterPath": "/cZY8H0O2sdMCYntLgrEIssGPkcM.jpg",
+  "releaseDate": "2024-08-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c1787aab-543c-4c43-b528-de7ae6c55192",
+      "title": "Rebel Ridge",
+      "subtitle": null,
+      "timestampString": "02:44:10",
+      "timestampInSeconds": 9850,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #286",
+        "youtubeId": "ZbuQSmPb5sM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ZbuQSmPb5sM/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1726511195000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "d81a4948-f400-46de-9cb9-77ac4fe1e18a",
+  "title": "Jurassic World: Bukott birodalom",
+  "originalTitle": "Jurassic World: Fallen Kingdom",
+  "overview": "Nublar a dinoszauruszok uralma alá került, de már nem sokáig: egy vulkán készül kitörni a szigeten, amely elpuszítana minden életet maga körül. Owen Grady és Claire Dearing úgy döntenek, hogy megpróbálják megmenteni az őslényeket a biztos haláltól. Mások szerint ez nem túl jó ötlet, sőt mi több veszélyes az emberiségre nézve.",
+  "backdropPath": "/gBmrsugfWpiXRh13Vo3j0WW55qD.jpg",
+  "posterPath": "/bGkME1ijDd2mbmqbVYIL3DszI3O.jpg",
+  "releaseDate": "2018-06-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a92baab8-254d-4492-80af-34b3bc4c0eb1",
+      "title": "Jurassic World: Bukott birodalom [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "02:31:44",
+      "timestampInSeconds": 9104,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #145",
+        "youtubeId": "oIN5otdDLXA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/oIN5otdDLXA/hqdefault.jpg",
+        "durationInMinutes": 299,
+        "releaseDate": 1528994767000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "ac5f29dd-4b9d-46d4-af55-4c37553752c3",
+            "name": "Gábor (Videodrome)"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

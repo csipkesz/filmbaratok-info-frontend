@@ -1,0 +1,45 @@
+{
+  "id": "20c1063e-d289-40d7-946d-3c3ae2dd9391",
+  "title": "Mami",
+  "originalTitle": "Ma",
+  "overview": "Sue Ann, a magányos nő szépen éldegél egy csendes ohiói városkában. Egy nap Maggie, a tinédzser megkéri őt, hogy vegyen piát neki és pár barátjának és Sue Ann kapva kap az esélyen, hogy szert tegyen pár gyanútlan, ám nála fiatalabb barátra. Hogy ne kelljen ittasan vezetniük, felajánlja a tinédzsereknek, hogy bulizhatnak a háza pincéjében. Ám van néhány szabály... Egyiküknek mindig józannak kell maradnia. Nem szabad káromkodni. Sosem szabad felmenni az emeletre. Úgy kell szólítaniuk őt, hogy „Mami.” Ám ahogy Mami vendégszeretete fokozatosan megszállottságba csúszik át, úgy válik a tinédzserek álma lassan szörnyű rémálommá. Mami háza a város legjobb bulibarlangjából a világ legrosszabb helyévé válik.",
+  "backdropPath": "/35kYvfK9TUOQ912QVsNoTCnYqlH.jpg",
+  "posterPath": "/zMg9o49k61kv9W0yCNkWjjN0Wng.jpg",
+  "releaseDate": "2019-05-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "475bd52e-78da-4b44-ba75-aea5716731f7",
+      "title": "Mami",
+      "subtitle": null,
+      "timestampString": "02:18:05",
+      "timestampInSeconds": 8285,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #169",
+        "youtubeId": "-bLznzpWJe8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-bLznzpWJe8/hqdefault.jpg",
+        "durationInMinutes": 317,
+        "releaseDate": 1559569793000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

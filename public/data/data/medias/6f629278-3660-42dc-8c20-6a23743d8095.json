@@ -1,0 +1,41 @@
+{
+  "id": "6f629278-3660-42dc-8c20-6a23743d8095",
+  "title": "A bálna",
+  "originalTitle": "The Whale",
+  "overview": "Charlie egy 270 kilós középiskolai angol tanár, akinek élete nagyot fordul, mikor elhagyja családját férfi szeretője miatt, megromlik a kapcsolata tinédzser lányával, Ellie-vel is. A férfi depressziója és kóros elhízása miatt régóta nem hagyta el az otthonát, online tartja meg óráit is. Egyetlen barátja Liz megpróbál neki segíteni, amiben csak tud. Egy nap Charlie úgy dönt, szeretne kapcsolatot teremteni elhidegült 17 éves lányával.",
+  "backdropPath": "/46FRuCeAn6TrS4F1P4F9zhyCpyo.jpg",
+  "posterPath": "/21yHI9j4dtjDU8Jyder9haLOPZ9.jpg",
+  "releaseDate": "2022-12-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "df807820-9441-46bd-9c9b-155adc0aa39e",
+      "title": "A bálna (Spoileres)",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": true,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: A bálna (Spoileres)",
+        "youtubeId": "dlgZCqVYyIk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/dlgZCqVYyIk/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1677358307000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

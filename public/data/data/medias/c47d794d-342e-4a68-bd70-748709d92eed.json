@@ -1,0 +1,45 @@
+{
+  "id": "c47d794d-342e-4a68-bd70-748709d92eed",
+  "title": "Artemis Fowl",
+  "originalTitle": "Artemis Fowl",
+  "overview": "A 12 éves Artemis Fowl felmenői egytől-egyig valóságos bűnözőzsenik. A fiú apja nyomát keresi, aki rejtélyes körülmények között tűnt el. Hűséges komornyikja társaságában Artemis felfedez egy ősi, földalatti civilizációt; egy technológiailag előrehaladott világot, amit tündérek népesítenek be. Miután arra a következtetésre jut, hogy apja eltűnéséhez köze van e titkolózó, zárkózott tündérvilágnak, a ravasz Artemis veszélyes tervet eszel ki – oly veszélyeset, amely végül kockázatos elmeháborúba sodorja a mindenható tündérekkel.",
+  "backdropPath": "/uL2s9Snfjb9AvImGGQLDnMpfzge.jpg",
+  "posterPath": "/gVVeYLFjyWCJh1k6Dy6OmW0O4vD.jpg",
+  "releaseDate": "2020-05-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "886c2e59-93bb-40e5-85ad-653b77c9a653",
+      "title": "Artemis Fowl",
+      "subtitle": null,
+      "timestampString": "01:55:30",
+      "timestampInSeconds": 6930,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #192",
+        "youtubeId": "U-r1xMhFqug",
+        "thumbnailUrl": "https://i.ytimg.com/vi/U-r1xMhFqug/hqdefault.jpg",
+        "durationInMinutes": 257,
+        "releaseDate": 1593098527000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "7aea42b3-1dc3-4a0e-bdee-ee08edb664c8",
+  "title": "Deadpool & Rozsomák",
+  "originalTitle": "Deadpool & Wolverine",
+  "overview": "A kedveszegett Wade Wilson számára a polgári élet kész kínlódás. Az erkölcsileg rugalmas zsoldos gyúnyáját végleg szögre akasztotta, amikor azonban világát a megsemmisülés fenyegeti, vonakodva bár, de ismét magára ölti jelmezét és még vonakvóbb… vonakodóbb? Vonatkotróbb? Meg kell győznie a vonakodó Rozsomákot, hogy - ez így szar...",
+  "backdropPath": "/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
+  "posterPath": "/z2uyBylD1UVX397OsjdiL6eyXGA.jpg",
+  "releaseDate": "2024-07-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8aa8b4b7-7a78-4c58-bea8-5fb187b9acc1",
+      "title": "Deadpool & Rozsomák [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "02:33:22",
+      "timestampInSeconds": 9202,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #283",
+        "youtubeId": "jv6k7bsDWQo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/jv6k7bsDWQo/hqdefault.jpg",
+        "durationInMinutes": 210,
+        "releaseDate": 1722538833000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

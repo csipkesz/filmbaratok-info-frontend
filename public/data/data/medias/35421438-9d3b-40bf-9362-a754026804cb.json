@@ -1,0 +1,41 @@
+{
+  "id": "35421438-9d3b-40bf-9362-a754026804cb",
+  "title": "New Kids Turbo",
+  "originalTitle": "New Kids Turbo",
+  "overview": "A New Kids egy Comedy central tv csatornán látható komédia-paródia sorozat mozira vitt filmje. Főszereplői \"menő csávók\" a grundról, sört isznak, gyorsulnak utcában és ráadásul utca seprők.Az öt barátot Maaskantje-ből a gazdasági válság miatt kirúgták. Úgy döntenek, hogy többet már nem fizetnek semmiért. Sört és ételt lopnak, de a rendőrség ezt nem nézi jó szemmel. A szerencsétlen, hülye zsaru nem tudja leállítani őket, úgyhogy a helyi rendőrség bevon más zsarukat is..",
+  "backdropPath": "/fkZFA9SHDijvl2tPxZRWogAJeWm.jpg",
+  "posterPath": "/qrrgS5mKY8np25tWqG75sqOaXRF.jpg",
+  "releaseDate": "2010-12-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3ee718fd-757f-42a4-9ab1-0ec99a30320f",
+      "title": "New Kids Turbo",
+      "subtitle": null,
+      "timestampString": "02:50:00",
+      "timestampInSeconds": 10200,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #56",
+        "youtubeId": "IGq19Ebu3DU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IGq19Ebu3DU/hqdefault.jpg",
+        "durationInMinutes": 199,
+        "releaseDate": 1409327568000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "a57577d7-0ede-43cb-8418-5478050c3bc0",
+  "title": "Hope - Remény",
+  "originalTitle": "호프",
+  "overview": "A Hope nevű eldugott kikötőváros határában szokatlan pusztítás nyomait fedezik fel a lakók. Hamarosan kiderül: a rombolásért és a lemészárolt háziállatokért nem ragadozók vagy emberek a felelősek, hanem eddig soha nem látott, rejtélyes lények. Bum-seok - a helyi rendőrörs parancsnoka - és társai próbálják kideríteni, honnan jönnek, miért pont ide és mik a szándékaik - miközben hol üldözőként, hol üldözöttként kénytelenek újra és újra megküzdeni velük. A helyzetet tovább nehezíti, hogy a rendőrök nagy részét az erdőtüzekhez irányították és a kommunikáció is megszakadt a külvilággal.",
+  "backdropPath": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+  "posterPath": "/oM9EEEqZ2kgnWnwhWnOrczO1bQF.jpg",
+  "releaseDate": "2026-07-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2a1dac09-63d6-48bc-a532-1f73ac486bed",
+      "title": "Hope - Remény [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "03:20:37",
+      "timestampInSeconds": 12037,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #335",
+        "youtubeId": "SBrIMTb3Y38",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SBrIMTb3Y38/hqdefault.jpg",
+        "durationInMinutes": 232,
+        "releaseDate": 1790751633000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

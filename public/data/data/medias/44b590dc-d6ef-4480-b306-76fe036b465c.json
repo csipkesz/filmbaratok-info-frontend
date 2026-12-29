@@ -1,0 +1,41 @@
+{
+  "id": "44b590dc-d6ef-4480-b306-76fe036b465c",
+  "title": "Jókislány",
+  "originalTitle": "Babygirl",
+  "overview": "Romy egy befolyásos vezérigazgató kockára teszi karrierjét és a házasságát, amikor szenvedélyes viszonyba kezd a nála jóval fiatalabb gyakornokával, Samuellel. Az erotikával túlfűtött, bizarr játékokkal teli románcuk egyre furcsább fordulatokat vesz, a nő pedig elbizonytalanodik, hogy az alá-fölérendelt viszonyukban valójában ki irányít.",
+  "backdropPath": "/s7vWRjcfRVMW8tBIxhC3UhKxRoo.jpg",
+  "posterPath": "/7TYtJ59HzHex6IpmT3RRXR2uVtv.jpg",
+  "releaseDate": "2024-12-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5ed40f03-b903-453f-856e-18a6b28c75eb",
+      "title": "Jókislány",
+      "subtitle": null,
+      "timestampString": "00:32:45",
+      "timestampInSeconds": 1965,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #296",
+        "youtubeId": "2X4YekH4jj4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/2X4YekH4jj4/hqdefault.jpg",
+        "durationInMinutes": 189,
+        "releaseDate": 1739562524000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

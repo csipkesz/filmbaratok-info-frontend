@@ -1,0 +1,41 @@
+{
+  "id": "330c5d39-884a-4cb2-8c70-0bf6bcc643ac",
+  "title": "Segítség!",
+  "originalTitle": "Send Help",
+  "overview": "Két munkatárs egy lakatlan szigeten ragad, miután repülőgépük lezuhan. Félre kell tenniük korábbi sérelmeiket és együtt kell dolgozniuk a túlélés érdekében, ám végül nyugtalanító és sötét humorú szellemi párbajjá fajul a kérdés, hogy melyikük lesz az, aki elevenen megússza.",
+  "backdropPath": "/bpp58yHuQmpt6xwggI63mVRw7po.jpg",
+  "posterPath": "/jKROZwT4XhFTOgWStPCshtf2bfr.jpg",
+  "releaseDate": "2026-01-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9cce2280-8810-4b2e-a557-197566dd6ffd",
+      "title": "Segítség!",
+      "subtitle": null,
+      "timestampString": "00:37:35",
+      "timestampInSeconds": 2255,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #320",
+        "youtubeId": "JOlQcUNht4E",
+        "thumbnailUrl": "https://i.ytimg.com/vi/JOlQcUNht4E/hqdefault.jpg",
+        "durationInMinutes": 181,
+        "releaseDate": 1771072699000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

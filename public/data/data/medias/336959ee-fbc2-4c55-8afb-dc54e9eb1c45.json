@@ -1,0 +1,62 @@
+{
+  "id": "336959ee-fbc2-4c55-8afb-dc54e9eb1c45",
+  "title": "Kút",
+  "originalTitle": "Kút",
+  "overview": "Valahol az osztrák határ közelében a semmi közepén áll egy benzinkút. A környéken nincs élet, ami épp kapóra jön egy vállalkozónak, aki lányok svájci futtatásából él és a tranzitmegállóban nem hívja fel a lányokra a figyelmet. A gengszter megtartotta a kúton dolgozó öreg alkoholistát, Istvánt és két-három hetente a töltőállomás érintésével indítja útnak külföldre a kis háremét. A forró nyári semmittevésbe váratlanul toppan be István rég nem látott fia, akit az anyja hagy hátra a megdöbbent férfinak. Ugyanekkor a legújabb fuvar lerobban a benzinkúton és a Svájcba tartó lányok sofőrjeikkel napokra ott ragadnak Istvánnal és fiával. Az érzelmek mellett jól őrzött titkok is a felszínre törnek.",
+  "backdropPath": "/eRyP0FTJj4C7xWE3lwU6sjba6xA.jpg",
+  "posterPath": "/zcqUtMq75cOdEwb04DPvlotK4Ij.jpg",
+  "releaseDate": "2016-09-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6aca4a13-a038-4353-bad1-1d1a9172d95f",
+      "title": "Kút",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "AUDIO_COMMENTARY",
+        "title": "Filmbarátok Audiokommentár: Kút",
+        "youtubeId": "SsXqHUqqADs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SsXqHUqqADs/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1506099555000,
+        "participants": []
+      }
+    },
+    {
+      "id": "7f8edcde-3ca6-4b94-b0d4-0dc0a0ee3127",
+      "title": "Kút",
+      "subtitle": null,
+      "timestampString": "01:48:30",
+      "timestampInSeconds": 6510,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #107",
+        "youtubeId": "nil8BrN67hQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nil8BrN67hQ/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1475265113000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "53101d4f-6984-4ef4-a27b-4de90150805c",
+            "name": "Emese"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "a2e06113-2454-429f-95f3-a155c25780eb",
+  "title": "Gen V",
+  "originalTitle": "Gen V",
+  "overview": "A V generáció visszarepít A fiúk világába. Az új sorozat Amerika egyetlen szuperhős-egyetemén játszódik. A tehetséges hallgatók feszegetik az erkölcsi határaikat, versengenek azért, hogy az egyetem ranglistáján emelkedjenek, és csatlakozhassanak a Hetekhez, a Vought International elit szuperhőscsapatához. Amikor az iskola sötét titkaira fény derül, el kell dönteniük, milyen hősök lesznek.",
+  "backdropPath": "/tldMHeR7UnihV5ffrxxM8cDhbtT.jpg",
+  "posterPath": "/95C6G2hSSc5QUvHsA5ddhNs7ShI.jpg",
+  "releaseDate": "2023-09-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2d654bd9-e5db-4878-85f7-8d8c4e04f3f3",
+      "title": "Gen V (2. évad)",
+      "subtitle": "2. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Gen V (2. évad)",
+        "youtubeId": "3bUoSjiWQu4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3bUoSjiWQu4/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1762455715000,
+        "participants": []
+      }
+    },
+    {
+      "id": "7741974e-1cd2-4a23-a4b7-01063268e577",
+      "title": "Gen V (1. évad)",
+      "subtitle": "1. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Gen V (1. évad)",
+        "youtubeId": "4Jcl7tkMctk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/4Jcl7tkMctk/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1715623202000,
+        "participants": []
+      }
+    }
+  ]
+}

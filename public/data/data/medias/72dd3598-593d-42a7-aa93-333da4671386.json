@@ -1,0 +1,41 @@
+{
+  "id": "72dd3598-593d-42a7-aa93-333da4671386",
+  "title": "Az ismeretlen Drakula",
+  "originalTitle": "Dracula Untold",
+  "overview": "Bram Stoker klasszikus történetének legújabb feldolgozásában a havasalföldi fejedelem, III. Karóbahúzó Vlad történetét ismerhetjük meg. Az uralkodó nem a saját érdekeit tartja szem előtt, a legfontosabb az számára, hogy megmentse a birodalmat és ezzel együtt a családját is. Ehhez pedig kénytelen alkut kötni a gonosszal, egy olyan „szerződést” amelynek következtében ő maga is pokoli szörnyeteggé válik és így vonul be a történelembe.",
+  "backdropPath": "/oa0bHsnrD96miW3Yx10HWb211Sj.jpg",
+  "posterPath": "/6YdAlLvuoVwNSf43Zzv4c66r4Dl.jpg",
+  "releaseDate": "2014-10-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "904a2dbe-c239-46ea-9ff7-98ddd79b0160",
+      "title": "Az ismeretlen Drakula",
+      "subtitle": null,
+      "timestampString": "0:58:49",
+      "timestampInSeconds": 3529,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #60",
+        "youtubeId": "r6yj-sa2ZsA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/r6yj-sa2ZsA/hqdefault.jpg",
+        "durationInMinutes": 125,
+        "releaseDate": 1414771113000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

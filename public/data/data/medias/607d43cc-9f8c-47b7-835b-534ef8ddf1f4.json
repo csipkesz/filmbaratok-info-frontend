@@ -1,0 +1,41 @@
+{
+  "id": "607d43cc-9f8c-47b7-835b-534ef8ddf1f4",
+  "title": "Emilia Pérez",
+  "originalTitle": "Emilia Pérez",
+  "overview": "Mexikó, napjainkban. Rita, az ügyvédnő visszautasíthatatlan ajánlatot kap egy kartellfőnöktől, hogy segítsen neki visszavonulni az üzlettől és örökre eltűnni, hogy azzá a nővé váljon, akiről mindig is álmodott.",
+  "backdropPath": "/u2eA9pqi1q3DvevT7RuDuJHxxBT.jpg",
+  "posterPath": "/oTP2moPeA5AKR7rANqkh2SrUkGm.jpg",
+  "releaseDate": "2024-08-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "36504021-ed45-427a-9fb3-d1ead3bef0fe",
+      "title": "Emilia Pérez",
+      "subtitle": null,
+      "timestampString": "00:33:45",
+      "timestampInSeconds": 2025,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #297",
+        "youtubeId": "3hKlobo8elk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3hKlobo8elk/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1740760443000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

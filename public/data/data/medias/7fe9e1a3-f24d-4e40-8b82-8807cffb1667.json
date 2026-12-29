@@ -1,0 +1,45 @@
+{
+  "id": "7fe9e1a3-f24d-4e40-8b82-8807cffb1667",
+  "title": "Obi-Wan Kenobi",
+  "originalTitle": "Obi-Wan Kenobi",
+  "overview": "A sorozat tíz évvel a Sithek bosszúja után játszódik, a Tatuinon, és bemutatja, hogy Obi-Wan hogyan él és védi a kis Luke Skywalkert, miközben egy rejtélyes sötét alak bukkan fel a Tatuin világában.",
+  "backdropPath": "/p3Jmm6d1ShUrJEuU3DYD2K19c66.jpg",
+  "posterPath": "/ri7NRiSKBTCvMCohnhJihilv2NM.jpg",
+  "releaseDate": "2022-05-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "97eff8aa-5814-4d3e-9491-9119b137a7d0",
+      "title": "Obi-Wan Kenobi",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Obi-Wan Kenobi",
+        "youtubeId": "vdMusAj0TAk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/vdMusAj0TAk/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1656849628000,
+        "participants": [
+          {
+            "id": "2b1932a2-000d-4777-81d3-0cc46f5a76ac",
+            "name": "Shirin"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

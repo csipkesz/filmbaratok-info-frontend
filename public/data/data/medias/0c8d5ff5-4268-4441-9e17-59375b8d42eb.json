@@ -1,0 +1,45 @@
+{
+  "id": "0c8d5ff5-4268-4441-9e17-59375b8d42eb",
+  "title": "Földszint",
+  "originalTitle": "Földszint",
+  "overview": "A film egy kiégett festőről szól, aki banki alkalmazottként dolgozik, megtudja, hogy apaszerepre készül, miközben elviselhetetlen szomszédokkal és egy társasházi konfliktussal küzd.",
+  "backdropPath": "/w6exNYG9nyBaF4mlfXdIWvme31s.jpg",
+  "posterPath": "/8cfq6dabwO5BKL8TToMbRGAlQ96.jpg",
+  "releaseDate": "2026-09-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8f69f5fa-bfce-416d-8415-0a6c6e105b20",
+      "title": "Földszint",
+      "subtitle": null,
+      "timestampString": "01:28:25",
+      "timestampInSeconds": 5305,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #336",
+        "youtubeId": "zpHRhNv6BOA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/zpHRhNv6BOA/hqdefault.jpg",
+        "durationInMinutes": 257,
+        "releaseDate": 1792083609000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

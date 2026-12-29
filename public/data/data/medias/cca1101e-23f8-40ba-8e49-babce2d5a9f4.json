@@ -1,0 +1,49 @@
+{
+  "id": "cca1101e-23f8-40ba-8e49-babce2d5a9f4",
+  "title": "Avatar: A víz útja",
+  "originalTitle": "Avatar: The Way of Water",
+  "overview": "A film több mint egy évtizeddel az első rész eseményeit követően meséli el a Sully család (Jake, Neytiri és gyermekeinek) történetét; a rájuk leselkedő veszélyeket, az életben maradásért vívott harcaikat, az őket sújtó tragédiákat és azt, meddig képesek elmenni, hogy biztonságban tudhassák egymást.",
+  "backdropPath": "/8rpDcsfLJypbO6vREc0547VKqEv.jpg",
+  "posterPath": "/xjD0iQdpzL3DI2S2zl3W0lv333I.jpg",
+  "releaseDate": "2022-12-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3a16372d-26dc-4515-9c7c-3221ab30695d",
+      "title": "Avatar: A víz útja",
+      "subtitle": null,
+      "timestampString": "00:20:30",
+      "timestampInSeconds": 1230,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #247 (Évösszegző 2022)",
+        "youtubeId": "ObVMCxbxAMk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ObVMCxbxAMk/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1672944369000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

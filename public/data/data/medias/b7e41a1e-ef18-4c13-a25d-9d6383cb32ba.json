@@ -1,0 +1,41 @@
+{
+  "id": "b7e41a1e-ef18-4c13-a25d-9d6383cb32ba",
+  "title": "X – A rendszerből törölve",
+  "originalTitle": "X – A rendszerből törölve",
+  "overview": "Éva zseniális rendőr. Meglátja, amit más nem, megérzi, ami fölött minden kollégája elsiklik. Neki tűnik fel az is, hogy a Budapesten rövid időn belül elkövetett jó néhány öngyilkosság között összefüggés lehet. Egy új tiszt, Péterrel együtt erednek a mindeddig felderítetlen esetek nyomába: egyre jobban belekeverednek egy szövevényes, félelmetes bűncselekmény-sorozatba, amelynek gyökerei messzire vezetnek.",
+  "backdropPath": "/2ctzzoMYB8XmsJ75xfE1fXQnIZT.jpg",
+  "posterPath": "/4neauh9npyLd42gir6vvPfzJ4s8.jpg",
+  "releaseDate": "2018-11-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "eebc408d-b20a-4796-8e7e-818ad4644f59",
+      "title": "X – A rendszerből törölve",
+      "subtitle": null,
+      "timestampString": "00:34:47",
+      "timestampInSeconds": 2087,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #155",
+        "youtubeId": "Htjp4x7Tcgg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Htjp4x7Tcgg/hqdefault.jpg",
+        "durationInMinutes": 165,
+        "releaseDate": 1542194035000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "89137a57-ea3e-4c7e-a28d-e57d956f278b",
+  "title": "The room / A szoba [2019]",
+  "originalTitle": "The Room",
+  "overview": "Matt és Kate új otthonukba költözik, ám rövidesen felfedeznek egy titkos szobát a házban, amely különös erővel bír, és amely úgy tűnik, teljesíti minden kívánságukat.",
+  "backdropPath": "/d8EFIKok6cl5e2Ipd4FSDPnvx0m.jpg",
+  "posterPath": "/cofVXDelkQNDuvoBAVeKfClcYVy.jpg",
+  "releaseDate": "2019-09-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "676111f3-e20f-4780-8cb3-bbd71669a2fc",
+      "title": "The room / A szoba [2019]",
+      "subtitle": null,
+      "timestampString": "01:53:46",
+      "timestampInSeconds": 6826,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #194",
+        "youtubeId": "2m4_RXJX-Pw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/2m4_RXJX-Pw/hqdefault.jpg",
+        "durationInMinutes": 236,
+        "releaseDate": 1596041624000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

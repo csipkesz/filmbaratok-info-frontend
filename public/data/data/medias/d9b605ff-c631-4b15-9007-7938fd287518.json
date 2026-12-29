@@ -1,0 +1,45 @@
+{
+  "id": "d9b605ff-c631-4b15-9007-7938fd287518",
+  "title": "Egy kívételes barát / A Beautiful Day in the Neighborhood",
+  "originalTitle": "A Beautiful Day in the Neighborhood",
+  "overview": "A csipkelődő újságíró, Lloyd Vogel nem épp a kedvére való feladatot kap, a közismert műsorvezetőt, Fred Rogers-t kell meginterjúvolnia. Fred évtizedeken át a gyerekek kedvenceként jelent meg a képernyőn, rendszeresen szórakoztatta a legkisebbeket jellegzetes piros pulóverében. Érzései ellenére Lloyd kénytelen belátni, hogy egy publicistának néha felül kell kerekednie saját önfejűségén. A két férfi beszélgetése nem az eredeti elképzelés szerint alakul, valószínűleg egyikük élete sem lesz már a régi. Azt azonban senki sem tudhatja, hogy jobb vagy rosszabb irányba terelődik-e a sorsuk.",
+  "backdropPath": "/cSJMk9Jar8SibFXL8JAF9p2fhKu.jpg",
+  "posterPath": "/oW02oSXRGcM1AQ3RVg7LZnHfyf8.jpg",
+  "releaseDate": "2019-09-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1a6209db-183b-4b58-8c0c-78cb0ef64a98",
+      "title": "Egy kívételes barát / A Beautiful Day in the Neighborhood",
+      "subtitle": null,
+      "timestampString": "03:02:28",
+      "timestampInSeconds": 10948,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #185",
+        "youtubeId": "eq07jUces30",
+        "thumbnailUrl": "https://i.ytimg.com/vi/eq07jUces30/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1582698378000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "859dedde-86e9-4e41-aba4-203df9babcd9",
+  "title": "Cannibal Holocaust",
+  "originalTitle": "Cannibal Holocaust",
+  "overview": "1979-ben négy dokumentumfilmes eltünt a Dél-Amerikai dzsungelben miközben filmet forgattak a kannibalizmusról. Hat hónappal később a New York Egyetem és a Pan American Broadcasting Co. kereső csapatot küldött az eltűnt filmesek után. A kutatás eredménye mindenkit elborzasztott.",
+  "backdropPath": "/fhPSg2a8tuGfTv3vohoOgRLFhQG.jpg",
+  "posterPath": "/qcqCoNs7fZCUnLj9LaMb8xGWGSI.jpg",
+  "releaseDate": "1980-02-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "109e8954-d731-4000-9eb1-bd1f7a9784c3",
+      "title": "Cannibal Holocaust",
+      "subtitle": null,
+      "timestampString": "02:21:45",
+      "timestampInSeconds": 8505,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #330",
+        "youtubeId": "AgwfP4V1UCo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/AgwfP4V1UCo/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1784150438000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

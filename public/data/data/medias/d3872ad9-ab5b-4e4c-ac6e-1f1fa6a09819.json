@@ -1,0 +1,45 @@
+{
+  "id": "d3872ad9-ab5b-4e4c-ac6e-1f1fa6a09819",
+  "title": "Fekete Párduc",
+  "originalTitle": "Black Panther",
+  "overview": "T’Challa apja halálát követően hazatér az elszigetelt, ám technológiailag fejlett afrikai országba, Wakanda királyságába, hogy elfoglalja az őt megillető helyet a trónon. Ám mikor egy nagy hatalmú ősi ellenség ismét feltűnik a színen, T’Challa királyként és a Fekete Párducként is próbára tétetik: a félelmetes összecsapás kimenetelén nem pusztán Wakanda, hanem az egész világ sorsa áll. Árulások és veszélyek közepette az ifjú uralkodónak maga mellé kell állítania szövetségeseit és felszínre kell engednie a Fekete Párduc minden erejét, hogy legyőzze ellenfeleit és biztonságban tudhassa népét.",
+  "backdropPath": "/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
+  "posterPath": "/6CIAH9jlbuOz05M7OEn0MlnvMxF.jpg",
+  "releaseDate": "2018-02-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9f164cbc-c6e0-4cda-b945-b88b2b276826",
+      "title": "Fekete Párduc",
+      "subtitle": null,
+      "timestampString": "00:55:20",
+      "timestampInSeconds": 3320,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #138",
+        "youtubeId": "nNL55zk0j6I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nNL55zk0j6I/hqdefault.jpg",
+        "durationInMinutes": 255,
+        "releaseDate": 1519187400000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

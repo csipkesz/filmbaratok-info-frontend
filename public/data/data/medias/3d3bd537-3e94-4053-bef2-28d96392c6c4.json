@@ -1,0 +1,41 @@
+{
+  "id": "3d3bd537-3e94-4053-bef2-28d96392c6c4",
+  "title": "Mortdecai",
+  "originalTitle": "Mortdecai",
+  "overview": "Ő a született gentleman. Elegáns, jó modorú, és mindig megőrzi a hidegvérét. Charles Mortdecai (Johnny Depp), a nagyvilági műkereskedő vad orosz banditákkal, az angol titkosszolgálat embereivel, megdöbbentően hosszú lábú feleségével és néhány nemzetközi terroristával a nyomában is mindig az marad, aki volt.  Ezúttal azonban a szokásosnál is nagyobb szüksége van különleges képességeire. A tudomására jut, hogy egy lopott festmény hátoldalára jegyezték fel annak idején a titkos kódot, melynek segítségével hozzá lehet jutni a nácik elrabolt kincseihez.  Elképesztő kalandokba keveredik - de ő természetesen arcrezzenés nélkül veti bele magát a legnagyobb őrületbe is.",
+  "backdropPath": "/6Sg4UUs0OksCbR0TZxUtQWPOMDV.jpg",
+  "posterPath": "/unmJvLbbEh6UQu1r0gI2MifxAs2.jpg",
+  "releaseDate": "2015-01-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5c7d52d6-6ee4-422c-8e5a-ce2f8f55f7d1",
+      "title": "Mortdecai",
+      "subtitle": null,
+      "timestampString": "01:02:05",
+      "timestampInSeconds": 3725,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #70",
+        "youtubeId": "_vL1V5oablM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/_vL1V5oablM/hqdefault.jpg",
+        "durationInMinutes": 182,
+        "releaseDate": 1427860093000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

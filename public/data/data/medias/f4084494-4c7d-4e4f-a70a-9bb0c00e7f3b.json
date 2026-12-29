@@ -1,0 +1,45 @@
+{
+  "id": "f4084494-4c7d-4e4f-a70a-9bb0c00e7f3b",
+  "title": "Transformers: A fenevadak kora",
+  "originalTitle": "Transformers: Rise of the Beasts",
+  "overview": "Amikor egy új fenyegetés jelenik meg, amely képes elpusztítani az egész bolygót, Optimus Prime szövetségre lép a Maximálok néven ismert erős frakcióval. Mivel az emberiség sorsa a tét, Noah és Elena minden tőlük telhetőt megtesz a Föld megmentéséért vívott csatában.",
+  "backdropPath": "/2vFuG6bWGyQUzYS9d69E5l85nIz.jpg",
+  "posterPath": "/d6szddOi2ZlMtB1gvJzFDJgbtBo.jpg",
+  "releaseDate": "2023-06-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "53cd7692-ded7-448d-b8ae-add8899f7c14",
+      "title": "Transformers: A fenevadak kora",
+      "subtitle": null,
+      "timestampString": "02:12:44",
+      "timestampInSeconds": 7964,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #256",
+        "youtubeId": "yK5fnD61khw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/yK5fnD61khw/hqdefault.jpg",
+        "durationInMinutes": 224,
+        "releaseDate": 1686942465000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

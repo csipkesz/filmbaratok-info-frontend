@@ -1,0 +1,49 @@
+{
+  "id": "cc3db43b-cb0e-404c-89b2-a0b35036a63d",
+  "title": "Air",
+  "originalTitle": "AIR",
+  "overview": "",
+  "backdropPath": "/h0mbpTHdWTvNg4fzbjoqWI3jtjM.jpg",
+  "posterPath": "/81SiGiStLBE0iDByKxTgKAy5iwd.jpg",
+  "releaseDate": "2005-01-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9684ee47-073d-482c-8dd1-5cb71ede4c56",
+      "title": "Air",
+      "subtitle": null,
+      "timestampString": "03:22:09",
+      "timestampInSeconds": 12129,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #253",
+        "youtubeId": "qh8K0plyKrk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/qh8K0plyKrk/hqdefault.jpg",
+        "durationInMinutes": 284,
+        "releaseDate": 1682442009000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "db49070d-9d85-4b4a-b4ce-ba60d5d7ca3a",
+            "name": "ChatGPT"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

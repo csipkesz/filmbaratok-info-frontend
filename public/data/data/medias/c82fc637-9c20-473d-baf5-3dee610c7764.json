@@ -1,0 +1,45 @@
+{
+  "id": "c82fc637-9c20-473d-baf5-3dee610c7764",
+  "title": "Nincs baj, drágám",
+  "originalTitle": "Don't Worry Darling",
+  "overview": "Minden tökéletes. Alice és Jack szeretik egymást, boldogok, és a férfi munkahelye által fenntartott kisvárosban, Victoryban, egy szép házban élnek. Körülöttük mindenki szép, boldog, és ugyanannál a titokzatos cégnél dolgozik. De mit csinálnak, amikor nincsenek otthon? Mivel foglalkozik ez a bőkezű vállalat? Alice először unalmában kezd kérdezősködni, azután egyre több furcsa részletre akad, és a cég képviselőinek nagyon nem tetszik a kíváncsisága. Számukra, úgy látszik csak az a lényeg, hogy senki ne tudja meg, min dolgoznak – és bármire hajlandóak, hogy megőrizzék a titkaikat.",
+  "backdropPath": "/tfCNMP37jRX3TOetuce7FLkxNKa.jpg",
+  "posterPath": "/4YIrb99N83djhOREBKcJOajkELY.jpg",
+  "releaseDate": "2022-09-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d301ddb8-13b5-4d18-ad04-4dad21a460de",
+      "title": "Nincs baj, drágám [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "02:17:30",
+      "timestampInSeconds": 8250,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #241",
+        "youtubeId": "wkIRMrjPzTE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wkIRMrjPzTE/hqdefault.jpg",
+        "durationInMinutes": 228,
+        "releaseDate": 1665676839000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

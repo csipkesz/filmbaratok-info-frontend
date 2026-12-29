@@ -1,0 +1,45 @@
+{
+  "id": "e281aa4e-5610-4dd1-a402-a9f5facd8b76",
+  "title": "Gemini Man",
+  "originalTitle": "Gemini Man",
+  "overview": "Az idősödő bérgyilkos, Henry Brogen megpróbál szakítani a hivatásával és \"nyugdíjba\" vonulni. Hamarosan azonban már az élete lesz a tét, ellenfele pedig egy 25 éves ifjonc bérgyilkos, aki sokban hasonlít az ő 25 éves önmagára, amikor még a képességei csúcsán volt.",
+  "backdropPath": "/hmv300bqfZmxvdXCtCsruDH0ycT.jpg",
+  "posterPath": "/oEK55vHGBRHCw0thT0djxGdCbee.jpg",
+  "releaseDate": "2019-10-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "315c0d0b-36aa-42e9-a10a-cacf327e8a02",
+      "title": "Gemini Man",
+      "subtitle": null,
+      "timestampString": "01:16:50",
+      "timestampInSeconds": 4610,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #177",
+        "youtubeId": "SiiouPY48NM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SiiouPY48NM/hqdefault.jpg",
+        "durationInMinutes": 237,
+        "releaseDate": 1571926127000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

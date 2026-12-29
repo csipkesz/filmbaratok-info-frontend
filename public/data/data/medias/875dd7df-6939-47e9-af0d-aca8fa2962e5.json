@@ -1,0 +1,45 @@
+{
+  "id": "875dd7df-6939-47e9-af0d-aca8fa2962e5",
+  "title": "Dark City",
+  "originalTitle": "Dark City",
+  "overview": "John Murdoch egyedül ébred egy furcsa hotelszobában. Kiderül, hogy ő az első számú gyanúsítottja egy brutális sorozatgyilkosságnak, azonban ő semmire sem emlékszik, azt sem tudja, hogy ki is ő valójában. Kétségbeesetten próbálja megtalálni elvesztett személyiségét, miközben egyre közelebb kerül a városban tanyázó tar koponyájú különösen viselkedő idegenekhez. Az árnyékszerű figurák képesek megállítani az időt és birtokba venni a fizikai valóságot. Fajuk fennmaradása érdekében éjjelente elrabolják a \"felső\" világ polgárait, kiszívják az emlékeiket és érzéseiket.",
+  "backdropPath": "/sWi4SSeVPii4NU365Df9vzX1yOX.jpg",
+  "posterPath": "/8hCO0eMJv0r9qCxdAdiG6YsE7hm.jpg",
+  "releaseDate": "1998-02-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "251e7479-6ea4-4fa0-8c82-457104ce3365",
+      "title": "Dark City",
+      "subtitle": null,
+      "timestampString": "03:15:53",
+      "timestampInSeconds": 11753,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #172",
+        "youtubeId": "ahOskajDN8o",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ahOskajDN8o/hqdefault.jpg",
+        "durationInMinutes": 250,
+        "releaseDate": 1564145413000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

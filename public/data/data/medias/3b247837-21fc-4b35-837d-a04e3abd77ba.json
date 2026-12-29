@@ -1,0 +1,45 @@
+{
+  "id": "3b247837-21fc-4b35-837d-a04e3abd77ba",
+  "title": "Swiss Army Man / Az ember, aki mindent tudott",
+  "originalTitle": "Swiss Army Man",
+  "overview": "Egy reményét vesztett ember, aki a vadonban rekedt, összebarátkozik egy holtesttel és egy szürreális utazásra indulnak, melynek célja a hazautás.",
+  "backdropPath": "/xo6Sedrdj4DVnh4ZEzDM4D0QQYU.jpg",
+  "posterPath": "/xE2QfqvAGI8n8ckIiy9FzS9XF94.jpg",
+  "releaseDate": "2016-06-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8bcd0285-4091-459f-aa37-77587684c91d",
+      "title": "Swiss Army Man / Az ember, aki mindent tudott",
+      "subtitle": null,
+      "timestampString": "02:20:43",
+      "timestampInSeconds": 8443,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #223",
+        "youtubeId": "uKeMDPapOJE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uKeMDPapOJE/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1639837304000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

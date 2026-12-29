@@ -1,0 +1,45 @@
+{
+  "id": "f11a5f15-3501-44c1-bf10-09f28ee45167",
+  "title": "Nincs kiút",
+  "originalTitle": "Cash Out",
+  "overview": "A visszavonult hivatásos tolvaj, Mason Goddard, egy nagy munkára vissza kell térni a lazításból testvérével. A bankrablásba természetesen gond csúszik, így mindenféle rendőri szervvel körülvéve találják magukat egy túsz helyzetben. A feszültség tovább fokozódik, mivel Masonnak a volt szeretőjével Amelia Decker-el, a hatóság vezető tárgyalópartnerével kell egyezkednie.",
+  "backdropPath": "/6VoxDupaW2VXfLtJyeOoGCgXSjD.jpg",
+  "posterPath": "/7tdrL3UYjXa3LwtKZUkNXjvzbQZ.jpg",
+  "releaseDate": "2024-04-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "78be1113-82bd-49a0-9d02-d107faf453b2",
+      "title": "Nincs kiút [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "02:54:50",
+      "timestampInSeconds": 10490,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #268",
+        "youtubeId": "9TmBeKJi0og",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9TmBeKJi0og/hqdefault.jpg",
+        "durationInMinutes": 211,
+        "releaseDate": 1702918793000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

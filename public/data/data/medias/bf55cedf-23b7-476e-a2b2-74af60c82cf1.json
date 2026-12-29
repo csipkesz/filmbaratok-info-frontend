@@ -1,0 +1,71 @@
+{
+  "id": "bf55cedf-23b7-476e-a2b2-74af60c82cf1",
+  "title": "Így neveld a sárkányodat 2",
+  "originalTitle": "How to Train Your Dragon 2",
+  "overview": "",
+  "backdropPath": "/lldw2h0FgIj7Ad96JKJ25s5pFoO.jpg",
+  "posterPath": "/nFGCyP8lx42IrY8h91PvBG96fdI.jpg",
+  "releaseDate": "2027-05-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "33787684-3ed2-403e-be76-32daffc3028b",
+      "title": "Így neveld a sárkányodat 1 & 2",
+      "subtitle": null,
+      "timestampString": "01:20:26",
+      "timestampInSeconds": 4826,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #71",
+        "youtubeId": "K9mj59Uot1I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/K9mj59Uot1I/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1428520974000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6486836f-9a00-4999-8b72-03d9d488ea28",
+      "title": "Így neveld a sárkányodat 2",
+      "subtitle": null,
+      "timestampString": "01:13:50",
+      "timestampInSeconds": 4430,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #53",
+        "youtubeId": "m4ZV-tpyiqU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/m4ZV-tpyiqU/hqdefault.jpg",
+        "durationInMinutes": 174,
+        "releaseDate": 1404572612000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

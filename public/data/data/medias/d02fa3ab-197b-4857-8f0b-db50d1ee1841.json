@@ -1,0 +1,45 @@
+{
+  "id": "d02fa3ab-197b-4857-8f0b-db50d1ee1841",
+  "title": "The Clovehitch Killer",
+  "originalTitle": "The Clovehitch Killer",
+  "overview": "Egy békés és szentéletű amerikai kisváros kertvárosát megrázza egy kegyetlen gyilkosságsorozat.",
+  "backdropPath": "/vSPUZQr6bsvFOJPsd6NPxGkDd2v.jpg",
+  "posterPath": "/xbXmgg3tR7vv6GDWv7EjFpEoly9.jpg",
+  "releaseDate": "2018-11-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7361f504-ff92-487e-a161-7916e5068b07",
+      "title": "The Clovehitch Killer",
+      "subtitle": null,
+      "timestampString": "04:02:10",
+      "timestampInSeconds": 14530,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #316",
+        "youtubeId": "tj6Fv2PRYFw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tj6Fv2PRYFw/hqdefault.jpg",
+        "durationInMinutes": 318,
+        "releaseDate": 1765639323000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

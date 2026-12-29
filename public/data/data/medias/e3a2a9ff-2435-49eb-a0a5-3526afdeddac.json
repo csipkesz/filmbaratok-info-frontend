@@ -1,0 +1,53 @@
+{
+  "id": "e3a2a9ff-2435-49eb-a0a5-3526afdeddac",
+  "title": "Családi bunyó",
+  "originalTitle": "Fighting with My Family",
+  "overview": "Ricky, felesége, Julia, lányuk, Paige és fiuk, Zak, akik együtt lépnek ringbe kisebb pankrációs rendezvényeken. Mikor Paige és Zak lehetőséget kapnak, hogy felvételt nyerjenek a WWE-be, vagyis az első számú pankrációs szórakoztatócég kötelékeibe, kapva kapnak az alkalmon, hogy legvadabb álmaikat valóra váltsák. A testvérek azonban csakhamar szembesülnek vele: ha szupersztári babérokra törnek, tehetségük mellett kapcsolatuknak is komoly próbát kell kiállnia.",
+  "backdropPath": "/mYKP6qcDUimVMAHQWLOuDHjO19S.jpg",
+  "posterPath": "/bx9ECEzGOPIk0sVslNrxnvQpYR2.jpg",
+  "releaseDate": "2019-02-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4c8d2f1a-2258-44b5-8985-8b65026c6cb0",
+      "title": "Családi bunyó",
+      "subtitle": null,
+      "timestampString": "01:29:36",
+      "timestampInSeconds": 5376,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #165",
+        "youtubeId": "RSBwJungF40",
+        "thumbnailUrl": "https://i.ytimg.com/vi/RSBwJungF40/hqdefault.jpg",
+        "durationInMinutes": 274,
+        "releaseDate": 1554109205000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "2a76611d-fc7e-4e5b-a680-5c7312c081ad",
+            "name": "Károly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

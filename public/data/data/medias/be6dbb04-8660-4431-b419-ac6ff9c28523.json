@@ -1,0 +1,45 @@
+{
+  "id": "be6dbb04-8660-4431-b419-ac6ff9c28523",
+  "title": "Furiosa: Történet a Mad Maxből",
+  "originalTitle": "Furiosa: A Mad Max Saga",
+  "overview": "Ki tudja, már, miért lett vége a világnak? Miért lett belőle végtelen, gonosz homoksivatag? Csak annyi biztos, hogy a világ elpusztult és egy fiatal lányt, Furiosát elrabolják a Zöld Helyről, a Sok Anyától és egy motoros horda meg a vezérük, Dementus viszi magával. Végigporzanak a sivatagon és a Várat veszik célba, ahol meg a motoros hadúr meg akar küzdeni Halhatlan Joe-val és a féléltű hadfiúkból álló seregével. Furiosa viszont életben akar maradni. És haza akar jutni. Bármi áron.",
+  "backdropPath": "/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg",
+  "posterPath": "/kLRK25kSphppMGB2ag00NAl1j54.jpg",
+  "releaseDate": "2024-05-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0aa680b0-dc70-4e95-a9a2-03780e46561b",
+      "title": "Furiosa: Történet a Mad Maxből",
+      "subtitle": null,
+      "timestampString": "01:26:30",
+      "timestampInSeconds": 5190,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #279",
+        "youtubeId": "xiW0oPdZsx4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/xiW0oPdZsx4/hqdefault.jpg",
+        "durationInMinutes": 209,
+        "releaseDate": 1717092028000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

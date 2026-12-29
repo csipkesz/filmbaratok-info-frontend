@@ -1,0 +1,45 @@
+{
+  "id": "5b26825d-bdb3-4330-8a15-0b57719ad75a",
+  "title": "Bálnahullás",
+  "originalTitle": "Whalefall",
+  "overview": "Jay Gardiner búvárkodni indul Kalifornia középső partvidékénél, hogy megkeresse nemrég odaveszett apja maradványait, ám egy tekintélyes méretű nagy ámbráscet lenyeli őt. Jay egy órára elegendő oxigénnel az állat gyomrában szép lassan rájön, hogy apja kemény leckéi jelenthetik menekülése kulcsát.",
+  "backdropPath": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+  "posterPath": "/riCa3vEi5q1Qf34nAAOk1CyTkhv.jpg",
+  "releaseDate": "2026-10-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3f7b378a-710c-461e-872e-6f41df8bad39",
+      "title": "Bálnahullás",
+      "subtitle": null,
+      "timestampString": "01:24:22",
+      "timestampInSeconds": 5062,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #337",
+        "youtubeId": "gCt1l_PsgQk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gCt1l_PsgQk/hqdefault.jpg",
+        "durationInMinutes": 250,
+        "releaseDate": 1793462407000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "1e49c9d6-9392-4bd7-ac57-4eb03cb6ccd0",
+  "title": "Amszterdam",
+  "originalTitle": "Amsterdam",
+  "overview": "Az 1930-as években három barát – egy orvos, egy nővér és egy ügyvéd – gyilkosság szemtanúja lesz, maguk is gyanúsítottakká válnak, és feltárják Észak-Amerika történelmének egyik legfelháborítóbb összeesküvését.",
+  "backdropPath": "/qyI3NAVrzq0THorufGdY91CK0Ea.jpg",
+  "posterPath": "/gP8mSvgGyXTigbnbAH3xZX5aKDb.jpg",
+  "releaseDate": "2022-09-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7d93d39d-c385-4752-bc7e-9e5c5c96c4aa",
+      "title": "Amszterdam",
+      "subtitle": null,
+      "timestampString": "01:33:40",
+      "timestampInSeconds": 5620,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #243",
+        "youtubeId": "gCWkf0UnSwY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gCWkf0UnSwY/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1668706204000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

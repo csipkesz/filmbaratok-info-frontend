@@ -1,0 +1,45 @@
+{
+  "id": "e823d957-7cbb-4ac6-9a29-10411c7c31be",
+  "title": "Csibefutam",
+  "originalTitle": "Chicken Run",
+  "overview": "A zord szögesdrótok mögött csaholó vérebek, nyomukban a gyanakvó gazda. Nincs menekvés. Vagy mégis? A baromfiudvar tollas foglyai nem adják fel. A talpraesett Rozsda vezetésével újabb és újabb szökési tervet kovácsolnak. De a kísérletek sorra kudarcba fulladnak, mígnem egy nap eljön a szabadság hírnöke! Egy amerikai kakas süvít át a kerítés fölött, és nyekken nagyot az etetővályúban. A felbolydult tyúkok a megmentőjüket látják az égből pottyant jövevényben, és arra kérik, tanítsa meg őket repülni.  Magyar korhatár: 12+.\r Közép-európai Netflix korhatár: 11 évtől.",
+  "backdropPath": "/3eYkMSjWbvTaZso7ow5ub9ikNNq.jpg",
+  "posterPath": "/u19pRkgBvVk8Kxd11mtqEx8cWWU.jpg",
+  "releaseDate": "2000-06-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "02fc26a7-7d48-448b-9f20-3e0d71795a34",
+      "title": "Csibefutam",
+      "subtitle": null,
+      "timestampString": "01:26:30",
+      "timestampInSeconds": 5190,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #32",
+        "youtubeId": "6P4PZX3FJGA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/6P4PZX3FJGA/hqdefault.jpg",
+        "durationInMinutes": 125,
+        "releaseDate": 1373643280000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "61bbeae2-b864-4e0c-927b-71087746b05e",
+            "name": "DreamerInstinct"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

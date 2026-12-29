@@ -1,0 +1,75 @@
+{
+  "id": "32824d43-c559-4f4d-9623-02d8751014f5",
+  "title": "Ted Lasso",
+  "originalTitle": "Ted Lasso",
+  "overview": "Ted Lasso egy idealista és fogalmatlan amerikai fociedző,aki leszerződik egy angol focicsapat mellé - annak ellenére, hogy nincs semmilyen európai focis tapasztalata...",
+  "backdropPath": "/nE94ejEbzNCU48bW1oju0dqBONz.jpg",
+  "posterPath": "/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
+  "releaseDate": "2020-08-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "85355703-9cd0-4acf-8047-2f71320bbd27",
+      "title": "Ted Lasso (3. évad)",
+      "subtitle": "3. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Ted Lasso (3. évad)",
+        "youtubeId": "fCiI89D5X78",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fCiI89D5X78/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1685822407000,
+        "participants": []
+      }
+    },
+    {
+      "id": "91748eda-692e-4a50-85d4-d2a4af96146f",
+      "title": "Ted Lasso (4. évad)",
+      "subtitle": "4. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz - Ted Lasso (4. évad)",
+        "youtubeId": "637ZQjefXFA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/637ZQjefXFA/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1793040415000,
+        "participants": []
+      }
+    },
+    {
+      "id": "dcf75eb9-86cd-472c-a095-4ca5920dcebe",
+      "title": "Ted Lasso 2. évad",
+      "subtitle": "2. évad",
+      "timestampString": "01:49:09",
+      "timestampInSeconds": 6549,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Sorozatok (Sólyomszem, Witcher, Squid Game, Ted Lasso)",
+        "youtubeId": "LphtMncKXkI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LphtMncKXkI/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1646982902000,
+        "participants": [
+          {
+            "id": "2b1932a2-000d-4777-81d3-0cc46f5a76ac",
+            "name": "Shirin"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

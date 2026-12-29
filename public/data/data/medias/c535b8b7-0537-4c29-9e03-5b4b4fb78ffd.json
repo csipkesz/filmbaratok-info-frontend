@@ -1,0 +1,45 @@
+{
+  "id": "c535b8b7-0537-4c29-9e03-5b4b4fb78ffd",
+  "title": "Pamela közelről",
+  "originalTitle": "Pamela, a love story",
+  "overview": "Pamela Anderson maga osztja meg velünk hírnevének, rázós kapcsolatainak és híres szexvideós botrányának történetét naplók és személyes felvételek felelevenítésével.",
+  "backdropPath": "/aJvgoRMrYFTMu7MrcfxYVPMRuU5.jpg",
+  "posterPath": "/dDeZstMRGLEtAVp3gW0M4B2Yh5j.jpg",
+  "releaseDate": "2023-01-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a4f08b53-97fd-47e9-933b-70e74029630d",
+      "title": "Pamela közelről",
+      "subtitle": null,
+      "timestampString": "03:02:38",
+      "timestampInSeconds": 10958,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #255",
+        "youtubeId": "z9qYgREOM9c",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z9qYgREOM9c/hqdefault.jpg",
+        "durationInMinutes": 258,
+        "releaseDate": 1685482206000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

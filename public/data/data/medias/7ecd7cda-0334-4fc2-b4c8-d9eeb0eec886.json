@@ -1,0 +1,45 @@
+{
+  "id": "7ecd7cda-0334-4fc2-b4c8-d9eeb0eec886",
+  "title": "Shaun, a bárány és a Moszatvég szörnye",
+  "originalTitle": "Shaun the Sheep: The Beast of Mossy Bottom",
+  "overview": "A Moszatvég Farm lakói izgatottan készülnek Halloweenre, egészen addig, amíg a kétbalkezes gazda tönkre nem teszi a nyáj kedvenc tökét! Amikor Shaun őrült tudósként próbálja helyrehozni a hibát, az események gyorsan kicsúsznak az irányítás alól. A gazda eltűnik, a Mossingham környéki erdőkben pedig egy vad bestia garázdálkodik – minden adott egy rémisztően szórakoztató családi kalandhoz. (Csillag Lajos)",
+  "backdropPath": "/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
+  "posterPath": "/cSgNk5fnOhBOpno94RR1EYoajBP.jpg",
+  "releaseDate": "2026-09-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b0fa8fbd-6471-4d79-8c3c-9c18b0d8f00e",
+      "title": "Shaun, a bárány és a Moszatvég szörnye",
+      "subtitle": null,
+      "timestampString": "01:09:30",
+      "timestampInSeconds": 4170,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #336",
+        "youtubeId": "zpHRhNv6BOA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/zpHRhNv6BOA/hqdefault.jpg",
+        "durationInMinutes": 257,
+        "releaseDate": 1792083609000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

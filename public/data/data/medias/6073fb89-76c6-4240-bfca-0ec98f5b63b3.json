@@ -1,0 +1,41 @@
+{
+  "id": "6073fb89-76c6-4240-bfca-0ec98f5b63b3",
+  "title": "Kész katasztrófa",
+  "originalTitle": "Trainwreck",
+  "overview": "Amy egy modern kori csaj életét éli, egyedül él, azt csinál amit akar és mindennap más és más pasival jön össze. A munkájának köszönhetően azonban összetalálkozik Aaronnal, akivel kicsit másképp alakulnak a dolgok és ezt nem tudja kezelni magában.",
+  "backdropPath": "/9O6pLFE630h7IxslegYR9CV64aE.jpg",
+  "posterPath": "/c7dhDaK3QXrPXFNb19gNq5D0fZD.jpg",
+  "releaseDate": "2015-07-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e14e3940-45db-4f57-bf7f-76eafc8c7d3f",
+      "title": "Kész katasztrófa",
+      "subtitle": null,
+      "timestampString": "00:53:30",
+      "timestampInSeconds": 3210,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #81",
+        "youtubeId": "jxVu-FT-Qv8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/jxVu-FT-Qv8/hqdefault.jpg",
+        "durationInMinutes": 158,
+        "releaseDate": 1442306890000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

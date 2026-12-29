@@ -1,0 +1,45 @@
+{
+  "id": "3e37f182-5afc-475e-b751-ab63b9d29e11",
+  "title": "Tick, Tick... Boom!",
+  "originalTitle": "tick, tick... BOOM!",
+  "overview": "30. születésnapja előtt egy ígéretes musicalszerző próbál megbirkózni a szerelemmel, a barátsággal és azzal a nyomással, hogy nagyot alkosson, mielőtt kifut az időből.",
+  "backdropPath": "/rKe3MR2u4ZZ0y9uKivzKJRrqBCe.jpg",
+  "posterPath": "/DPmfcuR8fh8ROYXgdjrAjSGA0o.jpg",
+  "releaseDate": "2021-11-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d666e5dd-3476-41c2-a675-b739f0024b02",
+      "title": "Tick, Tick... Boom!",
+      "subtitle": null,
+      "timestampString": "02:13:15",
+      "timestampInSeconds": 7995,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #229",
+        "youtubeId": "yp41gn4f4Wo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/yp41gn4f4Wo/hqdefault.jpg",
+        "durationInMinutes": 273,
+        "releaseDate": 1648126053000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

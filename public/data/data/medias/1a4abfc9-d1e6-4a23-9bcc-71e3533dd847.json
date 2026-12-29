@@ -1,0 +1,45 @@
+{
+  "id": "1a4abfc9-d1e6-4a23-9bcc-71e3533dd847",
+  "title": "Az első ember",
+  "originalTitle": "First Man",
+  "overview": "A történet középpontjában a NASA missziója áll, hogy embert küldjenek a holdra. A zsigeri, szubjektív krónika Neil Armstrong 1961 és 1969 közti időszakára koncentrál, és James R. Hansen könyve alapján készült. A film feltárja, milyen áldozatokat követelt Armstrongtól és a nemzettől a történelem egyik legveszélyesebb küldetése.",
+  "backdropPath": "/jrudoaXcoLyHRPdolyOGemXgPEs.jpg",
+  "posterPath": "/E4WRczOAG90WBYuXyKZK8G6GWw.jpg",
+  "releaseDate": "2018-10-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c67e38bc-28c0-4782-8433-62e2ef78f1dc",
+      "title": "Az első ember",
+      "subtitle": null,
+      "timestampString": "01:06:55",
+      "timestampInSeconds": 4015,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #154",
+        "youtubeId": "8kJ3-leKXJo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/8kJ3-leKXJo/hqdefault.jpg",
+        "durationInMinutes": 220,
+        "releaseDate": 1541001500000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

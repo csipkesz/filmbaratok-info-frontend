@@ -1,0 +1,45 @@
+{
+  "id": "dc8b4cae-0eeb-494c-89eb-675130254e70",
+  "title": "Agyagpofa",
+  "originalTitle": "Clayface",
+  "overview": "A megtévesztés és illúzió árnyékos világában egy hírhedt alakváltó bukkan fel mint félelmetes ellenfél, Clayface. Ez a játékfilm Batman kaméleon ellenségének összetett pszichéjébe hatol be és egy lebilincselő történetet sző az identitásról, a hatalomról és az átalakulásról.",
+  "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+  "posterPath": "/ojVxjeeZwug4LTnKS5MsUlFMwhl.jpg",
+  "releaseDate": "2026-10-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5c251f78-85a8-472f-8ea2-78ee9746821c",
+      "title": "Agyagpofa",
+      "subtitle": null,
+      "timestampString": "02:47:14",
+      "timestampInSeconds": 10034,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #337",
+        "youtubeId": "gCt1l_PsgQk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gCt1l_PsgQk/hqdefault.jpg",
+        "durationInMinutes": 250,
+        "releaseDate": 1793462407000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

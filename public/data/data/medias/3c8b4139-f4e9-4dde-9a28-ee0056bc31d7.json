@@ -1,0 +1,45 @@
+{
+  "id": "3c8b4139-f4e9-4dde-9a28-ee0056bc31d7",
+  "title": "...és megint dühbe jövünk",
+  "originalTitle": "Pari e dispari",
+  "overview": "Egy Parapolis nevű hírhedt görög tartja a markában Miamiban a kaszinókat és a fogadóirodákat. O'Connor admirális megelégeli a dolgot és hadat üzen az alvilágnak. Johnny Firpo hadnagyot bízza meg az akció lebonyolításával. Féltestvére, Charlie régen szerencsejátékosként kereste a kenyerét, most betanítja a kártyatrükkökre testvérét is, így a két fivér együtt indul harcba a maffia ellen a kaszinóban.",
+  "backdropPath": "/2OPIWYGSRUPc0UPiA0Xn4gG7CBe.jpg",
+  "posterPath": "/hysQZOF5YoUy1emAFTqjDYmw6R9.jpg",
+  "releaseDate": "1978-10-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ca709ec9-fade-4d52-b54e-73f30f211fbc",
+      "title": "...és megint dühbe jövünk",
+      "subtitle": null,
+      "timestampString": "03:10:08",
+      "timestampInSeconds": 11408,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #105",
+        "youtubeId": "73Hk03Cs0mQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/73Hk03Cs0mQ/hqdefault.jpg",
+        "durationInMinutes": 214,
+        "releaseDate": 1471773217000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

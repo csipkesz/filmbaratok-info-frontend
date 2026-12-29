@@ -1,0 +1,45 @@
+{
+  "id": "4b686c70-453f-40cf-8593-286ed205028c",
+  "title": "A visszatérő",
+  "originalTitle": "The Revenant",
+  "overview": "Hugh Glass 1822-ben nyugat felé veszi az irányt, hogy Andrew Henry kapitány szolgálatában szőrmét gyűjtsön. A férfit egy napon megtámadja egy medve, és bár Hugh csodával határos módon túléli az esetet, nagyon súlyos sérüléseket szenved. A terepviszonyok lehetetlenné teszik, hogy elszállítsák, két mecénás pedig sorsára hagyja őt a vadonban. A védtelen férfi azonban mégis felépül, melyet követően bosszút esküszik, és elindul, hogy megtorolja sérelmeit azokon, akik megtagadták tőle a segítséget.",
+  "backdropPath": "/hEQYZq2CDB2LSJVxxlazdBOKeyW.jpg",
+  "posterPath": "/9cchyMGPzX0XIx6hI6snLM2takb.jpg",
+  "releaseDate": "2015-12-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "40c72c68-b96e-4eac-a21d-e893e7d2417d",
+      "title": "A visszatérő",
+      "subtitle": null,
+      "timestampString": "01:04:35",
+      "timestampInSeconds": 3875,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #91",
+        "youtubeId": "G-6KMqIQhQQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/G-6KMqIQhQQ/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1454001243000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

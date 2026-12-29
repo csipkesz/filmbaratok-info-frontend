@@ -1,0 +1,45 @@
+{
+  "id": "8969b808-4796-47e4-9325-891cd032541d",
+  "title": "Citizenfour",
+  "originalTitle": "Citizenfour",
+  "overview": "2013 januárjában az ismert dokumentumfilmes, Laura Poitras már két éve dolgozott egy megfigyelésről szóló filmen, amikor kódolt e-mail üzeneteket kapott a Citizenfour álnév alatt író Edward Snowdentől. Amikor Snowden felfedte, hogy valójában magas rangú adatelemző, aki hajlandó kiteregetni az amerikai Nemzetbiztonsági Hivatal (NSA) nagyszabású lehallgatási tevékenységét, Pointrasnak sikerült meggyőznie arról, hogy dokumentumfilmet készíthessen róla. A Citizenfourban elkísérhetjük Pointrast és Glenn Greenwald újságírót Hong Kong-ba, és végigkövethetjük, ahogyan Snowden átadja nekik a magánszféra válogatás nélküli, illegális megsértését bizonyító titkosított anyagokat. Pointras filmje zsigerileg érezteti velünk az ellenőrizetlen kormányzati megfigyelés veszélyeit - megtekintése után másképp nézünk majd a telefonunkra, a leveleinkre, a bankkártyánkra, a böngészőnkre és a közösségi profilunkra is.",
+  "backdropPath": "/godZeVdLEH6YFOBPajdLkAvhy5l.jpg",
+  "posterPath": "/nOVhX69EAxtSKEEnr5UcSd5UVci.jpg",
+  "releaseDate": "2014-10-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "eb51d685-3905-4d89-86fa-ec1331930987",
+      "title": "Citizenfour",
+      "subtitle": null,
+      "timestampString": "03:07:12",
+      "timestampInSeconds": 11232,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #67",
+        "youtubeId": "FATQkJjmAQg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/FATQkJjmAQg/hqdefault.jpg",
+        "durationInMinutes": 206,
+        "releaseDate": 1424108444000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

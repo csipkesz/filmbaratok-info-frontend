@@ -1,0 +1,45 @@
+{
+  "id": "05e681c8-a003-43af-aa2f-29a2f31fe233",
+  "title": "Tár",
+  "originalTitle": "TÁR",
+  "overview": "A klasszikus zene nemzetközi világában játszódó film középpontjában Tár Lídia áll, akit széles körben az egyik legnagyobb élő zeneszerző-karmesternek tartanak, és aki egy nagy német zenekar első női vezető karmestere.",
+  "backdropPath": "/84XcRwKHAw4VXdKOYTSW5ARxFEt.jpg",
+  "posterPath": "/dRVAlaU0vbG6hMf2K45NSiIyoUe.jpg",
+  "releaseDate": "2022-10-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c21b5a96-dac9-4847-a662-a88f46d0a5e1",
+      "title": "Tár",
+      "subtitle": null,
+      "timestampString": "00:46:50",
+      "timestampInSeconds": 2810,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #251",
+        "youtubeId": "sMMPgkRN14I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/sMMPgkRN14I/hqdefault.jpg",
+        "durationInMinutes": 273,
+        "releaseDate": 1678475107000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

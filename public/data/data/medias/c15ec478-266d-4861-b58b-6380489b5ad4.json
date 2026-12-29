@@ -1,0 +1,45 @@
+{
+  "id": "c15ec478-266d-4861-b58b-6380489b5ad4",
+  "title": "Nap, széna és pár pofon",
+  "originalTitle": "Slunce, seno a pár facek",
+  "overview": "Az idilli cseh falucskában régi ismerőseink folytatják megszokott életüket: a nagymama óbégat az udvarra kitett ágyban, termetes lánya unja a férjét és pöröl a családjával, a falu két bombázója pedig veszekszik a közös pasin.",
+  "backdropPath": "/sCcWBZI794SiWjrnS3VWLmW11Kj.jpg",
+  "posterPath": "/bezEbgDs7t8vYReb8UWPYA6XsQl.jpg",
+  "releaseDate": "1989-07-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c79b0829-afbd-4560-af79-3d1f0fd8ffff",
+      "title": "Nap, széna és pár pofon",
+      "subtitle": null,
+      "timestampString": "03:11:55",
+      "timestampInSeconds": 11515,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #331",
+        "youtubeId": "cygAIMZOaYA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/cygAIMZOaYA/hqdefault.jpg",
+        "durationInMinutes": 229,
+        "releaseDate": 1785534622000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

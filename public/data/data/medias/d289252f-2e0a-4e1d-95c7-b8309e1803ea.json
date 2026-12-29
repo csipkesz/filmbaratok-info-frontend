@@ -1,0 +1,41 @@
+{
+  "id": "d289252f-2e0a-4e1d-95c7-b8309e1803ea",
+  "title": "A tökéletlen trükk",
+  "originalTitle": "The Great Buck Howard",
+  "overview": "A hétköznapi név a világ legnagyobb mágusát takarja. Legalábbis ezt tartja magáról Buck Howard. Való igaz, régebben jobban ment az üzlet, ám manapság legfeljebb néhány nyugdíjast hoz lázba. Buck persze a nagy visszatérésről, országos turnéról álmodik. A terve is megvan, mellyel újra ámulatba ejtheti a világot. Felfogadja asszisztensnek Troy Gable-t, aki otthagyta a jogi tanulmányait, hogy a szórakoztató üzletben dolgozhasson. Nem elég, hogy Troy nyakába veszi a különc mágus dolgainak szervezését, az apja ellenérzését is le kell győznie, csakúgy, mint a ravasz publicista ármánykodását.",
+  "backdropPath": "/bzjGojNGoLuGvbaeEbjI8BFhJ1f.jpg",
+  "posterPath": "/luXxZO9eqyCnJdLwn4BNvc8KJzy.jpg",
+  "releaseDate": "2008-01-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4b1458fe-6051-40d6-8a0c-3106a9c91dfc",
+      "title": "A tökéletlen trükk",
+      "subtitle": null,
+      "timestampString": "02:21:25",
+      "timestampInSeconds": 8485,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #242",
+        "youtubeId": "aT0O2kW4N38",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aT0O2kW4N38/hqdefault.jpg",
+        "durationInMinutes": 223,
+        "releaseDate": 1667206800000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

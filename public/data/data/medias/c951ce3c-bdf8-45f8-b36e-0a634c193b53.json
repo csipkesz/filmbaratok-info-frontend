@@ -1,0 +1,49 @@
+{
+  "id": "c951ce3c-bdf8-45f8-b36e-0a634c193b53",
+  "title": "Trollok",
+  "originalTitle": "Trolls",
+  "overview": "Nagy szemű, borzas hajú, színes kis figurák ők, akik saját világukban élnek. Ám két troll kénytelen vándorútra indulni: olyan tájakra jutnak el, és olyan kalandokba keverednek, amikről troll korábban nem is álmodott - és amitől biztosan az égnek áll a haja.",
+  "backdropPath": "/gXyYOWAkk4FdQU3adK8WFj8nN9J.jpg",
+  "posterPath": "/xvFHEk0hxRAaxnnAaPyyHtmj0yY.jpg",
+  "releaseDate": "2016-10-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a30df11d-9956-4835-999f-9ead29f64e40",
+      "title": "Trollok",
+      "subtitle": null,
+      "timestampString": "02:45:55",
+      "timestampInSeconds": 9955,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #110",
+        "youtubeId": "8krx-cw6vdg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/8krx-cw6vdg/hqdefault.jpg",
+        "durationInMinutes": 260,
+        "releaseDate": 1479296565000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

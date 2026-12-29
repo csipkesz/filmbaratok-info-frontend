@@ -1,0 +1,45 @@
+{
+  "id": "f24079c6-a0c3-47e5-8f2b-356b7c802be8",
+  "title": "Sztálin halála",
+  "originalTitle": "The Death of Stalin",
+  "overview": "1953 márciusában a nagy vezér meghalt, és milliók gyászolták Moszkva utcáin. Ám volt néhány ember, akinek a gyász helyett valami egészen más dolog jutott. Hruscsovnak és a vezetés többi tagjának ki kellett találnia, hogyan tovább, ezzel pedig őrült harc vette kezdetét az utódlásért.",
+  "backdropPath": "/x2FqFdUxRekbNdow3vZdtDqL96z.jpg",
+  "posterPath": "/ezmhYj6kvViJ7wKVxYvUweOrZO8.jpg",
+  "releaseDate": "2017-10-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4b5f415a-2d44-44e9-b996-9e5e99a1c07a",
+      "title": "Sztálin halála",
+      "subtitle": null,
+      "timestampString": "01:03:20",
+      "timestampInSeconds": 3800,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #141",
+        "youtubeId": "gWd3V1HCpWA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gWd3V1HCpWA/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1522558409000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

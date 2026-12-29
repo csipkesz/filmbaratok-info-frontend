@@ -1,0 +1,45 @@
+{
+  "id": "53b9b55e-4794-4207-88e7-85f98c1a711d",
+  "title": "Bőrnyakúak",
+  "originalTitle": "Jarhead",
+  "overview": "Az önkéntes Anthony húszéves, amikor 1990 nyarán Szaúd-Arábiába küldik, hogy harcoljon az Öböl-háborúban. Közelről azonban egészen másként látja az iraki háborút, mint amilyennek azt az újságok és a televíziók bemutatják. Érzi az égő olajkutak bűzét, ott retteg a fiatal katonák között, akik nem tudják mi vár rájuk a sivatagban, átéli a támadásra készülődés unalmát, megszagolja a vér ízét, és megtapasztalja az ütközetek fizikai és pszichológiai hatását, a katonák között kialakuló összetartás érzését. Anthony Swafford könyvéből.",
+  "backdropPath": "/pErKWYKT29CiNf9lif2o6lrSAhU.jpg",
+  "posterPath": "/xIjcPrMdvEtF8BQVelNb5sZja9a.jpg",
+  "releaseDate": "2005-11-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a56f6cc7-a54e-40d7-afbf-72323c9583c2",
+      "title": "Bőrnyakúak",
+      "subtitle": null,
+      "timestampString": "02:22:10",
+      "timestampInSeconds": 8530,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #174",
+        "youtubeId": "SKngLJZbCLc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SKngLJZbCLc/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1567606261000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "855ac909-a243-48e3-8f00-c59325763cab",
+  "title": "A Léviták könyve",
+  "originalTitle": "Leviticus",
+  "overview": "Két kamaszfiú egy zárt, szigorú közegből menekül, miközben egy erőszakos, természetfeletti entitás üldözi őket, amely mindig annak a személynek az alakját ölti, akire a leginkább vágynak: egymásét. A menekülés során nemcsak a túlélésükért, hanem a saját érzéseik, félelmeik és a kapcsolatuk valódi jelentésének megértéséért is meg kell küzdeniük.",
+  "backdropPath": "/ekFr4AyEpwyIHK1R3VOYDXN2PqL.jpg",
+  "posterPath": "/x9JpYRJhJ4PQqiISsAE2pA8CUgo.jpg",
+  "releaseDate": "2026-06-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "50a3e816-a5c6-458c-b0f5-8f9491008693",
+      "title": "A Léviták könyve",
+      "subtitle": null,
+      "timestampString": "02:04:05",
+      "timestampInSeconds": 7445,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #332",
+        "youtubeId": "TxY_PejOCHo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/TxY_PejOCHo/hqdefault.jpg",
+        "durationInMinutes": 209,
+        "releaseDate": 1786734027000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "4b9ffeb1-6c3b-4b5b-ade1-7cae62d97358",
+  "title": "Mission: Impossible – Utóhatás",
+  "originalTitle": "Mission: Impossible - Fallout",
+  "overview": "Amikor Ethan Hunt eltökéli, hogy végrehajtja az eredeti megbízatást, a CIA megkérdőjelezi hűségét és indítékait. Az IMF csapata az idővel versenyez, miközben bérgyilkosoktól üldözve próbálnak megakadályozni egy világméretű katasztrófát.",
+  "backdropPath": "/5jnoAA74Qwb5w6B9FMvnc20n6Ie.jpg",
+  "posterPath": "/mPWqVA8jPv4rL4l9Ut1wxdum3YE.jpg",
+  "releaseDate": "2018-07-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2b294917-6700-4e3b-be13-87b8541852dc",
+      "title": "Mission: Impossible – Utóhatás",
+      "subtitle": null,
+      "timestampString": "00:44:45",
+      "timestampInSeconds": 2685,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #149",
+        "youtubeId": "VBEVVw6KCTg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VBEVVw6KCTg/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1534514845000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

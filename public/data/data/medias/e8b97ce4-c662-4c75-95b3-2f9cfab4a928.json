@@ -1,0 +1,41 @@
+{
+  "id": "e8b97ce4-c662-4c75-95b3-2f9cfab4a928",
+  "title": "A végtelen / The endless",
+  "originalTitle": "The Endless",
+  "overview": "Két fivér visszatér ahhoz a szektához, ahonnan évekkel ezelőtt együtt menekültek el. Itt aztán ráébrednek arra, hogy a szekta hitei sokkal józanabbak és kézenfekvőbbek, mint azt korábban hitték.",
+  "backdropPath": "/nvCMi8ZhH1Z8i9ZFHYrXBl8uBw0.jpg",
+  "posterPath": "/bzNEBE5eqscEstNZcSY0XXgQ7SJ.jpg",
+  "releaseDate": "2017-11-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "addbdf02-a1a3-46d5-9fd1-d10750372468",
+      "title": "A végtelen / The endless",
+      "subtitle": null,
+      "timestampString": "01:39:00",
+      "timestampInSeconds": 5940,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #205",
+        "youtubeId": "GcqE0JN9mNg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/GcqE0JN9mNg/hqdefault.jpg",
+        "durationInMinutes": 170,
+        "releaseDate": 1612351186000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

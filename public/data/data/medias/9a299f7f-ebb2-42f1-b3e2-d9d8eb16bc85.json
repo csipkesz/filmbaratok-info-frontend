@@ -1,0 +1,45 @@
+{
+  "id": "9a299f7f-ebb2-42f1-b3e2-d9d8eb16bc85",
+  "title": "Godzilla (2014)",
+  "originalTitle": "Godzilla",
+  "overview": "A világot szörnyű lények megjelenése sújtja, de lehet, hogy közülük az egyik az, aki megmentheti az emberiséget.",
+  "backdropPath": "/6CLNOzMXO9bvapDD8gsdwkJU4wN.jpg",
+  "posterPath": "/zokD6uxR2iWfYM3Y84yGJvnNTK7.jpg",
+  "releaseDate": "2014-05-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6cf5e418-8917-46c1-8123-abf28af0f667",
+      "title": "Godzilla (2014)",
+      "subtitle": null,
+      "timestampString": "01:50:55",
+      "timestampInSeconds": 6655,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #51",
+        "youtubeId": "E9iOfzIEJFU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E9iOfzIEJFU/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1401305269000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

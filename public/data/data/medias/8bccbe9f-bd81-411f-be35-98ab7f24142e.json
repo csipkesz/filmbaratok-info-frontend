@@ -1,0 +1,41 @@
+{
+  "id": "8bccbe9f-bd81-411f-be35-98ab7f24142e",
+  "title": "Vademberek hajszája",
+  "originalTitle": "Hunt for the Wilderpeople",
+  "overview": "Ricky elkényeztetett, dacos városi gyerek, aki most nagybátyjával, a kötekedő kalandorral Új-Zéland vadvidékén találja magát. Egy országos embervadászat veszi kezdetét, s hogy túlélhessék a rájuk leselkedő veszélyeket, a két embernek félre kell tenniük nézeteltéréseiket...",
+  "backdropPath": "/ixpUtvrZNwk6LBObXaNH8fh4FYf.jpg",
+  "posterPath": "/4L5KeBUI8ks3rawRkU80VVe3Rzy.jpg",
+  "releaseDate": "2016-01-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d62a5562-5106-4e34-8acd-af154e77310d",
+      "title": "Vademberek hajszája",
+      "subtitle": null,
+      "timestampString": "00:40:00",
+      "timestampInSeconds": 2400,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #122",
+        "youtubeId": "-MTE2KExAs0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-MTE2KExAs0/hqdefault.jpg",
+        "durationInMinutes": 192,
+        "releaseDate": 1495810296000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

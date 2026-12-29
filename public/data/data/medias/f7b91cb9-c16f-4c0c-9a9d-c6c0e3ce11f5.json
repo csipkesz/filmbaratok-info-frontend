@@ -1,0 +1,41 @@
+{
+  "id": "f7b91cb9-c16f-4c0c-9a9d-c6c0e3ce11f5",
+  "title": "Bye Bye Man",
+  "originalTitle": "The Bye Bye Man",
+  "overview": "Amikor három diák beköltözik egy hangulatos, ódon házba nem messze az egyetemüktől, nem is sejtik, milyen hátborzongató titkokkal kell szembenézniük. Először furcsa érmékre, később egy baljóslatú üzenetre bukkannak egy éjjeliszekrény fiókjában. Majd miután szeánszot tartanak a házban, elszabadul a pokol: betegség, hallucinációk, és végül halál. Ráébrednek, hogy egy démoni lény át akarja venni a tudatuk felett az irányítást. A fiatalok felveszik a harcot a túlvilági ellenséggel, és közben minden erejükkel próbálják megőrizni a halálos titkot... De vajon létezik kiút az ördögi gondolatok útvesztőjéből?",
+  "backdropPath": "/9NHAlsuQkMv4IyAR1gLkGrE7XoU.jpg",
+  "posterPath": "/6sE22BzABDg1wz8mBaqIx3vZ3bk.jpg",
+  "releaseDate": "2017-01-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1983fda8-8031-47ba-aa9f-fe1df7c1991a",
+      "title": "Bye Bye Man",
+      "subtitle": null,
+      "timestampString": "01:47:35",
+      "timestampInSeconds": 6455,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #120",
+        "youtubeId": "-3teFOfAauw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-3teFOfAauw/hqdefault.jpg",
+        "durationInMinutes": 251,
+        "releaseDate": 1493646027000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ebd8e9f1-96b1-4a53-8431-af59a252a9a1",
+  "title": "Emlékbúvár",
+  "originalTitle": "Anna",
+  "overview": "John különös képességgel éli életét: azon kevesek közé tartozik, akik képesek bejutni mások emlékei közé. A férfi egyedi tulajdonsásával a rendőrség munkáját igyekszik segíteni. Egy nap főnöke arra kéri, hogy próbáljon meg segíteni a sérült fiatal lányon, Annán, aki traumatikus élményen esett át. John hamar rájön, hogy ez nem egy szokványos eset...",
+  "backdropPath": "/8I501BcjoSm9yZjb7RupSBWRiBg.jpg",
+  "posterPath": "/mT9hziLANaaKU5ybsYT1HMMwlmi.jpg",
+  "releaseDate": "2013-10-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6132cec8-9e16-4f55-b1f4-dcd36d13eab8",
+      "title": "Emlékbúvár",
+      "subtitle": null,
+      "timestampString": "03:26:35",
+      "timestampInSeconds": 12395,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #157",
+        "youtubeId": "IAfkWR4qRU4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IAfkWR4qRU4/hqdefault.jpg",
+        "durationInMinutes": 222,
+        "releaseDate": 1545146746000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

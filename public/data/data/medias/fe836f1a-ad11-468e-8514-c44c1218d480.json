@@ -1,0 +1,41 @@
+{
+  "id": "fe836f1a-ad11-468e-8514-c44c1218d480",
+  "title": "Supergirl",
+  "originalTitle": "Supergirl",
+  "overview": "A huszonnégy éves Kara Zor-El, Superman unokatestvére. A lányt a Danvers család fogadta magához, miután tizenkét éves korában a Földre küldték a Krypton bolygóról. Karának meg kell tanulnia uralni a képességeit, és elrejteni azokat az emberiség elől. Egy váratlan katasztrófa során felfedi erejét, és elindul a hőssé válás rögös útján.",
+  "backdropPath": "/mmprryb2r0X8u9JkZCnaJIzyYX4.jpg",
+  "posterPath": "/90mSQajf4STPROA6H7Hh8OvyWdK.jpg",
+  "releaseDate": "2015-10-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cbd58b9a-e590-408e-8c16-d3e89c30fa05",
+      "title": "Supergirl",
+      "subtitle": null,
+      "timestampString": "01:03:50",
+      "timestampInSeconds": 3830,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #330",
+        "youtubeId": "AgwfP4V1UCo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/AgwfP4V1UCo/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1784150438000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "9cc9c6fd-f70c-42d6-8ec5-8e35518bad58",
+  "title": "Michael",
+  "originalTitle": "Michael",
+  "overview": "Lebilincselő portré Michael Jacksonról, a bonyolult emberről és zseniális művészről, aki csodagyerekként született, felnőttként pedig a pop vitathatatlan királya lett. Egy átfogó kép a magánéletéről, de arról a művészi folyamatról is, amely alkotói munkásságát jellemezte.",
+  "backdropPath": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+  "posterPath": "/duhEb8PTWYePg3VGR9ufN7AnxI2.jpg",
+  "releaseDate": "2026-04-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e1537d22-6599-4743-8f85-3ba1fe37a6a0",
+      "title": "Michael",
+      "subtitle": null,
+      "timestampString": "01:32:53",
+      "timestampInSeconds": 5573,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #326",
+        "youtubeId": "PyX_W5BWsXo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/PyX_W5BWsXo/hqdefault.jpg",
+        "durationInMinutes": 236,
+        "releaseDate": 1778948292000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

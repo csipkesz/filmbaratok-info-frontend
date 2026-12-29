@@ -1,0 +1,41 @@
+{
+  "id": "798d42f9-6e49-4b77-9bc4-2c92a5f97437",
+  "title": "Colectiv",
+  "originalTitle": "Colectiv",
+  "overview": "2015-ben tűz pusztított a bukaresti Colectiv klubban. A tragédiának 27 halottja és 180 sebesültje volt. Néhány nappal később újabb áldozatok haltak meg a kórházakban olyan sebek miatt, amelyek nem voltak életveszélyesek. Végül egy orvos információi alapján újságírók jártak utána az ügynek. Nyomozásuk megdöbbentő eredményre vezetett, hatalmas egészségügyi csalássorozatot tártak fel. Az eseményeket és az érintetteket követve a film az oknyomozó újságírás hatását és következményeit vizsgálja.",
+  "backdropPath": "/m2SJTezG29RWgS8BjFiFZCYkwOp.jpg",
+  "posterPath": "/omgZMjF0HO7hVoNmku5MQZ4xYFS.jpg",
+  "releaseDate": "2019-02-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "be39079e-9c96-4e85-8565-a405c90061b2",
+      "title": "Colectiv",
+      "subtitle": null,
+      "timestampString": "02:38:40",
+      "timestampInSeconds": 9520,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #190",
+        "youtubeId": "w7oFnCSc3u4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/w7oFnCSc3u4/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1590603790000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

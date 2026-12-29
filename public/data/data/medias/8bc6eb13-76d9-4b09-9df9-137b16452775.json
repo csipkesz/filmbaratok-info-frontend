@@ -1,0 +1,45 @@
+{
+  "id": "8bc6eb13-76d9-4b09-9df9-137b16452775",
+  "title": "Motor City",
+  "originalTitle": "Motor City",
+  "overview": "Egy 1970-es évekbeli - Detroitban játszódó történetben - egy munkásosztálybeli férfit, Johnt egy kegyetlen gengszter csapdába csalja és börtönbe juttatja, miután beleszeretett a férfi barátnőjébe. John évekkel később szabadul és egyetlen cél vezérli: bosszút állni azon, aki tönkretette az életét és visszaszerezni azt, amit elveszített.",
+  "backdropPath": "/l7asYmqOad01F2u0oCMM8nQjoEP.jpg",
+  "posterPath": "/80BiJe9FNxKLzt5uC2fIVEVLIYa.jpg",
+  "releaseDate": "2026-07-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "43706185-94a2-4408-8b40-ff6caf2bd471",
+      "title": "Motor City",
+      "subtitle": null,
+      "timestampString": "01:46:16",
+      "timestampInSeconds": 6376,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #331",
+        "youtubeId": "cygAIMZOaYA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/cygAIMZOaYA/hqdefault.jpg",
+        "durationInMinutes": 229,
+        "releaseDate": 1785534622000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

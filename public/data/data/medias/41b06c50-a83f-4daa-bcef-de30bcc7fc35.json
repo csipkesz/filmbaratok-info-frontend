@@ -1,0 +1,41 @@
+{
+  "id": "41b06c50-a83f-4daa-bcef-de30bcc7fc35",
+  "title": "Az Eichmann Show",
+  "originalTitle": "The Eichmann Show",
+  "overview": "1960-ban az Argentínában bujkáló egykori SS alezredest, a második világháborúban a zsidóság szisztematikus megsemmisítését célzó Végső megoldás egyik legfontosabb végrehajtójaként milliókat halálba küldő Adolf Eichmannt az izraeli titkosszolgálat ügynökei elfogják és titokban Jeruzsálembe szállítják, ahol 1961-ben bíróság elé állítják emberiség elleni bűntettekért. Az amerikai televíziós producer, Milton Fruhtman filmet akar készíteni a tárgyalássorozatról, mert szilárdan hiszi, hogy a minden eddiginél nagyobb nyilvánosságot kapó per kapcsán a világnak meg kell ismernie a holokauszt borzalmait, hogy soha többé ne éledhessen újjá a nácizmus eszméje. Tervéhez csatlakozik a baloldali nézetei miatt Amerikában tiltólistára helyezett rendező, Leo Hurwitz is, és halálos fenyegetések és számtalan akadály ellenére nekilátnak a közvetítés megszervezésének.",
+  "backdropPath": "/rjK7JGPe7CbhwjfNLx6DQgRaN2L.jpg",
+  "posterPath": "/poDwGEKPfUktBIJSvu2LN0Qzhl2.jpg",
+  "releaseDate": "2015-01-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e158436a-3f4c-41cd-b604-697f6f6ef542",
+      "title": "Az Eichmann Show",
+      "subtitle": null,
+      "timestampString": "01:36:34",
+      "timestampInSeconds": 5794,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #81",
+        "youtubeId": "jxVu-FT-Qv8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/jxVu-FT-Qv8/hqdefault.jpg",
+        "durationInMinutes": 158,
+        "releaseDate": 1442306890000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "76646ecb-561a-4b9f-9bda-210f406a02d2",
+  "title": "Nem félünk a farkastól",
+  "originalTitle": "Who's Afraid of Virginia Woolf?",
+  "overview": "Vasárnap hajnali két óra van. Egy középkorú házaspár valami partiról tér haza, és unalomból civódni kezdenek. Egy fiatal házaspárt várnak, akiket a papa kérésére kellene elszórakoztatniuk... A kibontakozó dráma csak részben szól a \"házassági börtönről\", legalább ugyanannyira két ember összetartozásáról, de éppen ettől lesz tanmese helyett elgondolkoztató darab.",
+  "backdropPath": "/sZxPKiNCK8piKBtXAbm3Ucj6RQk.jpg",
+  "posterPath": "/wYRQVw5K9x5YWSCPDSq3ZBFBKp4.jpg",
+  "releaseDate": "1966-06-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "89ffe394-85a7-4af6-b014-fe107c5dd14d",
+      "title": "Nem félünk a farkastól",
+      "subtitle": null,
+      "timestampString": "02:56:28",
+      "timestampInSeconds": 10588,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #327",
+        "youtubeId": "UYCI_LATeS8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/UYCI_LATeS8/hqdefault.jpg",
+        "durationInMinutes": 221,
+        "releaseDate": 1780218018000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "c64ac0be-aeda-471c-9ca8-07a323332ed1",
+            "name": "Szabolcs"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

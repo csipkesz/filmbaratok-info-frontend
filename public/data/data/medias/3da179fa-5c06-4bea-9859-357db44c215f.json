@@ -1,0 +1,45 @@
+{
+  "id": "3da179fa-5c06-4bea-9859-357db44c215f",
+  "title": "Hipervándor",
+  "originalTitle": "Jumper",
+  "overview": "David különleges képességgel rendelkezik, melynek segítségével egyetlen pillanat alatt képes bárhová eljutni a Földön. Vágyainak semmi sem szab gátat, képes a falon vagy bármilyen biztonsági rendszeren áthatolni. Ám egyik nap rájön, hogy nincs egyedül a természetfeletti adottságával. Valójában egy totális háború közepén találja magát, amely megsemmisüléssel fenyegeti a hozzá hasonló, rendkívüli embereket. David a kulcsfigurája ennek a korokon átívelő, az egyszerű halandó számára láthatatlan összecsapásnak, amely szó szerint átfogja az egész Földet.",
+  "backdropPath": "/1R4DZbEwWTPnRShBumJsOwsfAiB.jpg",
+  "posterPath": "/4l5IXung7gSRmxY2cIwMR7GQzYG.jpg",
+  "releaseDate": "2008-02-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6480981e-3a1a-4cff-829b-d80aff1e7ba1",
+      "title": "Hipervándor",
+      "subtitle": null,
+      "timestampString": "03:02:00",
+      "timestampInSeconds": 10920,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #228",
+        "youtubeId": "lv3ZpY859Dw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/lv3ZpY859Dw/hqdefault.jpg",
+        "durationInMinutes": 218,
+        "releaseDate": 1646480502000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

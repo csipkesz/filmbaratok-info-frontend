@@ -1,0 +1,45 @@
+{
+  "id": "86238e01-ffe0-4961-bf4d-e9595d8b831b",
+  "title": "Terminátor: Sötét végzet",
+  "originalTitle": "Terminator: Dark Fate",
+  "overview": "Évtizedek teltek el azóta, hogy Sarah Connor megakadályozta az ítélet napját, ezzel megváltoztatva a jövőt és az emberiség végzetét. Dani Ramos, öccsével és apjával él Mexikóvárosban, amikor egy új Terminátor –a Rev-9– érkezik a jövőből, hogy levadássza őt. A túlélés érdekében Dani, Grace -aki egy szuperkatona a jövőből-, és a harcedzett Sarah Connor szövetségre lép. Miközben a Rev-9 kíméletlenül pusztít, a három nő egy T-800-as modellhez fordul, mert ő lehet az utolsó esélyük.",
+  "backdropPath": "/a6cDxdwaQIFjSkXf7uskg78ZyTq.jpg",
+  "posterPath": "/lvqIm9p3FFyHdVXjXMuX1teJJQX.jpg",
+  "releaseDate": "2019-10-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3feaf904-e09e-4101-bcd0-e653f5db7bbd",
+      "title": "Terminátor: Sötét végzet [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "03:04:15",
+      "timestampInSeconds": 11055,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #178",
+        "youtubeId": "9GYtmUHS9Wg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9GYtmUHS9Wg/hqdefault.jpg",
+        "durationInMinutes": 253,
+        "releaseDate": 1573139236000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

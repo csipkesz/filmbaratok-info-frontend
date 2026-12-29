@@ -1,0 +1,49 @@
+{
+  "id": "01127f8e-8ddf-49e9-9deb-b7da365382de",
+  "title": "One Night in Miami...",
+  "originalTitle": "One Night in Miami...",
+  "overview": "Fiktív beszámoló egy hihetetlen éjszakáról, mely során Muhammad Ali, Macolm X, Sam Cooke és Jim Brown találkoztak, hogy megvitassák szerepüket a hatvanas évek polgárjogi és kulturális mozgalmában.",
+  "backdropPath": "/yUyuDacqA0IhWqEbPQPXBsEIbPX.jpg",
+  "posterPath": "/g6oOb4t1Uo7Uby2tmV3x61ERqBI.jpg",
+  "releaseDate": "2020-12-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e5f61e73-c278-42ef-8d92-779eb8ef9cd8",
+      "title": "One Night in Miami...",
+      "subtitle": null,
+      "timestampString": "02:32:28",
+      "timestampInSeconds": 9148,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #210",
+        "youtubeId": "33ZlR26Llk0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/33ZlR26Llk0/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1619018789000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

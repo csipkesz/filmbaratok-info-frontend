@@ -1,0 +1,49 @@
+{
+  "id": "64df0869-5eef-4471-b33d-95b6bbe85237",
+  "title": "Ördög a részletekben [The little things]",
+  "originalTitle": "The Little Things",
+  "overview": "Deke egy kiégett Kern megyei seriffhelyettes, aki szövetkezik az LASD kiváló nyomozójával, Baxterrel, hogy együttes erővel kézre kerítsenek egy vérszomjas sorozatgyilkos, aki sorra szedi az áldozatait. Deke 'szaglása' az apró jelekre kísértetiesen pontosnak bizonyul, azonban úgy tűnik, a nyomozás sikerességéhez kénytelen megkerülni néhány erkölcsi szabályt, ami Baxtert morális dilemmába sodorja. Deke-nek nem csak az ügy részleteit kell feltárnia, de el kell számolni saját, sötét múltbéli titkával is.",
+  "backdropPath": "/9TW4zKd2FFZgqR8k5vf4oZofPMR.jpg",
+  "posterPath": "/6SavUk9rpU1uK3YohNvcZ5BtW5F.jpg",
+  "releaseDate": "2021-01-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "fa9ff697-36a8-4da0-8b46-fe6201fd3090",
+      "title": "Ördög a részletekben [The little things]",
+      "subtitle": null,
+      "timestampString": "03:25:55",
+      "timestampInSeconds": 12355,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #206",
+        "youtubeId": "S-UKPF0VNZA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/S-UKPF0VNZA/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1613740510000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

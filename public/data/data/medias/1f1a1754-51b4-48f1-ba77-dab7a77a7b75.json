@@ -1,0 +1,45 @@
+{
+  "id": "1f1a1754-51b4-48f1-ba77-dab7a77a7b75",
+  "title": "A hercegnő [2022]",
+  "originalTitle": "The Princess",
+  "overview": "Amikor egy erős akaratú hercegnő nem hajlandó hozzámenni a kegyetlen szociopatához, elrabolják és apja kastélyának egy távoli tornyába zárják. Mivel bosszúszomjas kérője el akarja foglalni apja trónját, a hercegnőnek meg kell mentenie a királyságot.",
+  "backdropPath": "/5PnypKiSj2efSPqThNjTXz8jwOg.jpg",
+  "posterPath": "/b5l3o3FRgyhdt0Xm7vQhiF2s5AP.jpg",
+  "releaseDate": "2022-06-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "617d2741-db39-4a1b-ab55-6d4e9ff736e8",
+      "title": "A hercegnő [2022]",
+      "subtitle": null,
+      "timestampString": "01:18:45",
+      "timestampInSeconds": 4725,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #268",
+        "youtubeId": "9TmBeKJi0og",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9TmBeKJi0og/hqdefault.jpg",
+        "durationInMinutes": 211,
+        "releaseDate": 1702918793000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

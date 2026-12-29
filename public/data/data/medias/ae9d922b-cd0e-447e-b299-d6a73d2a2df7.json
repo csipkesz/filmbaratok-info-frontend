@@ -1,0 +1,45 @@
+{
+  "id": "ae9d922b-cd0e-447e-b299-d6a73d2a2df7",
+  "title": "Az igazi csoda",
+  "originalTitle": "Wonder",
+  "overview": "August Pullman úgy született, hogy arca különösen eltorzult. A fiúnak meg kell küzdenie azért, hogy új iskolájában mindenki megértse, hogy ő ettől még egy rendes gyerek és hogy a szépség és kinézet maga csupán a felszín és nem ez ami igazán számít.",
+  "backdropPath": "/b7xQ5fuyVO4c24igizCfPgF6n7q.jpg",
+  "posterPath": "/pkpIJ5CcJOkoUV9JVxrPZxOMmHE.jpg",
+  "releaseDate": "2017-11-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ece6a9e3-5368-4804-ae5e-e192a03e16e8",
+      "title": "Az igazi csoda",
+      "subtitle": null,
+      "timestampString": "01:45:20",
+      "timestampInSeconds": 6320,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #157",
+        "youtubeId": "IAfkWR4qRU4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IAfkWR4qRU4/hqdefault.jpg",
+        "durationInMinutes": 222,
+        "releaseDate": 1545146746000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

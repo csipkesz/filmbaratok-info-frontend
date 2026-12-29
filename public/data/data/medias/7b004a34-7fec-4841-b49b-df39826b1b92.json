@@ -1,0 +1,45 @@
+{
+  "id": "7b004a34-7fec-4841-b49b-df39826b1b92",
+  "title": "Detroit",
+  "originalTitle": "Detroit",
+  "overview": "1967-ben a helyi lakosság tiltakozó tüntetésbe kezd egy olyan rendőri művelet miatt, mely számtalan jó ember halálához vezetett. Ez lesz az Egyesült Államok történelmének egyik legnagyobb civil felkelése.",
+  "backdropPath": "/3pl3WgBFp7YLIow01fro1gj2UfA.jpg",
+  "posterPath": "/r0ldqSFASpqSM5xTrpcZGO6Ef2G.jpg",
+  "releaseDate": "2017-07-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d9463e77-92e0-415c-b11b-8ee4afeba483",
+      "title": "Detroit",
+      "subtitle": null,
+      "timestampString": "01:27:00",
+      "timestampInSeconds": 5220,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #141",
+        "youtubeId": "gWd3V1HCpWA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gWd3V1HCpWA/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1522558409000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "a47696a8-a979-46e4-9b4a-d0572ca9546f",
+  "title": "Czukor Show",
+  "originalTitle": "Czukor Show",
+  "overview": "Egy fiktív országos televízió kibeszélő-showjába érkezik egy vidéki férfi és \"sleppje\". A téma: \"Ma rendbe hozom a családomat\".\r A társaságot a férfi hat éve nem látott húga hívja össze. El nem mondott érzések, ki nem beszélt fojtások mozgatják a kompániát, csak az alig felnőtt szerető látja aztán tisztán a helyzetet.\r A film két drámát mutat be egyszerre. Egy szerelmi háromszög szomorú történetét Füst Milán: Boldogtalanok című színműve alapján, illetve a \"dráma drámáját\", hogy egy családi tragédia hogyan válik árucikké és médiaeseménnyé, ha a kényelmetlen \"utó- és mellékhatásoktól\" megszabadítják a befogadót. Ehhez érkezik egy nyugat-európai befektető, hiszen a kelet-európai médiapiac csábos befektetés, gazdaságilag mindenképpen. Más meg úgysem számít.",
+  "backdropPath": null,
+  "posterPath": "/jQMV0wMCpqGeb5dl6TGBQQeofGd.jpg",
+  "releaseDate": "2010-04-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8f323f33-30cc-44b3-bf9a-2a9407319939",
+      "title": "Czukor Show",
+      "subtitle": null,
+      "timestampString": "03:04:50",
+      "timestampInSeconds": 11090,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #223",
+        "youtubeId": "uKeMDPapOJE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uKeMDPapOJE/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1639837304000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "c15ae3ca-3eed-4f89-a02d-3f59c4f302dd",
+  "title": "Fekete telefon 2",
+  "originalTitle": "Black Phone 2",
+  "overview": "Az első film kerek történet. De adott volt egy kiskapu, azaz hogy ha a gyerekek vissza tudtak térni szellemként hogy segítsenek Finneynek, akkor a gonosz miért ne tudna? Pár évvel járunk az első rész eseményei után. Finney látszólag kemény mint a kád széle. Bunyózik füvezik... De belül még mindig gyötri a múlt. A húgának Gwennek látomásai támadnak egy hegyi táborról és 3 halott gyerekről. Finney vonakodva bár, de vele és az udvarlójával tart. Alibi gyanánt tanuló gyermektáborvezetőnek jelentkezve...",
+  "backdropPath": "/6zKjoOOb3OZnZuiHtQZn4Kd69Gq.jpg",
+  "posterPath": "/jvwzdkV0m54C5B9jF7Ka2iE3ztg.jpg",
+  "releaseDate": "2025-10-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9368106f-7fb9-4c66-89f1-9b96749ea05b",
+      "title": "Fekete telefon 2",
+      "subtitle": null,
+      "timestampString": "00:50:08",
+      "timestampInSeconds": 3008,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #313",
+        "youtubeId": "hdAN5nf2KLo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hdAN5nf2KLo/hqdefault.jpg",
+        "durationInMinutes": 179,
+        "releaseDate": 1761828306000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

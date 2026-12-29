@@ -1,0 +1,45 @@
+{
+  "id": "ee9eb7a4-cff0-4b93-b119-1549ad5fe7da",
+  "title": "Sráckor",
+  "originalTitle": "Boyhood",
+  "overview": "Richard Linklater új filmje, a Sráckor eleddig példátlan filmes kísérlet és egyedülálló mozis élmény. Olyan fikciós dráma, amely ugyanazt a néhány színészt követi egy 12 éves időszakon át, 2002-től 2013-ig, ily módon a filmben megtett páratlan utazás egyszerre nagy ívű és intim, végigvezet a gyermekkor életörömén, a modern család mindent megrendítő változásain és magán az időn. A film a 6 éves Masont követi az ember életének legradikálisabban változó évtizedén át a családi költözések, viták, házassági kudarcok, újra házasodások, új iskolák, első szerelmek, elvesztett szerelmek, jó időszakok, ijesztő időszakok és a szívfájdalom és rácsodálkozás állandóan lüktető keveredésének ismerős kavargásán keresztül.",
+  "backdropPath": "/qRwkMMZhQRKM4uDaXpd2XbZZmkE.jpg",
+  "posterPath": "/yqjopNK5vVRJkO6qBrV2FUzOLiR.jpg",
+  "releaseDate": "2014-06-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1e491895-8b48-49ee-b07f-af5e551301ed",
+      "title": "Sráckor",
+      "subtitle": null,
+      "timestampString": "00:30:32",
+      "timestampInSeconds": 1832,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #58",
+        "youtubeId": "fTyqWvDVF00",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fTyqWvDVF00/hqdefault.jpg",
+        "durationInMinutes": 178,
+        "releaseDate": 1412093302000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

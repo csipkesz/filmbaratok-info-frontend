@@ -1,0 +1,41 @@
+{
+  "id": "8d480f85-8f4b-436b-94e4-bd76af964112",
+  "title": "A sas leszállt",
+  "originalTitle": "The Eagle Has Landed",
+  "overview": "1943-ban Hitler parancsot ad Canaris tengernagynak, hogy raboltassa el legfőbb ellenfelét, magát Churchillt. Max Radl ezredes irányítja a kivitelezhetetlennek tűnő akciót. Hamarosan megtalálja a megfelelő embereket is: az Angliában nevelkedett Steiner ezredest és egy angolok ellen harcoló írt, Devlint. Az angliai német kémek szerint Churchill a közeljövőben egy kis angliai faluban tölt néhány napot. Úgy tűnik tehát, minden esély megvan arra, hogy sikerrel teljesíthessék a Führer parancsát.",
+  "backdropPath": "/kk1EDdwnERVB89VRuqlJjPGHexu.jpg",
+  "posterPath": "/gMTDCTaToKOHwE4HOVgCBxIZgYI.jpg",
+  "releaseDate": "1976-12-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4dc06593-809c-4297-960b-b8e8c18a504d",
+      "title": "A sas leszállt",
+      "subtitle": null,
+      "timestampString": "01:47:55",
+      "timestampInSeconds": 6475,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #35",
+        "youtubeId": "iZP3HzNbpJk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/iZP3HzNbpJk/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1378351959000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

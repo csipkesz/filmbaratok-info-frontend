@@ -1,0 +1,41 @@
+{
+  "id": "375de9c4-ea1b-4dc7-8de4-adca518c59c5",
+  "title": "Egymásra utalva",
+  "originalTitle": "The Snow Walker",
+  "overview": "Charlie Lavery repülőgépével üzemanyagot visz az artikus térségbe. Visszaútján egy beteg nőt szállít kórházba. Váratlanul elromlik a gép, s egy civilizációtól távol levő, elhagyatott heyre zuhannak. Mindketten túlélik a zuhanást. Charlie segítségért indul, de a céltalan keresgélés közben elhagyja az ereje és összeesik. Halálán van, amikor a beteg nő rátalál, és gyógyítani kezdi. A zord környezethez szokott útitárs lassan megtanítja a túlélés fortélyaira.",
+  "backdropPath": "/kkFwxts0A2E6k2maR0UktH4cV4F.jpg",
+  "posterPath": "/qPJRxTcMGeCuluduk8tjLaQK1cD.jpg",
+  "releaseDate": "2003-09-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c694bc3e-593b-47c3-8bac-c6acef65252a",
+      "title": "Egymásra utalva",
+      "subtitle": null,
+      "timestampString": "02:14:00",
+      "timestampInSeconds": 8040,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #168",
+        "youtubeId": "_Gfw4jCabeA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/_Gfw4jCabeA/hqdefault.jpg",
+        "durationInMinutes": 156,
+        "releaseDate": 1557378988000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

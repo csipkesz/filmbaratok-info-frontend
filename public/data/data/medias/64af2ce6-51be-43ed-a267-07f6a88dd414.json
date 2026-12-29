@@ -1,0 +1,41 @@
+{
+  "id": "64af2ce6-51be-43ed-a267-07f6a88dd414",
+  "title": "Szegény párák",
+  "originalTitle": "Poor Things",
+  "overview": "Elképesztő történet Bella Baxter fantasztikus fejlődéséről. A fiatal nőt a zseniális elméjű és szokatlan módszereket alkalmazó tudós, Dr. Godwin Baxter hozza vissza az életbe. A férfi védelmét élvezve, Bella vágyik a tudásra. Szomjazza a világ dolgait, így elszökik Duncan Wedderburnnel, a dörzsölt és züllött ügyvéddel, s ketten együtt kontinenseken átívelő, szélsebes kalandra indulnak. Korának előítéleteitől szabadon, Bella roppant iramban fejlődik, hogy szándékának eleget téve kiálljon az egyenlőség és szabadság mellett.",
+  "backdropPath": "/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+  "posterPath": "/rrlR4tfI1KMT3IAipHIUExZAe4D.jpg",
+  "releaseDate": "2023-12-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8aff6ebd-de42-4fdc-acbd-6ee35ea7adee",
+      "title": "Szegény párák",
+      "subtitle": null,
+      "timestampString": "01:53:10",
+      "timestampInSeconds": 6790,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #271",
+        "youtubeId": "vCypCwFTSIU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/vCypCwFTSIU/hqdefault.jpg",
+        "durationInMinutes": 227,
+        "releaseDate": 1706733909000,
+        "participants": [
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

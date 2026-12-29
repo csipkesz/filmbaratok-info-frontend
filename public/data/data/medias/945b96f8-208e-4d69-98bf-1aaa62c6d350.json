@@ -1,0 +1,41 @@
+{
+  "id": "945b96f8-208e-4d69-98bf-1aaa62c6d350",
+  "title": "Alien vs. Predator",
+  "originalTitle": "Alien vs Predator",
+  "overview": "",
+  "backdropPath": null,
+  "posterPath": "/7pp460bxrRLpFFOCXwsb1e94VAE.jpg",
+  "releaseDate": "2022-05-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "727dfe05-13d2-4d45-a490-74752ff8219c",
+      "title": "Alien vs. Predator",
+      "subtitle": null,
+      "timestampString": "00:06:40",
+      "timestampInSeconds": 400,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #230",
+        "youtubeId": "RCepaQRbkuA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/RCepaQRbkuA/hqdefault.jpg",
+        "durationInMinutes": 119,
+        "releaseDate": 1648791357000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

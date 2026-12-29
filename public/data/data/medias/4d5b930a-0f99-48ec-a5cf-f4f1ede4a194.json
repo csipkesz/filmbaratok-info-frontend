@@ -1,0 +1,45 @@
+{
+  "id": "4d5b930a-0f99-48ec-a5cf-f4f1ede4a194",
+  "title": "The Wall (2017)",
+  "originalTitle": "The Wall",
+  "overview": "Két amerikai katona életveszélyes helyzetben ragad, egy iraki mesterlövész célkeresztjében. Csak egy ingatag fal választja el a prédát és a vadászt egymástól.",
+  "backdropPath": "/eDw3ydtUpCE541mBFnEnSHyYuaH.jpg",
+  "posterPath": "/ikt1OvHAIhIYr9lXgoZVR1Trnya.jpg",
+  "releaseDate": "2017-05-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d0b031d9-b9ea-4248-a110-4f22dbb4347e",
+      "title": "The Wall (2017)",
+      "subtitle": null,
+      "timestampString": "02:33:02",
+      "timestampInSeconds": 9182,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #156",
+        "youtubeId": "cklwRxW_tOo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/cklwRxW_tOo/hqdefault.jpg",
+        "durationInMinutes": 258,
+        "releaseDate": 1543425795000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

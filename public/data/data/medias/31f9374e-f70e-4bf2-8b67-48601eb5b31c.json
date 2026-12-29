@@ -1,0 +1,45 @@
+{
+  "id": "31f9374e-f70e-4bf2-8b67-48601eb5b31c",
+  "title": "Straight Outta Compton",
+  "originalTitle": "Straight Outta Compton",
+  "overview": "Az 1980-as évek közepén a kaliforniai Compton utcái az ország legveszélyesebbjeinek számítottak. Öt fiatal férfi brutálisan őszinte zenébe öntötte élményeit arról, hogy hogyan nőttek fel, hogyan lázadtak a bántalmazó hatóságok ellen: kirobbanó hangot adtak egy elnémított generációnak. Az N.W.A. nevű formáció valósággal forradalmasítja a zenét és a popkultúrát. Azonban amilyen robbanásszerű a felemelkedés, olyan hirtelen jön a bukás is...",
+  "backdropPath": "/8r9RoGfwGmn1pn0G3sbvHHemSWF.jpg",
+  "posterPath": "/rXxalYuaRtEs4PN5OdJpuNpPA9s.jpg",
+  "releaseDate": "2015-08-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2a0c52ac-47fb-4c83-aab2-c2e1d8c16e71",
+      "title": "Straight Outta Compton",
+      "subtitle": null,
+      "timestampString": "03:04:15",
+      "timestampInSeconds": 11055,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #235",
+        "youtubeId": "E8HgTAqoW8U",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E8HgTAqoW8U/hqdefault.jpg",
+        "durationInMinutes": 220,
+        "releaseDate": 1657007879000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

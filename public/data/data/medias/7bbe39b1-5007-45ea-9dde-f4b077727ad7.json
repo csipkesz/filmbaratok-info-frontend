@@ -1,0 +1,45 @@
+{
+  "id": "7bbe39b1-5007-45ea-9dde-f4b077727ad7",
+  "title": "Itt érzem magam otthon",
+  "originalTitle": "Itt érzem magam otthon",
+  "overview": "Ritát egyik napról a másikra elrabolják. Az Árpád család lakásában tér magához, ahol azt állítják róla, hogy ő Szilvi, a család régen eltűnt lánya. Bár Rita biztos a saját identitásában, ha életben akar maradni ebben a groteszk és fojtogató közegben, kénytelen felvenni Szilvi szerepét.",
+  "backdropPath": "/bJv3cwqJvurMZmO3Km42In4lHyv.jpg",
+  "posterPath": "/b0ldbmOJQgaqxK5ZSLhfH3VLf8Y.jpg",
+  "releaseDate": "2026-02-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a4b23e13-ece8-4ddd-9eb1-bf7fb80ff1e4",
+      "title": "Itt érzem magam otthon [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "01:45:30",
+      "timestampInSeconds": 6330,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #322",
+        "youtubeId": "f696VdP9-xg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/f696VdP9-xg/hqdefault.jpg",
+        "durationInMinutes": 273,
+        "releaseDate": 1773775641000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "566af18d-04de-4548-b02a-7a73d56d0f02",
+  "title": "Brake",
+  "originalTitle": "Brake",
+  "overview": "Jeremy Reins titkos ügynök zavarodottan ébred, sötétség veszi körül. Az egyetlen apró fény egy digitalis kijelző, amelyen számok villódznak. A férfi nehezen lélegzik, alig tud mozogni. És senki sem válaszol, amikor segítségért kiált. Azután meghallja a motorhangot, és minden világossá válik. Reins rájön, hogy egy mozgó autó csomagtartójába van bezárva. Elrablói testi-lelki kínzással próbálják rávenni, hogy adja ki a nekik a szükséges információt. A terroristák az Egyesült Államok elnökét akarják megölni.",
+  "backdropPath": "/6FoFRkXraYPvSNqlzobE4bgL8rJ.jpg",
+  "posterPath": "/boVh2YUl0VH5BgPQ3FFrZ0IvNy2.jpg",
+  "releaseDate": "2012-03-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "dc324295-0b82-40c0-88c9-ca6df1398dd7",
+      "title": "Brake",
+      "subtitle": null,
+      "timestampString": "02:32:35",
+      "timestampInSeconds": 9155,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #166",
+        "youtubeId": "NaqCtn_eZNI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/NaqCtn_eZNI/hqdefault.jpg",
+        "durationInMinutes": 241,
+        "releaseDate": 1555772517000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

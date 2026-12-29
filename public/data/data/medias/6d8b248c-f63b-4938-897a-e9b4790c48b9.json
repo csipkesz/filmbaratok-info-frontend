@@ -1,0 +1,45 @@
+{
+  "id": "6d8b248c-f63b-4938-897a-e9b4790c48b9",
+  "title": "Gengszterzsaruk",
+  "originalTitle": "Den of Thieves",
+  "overview": "Los Angelesben, a bankrablások fővárosában a bűnözőknél csak a Nagy Nick által vezetett rendőrségi elit akciócsoport tagjai, a \"Regulátorok\" könyörtelenebbek. Mikor Nick megtudja, hogy a hírhedt mestertolvaj, Merrimen élete legvakmerőbb rablására készül, zsarolással ráveszi a banda leggyengébb láncszemét, hogy legyen a rendőrség besúgója. Merriman merész akciók sorozatát hajtja végre, hogy előkészítse a lehetetlent: a szigorúan őrzött Központi Bank kirablását. Elindul a versenyfutás a dörzsölt bűnözők és a még dörzsöltebb \"jelvényes gengszterek\" között, és senki sem válogat az eszközökben. Ám hamarosan ráébrednek, hogy még őket is átverte valaki, akire soha nem gyanakodtak volna...",
+  "backdropPath": "/gQEfeFzEDhvz1YB3JXU2yUZspmH.jpg",
+  "posterPath": "/kY9Wgsw4thkxvbWpouHSCUIqrFd.jpg",
+  "releaseDate": "2018-01-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c338e9bd-1f3b-46ba-a44c-f0e6b28bb19b",
+      "title": "Gengszterzsaruk",
+      "subtitle": null,
+      "timestampString": "02:23:15",
+      "timestampInSeconds": 8595,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #138",
+        "youtubeId": "nNL55zk0j6I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nNL55zk0j6I/hqdefault.jpg",
+        "durationInMinutes": 255,
+        "releaseDate": 1519187400000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

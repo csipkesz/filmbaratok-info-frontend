@@ -1,0 +1,41 @@
+{
+  "id": "e6945129-0d22-4c0e-ad02-8567802c5704",
+  "title": "Megtorlás",
+  "originalTitle": "Retribution",
+  "overview": "Egy átlagos reggelen az iskolába menet, Matt Turner furcsa hívást kap. Az ismeretlen azzal fenyegetőzik, hogy felrobbantja a kocsijukat, ha bárki megpróbál kiszállni. Gyerekei érdekében minden utasítást követ, de mikor az események eldurvulnak, Matt ráébred arra, hogy a helyzetből az egyetlen kiút, ha ellenáll.",
+  "backdropPath": "/iiXliCeykkzmJ0Eg9RYJ7F2CWSz.jpg",
+  "posterPath": "/34R2iendsiWQvMymiq68MwO9ysn.jpg",
+  "releaseDate": "2023-08-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7c0f51ac-b40f-44f2-95a6-96f740090ed8",
+      "title": "Megtorlás",
+      "subtitle": null,
+      "timestampString": "00:33:53",
+      "timestampInSeconds": 2033,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #262",
+        "youtubeId": "vHivX-OmQEI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/vHivX-OmQEI/hqdefault.jpg",
+        "durationInMinutes": 199,
+        "releaseDate": 1695357459000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "4729401e-7579-4e24-b558-2971ea1a171b",
+  "title": "Tenebris",
+  "originalTitle": "Tenebris",
+  "overview": "",
+  "backdropPath": "/3CRrjLrAMLNrqv0do16DKmYFkTZ.jpg",
+  "posterPath": "/hHVA8zVijzw8A4A1YjsCiQGGYsv.jpg",
+  "releaseDate": "2026-12-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "54844564-83e8-4fa9-bfc7-7b2cbafa3177",
+      "title": "Tenebris",
+      "subtitle": null,
+      "timestampString": "02:03:40",
+      "timestampInSeconds": 7420,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #193",
+        "youtubeId": "WZrbCRuXQqU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/WZrbCRuXQqU/hqdefault.jpg",
+        "durationInMinutes": 250,
+        "releaseDate": 1594492684000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

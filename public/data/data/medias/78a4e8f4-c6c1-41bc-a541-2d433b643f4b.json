@@ -1,0 +1,41 @@
+{
+  "id": "78a4e8f4-c6c1-41bc-a541-2d433b643f4b",
+  "title": "I declare war",
+  "originalTitle": "I Declare War",
+  "overview": "",
+  "backdropPath": "/ypmtH4HDytTJi6dy1iVELzLFqMs.jpg",
+  "posterPath": "/eZw6zwTsF9dg8wWSXEHc4eW5EcX.jpg",
+  "releaseDate": "2012-04-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f60f900b-811b-471a-bd44-353458e3e17b",
+      "title": "I declare war",
+      "subtitle": null,
+      "timestampString": "01:49:08",
+      "timestampInSeconds": 6548,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #69",
+        "youtubeId": "pVv5pcdaViY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/pVv5pcdaViY/hqdefault.jpg",
+        "durationInMinutes": 169,
+        "releaseDate": 1426321772000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

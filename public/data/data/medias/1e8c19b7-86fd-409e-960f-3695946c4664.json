@@ -1,0 +1,41 @@
+{
+  "id": "1e8c19b7-86fd-409e-960f-3695946c4664",
+  "title": "Cypher",
+  "originalTitle": "Cypher",
+  "overview": "Morgan Sullivan lehetne egy vezető beosztású alkalmazott, boldog házasember, de egy belső hang arra készteti, hogy ne érdekelje a (kis)polgári kényelem és inkább a rendkívüli szakmai és személyes kihívásokat keresse. Erre akkor adódik esélye, mikor a nagyhatalmú Digicorp Technology konszern alkalmazza Sullivant, hogy új személyazonosság birtokában ipari kém legyen a konkurens Sunways Systems ellen. Jack Thursby álnéven az ellenség alkalmazásába kell álljon és annak rendezvényein kell információkat gyűjtenie. Amint eközben tömeges agymosás tanúja lesz és a legalább annyira titokzatos, mint attraktív ügynöknő Rita Foster kifejezetten óvja őt a Digicorptól, Morgannak kétségei támadnak. Amint még azt is megtudja, hogy, a régi személyazonossága ugyanannyira hamis lehet, mint az új, a valóság és a fikció a létezést fenyegető misztériummá olvad egybe. Már csak Rita segíthet rajta, ám az a kérdés, hogy kinek az oldalán is áll.",
+  "backdropPath": "/dAUPKVE0K7XPC02IepwrMduvYYa.jpg",
+  "posterPath": "/cqSvgtox4Ceq79HamAecBq2yS66.jpg",
+  "releaseDate": "2002-10-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d673c4d8-c3c6-471b-aa28-d3df83204c56",
+      "title": "Cypher",
+      "subtitle": null,
+      "timestampString": "02:38:27",
+      "timestampInSeconds": 9507,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #50",
+        "youtubeId": "3fU-zjKUKtc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3fU-zjKUKtc/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1399567403000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

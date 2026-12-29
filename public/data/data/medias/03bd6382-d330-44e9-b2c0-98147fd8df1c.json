@@ -1,0 +1,45 @@
+{
+  "id": "03bd6382-d330-44e9-b2c0-98147fd8df1c",
+  "title": "A világ legjobb apukája",
+  "originalTitle": "World's Greatest Dad",
+  "overview": "Robin Williams játssza a világ legirányíthatóbb, legakaratgyengébb édesapját. Emellett írói ambíciókkal bír, valamint költészetet oktat a közeli suliban, ahová a fia is jár. Gyermekében (Daryl Sabara) a legkellemetlenebb, legperverzebb gyermeket tisztelhetjük, akinek igen furcsa hobbijai is vannak. Apját természetesen ki nem állhatja, nagyjából a Föld minden élő organizmusával egyetemben. Aztán történik valami, ami mindkettőjük életét megváltoztatja.",
+  "backdropPath": "/tsEVQYXcmvjbMlZO8q2ypRjaajR.jpg",
+  "posterPath": "/INuGJfnPGzCWdEHh7pAtBfy3Jw.jpg",
+  "releaseDate": "2009-08-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4a6ad045-5338-4dc8-bf8a-7c09695587a8",
+      "title": "A világ legjobb apukája",
+      "subtitle": null,
+      "timestampString": "03:13:43",
+      "timestampInSeconds": 11623,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #134",
+        "youtubeId": "gB5CFdGY70M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gB5CFdGY70M/hqdefault.jpg",
+        "durationInMinutes": 218,
+        "releaseDate": 1513874512000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

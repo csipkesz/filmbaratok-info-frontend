@@ -1,0 +1,41 @@
+{
+  "id": "9901f490-c5f9-42ab-999a-6d02c3fcc1b1",
+  "title": "Hogyan rabolj bankot",
+  "originalTitle": "How to Rob a Bank",
+  "overview": "A közösségi médiában a bankrablásaikat élőben dokumentáló, vakmerő banda nagyobb hírnévre tesz szert, miközben egy tapasztalt FBI-ügynök és egy zseniális szoftverfejlesztő próbálja őket lépésről lépésre sarokba szorítani.",
+  "backdropPath": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+  "posterPath": "/cqZLyn520xCjpPY2NByn7BEdtTe.jpg",
+  "releaseDate": "2026-11-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c392e2ec-d8aa-494a-9869-4accd6dca3e7",
+      "title": "Hogyan rabolj bankot",
+      "subtitle": null,
+      "timestampString": "01:47:44",
+      "timestampInSeconds": 6464,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #339",
+        "youtubeId": "2EWeJXax8Go",
+        "thumbnailUrl": "https://i.ytimg.com/vi/2EWeJXax8Go/hqdefault.jpg",
+        "durationInMinutes": 201,
+        "releaseDate": 1796158895000,
+        "participants": [
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

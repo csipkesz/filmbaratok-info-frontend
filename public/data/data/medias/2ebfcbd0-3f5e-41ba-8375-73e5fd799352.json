@@ -1,0 +1,45 @@
+{
+  "id": "2ebfcbd0-3f5e-41ba-8375-73e5fd799352",
+  "title": "The Horribly Slow Murderer with the Extremely Inefficient Weapon",
+  "originalTitle": "The Horribly Slow Murderer with the Extremely Inefficient Weapon",
+  "overview": "",
+  "backdropPath": "/xqnaRUHBNURmXg6ApCBMYqfojRv.jpg",
+  "posterPath": "/AeIppYkiQztjPPVApytzQlRQHvE.jpg",
+  "releaseDate": "2008-09-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "96143808-74c8-4d55-a321-bf17a8ccc918",
+      "title": "The Horribly Slow Murderer with the Extremely Inefficient Weapon",
+      "subtitle": null,
+      "timestampString": "03:33:20",
+      "timestampInSeconds": 12800,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #212",
+        "youtubeId": "mV_Pe_oXmww",
+        "thumbnailUrl": "https://i.ytimg.com/vi/mV_Pe_oXmww/hqdefault.jpg",
+        "durationInMinutes": 226,
+        "releaseDate": 1622736018000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

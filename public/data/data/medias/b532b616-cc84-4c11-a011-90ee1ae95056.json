@@ -1,0 +1,37 @@
+{
+  "id": "b532b616-cc84-4c11-a011-90ee1ae95056",
+  "title": "Tűzgyűrű (Pacific Rim)",
+  "originalTitle": "Pacific Rim",
+  "overview": "Miközben az emberiség és a tengeri lények között folyik a háború, egy volt pilóta és egy újonc párba állnak, hogy egy elavultnak tűnő különleges gépet vezetve megmentsék a világot az apokalipszistől.",
+  "backdropPath": "/ig7qUy7drkEFZNCK7gi0hMn1WMN.jpg",
+  "posterPath": "/mlEZ5uyTzocRh32Zw2FHs2wgR0z.jpg",
+  "releaseDate": "2013-07-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0d836a9b-ee06-4fa4-8332-8ebf4abd2966",
+      "title": "Tűzgyűrű (Pacific Rim)",
+      "subtitle": null,
+      "timestampString": "00:28:59",
+      "timestampInSeconds": 1739,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #33",
+        "youtubeId": "IomFNhWRQNA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IomFNhWRQNA/hqdefault.jpg",
+        "durationInMinutes": 148,
+        "releaseDate": 1375255137000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

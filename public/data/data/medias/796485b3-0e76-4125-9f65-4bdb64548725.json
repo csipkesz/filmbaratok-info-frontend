@@ -1,0 +1,45 @@
+{
+  "id": "796485b3-0e76-4125-9f65-4bdb64548725",
+  "title": "Halálsíp",
+  "originalTitle": "Whistle",
+  "overview": "Egy csapat link tini az iskolában egy ősi azték tárgyra bukkan - nem sejtve -, hogy az valójában egy elátkozott halálsíp. Rémséges dolgokat tapasztalnak, amik felfedik számukra a furcsa tárgy működését: a síp megfújása és az általa kiadott rémisztő hang az eljövendő halálukat idézi meg. Ahogy a halottak száma gyarapodik körülöttük, a barátok kétségbeesett nyomozásba kezdenek a halálos ereklye eredete után. Kutatják a megoldást, hogyan lehetne az általuk elindított szörnyű eseményláncolatot megállítani.",
+  "backdropPath": "/finq0JnC6tIMkKczzyxLJjgWFfT.jpg",
+  "posterPath": "/ysyCqGLU5KDivsNGuxVedyrfgdf.jpg",
+  "releaseDate": "2026-01-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "07fcfbd9-d868-422e-931e-34b8ebe1b3e6",
+      "title": "Halálsíp",
+      "subtitle": null,
+      "timestampString": "01:36:00",
+      "timestampInSeconds": 5760,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #323",
+        "youtubeId": "1Y8m-2qsHhw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/1Y8m-2qsHhw/hqdefault.jpg",
+        "durationInMinutes": 209,
+        "releaseDate": 1775020201000,
+        "participants": [
+          {
+            "id": "97cb4cd4-ffb5-49b6-88b5-37efb74927ac",
+            "name": "Zétény"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

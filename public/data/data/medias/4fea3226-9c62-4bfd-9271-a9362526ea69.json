@@ -1,0 +1,45 @@
+{
+  "id": "4fea3226-9c62-4bfd-9271-a9362526ea69",
+  "title": "22 mérföld",
+  "originalTitle": "Mile 22",
+  "overview": "Az elit CIA-ügynök külföldön teljesít szolgálatot, amikor szigorúan titkos és veszélyes küldetést kap. Az országból ki kell csempésznie egy rendőrtisztet - aki szerencsétlenségére nagyon fontos és bizalmas információk birtokában van - így veszélyben van az élete. A rendőrrel mindössze 22 mérföldet kell megtennie a reptérig, ahol egy különgép menekítené őt a biztonságba, ám az a 22 mérföld jóval hosszabbnak bizonyul, amikor korrupt rendőrökkel, veszélyes bűnözőkkel és állig felfegyverkezett helyiekkel kell szembenéznie a rendőrt kísértő taktikai egységnek.",
+  "backdropPath": "/2nOMUnQ4OtsKVTmpp3og7MYt4oG.jpg",
+  "posterPath": "/k7h9Sl7nxj4UZNwQcHwi2Pb3QWP.jpg",
+  "releaseDate": "2018-08-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "da6abf13-790b-4386-a6a6-cb75000c7cd0",
+      "title": "22 mérföld",
+      "subtitle": null,
+      "timestampString": "00:31:03",
+      "timestampInSeconds": 1863,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #154",
+        "youtubeId": "8kJ3-leKXJo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/8kJ3-leKXJo/hqdefault.jpg",
+        "durationInMinutes": 220,
+        "releaseDate": 1541001500000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

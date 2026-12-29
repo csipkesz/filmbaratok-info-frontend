@@ -1,0 +1,45 @@
+{
+  "id": "311d8b80-4ad7-4e6c-9189-31a8e824f55d",
+  "title": "Éjszakai rohanás",
+  "originalTitle": "Midnight Run",
+  "overview": "Jack Walsh, az egykori chicagói zsaru össze van bilincselve Jonathan Mardukas-szal. Mardukas, a lelkiismeretes könyvelő 15 millió dollárt tulajdonított el egy cégtől, amikor megtudta, hogy az a maffia tulajdonában van. A könyvelő fejére 100000 dolláros jutalmat írtak ki, s persze Walsh nem engedni, hogy bárki is elorrozza tőle ezt az óriási összeget. Az út New Yorkból Los Angelesbe repülőn 5 nyugodt óra, ám a több mint különös páros öt, kalandokban, izgalmakban, feszültségben igencsak bővelkedő nap alatt éri el úti célját.",
+  "backdropPath": "/5bJuEI1jHkZIktD3vnshdWkJSH8.jpg",
+  "posterPath": "/rgUMnDS5rq4S2kkPxYzZWdOkTu5.jpg",
+  "releaseDate": "1988-07-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c92d6d49-dfa6-40ab-8bde-3bc6bac6ffac",
+      "title": "Éjszakai rohanás",
+      "subtitle": null,
+      "timestampString": "03:15:07",
+      "timestampInSeconds": 11707,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #338",
+        "youtubeId": "4AkitPW8b2s",
+        "thumbnailUrl": "https://i.ytimg.com/vi/4AkitPW8b2s/hqdefault.jpg",
+        "durationInMinutes": 240,
+        "releaseDate": 1794944128000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

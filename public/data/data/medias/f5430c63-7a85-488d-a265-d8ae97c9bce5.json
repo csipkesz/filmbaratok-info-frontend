@@ -1,0 +1,45 @@
+{
+  "id": "f5430c63-7a85-488d-a265-d8ae97c9bce5",
+  "title": "Zsákolj, ha tudsz",
+  "originalTitle": "White Men Can't Jump",
+  "overview": "Az ikonikus film modern feldolgozásában a korábbi sztárjátékos, Jeremy, akinek a sérülései kettétörték a karrierjét, vonakodva, de összefog Kamallal, az egykor ígéretes kosarassal, aki vakvágányra vitte a saját pályafutását. Bizonytalan kapcsolataik, nyomasztó anyagi helyzetük és belső küzdelmeik közepette a két, látszólag különböző kosaras összefog, hogy még egyszer, utoljára megpróbálják megvalósítani az álmaikat.",
+  "backdropPath": "/oq597AkQ3AOcUO1RdaUS8N6fmrz.jpg",
+  "posterPath": "/A9sS1TiIT2RXgqnfDEukBczLJ57.jpg",
+  "releaseDate": "2023-05-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0706845a-82d7-4451-9f58-6bc80026675c",
+      "title": "Zsákolj, ha tudsz",
+      "subtitle": null,
+      "timestampString": "03:22:50",
+      "timestampInSeconds": 12170,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #272",
+        "youtubeId": "KpeK1-FjITs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KpeK1-FjITs/hqdefault.jpg",
+        "durationInMinutes": 253,
+        "releaseDate": 1708456799000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

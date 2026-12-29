@@ -1,0 +1,41 @@
+{
+  "id": "d16f3e30-e6e3-4120-9894-dbcb1653514d",
+  "title": "Szeánsz Velencében",
+  "originalTitle": "A Haunting in Venice",
+  "overview": "A kísérteties hangulatú, második világháború utáni Velencében Hercule Poirot borzongató rejtéllyel szembesül Mindenszentek napján. A munkától visszavonultan, önkéntes száműzetésben élő detektív vonakodva bár, de részt vesz egy szeánszon, amit egy bomladozó, szellemjárta palazzóban tartanak. Miután az egyik vendéget meggyilkolják, Poirot árnyak és titkok csalfa világában találja magát.",
+  "backdropPath": "/qB9wshRySHgN2MibLOlsW6YalqD.jpg",
+  "posterPath": "/9fkr3Nembmyduq9OAZgfc2bqndf.jpg",
+  "releaseDate": "2023-09-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5ed81090-6afb-4a39-ab02-d0502aabfe04",
+      "title": "Szeánsz Velencében",
+      "subtitle": null,
+      "timestampString": "01:40:19",
+      "timestampInSeconds": 6019,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #262",
+        "youtubeId": "vHivX-OmQEI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/vHivX-OmQEI/hqdefault.jpg",
+        "durationInMinutes": 199,
+        "releaseDate": 1695357459000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

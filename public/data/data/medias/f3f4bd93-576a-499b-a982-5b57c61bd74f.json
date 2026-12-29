@@ -1,0 +1,45 @@
+{
+  "id": "f3f4bd93-576a-499b-a982-5b57c61bd74f",
+  "title": "Szárnyas fejvadász",
+  "originalTitle": "Blade Runner",
+  "overview": "2019-et írunk. Egy speciális osztaghoz tartozó Deckard éppen visszavonulni készül, amikor újabb feladatot kap. Öt replikáns eltérített egy űrhajót, hogy visszatérjenek a Földre és megkeressék megalkotójukat: az életüket szeretnék meghosszabbítani. Deckard feladata, hogy megakadályozza ezt, felkutassa és végezzen a replikánsokkal.",
+  "backdropPath": "/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
+  "posterPath": "/q66NTyCJKvJmGS0h3n02I7CGmBt.jpg",
+  "releaseDate": "1982-06-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d4fd989c-8cd3-495d-916e-96a92401a519",
+      "title": "Szárnyas fejvadász",
+      "subtitle": null,
+      "timestampString": "02:10:18",
+      "timestampInSeconds": 7818,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #131",
+        "youtubeId": "QymLKg2wvV4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/QymLKg2wvV4/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1509033085000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

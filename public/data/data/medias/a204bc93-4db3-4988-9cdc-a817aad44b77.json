@@ -1,0 +1,45 @@
+{
+  "id": "a204bc93-4db3-4988-9cdc-a817aad44b77",
+  "title": "Exodus: Istenek és Királyok",
+  "originalTitle": "Exodus: Gods and Kings",
+  "overview": "A világ egyik legismertebb történetében Mózest a fáraó lánya menti ki a Nílusból és hercegként neveli fel. A férfi gyilkol, menekülése közben találkozik az Úrral. Szembefordul az istenkirállyal, és végül kivezeti a zsidókat a rabszolgaságból de az Ígéret Földjére már nem léphet be.",
+  "backdropPath": "/hJ1jUw8irCiWwQk7BElxF92BrlK.jpg",
+  "posterPath": "/88YMxb9o1EteS7kZ8WrmRpK5hzX.jpg",
+  "releaseDate": "2014-12-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "637d370a-c6ab-4f65-8221-8dc727fc6aa7",
+      "title": "Exodus: Istenek és Királyok",
+      "subtitle": null,
+      "timestampString": "01:05:54",
+      "timestampInSeconds": 3954,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #63",
+        "youtubeId": "PgKECs1kHoY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/PgKECs1kHoY/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1418847403000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

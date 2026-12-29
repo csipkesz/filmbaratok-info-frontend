@@ -1,0 +1,45 @@
+{
+  "id": "3a00832d-de58-4156-81b1-97b5ad70f52d",
+  "title": "Space Jam - Zűr az űrben",
+  "originalTitle": "Space Jam",
+  "overview": "Egy távoli csillagrendszerben hiánycikké vált a nézőcsalogató látványosság, s a helyi vidámpark vezetője egy igazán forradalmi megújulásra szánja el magát: az intergalaktikus csatornán véletlenül rákattint a Tapsi Hapsi és Dodó kacsa nevével fémjelzett adóra, és embereivel sietve elraboltatja kedvenc rajzfilm- hőseinket.",
+  "backdropPath": "/lWybXICZZpxnSvWSOW53XxTERUg.jpg",
+  "posterPath": "/lfZjOnLUg0ZgzEPfp1F6sVGmKLU.jpg",
+  "releaseDate": "1996-11-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "20142161-53ce-4cb2-827e-9bad77c12ded",
+      "title": "Space Jam - Zűr az űrben",
+      "subtitle": null,
+      "timestampString": "02:19:10",
+      "timestampInSeconds": 8350,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #173",
+        "youtubeId": "JMHD67V99Tw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/JMHD67V99Tw/hqdefault.jpg",
+        "durationInMinutes": 178,
+        "releaseDate": 1565982605000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

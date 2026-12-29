@@ -1,0 +1,45 @@
+{
+  "id": "d34c1426-70e4-434e-995e-9d8924ea7a5f",
+  "title": "Sing Street",
+  "originalTitle": "Sing Street",
+  "overview": "Dublin, 1985. A Lalor család ifjú tagja egy tinédzser zenekart alapít, hogy elnyerje egy lány szerelmét és elmeneküljön a családi problémák elől. A botcsinálta banda egyre jobbá válik és a srácok mind érzékletesebben fejezik ki öltözetükkel és zenéjükkel a serdülőkor dühét és lázadását. A zenekaron és a szerelmespár humoros-romantikus kapcsolatán keresztül pedig kibontakozik a nyolcvanas évek Írországának kulturális közege és a fiatal generáció jövőképe, illetve annak hiánya.",
+  "backdropPath": "/eiJ8s0akgzHFhbMxw75B6UtRzQ4.jpg",
+  "posterPath": "/sUWpVlrvzU2SJbnVZqIeKulPKwk.jpg",
+  "releaseDate": "2016-03-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c59a052c-a324-4524-8d8e-ce938b2ebcac",
+      "title": "Sing Street",
+      "subtitle": null,
+      "timestampString": "02:44:48",
+      "timestampInSeconds": 9888,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #107",
+        "youtubeId": "nil8BrN67hQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nil8BrN67hQ/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1475265113000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "53101d4f-6984-4ef4-a27b-4de90150805c",
+            "name": "Emese"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

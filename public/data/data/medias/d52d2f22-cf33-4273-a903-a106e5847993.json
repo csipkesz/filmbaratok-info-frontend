@@ -1,0 +1,49 @@
+{
+  "id": "d52d2f22-cf33-4273-a903-a106e5847993",
+  "title": "The father",
+  "originalTitle": "The Father",
+  "overview": "Az idősödő Anthony egyre nehezebben találja helyét a világban, emlékei cserbenhagyják, időnként pedig a szeretteit sem ismeri fel. Lánya, Anne megpróbál segíteni édesapján, a férfi azonban minden segítséget elutasít.",
+  "backdropPath": "/h3weAFgg06GqchI2xDfufBgSFTj.jpg",
+  "posterPath": "/jE8xLZgx8ZaTmQxBHu9tZdenOmS.jpg",
+  "releaseDate": "2020-12-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "58ee3edb-1b1d-4f62-86ae-1b9103b95e46",
+      "title": "The father",
+      "subtitle": null,
+      "timestampString": "01:10:55",
+      "timestampInSeconds": 4255,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #210",
+        "youtubeId": "33ZlR26Llk0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/33ZlR26Llk0/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1619018789000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

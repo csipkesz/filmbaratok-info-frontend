@@ -1,0 +1,49 @@
+{
+  "id": "134ff0a1-3fc5-45dd-9bd1-2bad05826bc4",
+  "title": "Spenser az igazság nyomában",
+  "originalTitle": "Spenser Confidential",
+  "overview": "Spenser, a frissen szabadult exzsaru összeáll Hawkkal, a feltörekvő bunyóssal, hogy leleplezzenek egy sötét összeesküvést két bostoni rendőr halálával kapcsolatban.",
+  "backdropPath": "/ftODZXaXpWtV5XFD8gS9n9KwLDr.jpg",
+  "posterPath": "/wNb4QGLAuTihS9BGrLLVe2424U5.jpg",
+  "releaseDate": "2020-03-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "24da2a7d-5dd9-4e9a-baeb-718177fe9691",
+      "title": "Spenser az igazság nyomában",
+      "subtitle": null,
+      "timestampString": "04:17:05",
+      "timestampInSeconds": 15425,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #187",
+        "youtubeId": "Jy2n7Zw18FQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Jy2n7Zw18FQ/hqdefault.jpg",
+        "durationInMinutes": 339,
+        "releaseDate": 1585709102000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

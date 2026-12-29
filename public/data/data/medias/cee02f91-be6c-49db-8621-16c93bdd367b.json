@@ -1,0 +1,45 @@
+{
+  "id": "cee02f91-be6c-49db-8621-16c93bdd367b",
+  "title": "Mielőtt lemegy a nap",
+  "originalTitle": "Before Sunset",
+  "overview": "Jesse és Celine kilenc évvel később találkoznak újra Párizsban, a férfi könyvbemutatóján. Közös könyvükén, mely a legvarázslatosabb éjszakáról szól, amit együtt éltek át. A sors most sem kegyes hozzájuk, csupán pár órájuk van, mielőtt Jesse visszarepül New Yorkba. Ezt az időt sétával és beszélgetéssel töltik, eközben kiderül, hogy az életükben bekövetkezett változások ellenére éreznek-e még valamit egymás iránt.",
+  "backdropPath": "/tcZi0LQc5iu2u6i5aOWyj9NBBvl.jpg",
+  "posterPath": "/k5rVmc0nJPz6d87lMyPBbfbofU1.jpg",
+  "releaseDate": "2004-06-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c64a3a91-f969-4cdf-ac43-30a9e51e2fca",
+      "title": "Mielőtt lemegy a nap",
+      "subtitle": null,
+      "timestampString": "00:55:29",
+      "timestampInSeconds": 3329,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #32",
+        "youtubeId": "6P4PZX3FJGA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/6P4PZX3FJGA/hqdefault.jpg",
+        "durationInMinutes": 125,
+        "releaseDate": 1373643280000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "61bbeae2-b864-4e0c-927b-71087746b05e",
+            "name": "DreamerInstinct"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

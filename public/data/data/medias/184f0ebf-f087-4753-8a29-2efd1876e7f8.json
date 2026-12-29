@@ -1,0 +1,45 @@
+{
+  "id": "184f0ebf-f087-4753-8a29-2efd1876e7f8",
+  "title": "Teljes titoktartás",
+  "originalTitle": "Les Traducteurs",
+  "overview": "Kilenc műfordító gyűlik össze egy vidéki kúrián. Egy páncélozott teremben íróasztalhoz ülnek, hogy a legnagyobb titoktartás mellett lefordítsák egy világrengető sikerkönyv utolsó kötetét. De úgy tűnik, hiába minden óvintézkedés: a regény első tíz oldala egyszer csak feltűnik az interneten, és egy ismeretlen zsaroló elképesztő összeget követel, hogy ne hozza idő előtt nyilvánosságra a folytatást. A helyzet egyre feszültebb, mindenki gyanús: ki szivárogtathatta ki a szöveget?",
+  "backdropPath": "/Hu6797iHrAizNSzWxvd8z7CgTR.jpg",
+  "posterPath": "/4vBZlI7y8FiABscQkSLBRuskR7i.jpg",
+  "releaseDate": "2019-12-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b0b8f6c0-9e4e-4fc9-99ac-32c6e4d44d2c",
+      "title": "Teljes titoktartás",
+      "subtitle": null,
+      "timestampString": "02:30:25",
+      "timestampInSeconds": 9025,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #305",
+        "youtubeId": "lzDte9B9xGc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/lzDte9B9xGc/hqdefault.jpg",
+        "durationInMinutes": 222,
+        "releaseDate": 1750949472000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "d021bda6-5177-410b-a672-3ab476bbaf41",
+            "name": "Ódor Kristóf"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

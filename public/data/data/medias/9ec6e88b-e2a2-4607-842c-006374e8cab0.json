@@ -1,0 +1,45 @@
+{
+  "id": "9ec6e88b-e2a2-4607-842c-006374e8cab0",
+  "title": "Verity",
+  "originalTitle": "Verity",
+  "overview": "Lowen Ashleigh író megélhetési nehézégekkel szembesül, ezért igent mond egy állásajánlatra, amely élete nagy lehetőségének bizonyul. Jeremy Crawford - a bestsellerszerző Verity Crawford férje - felbéreli őt, ugyanis felesége egy rejtélyes baleset következtében félbehagyta műveit. A férj Ashleigh-re bízná a befejezést, ám ahogy az író megérkezik a birtokra és munkához lát, egy félkész kéziratot talál, melyből kiderül egy családi titok. Ashleigh feladata rájönni, hogy Verity írásai a fantázia szüleményei, vagy baljós előrejelzések.",
+  "backdropPath": "/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
+  "posterPath": "/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
+  "releaseDate": "2026-09-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8b3b1f2a-6219-4027-84c7-aff40474b14e",
+      "title": "Verity",
+      "subtitle": null,
+      "timestampString": "01:59:55",
+      "timestampInSeconds": 7195,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #336",
+        "youtubeId": "zpHRhNv6BOA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/zpHRhNv6BOA/hqdefault.jpg",
+        "durationInMinutes": 257,
+        "releaseDate": 1792083609000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

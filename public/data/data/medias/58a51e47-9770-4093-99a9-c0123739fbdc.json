@@ -1,0 +1,45 @@
+{
+  "id": "58a51e47-9770-4093-99a9-c0123739fbdc",
+  "title": "Halálhegy - A Dyatlov-rejtély",
+  "originalTitle": "The Dyatlov Pass Incident",
+  "overview": "Az igaz történeten alapuló film Oroszországba repíti nézőit, ahová öt mindenre elszánt amerikai diák indul útnak a múlt rejtélyes haláleseteit kutatni.  1959-ben kilenc tapasztalt szovjet túrázó holttestére bukkantak a Halálhegyen. Az eset érdekessége, hogy a túrázók halálának okát eddig megoldatlan rejtély övezi. Miért voltak radioaktívak a holttestek? Hogyan sebesülhettek meg úgy a túrázók, hogy semmi nem utalt külső támadásra? A megtörtént esemény feljegyzéseit és a nyomozást még abban az évben titkosították. Közel fél évszázaddal később az öt amerikai diák azzal a céllal utazik a kietlen orosz vidékre, hogy felelevenítse és megoldja a Dyatlov-rejtélyt. Azonban nem sejtik, hogy az események bizarrabbak és félelmetesebbek, mint azt valaha is képzelték.",
+  "backdropPath": "/j5iUZRZtaPJbYJxvB6ZtmbE5LsZ.jpg",
+  "posterPath": "/wnccryYpuWbX1rWs2mIDugs4Spi.jpg",
+  "releaseDate": "2013-02-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8e1fad6c-a131-432c-9a21-40d3fdb143f8",
+      "title": "Halálhegy - A Dyatlov-rejtély",
+      "subtitle": null,
+      "timestampString": "01:24:00",
+      "timestampInSeconds": 5040,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #99",
+        "youtubeId": "i9LKNH-nFAY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/i9LKNH-nFAY/hqdefault.jpg",
+        "durationInMinutes": 105,
+        "releaseDate": 1464062052000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

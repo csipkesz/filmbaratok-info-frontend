@@ -1,0 +1,41 @@
+{
+  "id": "2f577529-bafb-4a3e-86c4-f9b50077ec4c",
+  "title": "Kereszttűz [Free Fire]",
+  "originalTitle": "Free Fire",
+  "overview": "A történet 1978-ban, Bostonban játszódik. Két bandavezér találkozót szervez egy elhagyatott raktárépületben. Végül a feszültségben, amely ott kialakul, eldörren egy lövés, amelynek következtében elszabadul a pokol. Az ezt követő eseményekben mindenki a túlélésért harcol.",
+  "backdropPath": "/d4VKIhk1OCEGVsqyiDKBtGAeO7.jpg",
+  "posterPath": "/olpgs0OPE8sdBGcuuWhKYzxAwN4.jpg",
+  "releaseDate": "2017-03-31T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "956f3d1a-98b5-4e15-946b-6840249adf06",
+      "title": "Kereszttűz [Free Fire]",
+      "subtitle": null,
+      "timestampString": "02:02:20",
+      "timestampInSeconds": 7340,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #120",
+        "youtubeId": "-3teFOfAauw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-3teFOfAauw/hqdefault.jpg",
+        "durationInMinutes": 251,
+        "releaseDate": 1493646027000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

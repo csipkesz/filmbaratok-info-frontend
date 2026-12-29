@@ -1,0 +1,45 @@
+{
+  "id": "15a355c9-d23d-4378-af30-265ceba4a4c7",
+  "title": "Radio Flyer - Repül a testvérem",
+  "originalTitle": "Radio Flyer",
+  "overview": "Két fiatal testvér fantasztikus tervvel áll elő, hogy meglépjen bántalmazó nevelőapjuk elől. Amikor a férfi egyre erőszakosabbá válik, a két fiú egy olyan kocsit tervez a fiatalabb testvér menekülésére, amely biztosan segít neki elrepülni.",
+  "backdropPath": "/qupyOOes39BBlCtgvH77vgGVpA1.jpg",
+  "posterPath": "/yXitftfqjPn5wL5jtt5ZnhdmSjJ.jpg",
+  "releaseDate": "1992-02-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "952441e6-391f-4124-bbfd-65617723168a",
+      "title": "Radio Flyer - Repül a testvérem",
+      "subtitle": null,
+      "timestampString": "03:38:10",
+      "timestampInSeconds": 13090,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #255",
+        "youtubeId": "z9qYgREOM9c",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z9qYgREOM9c/hqdefault.jpg",
+        "durationInMinutes": 258,
+        "releaseDate": 1685482206000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

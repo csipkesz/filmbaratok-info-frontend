@@ -1,0 +1,45 @@
+{
+  "id": "d1999b68-3d6e-4a37-93f9-db3f391d37da",
+  "title": "Egyedülálló férfi",
+  "originalTitle": "A Single Man",
+  "overview": "Az Egyesült Államok a múlt század hatvanas éveinek elején. A kubai rakétaválság árnyékában, Los Angelesben, egy személyes dráma zajlik. George Falconer, az ötvenkét éves angol, homoszexuális professzor nyolc hónappal ezelőtt elveszítette a partnerét. Tizenhat esztendőn át élt Jimmel, a halála után nem találja a helyét. Állandóan kísérti a múlt, a Jimmel töltött pillanatok, emlékek idéződnek fel benne. 1962. november 30-án George végül úgy dönt, hogy véget vet az életének. A nap azonban bővelkedik váratlan eseményekben és találkozásokban, amelyek hozzájárulnak ahhoz, hogy George eldöntse, tartogat-e még valamit számára az élet?",
+  "backdropPath": "/4rHZyoFxGxvkMNiLFEqwm19HCtc.jpg",
+  "posterPath": "/vZ8niAvgDhNR631IevXKtmH5gap.jpg",
+  "releaseDate": "2009-12-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ee7d2dfd-7cc6-4888-86f5-8a3e0d0fe7db",
+      "title": "Egyedülálló férfi",
+      "subtitle": null,
+      "timestampString": "03:12:14",
+      "timestampInSeconds": 11534,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #340",
+        "youtubeId": "KWxPdCU-W4Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KWxPdCU-W4Y/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1797445249000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

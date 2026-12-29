@@ -1,0 +1,41 @@
+{
+  "id": "dd88cf7e-3b80-4f88-9929-e1e19fb97b9a",
+  "title": "Star Trek: Mindenen túl",
+  "originalTitle": "Star Trek Beyond",
+  "overview": "Az Enterprise az űr felfedezetlen zugaiba merészkedik, ahol egy új, titokzatos ellenséggel találkoznak. Ez komoly próbára teszi a legénységet és mindazt, amit a Föderáció jelent.",
+  "backdropPath": "/nkr43pY7ZzUt9b0kDFwJLVuDP8G.jpg",
+  "posterPath": "/6IGCrsLcaAb5O5WO5xZcyDoCCDX.jpg",
+  "releaseDate": "2016-07-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e597fb28-2028-446a-84af-2b983213b49a",
+      "title": "Star Trek: Mindenen túl",
+      "subtitle": null,
+      "timestampString": "00:28:40",
+      "timestampInSeconds": 1720,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #104",
+        "youtubeId": "OY96XihUHYY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/OY96XihUHYY/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1469739871000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

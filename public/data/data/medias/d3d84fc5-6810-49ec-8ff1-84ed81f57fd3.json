@@ -1,0 +1,45 @@
+{
+  "id": "d3d84fc5-6810-49ec-8ff1-84ed81f57fd3",
+  "title": "Kim Dotcom: Caught in the Web",
+  "originalTitle": "Kim Dotcom: Caught in the Web",
+  "overview": "",
+  "backdropPath": "/ht9MCD7zFQ1Wav5zKdZmZ7wp0GR.jpg",
+  "posterPath": "/lXEUqP9TmWvbnq8VcbJY7qMv7oD.jpg",
+  "releaseDate": "2017-03-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "bc6e63b7-0fe2-4b52-9de7-1b18cfac1721",
+      "title": "Kim Dotcom: Caught in the Web",
+      "subtitle": null,
+      "timestampString": "03:35:10",
+      "timestampInSeconds": 12910,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #128",
+        "youtubeId": "YoKRZAg1KR0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YoKRZAg1KR0/hqdefault.jpg",
+        "durationInMinutes": 252,
+        "releaseDate": 1505410953000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

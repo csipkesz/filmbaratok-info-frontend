@@ -1,0 +1,41 @@
+{
+  "id": "716c721a-9f0a-4fcb-8c47-26feacf5c4c3",
+  "title": "Ismeretlen támadók",
+  "originalTitle": "War Machine",
+  "overview": "Az elit kiképzés utolsó, embert próbáló bevetésén egy katona egy óriási, földöntúli pusztítógép ellen vezeti egységét.",
+  "backdropPath": "/6yeVcxFR0j08vlv2OlL6zbewm4D.jpg",
+  "posterPath": "/rV8KlXpQi0LruJglMcigiOu7Kqi.jpg",
+  "releaseDate": "2026-02-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "22c39495-1559-4b76-acae-d84cfa685e51",
+      "title": "Ismeretlen támadók",
+      "subtitle": null,
+      "timestampString": "01:56:30",
+      "timestampInSeconds": 6990,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #324",
+        "youtubeId": "Df6QbCuxjIs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Df6QbCuxjIs/hqdefault.jpg",
+        "durationInMinutes": 174,
+        "releaseDate": 1776433338000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

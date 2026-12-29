@@ -1,0 +1,45 @@
+{
+  "id": "0e93ba02-4448-415c-b734-61b5315fc352",
+  "title": "Ami sok, az sokk",
+  "originalTitle": "The 'Burbs",
+  "overview": "Ez a film egy kicsit szokatlan vígjáték. A legszokatlanabb a helyszín megválasztása: az egész egy külvárosi zsákutcában játszódik. Ray Peterson nemigen mozdul ki otthonról. Úgy gondolja, ha szabadideje adódik, azt a legeslegjobb a ház mögötti kertben eltölteni. Pihenés a nyugágyban, olvasás és egyéb, nem munkával töltött órák kérdése az egész. Így vélekedik a többi szomszéd is. Vannak íratlan szabályok, amelyeket mindenki betart az utcában. Egy: tartsd karban a házadat, kettő: mindig szépen nyírt gyep legyen a kertedben, három: illeszkedj be a lakók közé. Ray úgy dönt, hogy ezúttal is az egyhetes laza vakációt otthon töltik feleségével, ám hamarosan konfliktusuk támad a szomszédokkal. Ray új szomszédai ugyanis, úgy tűnik, még nem hallották ezeket a szabályokat. Vagy ha hallották is, figyelmen kívül hagyták. Klopek-ék már egy hónapja laknak itt, de még nem nagyon látta őket senki, hallani viszont annál inkább hallották.",
+  "backdropPath": "/pyeknyOKRLBd4ROOeYL6kV103ov.jpg",
+  "posterPath": "/6enQgGQmFEMrEnhjQV9gdn9xNbU.jpg",
+  "releaseDate": "1989-02-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "740159f3-3d01-4b75-8f0c-cb95351b8351",
+      "title": "Ami sok, az sokk",
+      "subtitle": null,
+      "timestampString": "03:28:02",
+      "timestampInSeconds": 12482,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #192",
+        "youtubeId": "U-r1xMhFqug",
+        "thumbnailUrl": "https://i.ytimg.com/vi/U-r1xMhFqug/hqdefault.jpg",
+        "durationInMinutes": 257,
+        "releaseDate": 1593098527000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

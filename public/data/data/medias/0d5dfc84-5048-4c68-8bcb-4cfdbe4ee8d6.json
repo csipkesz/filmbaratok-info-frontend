@@ -1,0 +1,41 @@
+{
+  "id": "0d5dfc84-5048-4c68-8bcb-4cfdbe4ee8d6",
+  "title": "Kész dráma",
+  "originalTitle": "The Drama",
+  "overview": "A film középpontjában egy pár áll, akik az esküvőjüket megelőző napokban válságba kerülnek, amikor váratlan felfedezések kisiklatják azt, amit egyikük a másikról tudni vélt. A történet a szerelem vakságával foglalkozik.",
+  "backdropPath": "/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
+  "posterPath": "/bzG1da6xgTe4ItXR4EHIrIsRUOn.jpg",
+  "releaseDate": "2026-04-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "95407d67-20f4-4b57-b5c7-192cf9ef8994",
+      "title": "Kész dráma",
+      "subtitle": null,
+      "timestampString": "01:43:44",
+      "timestampInSeconds": 6224,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #324",
+        "youtubeId": "Df6QbCuxjIs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Df6QbCuxjIs/hqdefault.jpg",
+        "durationInMinutes": 174,
+        "releaseDate": 1776433338000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

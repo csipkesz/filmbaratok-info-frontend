@@ -1,0 +1,45 @@
+{
+  "id": "65ee7e41-3ad5-4b2e-ae2c-b018e2ebdea1",
+  "title": "Accidental Courtesy: Daryl Davis, Race & America",
+  "originalTitle": "Accidental Courtesy: Daryl Davis, Race & America",
+  "overview": "",
+  "backdropPath": null,
+  "posterPath": "/rnEZp4yeHfru0ujaHErcweUJYzZ.jpg",
+  "releaseDate": "2016-03-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "62090ccd-e4e0-4f30-a874-ac208bb9052e",
+      "title": "Accidental Courtesy: Daryl Davis, Race & America",
+      "subtitle": null,
+      "timestampString": "02:35:45",
+      "timestampInSeconds": 9345,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #235",
+        "youtubeId": "E8HgTAqoW8U",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E8HgTAqoW8U/hqdefault.jpg",
+        "durationInMinutes": 220,
+        "releaseDate": 1657007879000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

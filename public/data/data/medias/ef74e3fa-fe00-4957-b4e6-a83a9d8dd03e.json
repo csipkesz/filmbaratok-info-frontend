@@ -1,0 +1,41 @@
+{
+  "id": "ef74e3fa-fe00-4957-b4e6-a83a9d8dd03e",
+  "title": "The apprentice – A Trump-sztori",
+  "originalTitle": "The Apprentice",
+  "overview": "A film Donald Trump üzleti karrierjének korai éveiben, a '70-'80-as években játszódik. Fókuszában az ingatlanügynök Trump és Roy Cohn ügyész kapcsolata áll, aki Joseph McCarthy szenátorral dolgozott együtt az ötvenes években, a kommunisták ellen folytatott hadjárata idején.",
+  "backdropPath": "/kv9xVrxfLpudBLyYf1QvLCpUQuy.jpg",
+  "posterPath": "/eniwOADQcvXbfLV8xY35YNH3yIb.jpg",
+  "releaseDate": "2024-10-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6ca9d90a-60fe-4946-9173-7ef92ef482f7",
+      "title": "The apprentice – A Trump-sztori",
+      "subtitle": null,
+      "timestampString": "02:30:53",
+      "timestampInSeconds": 9053,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #290",
+        "youtubeId": "SsQxsH7PCqY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SsQxsH7PCqY/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1731829298000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

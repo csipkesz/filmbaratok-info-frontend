@@ -1,0 +1,45 @@
+{
+  "id": "c1d5373b-b0d1-4414-af13-c58f1ea9af57",
+  "title": "Kurszk",
+  "originalTitle": "Kursk",
+  "overview": "A K-141 kódjelű orosz atom-tengeralattjáró, 2000 augusztusában a Barents-tenger fenekére süllyedt. Miközben huszonhárom tengerész az életéért küzdött a mélyben, a szárazföldön vesztegelő családjaik bürokratikus akadályokkal szembesültek, és tehetetlenül várták, hogy valaki megmentse a fiaikat.",
+  "backdropPath": "/tpn4FbxL6oeZh8YtanV1a0k7dLB.jpg",
+  "posterPath": "/fydcsi0NhWeyW41dBOuc38OeWEQ.jpg",
+  "releaseDate": "2018-11-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "09d99f60-9e9d-4abb-8d21-04068cf42162",
+      "title": "Kurszk",
+      "subtitle": null,
+      "timestampString": "01:19:45",
+      "timestampInSeconds": 4785,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #161",
+        "youtubeId": "c8SMgflP8R4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/c8SMgflP8R4/hqdefault.jpg",
+        "durationInMinutes": 262,
+        "releaseDate": 1548928591000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

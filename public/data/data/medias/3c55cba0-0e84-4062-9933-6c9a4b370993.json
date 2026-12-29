@@ -1,0 +1,45 @@
+{
+  "id": "3c55cba0-0e84-4062-9933-6c9a4b370993",
+  "title": "A kör",
+  "originalTitle": "The Ring",
+  "overview": "Csak egy újabb nagyvárosi legendának tűnt - egy videokazetta, amin rémálomszerű képek vannak, és miután megnézed csörög a telefon, és valaki azt mondja, hogy hét nap múlva meghalsz. Rachel Kelle újságírónő természetesen szkeptikusan viszonyult a sztorihoz, amíg négy tinédzser meg nem halt ugyanabban az időpontban - pontosan egy héttel azután, hogy megnézték a videót. Rachelen úrrá lesz oknyomozói kíváncsisága, ráveti magát az ügyre, felkutatja a kazettát és megnézi. És megcsörren a telefon. Rachel kétségbeesésében barátja, Noah segítségét kéri, hogy megmentse saját és kisfia életét. Pontosan hét napjuk van, hogy megfejtsék \"A KÖR\" rejtélyét.",
+  "backdropPath": "/6tuNQ16hC4Qp7wjTweKzUnnLBkI.jpg",
+  "posterPath": "/pwgGJ8Y1aCH7BfLtlbx3n0sSqr.jpg",
+  "releaseDate": "2002-10-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c9d3542f-fc32-41ff-b9ac-85c818d9b25c",
+      "title": "A kör [2017, SPOILERES]",
+      "subtitle": null,
+      "timestampString": "02:54:55",
+      "timestampInSeconds": 10495,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #221",
+        "youtubeId": "BjeQjRFvXcM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/BjeQjRFvXcM/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1635519858000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "8bcceee7-6023-4a87-bfcf-b08eafbf33ab",
+  "title": "Legendás állatok és megfigyelésük",
+  "originalTitle": "Fantastic Beasts and Where to Find Them",
+  "overview": "Göthe Salmander professzor, a bűvös fenevadak és bestiák szakembere New Yorkba érkezik. A muglik között bujkáló varázslók és boszorkányok közösségének segítségével keresi a városban élő szörnyeket. És talán meg is találja őket...",
+  "backdropPath": "/8Qsr8pvDL3s1jNZQ4HK1d1Xlvnh.jpg",
+  "posterPath": "/950S7RqHLjyBc3PVsoAHAuUcV2v.jpg",
+  "releaseDate": "2016-11-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7eacb8ac-c93c-48b8-b6be-806ce5ab8dbf",
+      "title": "Legendás állatok és megfigyelésük",
+      "subtitle": null,
+      "timestampString": "00:50:10",
+      "timestampInSeconds": 3010,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #111",
+        "youtubeId": "klorpdDyo7M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/klorpdDyo7M/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1480773115000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

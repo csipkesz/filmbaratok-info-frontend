@@ -1,0 +1,45 @@
+{
+  "id": "c0a693b7-bf90-4a3e-b3ea-5b375ba15e60",
+  "title": "Doom: Annihilation",
+  "originalTitle": "Doom: Annihilation",
+  "overview": "Egy csapatnyi űrgárdista egy a Marson lévő bázisra érkezik, amelyet démoni lények szálltak meg. A pokolbéli teremtmények célja, hogy elhozzák a poklot a Földre.",
+  "backdropPath": "/iODdFR98xOeOzj95ptMKnCkhniN.jpg",
+  "posterPath": "/paeVZ6TNDJ3GPMo9eK6asLZi76l.jpg",
+  "releaseDate": "2019-09-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "153031d9-a13f-4964-bf27-66e27d7f2089",
+      "title": "Doom: Annihilation",
+      "subtitle": null,
+      "timestampString": "03:07:55",
+      "timestampInSeconds": 11275,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #176",
+        "youtubeId": "IBv2w6mBz1s",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IBv2w6mBz1s/hqdefault.jpg",
+        "durationInMinutes": 267,
+        "releaseDate": 1570124501000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

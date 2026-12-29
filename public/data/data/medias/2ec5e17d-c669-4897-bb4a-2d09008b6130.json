@@ -1,0 +1,41 @@
+{
+  "id": "2ec5e17d-c669-4897-bb4a-2d09008b6130",
+  "title": "aMItől félsz",
+  "originalTitle": "Afraid",
+  "overview": "Ez olyan, mintha megütötték volna a főnyereményt! Curtist (John Cho) az a szerencse éri, hogy egy családoknak segítő mesterséges szuperintelligencia kissé bolondos kifejlesztője neki ajánlja fel a nagy lehetőséget: az ő családjánál próbálják ki, milyen az, ha a szokásos unalmas, kellemetlen, zavaros családi ügyeket egy gépre bízzák, és ő mindent elintéz – pontosabban, gyorsabban, készségesebben, mint a szülők és a három gyerek.  De az MI túl jól dolgozik. Mindent elkövet, hogy pontosan végrehajtsa, amire programozták; megvédi a gazdáit, nem törődik vele, hogy milyen eszközöket kell hozzá bevetnie, és kin kell átgázolnia hozzá. Ráadásul úgy tűnik, kikapcsolhatatlan. Ha viszont lázadó családtagot sejt valahol, akkor nem ismer kegyelmet.",
+  "backdropPath": "/zu4m80pS1EBqDd000xD6exSyHp4.jpg",
+  "posterPath": "/lokCn3g5fNqOv9VexVWE6VGTUCf.jpg",
+  "releaseDate": "2024-08-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "75f3de73-c9a3-480c-82af-d84c244f06f7",
+      "title": "aMItől félsz",
+      "subtitle": null,
+      "timestampString": "00:49:30",
+      "timestampInSeconds": 2970,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #287",
+        "youtubeId": "t0z5SbpHLjU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/t0z5SbpHLjU/hqdefault.jpg",
+        "durationInMinutes": 151,
+        "releaseDate": 1727611956000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

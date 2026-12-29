@@ -1,0 +1,45 @@
+{
+  "id": "1c0cbab5-6a02-4be0-8bfe-39b71853660b",
+  "title": "Hamu és hó",
+  "originalTitle": "Ashes and Snow",
+  "overview": "",
+  "backdropPath": "/80G63mIJ1Ae6oEuPO1Zz7aOoy82.jpg",
+  "posterPath": "/kLhHfPdYnuDkR6FAB1WAAMpUOVh.jpg",
+  "releaseDate": "2005-03-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8f8b0b8d-67a5-40b3-a485-02036c5b9c12",
+      "title": "Hamu és hó",
+      "subtitle": null,
+      "timestampString": "02:29:25",
+      "timestampInSeconds": 8965,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #316",
+        "youtubeId": "tj6Fv2PRYFw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tj6Fv2PRYFw/hqdefault.jpg",
+        "durationInMinutes": 318,
+        "releaseDate": 1765639323000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "eb5a6995-cced-46b1-ac6a-0b5b3a30628f",
+  "title": "A melós",
+  "originalTitle": "A Working Man",
+  "overview": "Levon Cade egy kitüntetésekkel díjazott katonai karriert hagyott ott a titkosszolgálatnál, hogy egyszerű életet éljen, és az építőiparban dolgozzon. Amikor azonban emberkereskedők elrabolják a főnöke lányát, aki számára olyan, mintha a családtagja lenne, megígéri, hogy hazaviszi a lányt. Kutatásai során egy olyan romlott világot tár fel, amely sokkal hatalmasabb, mint azt valaha gondolta volna.",
+  "backdropPath": "/fTrQsdMS2MUw00RnzH0r3JWHhts.jpg",
+  "posterPath": "/kaIotirjuQGKm1moKZapTV9rbJK.jpg",
+  "releaseDate": "2025-03-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e29dc7e6-9516-4cfd-bf1f-b1a976175482",
+      "title": "A melós",
+      "subtitle": null,
+      "timestampString": "00:34:02",
+      "timestampInSeconds": 2042,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #302",
+        "youtubeId": "3K4xdZiHI_w",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3K4xdZiHI_w/hqdefault.jpg",
+        "durationInMinutes": 235,
+        "releaseDate": 1747414746000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

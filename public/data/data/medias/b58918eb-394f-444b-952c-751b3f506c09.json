@@ -1,0 +1,41 @@
+{
+  "id": "b58918eb-394f-444b-952c-751b3f506c09",
+  "title": "Éger",
+  "originalTitle": "Éger",
+  "overview": "Károly és Zsolt egyszerre legjobb barátok, vetélytársak és esküdt ellenségek – tehát egymás életének szerves részei mióta az eszüket tudják. Az egyetem végeztével azonban elszakadnak egymástól. Hosszú évtizedek után útjaik akkor keresztezik ismét egymást, mikor a munkanélküli, reményvesztett Zsolt megjelenik az éppen életközépi válságon keresztülmenő Károly ajtajában. A két férfi találkozása olyan eseményláncolatot indít el, amely nem csak kettejük, hanem minden szerettük életét végérvényesen tönkreteheti.",
+  "backdropPath": "/wUv4dlPWjvwOOEcs5z5D9KgsQCd.jpg",
+  "posterPath": "/z2kPfpJB9Ub1vs3KtW240JF5TNS.jpg",
+  "releaseDate": "2023-11-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "faafa950-a695-4180-bd80-f42c7cdfcd7d",
+      "title": "Éger",
+      "subtitle": null,
+      "timestampString": "01:49:50",
+      "timestampInSeconds": 6590,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #267",
+        "youtubeId": "fjGmqt2DQZg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fjGmqt2DQZg/hqdefault.jpg",
+        "durationInMinutes": 201,
+        "releaseDate": 1701380416000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

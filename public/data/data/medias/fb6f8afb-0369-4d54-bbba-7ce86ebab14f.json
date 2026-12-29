@@ -1,0 +1,41 @@
+{
+  "id": "fb6f8afb-0369-4d54-bbba-7ce86ebab14f",
+  "title": "Karate kölyök",
+  "originalTitle": "The Karate Kid",
+  "overview": "Miyagi, a harcművészetek idős mentora a karate legöregebb, legjobb és leghíresebb oktatója. Egyetlen szívfájdalma, hogy eddig nem talált olyan utódot, akinek átadhatná tudását. Amikor összebarátkozik a szerény és félénk Daniellel, rájön: a fiú alkalmas nemcsak a karate fogásainak, hanem a harci művészetek egész filozófiájának elsajátítására, így méltó lehet arra, hogy az örökébe lépjen.",
+  "backdropPath": "/j1xaeJZOEOiVBD1rk3dg4YaAk23.jpg",
+  "posterPath": "/AmxOPJtUKgmza19lUDH4TI8VaAb.jpg",
+  "releaseDate": "1984-06-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a66ffeb1-3975-49c7-a411-be3ad530b7e6",
+      "title": "Karate kölyök",
+      "subtitle": null,
+      "timestampString": "01:52:20",
+      "timestampInSeconds": 6740,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #196",
+        "youtubeId": "FsFQg0igAJI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/FsFQg0igAJI/hqdefault.jpg",
+        "durationInMinutes": 181,
+        "releaseDate": 1598446254000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

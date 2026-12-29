@@ -1,0 +1,41 @@
+{
+  "id": "c310381c-9d48-4942-8e1a-b7e86ca98907",
+  "title": "A figyelők",
+  "originalTitle": "The Watchers",
+  "overview": "Te nem látod őket. Ők viszont mindent látnak. Mina (Dakota Fanning) valahol Írország nyugati részén eltéved egy hatalmas, alig feltérképezett erdőben. Az autója elromlik, nem tudja, hol van. Kis szerencse a sok balszerencse közt: talál egy vasbeton bunkert, ahol átmenetileg meghúzhatja magát. Szerencse? Élete leglidércesebb napjainak kezdete. Mert becsapódik mögötte a vasajtó. És nincs kijárat. Csak három ismeretlen, akik szintén benn ragadtak ebben a furcsa épületben. És egy hatalmas, tükrös ablak – olyan, mintha egy óriási kirakatba kerültek volna. Mert vannak valakik az ablak túloldalán, akik őket figyelik és tanulmányozzák. Nincs hova bújniuk, kíváncsi, titokzatos szemek kísérik minden mozdulatukat. És akik ennyire kíváncsiak rájuk, azok már soha többé nem akarják szabadon engedni a foglyaikat.",
+  "backdropPath": "/whnFKx0Y54Ktg6o2TiwbnQfXdZf.jpg",
+  "posterPath": "/cM6RCA6Du7OZYvPP9leGxdzXyEO.jpg",
+  "releaseDate": "2024-06-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d530d53d-f4d3-4ed1-9431-b0846338b1ac",
+      "title": "A figyelők",
+      "subtitle": null,
+      "timestampString": "02:04:00",
+      "timestampInSeconds": 7440,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #281",
+        "youtubeId": "ov4eiYi-ekw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ov4eiYi-ekw/hqdefault.jpg",
+        "durationInMinutes": 248,
+        "releaseDate": 1719661725000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "583082e1-1d64-4395-8034-556d4402be69",
+  "title": "Desierto - Az ördög országútja",
+  "originalTitle": "Desierto",
+  "overview": "Egy csapat bevándorló megpróbál átkelni a mexikói határon, hogy eljusson az Egyesült Államokba, azonban útjukat állja egy távcsöves puskával felszerelt, önjelölt \"igazságosztó\", akit nem kevés rasszista indulat fűt. Kíméletlen macska-egér játék kezdődik a sivatagban, amely során a zsigeri feszültség egy perce sem szűnik…",
+  "backdropPath": "/rrTKWLU0JBYKWSJd8abzXq3LjyQ.jpg",
+  "posterPath": "/aV7tuPOBQCbXqBkiXGcfRVu3dPp.jpg",
+  "releaseDate": "2015-04-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "544cd446-b248-4a30-896e-71e15b489150",
+      "title": "Desierto - Az ördög országútja",
+      "subtitle": null,
+      "timestampString": "00:58:04",
+      "timestampInSeconds": 3484,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #121",
+        "youtubeId": "-73qLSZm328",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-73qLSZm328/hqdefault.jpg",
+        "durationInMinutes": 130,
+        "releaseDate": 1494559801000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

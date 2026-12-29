@@ -1,0 +1,45 @@
+{
+  "id": "bab7991d-0d4c-4a45-bc2a-5a9fe91bb1f8",
+  "title": "Sonic, a sündisznó",
+  "originalTitle": "Sonic the Hedgehog",
+  "overview": "Sonic, a sündisznó véletlenül hihetetlen erő birtokosa lesz, ami ő maga sem ért teljesen. A saját védelme érdekében a Földön rejtőzik el, és egyetlen szabályt kell betartania: nem szabad, hogy a világ tudomást szerezzen a létezéséről. Ám ez nem könnyű feladat egy 15 évesnek, főleg ha az a 15 éves Sonic képességeivel és habitusával van megáldva. Így aztán nem kell hozzá sok, hogy felfedezze őt Tom, a szarkasztikus, ám áldott jó szívű kisvárosi zsaru. Ők ketten összeállnak, és egy hihetetlenül akciódús kalandba keverednek, miközben átszelik a fél világot úgy, hogy üldözi őket a mániákus Dr. Robotnyik és robotszerkentyűi...",
+  "backdropPath": "/stmYfCUGd8Iy6kAMBr6AmWqx8Bq.jpg",
+  "posterPath": "/nQWiyObNhMly8fJRttmFDTJ4uvK.jpg",
+  "releaseDate": "2020-02-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b8760834-86dc-4db0-9c69-04361983a665",
+      "title": "Sonic, a sündisznó",
+      "subtitle": null,
+      "timestampString": "02:13:44",
+      "timestampInSeconds": 8024,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #185",
+        "youtubeId": "eq07jUces30",
+        "thumbnailUrl": "https://i.ytimg.com/vi/eq07jUces30/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1582698378000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

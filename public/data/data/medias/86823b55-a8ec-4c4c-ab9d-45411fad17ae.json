@@ -1,0 +1,41 @@
+{
+  "id": "86823b55-a8ec-4c4c-ab9d-45411fad17ae",
+  "title": "Éjszakai merülés",
+  "originalTitle": "Night Swim",
+  "overview": "Ray Wallert egy degeneratív betegség korai visszavonulásra kényszeríti, és új házba költözik aggódó feleségével, Eve-vel, tinédzser lányával, Izzyvel és kisfiával, Elliottal. Ray titokban abban reménykedik, hogy visszatérhet a profi ligába, és meggyőzi Eve-et, hogy a kertben lévő, csillogó vízű úszómedence jó buli lesz a gyerekeknek, neki pedig jó fizikoterápia. Ám a ház múltjának sötét titka egy baljós erőt szabadít rájuk, ami a kikerülhetetlen borzalmak mélyére húzza az egész családot...",
+  "backdropPath": "/klb3yODwKMRle19EcvdeSatEZL7.jpg",
+  "posterPath": "/1fJCRJ7iDQO5P2xlf4Yah4XrFhC.jpg",
+  "releaseDate": "2024-01-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2b79c9e7-123f-4eef-8dd1-0fad553c8e70",
+      "title": "Éjszakai merülés",
+      "subtitle": null,
+      "timestampString": "02:25:10",
+      "timestampInSeconds": 8710,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #271",
+        "youtubeId": "vCypCwFTSIU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/vCypCwFTSIU/hqdefault.jpg",
+        "durationInMinutes": 227,
+        "releaseDate": 1706733909000,
+        "participants": [
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

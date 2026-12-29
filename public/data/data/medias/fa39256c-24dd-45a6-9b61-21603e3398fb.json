@@ -1,0 +1,45 @@
+{
+  "id": "fa39256c-24dd-45a6-9b61-21603e3398fb",
+  "title": "Spiritwalker",
+  "originalTitle": "유체이탈자",
+  "overview": "Egy fantasy-akciófilm, amelynek középpontjában egy férfi áll, aki elveszíti az emlékezetét, majd tizenkét óránként új testben tér magához.",
+  "backdropPath": "/zPwBdZVPIsS0HUuEjAjp5PofFck.jpg",
+  "posterPath": "/jsJluzrVEkQBYYkTNj3FQJ0LkAM.jpg",
+  "releaseDate": "2021-10-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "432056a0-7f00-4fe9-a0de-32e4fdf0e9f9",
+      "title": "Spiritwalker",
+      "subtitle": null,
+      "timestampString": "02:11:00",
+      "timestampInSeconds": 7860,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #245",
+        "youtubeId": "thnBmMbVpOo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/thnBmMbVpOo/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1671033623000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

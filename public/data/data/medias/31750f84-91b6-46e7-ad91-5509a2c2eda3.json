@@ -1,0 +1,45 @@
+{
+  "id": "31750f84-91b6-46e7-ad91-5509a2c2eda3",
+  "title": "Nagykarácsony",
+  "originalTitle": "Nagykarácsony",
+  "overview": "A film főszereplője Arnold, a többszörösen kitüntetett tűzoltó, akinek egy balul elsülő romantikus lánykérés következtében összeomlik az élete. Korábbi érdemeire való tekintettel kihelyezik egy karácsonyi vásárba ügyeletes tűzoltónak, ahol egy iskolai előadás előkészületeibe csöppen. Arnold utálja ezt a helyzetet: a karácsonyi felhajtást álszentnek, a műsort pedig idegesítőnek tartja. De a kezdeti csaták után megbékél a vásár furcsa árusaival és a gyerekelőadás szétszórt rendezőjével, Eszterrel. Az érzelmileg felfokozott karácsonyi készülődés lassan rádöbbenti, nem csupán a tériszonyát kell legyőznie, hogy új életet kezdhessen.",
+  "backdropPath": "/n3mBbzyrMyZ2g7ppQhiQ1h9S8wR.jpg",
+  "posterPath": "/uZl6wPGpCQ7XbXdSrklHyoZnjaM.jpg",
+  "releaseDate": "2021-11-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a1a83440-01c7-4d4e-8fde-43ef94453f4e",
+      "title": "Nagykarácsony",
+      "subtitle": null,
+      "timestampString": "01:17:00",
+      "timestampInSeconds": 4620,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #245",
+        "youtubeId": "thnBmMbVpOo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/thnBmMbVpOo/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1671033623000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

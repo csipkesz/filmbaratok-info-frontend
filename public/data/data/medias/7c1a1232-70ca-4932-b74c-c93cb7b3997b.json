@@ -1,0 +1,41 @@
+{
+  "id": "7c1a1232-70ca-4932-b74c-c93cb7b3997b",
+  "title": "Meghívás",
+  "originalTitle": "The Invite",
+  "overview": "Joe és Angela kapcsolata vékony jégen táncol, és az este talán az utolsó koporsószeggel szolgál. Sajnos épp ma hivatalosak hozzájuk vacsorára felső szomszédaik, s ami rosszul sülhet el, az bizony még annál is rosszabbul alakul.",
+  "backdropPath": "/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg",
+  "posterPath": "/nGMBd9k6V9hzfoHfLEmevz0dEvH.jpg",
+  "releaseDate": "2026-06-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8f1f4fe0-a865-49ec-a34d-26877665c1f7",
+      "title": "Meghívás",
+      "subtitle": null,
+      "timestampString": "01:23:20",
+      "timestampInSeconds": 5000,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #330",
+        "youtubeId": "AgwfP4V1UCo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/AgwfP4V1UCo/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1784150438000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

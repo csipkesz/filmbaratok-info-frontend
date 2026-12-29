@@ -1,0 +1,45 @@
+{
+  "id": "cbc55b67-4ea4-4adc-822b-3956e4998068",
+  "title": "Vakság",
+  "originalTitle": "Blindness",
+  "overview": "Az Orvos és a Felesége két hétköznapi ember, aki a káosz középpontjában találja magát. A véletlennek köszönhetően az asszony immunis a különös járványra, amelynek hatására egy egész város lakossága megvakul. A hatóságok karantént rendelnek el. Annak ellenére, hogy az asszony lát, vakságot színlel, hogy ne szakítsák el a férjétől. A maga számára is meglepő módon az elhagyott szanatórium rettenetes világában valódi vezérré válik és arra ösztönzi az embereket, hogy tanuljanak meg a gyötrelmek és a bizonytalanság közepette életben maradni.",
+  "backdropPath": "/sN0czEtCT1jEFQVajWBsKwdFBKm.jpg",
+  "posterPath": "/fxkuff9SIjHCCB7CGm8QIIwpIG5.jpg",
+  "releaseDate": "2008-05-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "766f0b39-e222-47e7-a79a-54e992daeedc",
+      "title": "Vakság",
+      "subtitle": null,
+      "timestampString": "02:33:09",
+      "timestampInSeconds": 9189,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #58",
+        "youtubeId": "fTyqWvDVF00",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fTyqWvDVF00/hqdefault.jpg",
+        "durationInMinutes": 178,
+        "releaseDate": 1412093302000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

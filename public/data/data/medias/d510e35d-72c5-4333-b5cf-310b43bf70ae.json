@@ -1,0 +1,75 @@
+{
+  "id": "d510e35d-72c5-4333-b5cf-310b43bf70ae",
+  "title": "Frank",
+  "originalTitle": "Frank",
+  "overview": "Az Oscar-jelölt Michael Fassbender alakítja Franket, a kiejthetetlen nevű indie banda, a The Soronprfbs frontemberét ebben az egyéni hangulatú zenés vígjátékban. Frank még a zenészek körében is igazi különcnek számít: csak a tökéletes hangzás érdekli, mindenben az inspirációt keresi - és még alvás közben sem veszi le az egész fejét körbevevő hatalmas papírmasé maszkot.",
+  "backdropPath": "/jBkKw0GSAOTBsnar5RstD7MzkmL.jpg",
+  "posterPath": "/vfJXuyYsegKugrrnjvhzxRUxYwW.jpg",
+  "releaseDate": "2014-05-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "51fb0296-9d46-4fcb-9e04-635a81098cf8",
+      "title": "Frank",
+      "subtitle": null,
+      "timestampString": "01:28:28",
+      "timestampInSeconds": 5308,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #59",
+        "youtubeId": "xa1Ymms2_9c",
+        "thumbnailUrl": "https://i.ytimg.com/vi/xa1Ymms2_9c/hqdefault.jpg",
+        "durationInMinutes": 189,
+        "releaseDate": 1413978295000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c2a0f87c-37fa-4ba0-84c4-366841645688",
+      "title": "Frank",
+      "subtitle": null,
+      "timestampString": "01:47:48",
+      "timestampInSeconds": 6468,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #58",
+        "youtubeId": "fTyqWvDVF00",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fTyqWvDVF00/hqdefault.jpg",
+        "durationInMinutes": 178,
+        "releaseDate": 1412093302000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

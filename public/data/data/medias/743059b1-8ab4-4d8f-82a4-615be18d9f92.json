@@ -1,0 +1,45 @@
+{
+  "id": "743059b1-8ab4-4d8f-82a4-615be18d9f92",
+  "title": "Barbár",
+  "originalTitle": "Barbarian",
+  "overview": "Egy fiatal nő állásinterjúra érkezik Detroitba, és bérelt lakást foglal. Ám amikor késő este megérkezik, rájön, hogy a ház duplán le van foglalva, és máris egy idegen férfi tartózkodik ott. Jobb belátása ellenére úgy dönt, hogy ott tölti az estét, de hamarosan rájön, hogy sokkal többtől kell félni, mint egy váratlan vendégtől.",
+  "backdropPath": "/kSeU4uk19t82k6Cao7hc6ktDYhF.jpg",
+  "posterPath": "/axTYwxZtphwNXoHZXMIJRyRwKZV.jpg",
+  "releaseDate": "2022-08-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a3b0842d-0752-415a-88cb-eeb56d28a2dd",
+      "title": "Barbár [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "04:11:30",
+      "timestampInSeconds": 15090,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #243",
+        "youtubeId": "gCWkf0UnSwY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gCWkf0UnSwY/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1668706204000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

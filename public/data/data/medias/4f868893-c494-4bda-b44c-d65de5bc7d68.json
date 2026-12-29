@@ -1,0 +1,49 @@
+{
+  "id": "4f868893-c494-4bda-b44c-d65de5bc7d68",
+  "title": "Jojo Nyuszi",
+  "originalTitle": "Jojo Rabbit",
+  "overview": "A második világháború idején a magányos német kisfiú, Jojo elképzelései a világról alapjaiban rendülnek meg, amikor felfedezi, hogy egyedülálló anyukája egy zsidó lányt rejteget házuk padlásán. Csupán tökkelütött képzeletbeli barátjára, Adolf Hitlerre támaszkodva, Jojo kénytelen átértékelni megrögzött nacionalista gondolkodásmódját.",
+  "backdropPath": "/lTyikzfGgRX5ZqIfVeT26APYfRL.jpg",
+  "posterPath": "/gHa8483wJeKOs5HdA6Bcb8mhsH1.jpg",
+  "releaseDate": "2019-10-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "72b09440-1e5c-47ef-8370-feccbf8249f6",
+      "title": "Jojo Nyuszi",
+      "subtitle": null,
+      "timestampString": "01:26:52",
+      "timestampInSeconds": 5212,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #184",
+        "youtubeId": "yDKXFhvljd4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/yDKXFhvljd4/hqdefault.jpg",
+        "durationInMinutes": 257,
+        "releaseDate": 1581012388000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

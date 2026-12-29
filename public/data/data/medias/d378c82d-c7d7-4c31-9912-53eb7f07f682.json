@@ -1,0 +1,45 @@
+{
+  "id": "d378c82d-c7d7-4c31-9912-53eb7f07f682",
+  "title": "Evil Dead (2013)",
+  "originalTitle": "Evil Dead",
+  "overview": "Öt huszonéves fiatal egy mindentől távoli erdei lakra bukkan, ahol egy különleges könyvet találnak, a Holtak Könyvét. Amikor felolvasnak belőle, életre keltenek párat a környéken szunnyadó, cseppet sem barátságos démonok közül.",
+  "backdropPath": "/6RDgtEBzjuF7W25DVziXRABchpX.jpg",
+  "posterPath": "/aq8QE5Okn6KuJFv7SDb0QSpKKzK.jpg",
+  "releaseDate": "2013-04-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3d6fb11f-d93f-4ca5-a90a-0981c061bb69",
+      "title": "Evil Dead (2013)",
+      "subtitle": null,
+      "timestampString": "00:27:20",
+      "timestampInSeconds": 1640,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #32",
+        "youtubeId": "6P4PZX3FJGA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/6P4PZX3FJGA/hqdefault.jpg",
+        "durationInMinutes": 125,
+        "releaseDate": 1373643280000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "61bbeae2-b864-4e0c-927b-71087746b05e",
+            "name": "DreamerInstinct"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

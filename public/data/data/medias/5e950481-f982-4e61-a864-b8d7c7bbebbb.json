@@ -1,0 +1,45 @@
+{
+  "id": "5e950481-f982-4e61-a864-b8d7c7bbebbb",
+  "title": "Elektronikus állam",
+  "originalTitle": "The Electric State",
+  "overview": "Egy elárvult fiatal lány útra kel egy rejtélyes robottal, hogy megtalálja rég elveszett testvérét, útközben pedig összefog egy csempésszel és annak nagydumás társával.",
+  "backdropPath": "/2n7lYEeIbucsEQCswRcVB6ZYmMP.jpg",
+  "posterPath": "/2m5h1EF3ghTGtrkonsvifU1LiP0.jpg",
+  "releaseDate": "2025-02-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "36137e9f-c95a-4f14-b0a3-24311f55a99c",
+      "title": "Elektronikus állam",
+      "subtitle": null,
+      "timestampString": "00:56:30",
+      "timestampInSeconds": 3390,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #299",
+        "youtubeId": "xjwmsXHThGE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/xjwmsXHThGE/hqdefault.jpg",
+        "durationInMinutes": 200,
+        "releaseDate": 1742750106000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

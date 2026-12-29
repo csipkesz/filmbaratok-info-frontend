@@ -1,0 +1,45 @@
+{
+  "id": "7e3c0a4e-d9f0-4b22-a632-e14b7f2e581f",
+  "title": "Unfriended: Dark Web",
+  "originalTitle": "Unfriended: Dark Web",
+  "overview": "Egy kamasznak új laptop kerül a birtokába, ám hamarosan felfedezi, hogy az előző tulajdonos nem csak figyeli őt, hanem bármire képes, hogy a laptopot visszaszerezze.",
+  "backdropPath": "/2Dk9WG8R0PYlgZjo5F9iheKybpO.jpg",
+  "posterPath": "/nOXuOeD07nZPT29IgiGT0S8PZH.jpg",
+  "releaseDate": "2018-07-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "144c3c31-73c9-430b-a03a-428dc7392853",
+      "title": "Unfriended: Dark Web",
+      "subtitle": null,
+      "timestampString": "02:07:46",
+      "timestampInSeconds": 7666,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #283",
+        "youtubeId": "jv6k7bsDWQo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/jv6k7bsDWQo/hqdefault.jpg",
+        "durationInMinutes": 210,
+        "releaseDate": 1722538833000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

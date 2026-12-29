@@ -1,0 +1,41 @@
+{
+  "id": "7ad70646-d48a-488a-93eb-285379a4776d",
+  "title": "Bram Stoker's Dracula",
+  "originalTitle": "Bram Stoker's Dracula",
+  "overview": "Drakulát, a véreskezű vajdát évszázadokkal ezelőtt eltemették, teste mégsem omlott porrá. Hírlik, hogy sírjából éjjelente borzongató kalandra indul és harapása után mind többen csatlakoznak a temetők mélyén bolyongó vámpírok seregéhez. A félelmetes teremtményt emésztő vágyakozás gyötri elhunyt hitvese után. Egy napon a kastélyba vetődő idegen medáljában meglátja egy lány arcképét, aki kísértetiesen hasonlít egykori asszonyára és útra kel, hogy megkeresse a gyönyörű lányt. London lakói azonban nem készültek fel a pokoli teremtmény érkezésére.",
+  "backdropPath": "/fGuhbAlDpvmNuC0vkz1vsIzYwsq.jpg",
+  "posterPath": "/w1wyMed4FJ2J3NEoED6uhiQHlkP.jpg",
+  "releaseDate": "1992-11-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9aa1d88e-bf66-4475-8e2e-db440728bfea",
+      "title": "Bram Stoker's Dracula",
+      "subtitle": null,
+      "timestampString": "02:06:50",
+      "timestampInSeconds": 7610,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #71",
+        "youtubeId": "K9mj59Uot1I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/K9mj59Uot1I/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1428520974000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

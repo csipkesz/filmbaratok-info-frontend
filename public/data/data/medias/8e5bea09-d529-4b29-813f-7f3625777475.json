@@ -1,0 +1,41 @@
+{
+  "id": "8e5bea09-d529-4b29-813f-7f3625777475",
+  "title": "Szeptember 5",
+  "originalTitle": "September 5",
+  "overview": "A Szeptember 5 feltárja azt a döntő pillanatot, amely örökre megváltoztatta a tévés közvetítések világát, és a mai napig hatással van az élő tudósításokra. Az 1972-es müncheni nyári olimpiai játékok alatt játszódó film az amerikai sportközvetítő stábot követi nyomon, akik gyorsan átálltak a sportközvetítésről a túszul ejtett izraeli sportolókról való tudósításra. A film az ő lencséjükön keresztül kínál friss nézőpontot ahhoz a közvetítéshez, melyet a becslések szerint egymilliárd ember követett élőben.",
+  "backdropPath": "/s1PW2xCJPehFP4J5YNkg8GecBU7.jpg",
+  "posterPath": "/vwKSNGBP0bGuwIT9jF5dldetvCk.jpg",
+  "releaseDate": "2024-11-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c1f60c03-84a5-4020-9f7b-390f031c29f7",
+      "title": "Szeptember 5",
+      "subtitle": null,
+      "timestampString": "01:33:00",
+      "timestampInSeconds": 5580,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #297",
+        "youtubeId": "3hKlobo8elk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3hKlobo8elk/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1740760443000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

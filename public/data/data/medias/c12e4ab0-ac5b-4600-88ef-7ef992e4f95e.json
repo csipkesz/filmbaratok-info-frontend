@@ -1,0 +1,41 @@
+{
+  "id": "c12e4ab0-ac5b-4600-88ef-7ef992e4f95e",
+  "title": "A legsötétebb óra",
+  "originalTitle": "Darkest Hour",
+  "overview": "A megtörtént eseményeken alapuló film a II. világháború mélypontján kezdődik: napokkal azután, hogy Winston Churchill Nagy Britannia miniszterelnöke lesz, élete egyik legmeghatározóbb próbája előtt áll: elfogadja-e a náci Németországgal tárgyalt békeszerződést, vagy határozottan kiáll egy nemzet eszményei, szabadsága és függetlensége mellett. Miközben a megállíthatatlan náci seregek átmasíroznak Nyugat-Európán és egy közeli megszállás fenyeget, a felkészületlen lakosság, a szkeptikus király és az ellene szervezkedő pártja ellenére is Churchill-nek ki kell állnia a legsötétebb órán, lelkesítenie kell a nemzetet és megkísérli megváltoztatni a világtörténelem menetét.",
+  "backdropPath": "/6prkTmEEsB3f9hhKBzUePLe27b2.jpg",
+  "posterPath": "/vzCHE2NnVk65LbQRaFbeNMozPwk.jpg",
+  "releaseDate": "2017-11-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "529aee06-9095-4126-ba0b-ac389ba48717",
+      "title": "A legsötétebb óra",
+      "subtitle": null,
+      "timestampString": "01:37:40",
+      "timestampInSeconds": 5860,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #137",
+        "youtubeId": "TmsK4Kf-Bj8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/TmsK4Kf-Bj8/hqdefault.jpg",
+        "durationInMinutes": 228,
+        "releaseDate": 1518110484000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

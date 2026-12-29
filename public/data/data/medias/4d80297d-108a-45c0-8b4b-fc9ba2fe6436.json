@@ -1,0 +1,41 @@
+{
+  "id": "4d80297d-108a-45c0-8b4b-fc9ba2fe6436",
+  "title": "Beverly Hills-i zsaru: Axel Foley",
+  "originalTitle": "Beverly Hills Cop: Axel F",
+  "overview": "Negyven évvel első felejthetetlen Beverly Hills-i ügye után a detroiti zsaru, Axel Foley visszatér specialitásához: bűnügyeket old meg, és felfordulást okoz.",
+  "backdropPath": "/rrwt0u1rW685u9bJ9ougg5HJEHC.jpg",
+  "posterPath": "/1jEoGXmAu0kZBYioD7wjZbb8RP8.jpg",
+  "releaseDate": "2024-06-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1689065a-9969-4089-b08f-d826369d78ad",
+      "title": "Beverly Hills-i zsaru: Axel Foley",
+      "subtitle": null,
+      "timestampString": "01:57:48",
+      "timestampInSeconds": 7068,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #282",
+        "youtubeId": "gcFN31mIkUo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gcFN31mIkUo/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1720893631000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

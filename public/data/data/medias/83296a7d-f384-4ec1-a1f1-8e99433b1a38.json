@@ -1,0 +1,45 @@
+{
+  "id": "83296a7d-f384-4ec1-a1f1-8e99433b1a38",
+  "title": "Csernobil",
+  "originalTitle": "Chernobyl",
+  "overview": "A történelem egyik legnagyobb ember által előidézett katasztrófájának, a csernobili nukleáris balesetnek a feldolgozása. Bátor férfiak és nők története, akik mindent feláldoztak, hogy megmentsék Európát az elképzelhetetlen katasztrófától.",
+  "backdropPath": "/900tHlUYUkp7Ol04XFSoAaEIXcT.jpg",
+  "posterPath": "/bpTdFziBQAx1g9hhhZeLRubRVK0.jpg",
+  "releaseDate": "2019-05-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2e0c4981-5cb0-4118-82f2-3528a4a88dc2",
+      "title": "Csernobil",
+      "subtitle": null,
+      "timestampString": "02:46:00",
+      "timestampInSeconds": 9960,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #170",
+        "youtubeId": "tw65hAXphtM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tw65hAXphtM/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1561124178000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

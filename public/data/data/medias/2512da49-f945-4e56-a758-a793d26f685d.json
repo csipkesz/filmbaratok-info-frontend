@@ -1,0 +1,41 @@
+{
+  "id": "2512da49-f945-4e56-a758-a793d26f685d",
+  "title": "Amerikai botrány",
+  "originalTitle": "American Hustle",
+  "overview": "Irving Rosenfeld egy zseniális szélhámos. Ő, valamint bűn- és élettársa Sydney Prosser egy ideje kénytelen együtt dolgozni Richie DiMaso FBI-ügynökkel, így belekeverednek a hatalmasok körébe. Ebben az izgalmas, de veszélyes világban politikusok, bűnözők és beépített ügynökök találkoznak. Nagy veszélyt jelent a munkájukra Irving szeszélyes felesége Rosalyn Rosenfeld, aki kiváltó oka lehet a lavinaszerű problémák elindulásának. Irving munkássága révén beleírta magát az Egyesült Államok történetébe.",
+  "backdropPath": "/3r2G1vSDf4S3Pl5lJ9BDm9FTxe6.jpg",
+  "posterPath": "/hoXkBa3lMDUEsZj75EfsrVUYEI8.jpg",
+  "releaseDate": "2013-12-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "347fd38b-b2df-46af-beb8-24879376e10f",
+      "title": "Amerikai botrány",
+      "subtitle": null,
+      "timestampString": "00:26:36",
+      "timestampInSeconds": 1596,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #44",
+        "youtubeId": "_NwJoO7yxrE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/_NwJoO7yxrE/hqdefault.jpg",
+        "durationInMinutes": 137,
+        "releaseDate": 1391206083000,
+        "participants": [
+          {
+            "id": "5517704f-0eaf-4e27-9a47-0403dd659f3f",
+            "name": "Émi"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

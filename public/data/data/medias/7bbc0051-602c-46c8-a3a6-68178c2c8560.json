@@ -1,0 +1,45 @@
+{
+  "id": "7bbc0051-602c-46c8-a3a6-68178c2c8560",
+  "title": "A holló [2024]",
+  "originalTitle": "The Crow",
+  "overview": "Eric Draven és Shelly Webster valódi lelki társak. A lány múltjából azonban sötét alakok bukkannak fel, és brutálisan meggyilkolják mindkettőjüket. Eric esélyt kap arra, hogy önmagát feláldozva megmentse igaz szerelmét, így könyörtelen bosszúhadjáratba fog. Élők és holtak világán át jár, és helyre hozza,ami elromlott bennük.",
+  "backdropPath": "/503LUrI9juBk1rktOPzxyMUTDEu.jpg",
+  "posterPath": "/ApMpFMxsrDMpPZftNgrqgxqeNEt.jpg",
+  "releaseDate": "2024-08-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "664e03c1-e8c9-4797-bfc8-12e936adb54f",
+      "title": "A holló [2024]",
+      "subtitle": null,
+      "timestampString": "02:02:00",
+      "timestampInSeconds": 7320,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #286",
+        "youtubeId": "ZbuQSmPb5sM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ZbuQSmPb5sM/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1726511195000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

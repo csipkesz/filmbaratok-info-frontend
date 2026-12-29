@@ -1,0 +1,37 @@
+{
+  "id": "2f0440c7-1220-4287-a701-4688a1db93f6",
+  "title": "Pókember: Irány a Pókverzum!",
+  "originalTitle": "Spider-Man: Into the Spider-Verse",
+  "overview": "Úgy tűnik, hogy egyszer minden szuperhőst utolér a végzete. Miután közös erővel Homokembernek, Doctor Octopusnak, Electronak, Kravennek és a Keselyűnek sikerült legyőzniük Peter Parkert, alighanem minden remény elveszhetett az emberiség számára. Szerencsére azonban itt van nekünk Miles Morales, akit szintén megcsípett egy génmódosított pók, és aki újból felveszi a harcot a bűnözéssel szemben. Ráadásul van néhány újabb trükk, na meg képesség is a tarsolyában.",
+  "backdropPath": "/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+  "posterPath": "/gkP40mQY2MObRDI8g41TIkottDJ.jpg",
+  "releaseDate": "2018-12-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8a6ce5f3-676f-4848-8ed9-30db2c01e3b7",
+      "title": "Pókember: Irány a Pókverzum!",
+      "subtitle": null,
+      "timestampString": "00:51:35",
+      "timestampInSeconds": 3095,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #158",
+        "youtubeId": "0hDBNbfAMGU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/0hDBNbfAMGU/hqdefault.jpg",
+        "durationInMinutes": 112,
+        "releaseDate": 1545678001000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          }
+        ]
+      }
+    }
+  ]
+}

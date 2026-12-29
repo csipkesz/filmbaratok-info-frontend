@@ -1,0 +1,41 @@
+{
+  "id": "4a342c7a-0848-4985-a939-ff72fd5a1cde",
+  "title": "A hentes, a kurva és a félszemű",
+  "originalTitle": "A hentes, a kurva és a félszemű",
+  "overview": "A jómódú HENTES kiskirályként él az első világháború utáni Magyarországon. Egy nap régi üzlettársa, a kegyvesztett FÉLSZEMŰ csendőrtiszt egy nővel menekül a falujába. Az idegen asszony jelenléte feltüzeli a mészárszék életunt tulajdonosát, aki munkát ad mindkettőjüknek. Amikor a nőről kiderül, hogy Pesten K*RVA volt, a hentes pénzzel próbálja megvenni szerelmét. A pár belemegy a játékba és veszélyes alkudozás veszi kezdetét: egyikük sem tudhatja, ki fog hátba szúrni kit, ha végül eljön az elszámolás ideje.",
+  "backdropPath": "/hlrlnWAiJMczBAIvIAtqkdBstoh.jpg",
+  "posterPath": "/ul6TpKO1O6BccbsX9wHWIkPquII.jpg",
+  "releaseDate": "2018-01-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "89ae19f1-1ac8-4b8b-8664-15c35362af4c",
+      "title": "A hentes, a kurva és a félszemű",
+      "subtitle": null,
+      "timestampString": "02:43:43",
+      "timestampInSeconds": 9823,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #137",
+        "youtubeId": "TmsK4Kf-Bj8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/TmsK4Kf-Bj8/hqdefault.jpg",
+        "durationInMinutes": 228,
+        "releaseDate": 1518110484000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

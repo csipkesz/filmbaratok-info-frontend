@@ -1,0 +1,41 @@
+{
+  "id": "1e5061a2-e482-4014-a2a9-b9991e7eb501",
+  "title": "A Caddo-tó",
+  "originalTitle": "Caddo Lake",
+  "overview": "Amikor egy 8 éves kislány eltűnik a Caddo-tónál, egy sor múltbeli haláleset és eltűnés kezd összekapcsolódni, megváltoztatva egy összetört család történetét.",
+  "backdropPath": "/jcpUCn3oFKitAnbwosoPqaMFccj.jpg",
+  "posterPath": "/4rVfC3ggH2ClOnvOz5YG92DakRO.jpg",
+  "releaseDate": "2024-11-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5ebe6a29-258b-4c7a-8e51-40dbc6d8554e",
+      "title": "A Caddo-tó",
+      "subtitle": null,
+      "timestampString": "01:07:50",
+      "timestampInSeconds": 4070,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #289",
+        "youtubeId": "25swweCqsZY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/25swweCqsZY/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1730401855000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

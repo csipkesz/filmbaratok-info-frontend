@@ -1,0 +1,41 @@
+{
+  "id": "3f1e0d73-0108-4607-acbe-ff8edcb97615",
+  "title": "Távol a világtól / Leave the world behind",
+  "originalTitle": "Leave the World Behind",
+  "overview": "Egy család kirándulása egy luxusházba baljós fordulatot vesz, amikor egy kibertámadás kiiktatja az eszközeiket, és két idegen jelenik meg az ajtóban, akik egy közelgő katasztrófa hírét hozzák magukkal.",
+  "backdropPath": "/5cRw2QHQz5bp7W2KLdSpZoFoTTw.jpg",
+  "posterPath": "/cTA7KDbGWMN3gyVQkZWYu2HA1qa.jpg",
+  "releaseDate": "2023-11-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "263e455a-380b-4234-9ad7-df6fc8a75c00",
+      "title": "Távol a világtól / Leave the world behind",
+      "subtitle": null,
+      "timestampString": "00:31:44",
+      "timestampInSeconds": 1904,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #271",
+        "youtubeId": "vCypCwFTSIU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/vCypCwFTSIU/hqdefault.jpg",
+        "durationInMinutes": 227,
+        "releaseDate": 1706733909000,
+        "participants": [
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

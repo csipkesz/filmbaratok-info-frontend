@@ -1,0 +1,41 @@
+{
+  "id": "ebdde70c-2795-4228-a8aa-fa46f367c81e",
+  "title": "Henry könyve",
+  "originalTitle": "The Book of Henry",
+  "overview": "A tizenegy éves Henry Carpenter-t és kisöccsét, Peter-t egyedül neveli édesanyjuk, Susan, aki pincérnőként dolgozik. Henry fülig szerelmes a szomszéd kislányba, Christina-ba, akit a nevelőapja rendszeresen bántalmaz. Henry egy különös tervet eszel ki szerelme megmentésére. Regényt ír Christina-ról és nevelőapjáról. A könyvre pedig egy nap rábukkan édesanyja, aki nyomban rádöbben, kiről is szól valójában a történet.",
+  "backdropPath": "/sYnrdolxonyMucMezj8PMVBRlVr.jpg",
+  "posterPath": "/aLoVGl3012tZS62cUrwkQvz7eLX.jpg",
+  "releaseDate": "2017-06-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f450a792-c193-4ea5-834a-c7dfe6ef2531",
+      "title": "Henry könyve [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "01:47:22",
+      "timestampInSeconds": 6442,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #168",
+        "youtubeId": "_Gfw4jCabeA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/_Gfw4jCabeA/hqdefault.jpg",
+        "durationInMinutes": 156,
+        "releaseDate": 1557378988000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

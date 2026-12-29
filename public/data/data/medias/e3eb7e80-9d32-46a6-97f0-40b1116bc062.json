@@ -1,0 +1,41 @@
+{
+  "id": "e3eb7e80-9d32-46a6-97f0-40b1116bc062",
+  "title": "Sünvadászat",
+  "originalTitle": "Sünvadászat",
+  "overview": "Zita és Csaba egymástól elhidegült házaspárként elhatározzák, hogy két gyerekük mellé bébiszittert fogadnak fel. Végül egy rokonuk kapja meg a munkát, aki most költözött vidékről Pestre, hogy a Zeneakadémián klasszikus éneket tanuljon. Ám hamarosan kiderül, hogy a lánynak nem sok ideje marad a tanulmányaira, hiszen amellett, hogy a gyerekekre vigyáz, a pár közvetítőként kezdi őt használni megromlott házasságukban.",
+  "backdropPath": "/f1C08LYXMjcsLlnHHd5CY4Odoaj.jpg",
+  "posterPath": "/h3c0r8RT2qy8bMcER356aFTQC5G.jpg",
+  "releaseDate": "2025-02-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5cf179bb-531b-4f22-b81b-1ef646b0c6f5",
+      "title": "Sünvadászat",
+      "subtitle": null,
+      "timestampString": "01:12:41",
+      "timestampInSeconds": 4361,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #297",
+        "youtubeId": "3hKlobo8elk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3hKlobo8elk/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1740760443000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

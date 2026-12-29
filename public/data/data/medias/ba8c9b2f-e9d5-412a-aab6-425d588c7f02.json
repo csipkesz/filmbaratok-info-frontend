@@ -1,0 +1,45 @@
+{
+  "id": "ba8c9b2f-e9d5-412a-aab6-425d588c7f02",
+  "title": "Nyírjuk ki Gunthert",
+  "originalTitle": "Killing Gunther",
+  "overview": "A bérgyilkosok világában játszódó vígjátékban egy csapat fiatal, menő és fegyelmezetlen bérgyilkos rákényszerít egy dokumentumfilm-forgatócsoportot, hogy kövessék őket és vegyék fel, hogy bizonyíthassák: ők azok, akik kinyírták mindenidők leghírhedtebb zsoldosát, Günthert. De Günther mindig egy lépéssel előttük jár, és mindent megtesz azért, hogy pokollá tegye életüket. Gyilkos versenyfutás veszi kezdetét: ölsz, vagy megölnek; a vadászok nagyon gyorsan prédává válhatnak.",
+  "backdropPath": "/u39BX33drFeaUTobnECyRRQbCED.jpg",
+  "posterPath": "/AnBYQFgEZGZ6AhC0lianGBAmcSz.jpg",
+  "releaseDate": "2017-09-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cb7125fd-641a-42c7-8eef-e53874dceef4",
+      "title": "Nyírjuk ki Gunthert",
+      "subtitle": null,
+      "timestampString": "00:47:55",
+      "timestampInSeconds": 2875,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #131",
+        "youtubeId": "QymLKg2wvV4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/QymLKg2wvV4/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1509033085000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "6e79f185-9642-40fa-9110-e2da0bc63488",
+  "title": "A Wall Street pillangói",
+  "originalTitle": "Hustlers",
+  "overview": "Ramona New York egyik legmenőbb sztriptízbárjában dolgozik, ahol a Wall Street-i dúsgazdag bankárok naponta több százezer dollárt költenek el a szexi táncosokra. A táncosok megelégelik, hogy mindenki csak hasznot húz belőlük: Ramona irányításával összefognak, és az évszázad egyik legnagyobb csalását viszik véghez, amihez tehetős ügyfeleik hiszékenységét, és pénzzel teli bankkártyáját használják fel. Az üzlet beindul, a pillangók szárnyalnak, és közben dől a lé. De ahol a kapzsiság felüti a fejét, ott egyre nagyobb az esélye, hogy valaki elkövet egy apró hibát…",
+  "backdropPath": "/jTab4cf4X1dJJVS4F8UOGuesvPd.jpg",
+  "posterPath": "/2c6NjtdfMagqNjMPNnxNfzv5Ayv.jpg",
+  "releaseDate": "2019-09-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c3c6412f-330c-4550-9cc2-c2f93739466f",
+      "title": "A Wall Street pillangói",
+      "subtitle": null,
+      "timestampString": "01:00:00",
+      "timestampInSeconds": 3600,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #176",
+        "youtubeId": "IBv2w6mBz1s",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IBv2w6mBz1s/hqdefault.jpg",
+        "durationInMinutes": 267,
+        "releaseDate": 1570124501000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

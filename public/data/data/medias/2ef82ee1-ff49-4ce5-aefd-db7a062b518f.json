@@ -1,0 +1,28 @@
+{
+  "id": "2ef82ee1-ff49-4ce5-aefd-db7a062b518f",
+  "title": "The Room",
+  "originalTitle": "The Room",
+  "overview": "Johnny sikeres bankár, aki nagy tisztelettel és odaadással viseltetik az életében jelen lévő emberek iránt, különösen jövendőbelije, Lisa iránt. A boldog-boldogtalan fickó azt látja, hogy a világa darabokra hullik, amikor a barátai egytől egyig kezdik elárulni.",
+  "backdropPath": "/fsyLxF8eIfZ2Z7DXmjD6n9vHmb8.jpg",
+  "posterPath": "/9QscHN4pXj6Ja1k7e1ZT4vWDGnr.jpg",
+  "releaseDate": "2003-06-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "da6985c4-f5a9-4207-826b-9ad94c88ef1c",
+      "title": "The Room",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "AUDIO_COMMENTARY",
+        "title": "Filmbarátok Audiokommentár : The Room",
+        "youtubeId": "HGX_3syHpTk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/HGX_3syHpTk/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1652952465000,
+        "participants": []
+      }
+    }
+  ]
+}

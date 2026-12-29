@@ -1,0 +1,41 @@
+{
+  "id": "b15eca98-0074-4bc7-9e91-846ddee08622",
+  "title": "A Halloween véget ér",
+  "originalTitle": "Halloween Ends",
+  "overview": "Négy évvel a Gyilkos Halloween eseményei után Laurie most az unokájával, Allysonnal él, és épp befejezni készül a memoárját. Michael Myers mostanában nem volt a környéken. Miután évtizedekig hagyta, hogy Michael árnyéka ott lebegjen az élete fölött, Laurie végre úgy döntött, hogy elengedi a félelmet és a haragot, és az élet felé fordul.  De amikor egy fiatalembert, Corey Cunninghamet megvádolnak egy fiú meggyilkolásával, akire vigyáznia kellett volna, Laurie-nak még egyszer utoljára szembe kell szállnia a gonosz erőkkel, amelyeket nem tud irányítani, az erőszak és a terror pedig rövidesen újra elszabadul. Mégy egyszer. Utoljára.",
+  "backdropPath": "/aTovumsNlDjof7YVoU5nW2RHaYn.jpg",
+  "posterPath": "/fyRw6rVnohZcnE7KYdyNRDrPgv3.jpg",
+  "releaseDate": "2022-10-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "fdc95482-d763-4500-8b42-53999343dda3",
+      "title": "A Halloween véget ér [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "03:07:45",
+      "timestampInSeconds": 11265,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #242",
+        "youtubeId": "aT0O2kW4N38",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aT0O2kW4N38/hqdefault.jpg",
+        "durationInMinutes": 223,
+        "releaseDate": 1667206800000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "678eb350-c43c-4ad7-a449-444cd1062360",
+  "title": "Mosolyogj",
+  "originalTitle": "Smile",
+  "overview": "Miután szemtanúja volt egy bizarr, traumás incidensnek, amelyben egy páciens is érintett, Dr. Rose Cotter olyan ijesztő eseményeket tapasztal, amelyeket nem tud megmagyarázni. Amikor elsöprő rémület veszi hatalmába az életét, szembe kell néznie nyugtalanító múltjával, hogy túlélje, és elmeneküljön a szörnyű új valóságból.",
+  "backdropPath": "/kMZIMqEXO5MFd5Y1Ha2jZZF4pvF.jpg",
+  "posterPath": "/fPxdGgfROarlQv5TKLKPK6hBenL.jpg",
+  "releaseDate": "2022-09-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d5dc9ae9-9f65-4d88-a9d9-5e960d898c56",
+      "title": "Mosolyogj",
+      "subtitle": null,
+      "timestampString": "01:39:24",
+      "timestampInSeconds": 5964,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #241",
+        "youtubeId": "wkIRMrjPzTE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wkIRMrjPzTE/hqdefault.jpg",
+        "durationInMinutes": 228,
+        "releaseDate": 1665676839000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

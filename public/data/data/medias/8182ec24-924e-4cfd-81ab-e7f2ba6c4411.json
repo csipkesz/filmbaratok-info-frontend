@@ -1,0 +1,45 @@
+{
+  "id": "8182ec24-924e-4cfd-81ab-e7f2ba6c4411",
+  "title": "Birkakrimi",
+  "originalTitle": "The Sheep Detectives",
+  "overview": "Egy pásztor minden este hangosan felolvas egy bűnügyi történetet, azt színlelve, hogy a juhai megértik azt. Amikor holtan találják, a birkák azonnal ráébrednek, hogy gyilkosság történt és úgy gondolják, mindent tudnak arról, hogyan kell nekilátni a rejtély megoldásának.",
+  "backdropPath": "/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
+  "posterPath": "/9iBrvdvHV4EmtqtvDCJKX1Asv9Y.jpg",
+  "releaseDate": "2026-04-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0ac3eab8-4d0b-4895-91f2-265db9ef00ac",
+      "title": "Birkakrimi",
+      "subtitle": null,
+      "timestampString": "01:49:20",
+      "timestampInSeconds": 6560,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #327",
+        "youtubeId": "UYCI_LATeS8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/UYCI_LATeS8/hqdefault.jpg",
+        "durationInMinutes": 221,
+        "releaseDate": 1780218018000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "c64ac0be-aeda-471c-9ca8-07a323332ed1",
+            "name": "Szabolcs"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

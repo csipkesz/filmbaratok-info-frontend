@@ -1,0 +1,41 @@
+{
+  "id": "236d8a07-2b4e-4641-82f0-65ff3ee518ec",
+  "title": "Zootropolis",
+  "originalTitle": "Zootopia+",
+  "overview": "Térjen vissza az emlősök nagyvárosába, hogy mélyebbre merüljön az ott lakók érdekes életében.",
+  "backdropPath": "/kq4IbjT5LRWVHEafDzLVZZEAf0O.jpg",
+  "posterPath": "/3Fs2ON1nXclHsKSNoLHx7aXvekM.jpg",
+  "releaseDate": "2022-11-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2f71338e-da33-4086-abb7-f5d5b73539c3",
+      "title": "Zootropolis",
+      "subtitle": null,
+      "timestampString": "01:35:00",
+      "timestampInSeconds": 5700,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #95",
+        "youtubeId": "IB6YAtikVd0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IB6YAtikVd0/hqdefault.jpg",
+        "durationInMinutes": 151,
+        "releaseDate": 1459485369000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

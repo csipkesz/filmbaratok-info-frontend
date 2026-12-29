@@ -1,0 +1,75 @@
+{
+  "id": "b3665b36-84fa-4bea-8407-bf8654f85c8c",
+  "title": "A háború áldozatai",
+  "originalTitle": "Casualties of War",
+  "overview": "A vietnami háború idején öt amerikai katona indul járőrbe. Négy harcedzett, sokat, sőt túl sokat tapasztalt veteránhoz egy frissen bevonult gyalogos csatlakozik. Még sejtelme sincs róla, mennyire más a háború, mint ahogy azt otthon elképzelte. Társaiban viszont már alig maradt emberi érzés. Olyan dolgokra is képesek, melyektől újonnan érkezett társuk még iszonyodik. Azt azonban nem tudja eldönteni, hogy ha szükséges, nyíltan is szembeforduljon-e a többiekkel. Márpedig a járőr katonái elhatározzák, hogy egy szomszédos faluból elrabolnak maguknak egy helybéli lányt...",
+  "backdropPath": "/asg9dWAGNVjgztjOIhbaWQIYqrr.jpg",
+  "posterPath": "/KfPWo98qhf9iTwoDU3kwpzPNsO.jpg",
+  "releaseDate": "1989-08-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1e4ad981-2ee4-46d1-b97a-3397599d3771",
+      "title": "A háború áldozatai",
+      "subtitle": null,
+      "timestampString": "02:39:10",
+      "timestampInSeconds": 9550,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #260",
+        "youtubeId": "zYQ9QEagtZM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/zYQ9QEagtZM/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1691817511000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "38b0d5d8-351f-4d13-9c7e-d534bd961557",
+      "title": "A háború áldozatai",
+      "subtitle": null,
+      "timestampString": "02:34:44",
+      "timestampInSeconds": 9284,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #148",
+        "youtubeId": "keV4hpdXcYo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/keV4hpdXcYo/hqdefault.jpg",
+        "durationInMinutes": 206,
+        "releaseDate": 1533062167000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

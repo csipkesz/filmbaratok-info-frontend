@@ -1,0 +1,71 @@
+{
+  "id": "0531fb43-ce44-4026-9384-d27589190cbc",
+  "title": "A Lego-kaland",
+  "originalTitle": "The Lego Movie",
+  "overview": "Emmet átlagos fickó. A keze sárga, két ujja van, a feje tetején bütyök tartja a sapkát. A Lego-világ átlagembere, építkezésen dolgozik, és semmi pénzért se késné le kedvenc napi tévésorozatát. Egy félreértés folytán azonban mindenki más azt hiszi: ő a Kiválasztott, a világ megmentésének kulcsfigurája. Különleges figurák egy kis csapatával kell nekivágnia a nagy feladatnak, amely meghökkentő kalandokon és váratlan fordulatokon keresztül eljuttathatja hőseinket… majd meglátjuk hova. Annyi biztos: a kettős életet élő Lord Biznisz az elveszejtésükre tör, Emmet pedig Vitruvius, a bölcs öreg, egy vad Lego-lány, Batman és még néhány furcsa fickó oldalán, gyorsan alakuló járgányok és könnyen átépíthető világok között harcol – de alig érti, mi zajlik körülötte.",
+  "backdropPath": "/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
+  "posterPath": "/mRpAZVm3BmsssLrJhYFt0hAB6zZ.jpg",
+  "releaseDate": "2014-02-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "44468121-91ec-4db4-bef4-e209d74485f0",
+      "title": "A Lego-Kaland",
+      "subtitle": null,
+      "timestampString": "01:11:36",
+      "timestampInSeconds": 4296,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #45",
+        "youtubeId": "9hNSnIZK61I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9hNSnIZK61I/hqdefault.jpg",
+        "durationInMinutes": 145,
+        "releaseDate": 1392563971000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "83c8d3cb-cb53-4821-9851-c31d9d7f1309",
+      "title": "A LEGO kaland",
+      "subtitle": null,
+      "timestampString": "01:07:51",
+      "timestampInSeconds": 4071,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #54",
+        "youtubeId": "z2MBRvmBR0k",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z2MBRvmBR0k/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1406308806000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

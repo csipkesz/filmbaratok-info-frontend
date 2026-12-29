@@ -1,0 +1,41 @@
+{
+  "id": "619c45a9-66d9-48fa-a21b-b8bbd3f0d664",
+  "title": "A majomember",
+  "originalTitle": "Monkey Man",
+  "overview": "A filmet a majomfejű és majomfarkú Hanumán legendája ihlette, aki az erő és a bátorság megtestesítője. Patel alakítja a névtelen, csak kölyökként emlegetett fiatalembert, aki sanyarú életét egy titkos harcos klubban tengeti, ahol estéről estére gorillamaszkot viselve véresre vereti magát a népszerűbb harcosokkal. Sok esztendőn át fojtja el dühét, mígnem megtalálja a módját, hogyan furakodjon be a város bűnös elitjének tagjai közé. Amikor feltör benne egy gyermekkori trauma, rejtélyes módon megsebesült kezei szinte önálló életre kelve megtorló hadjáratba kezdenek azok ellen, akik mindent elvettek tőle...",
+  "backdropPath": "/9NSXdVHeSfSHUv49OzLispFcpz1.jpg",
+  "posterPath": "/cIfgTRQeq6uufKtDEIW5xBPa9ye.jpg",
+  "releaseDate": "2024-04-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a1a5b4fe-a8d3-4a5b-8b86-149c5590ee7d",
+      "title": "A majomember",
+      "subtitle": null,
+      "timestampString": "00:56:53",
+      "timestampInSeconds": 3413,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #277",
+        "youtubeId": "VVHLdlqq_xY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VVHLdlqq_xY/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1714501831000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

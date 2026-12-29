@@ -1,0 +1,49 @@
+{
+  "id": "139f847a-8d7f-43ae-8c4d-f717392699c9",
+  "title": "Star Wars VII – Az ébredő erő",
+  "originalTitle": "Star Wars: The Force Awakens",
+  "overview": "Luke Skywalker eltűnt. Hiánya közben a gonosz Első Rend emelkedett ki a Birodalom hamvaiból, és nem nyughat amíg Skywalker, az utolsó jedi el nem pusztul. A Köztársaság támogatásával Leia Organa tábornok bátor ellenállást vezet. Kétségbeesetten keresik Luke-ot hogy segítségével visszaállítsák a békét és igazságot a galaxisban.  Leia legbátrabb pilótáját titkos küldetésben a Jakku bolygóra küldte, ahol egy régi szövetséges talált egy nyomot ami elvezetheti őket Luke-hoz...",
+  "backdropPath": "/8BTsTfln4jlQrLXUBquXJ0ASQy9.jpg",
+  "posterPath": "/acyhWPMCrQFspMygH0d6SZ5jFCR.jpg",
+  "releaseDate": "2015-12-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "dbe5d794-c8d1-4b76-a8ce-a716bbc9b7c5",
+      "title": "Star Wars VII – Az ébredő erő *SPOILERES",
+      "subtitle": null,
+      "timestampString": "00:07:20",
+      "timestampInSeconds": 440,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #89",
+        "youtubeId": "AHN1RytoJ24",
+        "thumbnailUrl": "https://i.ytimg.com/vi/AHN1RytoJ24/hqdefault.jpg",
+        "durationInMinutes": 253,
+        "releaseDate": 1451303363000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

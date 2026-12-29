@@ -1,0 +1,41 @@
+{
+  "id": "44ae5aa2-0d7d-45f0-91ab-f7a31f04468b",
+  "title": "Bugonia",
+  "originalTitle": "Bugonia",
+  "overview": "Két konspirációmániás fiatalember elrabolja egy multicég befolyásos igazgatóját, mert szilárd meggyőződésük, hogy a nő földönkívüli, és az a szándéka, hogy elpusztítsa a Földet… Yorgos Lanthimos rendező (Szegény párák, A kedvenc, A kegyelem fajtái) ezúttal egy 2003-as koreai film (Mentsétek meg a zöld bolygót) remake-jével lepi meg a mozinézőket Emma Stone (Szegény párák, A kedvenc, A kegyelem fajtái) és Jesse Plemons (A kegyelem fajtái, Megfojtott virágok, A kutya karmai közt) segítségével.",
+  "backdropPath": "/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
+  "posterPath": "/rSdOua3wKMEaFWDcKAYWRjXQWOt.jpg",
+  "releaseDate": "2025-10-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b43fb761-58a9-416f-b804-edd4b96c40fd",
+      "title": "Bugonia",
+      "subtitle": null,
+      "timestampString": "02:05:15",
+      "timestampInSeconds": 7515,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #314",
+        "youtubeId": "tV5E0wGOsV8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tV5E0wGOsV8/hqdefault.jpg",
+        "durationInMinutes": 217,
+        "releaseDate": 1763147106000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

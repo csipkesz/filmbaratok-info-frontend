@@ -1,0 +1,45 @@
+{
+  "id": "e90387a6-81b2-48ac-abde-e9c1c49528ed",
+  "title": "Ballad of Buster Scruggs",
+  "originalTitle": "The Ballad of Buster Scruggs",
+  "overview": "Az oregoni vasút két főnökének története összefonódik egy nő történetével, aki segítséget vár az egyiküktől, a másikukhoz azonban akár feleségül is menne.",
+  "backdropPath": "/12RXkIWUXwOHXgAmlxJNIWRGrri.jpg",
+  "posterPath": "/voxl654m7p36y8FLu8oQD7dfwwK.jpg",
+  "releaseDate": "2018-11-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a21dff3d-d584-403e-87d8-a6c9bbbb2718",
+      "title": "Ballad of Buster Scruggs",
+      "subtitle": null,
+      "timestampString": "02:18:20",
+      "timestampInSeconds": 8300,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #156",
+        "youtubeId": "cklwRxW_tOo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/cklwRxW_tOo/hqdefault.jpg",
+        "durationInMinutes": 258,
+        "releaseDate": 1543425795000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

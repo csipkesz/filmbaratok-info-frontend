@@ -1,0 +1,75 @@
+{
+  "id": "840708ea-264b-4bfa-8fdb-8c84d048eaa5",
+  "title": "Vaják",
+  "originalTitle": "The Witcher",
+  "overview": "Ríviai Geralt, a felbérelhető, mutálódott szörnyvadász végzete felé sodródik egy vészterhes világban, ahol az emberek gyakran gonoszabbak a szörnyeknél.",
+  "backdropPath": "/foGkPxpw9h8zln81j63mix5B7m8.jpg",
+  "posterPath": "/qJU4px38JAEF4iN5sh41EkO2n7x.jpg",
+  "releaseDate": "2019-12-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1cc02f06-db76-45b3-97f3-6d7e3b5683d4",
+      "title": "The witcher 3. évad [SPOILERES]",
+      "subtitle": "3. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": true,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: The witcher 3. évad [SPOILERES]",
+        "youtubeId": "fjZetXyRYh4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fjZetXyRYh4/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1696533310000,
+        "participants": []
+      }
+    },
+    {
+      "id": "1ef0397b-867d-4ac9-8b81-57fb08442e89",
+      "title": "The Witcher / Vaják (4. évad)",
+      "subtitle": "4. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: The Witcher / Vaják (4. évad)",
+        "youtubeId": "zD4qoWgh7R8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/zD4qoWgh7R8/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1765036224000,
+        "participants": []
+      }
+    },
+    {
+      "id": "be8f5103-91aa-4577-94a7-42dfc3d2eea2",
+      "title": "The Witcher 2. évad",
+      "subtitle": "2. évad",
+      "timestampString": "00:38:30",
+      "timestampInSeconds": 2310,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Sorozatok (Sólyomszem, Witcher, Squid Game, Ted Lasso)",
+        "youtubeId": "LphtMncKXkI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LphtMncKXkI/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1646982902000,
+        "participants": [
+          {
+            "id": "2b1932a2-000d-4777-81d3-0cc46f5a76ac",
+            "name": "Shirin"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

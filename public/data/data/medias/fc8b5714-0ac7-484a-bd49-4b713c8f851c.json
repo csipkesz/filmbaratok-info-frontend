@@ -1,0 +1,45 @@
+{
+  "id": "fc8b5714-0ac7-484a-bd49-4b713c8f851c",
+  "title": "Meghallgatás",
+  "originalTitle": "オーディション",
+  "overview": "Shigeharu Aoyama hét éve özvegy. A fia szerint jobb lenne, ha megnősülne. Az ötletet a férfi elmeséli a filmszakmában dolgozó barátjának, aki azt javasolja, hogy egy meghallgatás keretében szemrevételezze a kínálatot. Úgy állítsák be a dolgot, mintha egy filmhez keresnének szereplőket. A jelentkezők között Aoyama szeme megakad Asamin. Bár a szerepet végül senki sem kapja meg, kapcsolat kezd kialakulni Aoyama és Asami között. A férfi őszinte érzelmeket táplál a csinos és intelligens lány iránt, emiatt nem veszi észre a figyelmeztető jeleket.",
+  "backdropPath": "/4lrtdOMClphs6RpkslKp6gTr5LZ.jpg",
+  "posterPath": "/ygpz7EjPHnJ5pEyeblvUYlF4KqR.jpg",
+  "releaseDate": "2000-03-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2c156b1f-7523-4f06-9d41-aaf8e74c6a2c",
+      "title": "Meghallgatás",
+      "subtitle": null,
+      "timestampString": "02:14:31",
+      "timestampInSeconds": 8071,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #285 (1999-es filmek)",
+        "youtubeId": "9AOI1V1MgRI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9AOI1V1MgRI/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1725038107000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

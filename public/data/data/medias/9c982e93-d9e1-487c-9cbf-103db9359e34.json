@@ -1,0 +1,45 @@
+{
+  "id": "9c982e93-d9e1-487c-9cbf-103db9359e34",
+  "title": "Megszállottság",
+  "originalTitle": "Obsession",
+  "overview": "Bear (Michael Johnston) régóta szerelmes a legjobb barátnőjébe, Nikkibe (Inde Navarrette), ám soha nem volt elég bátorsága ahhoz, hogy bevallja az érzéseit. Egy nap azonban elhatározza, hogy változtat ezen, és elindul megkeresni a tökéletes ajándékot, amellyel végre megnyithatja a szívét. Egy helyi kristályboltban különös tárgyra bukkan: az úgynevezett „egykívánságos fűzre”, amely állítólag teljesíti tulajdonosa egyetlen kívánságát – csak félbe kell törni.",
+  "backdropPath": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+  "posterPath": "/olRkfOHTwsZmkfhDtr0fGgVyzyn.jpg",
+  "releaseDate": "2026-05-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7402cfb9-aef9-43a2-b8d9-27b74f9b0290",
+      "title": "Megszállottság",
+      "subtitle": null,
+      "timestampString": "01:09:00",
+      "timestampInSeconds": 4140,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #328",
+        "youtubeId": "f89B62DScOs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/f89B62DScOs/hqdefault.jpg",
+        "durationInMinutes": 253,
+        "releaseDate": 1781722805000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

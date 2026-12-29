@@ -1,0 +1,41 @@
+{
+  "id": "c3f01bf0-9eee-471f-b184-7cfb498d6be1",
+  "title": "A túlélő [The Survivalist]",
+  "originalTitle": "The Survivalist",
+  "overview": "Az éhínség idejében egy túlélő egy rejtett helyen él az erdő sűrűjében. Amikor két nő menedéket és élelmet keres, felfedezik az ő farmját, ezért ő fenyegetve érzi a létét és a területét.",
+  "backdropPath": "/9uNxv66tEPnzsKCDPzcIK0ZIgVB.jpg",
+  "posterPath": "/hd491WgKPxeQus2LnvFbYmyUFmt.jpg",
+  "releaseDate": "2015-04-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1981ef2f-e200-4d7f-9928-f41e1d31f1e1",
+      "title": "A túlélő [The Survivalist]",
+      "subtitle": null,
+      "timestampString": "02:41:51",
+      "timestampInSeconds": 9711,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #188",
+        "youtubeId": "0HEzLOYhLD4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/0HEzLOYhLD4/hqdefault.jpg",
+        "durationInMinutes": 184,
+        "releaseDate": 1587743952000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

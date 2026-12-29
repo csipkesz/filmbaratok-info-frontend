@@ -1,0 +1,45 @@
+{
+  "id": "3e05515b-e18a-423d-ac07-2e0abf478197",
+  "title": "Az örökbeadás",
+  "originalTitle": "Nowhere Special",
+  "overview": "Miután felesége belehalt a szülésbe, John egyedül neveli 3 éves kisfiát. A férfit azonban rövidesen újabb csapás éri, az orvosok csupán néhány hónapot jósolnak neki, így John egyre elszántabban próbál nevelőszülőket találni fia számára.",
+  "backdropPath": "/wrEbKIbW1q6AOaZrpiscjTgfBvp.jpg",
+  "posterPath": "/eho2jpjNQblPzlFODQoPgGNJAmd.jpg",
+  "releaseDate": "2020-09-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "91dbd43c-746c-455b-854f-9887d3f2d57e",
+      "title": "Az örökbeadás",
+      "subtitle": null,
+      "timestampString": "01:24:30",
+      "timestampInSeconds": 5070,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #226",
+        "youtubeId": "g-SEAVbxOlA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/g-SEAVbxOlA/hqdefault.jpg",
+        "durationInMinutes": 224,
+        "releaseDate": 1643475639000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

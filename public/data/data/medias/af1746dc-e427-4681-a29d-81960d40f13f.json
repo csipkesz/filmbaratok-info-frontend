@@ -1,0 +1,79 @@
+{
+  "id": "af1746dc-e427-4681-a29d-81960d40f13f",
+  "title": "Haverok fegyverben",
+  "originalTitle": "War Dogs",
+  "overview": "Ne légy szerény! Ez az üzleti világ alapszabálya. Efraim Diveroli és David Packouz ugyan semmit sem tud, sem szabályokról, sem az üzleti világról. Lepukkant kis szobában élnek Miamiban és napjuk nagy részét különféle füvek szívásával töltik. Amikor meghökkentő módon az ölükbe pottyan a szerencse, nem mondanak nemet: hamarosan aláírnak egy háromszáz millió dolláros szerződést a Védelmi Minisztériummal. Vállalják, hogy fegyvert és muníciót szállítanak Afganisztánba az USA szövetségeseinek. Nem csináltak még ilyet soha, ennyi pénzről még csak álmodni sem mertek, de igent mondanak és igyekeznek a lehető legtöbbet kihozni a helyzetből. Ezzel elképesztő bonyodalmakba keverik magukat. Orosz fegyverkereskedők, albán gengszterek, washingtoni politikusok és egy svájci külkereskedő keringenek körülöttük. Miami Beachtől az iraki-afgán határig ver hullámokat ez a szélhámosság.",
+  "backdropPath": "/oNoprEND25zXR6Fns8cIZUkuoMc.jpg",
+  "posterPath": "/3AiFSy3lbcxxhzShaLzHF3SLotd.jpg",
+  "releaseDate": "2016-08-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1638046f-e858-45bb-8006-d2d82ca50673",
+      "title": "Haverok fegyverben",
+      "subtitle": null,
+      "timestampString": "01:09:15",
+      "timestampInSeconds": 4155,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #134",
+        "youtubeId": "gB5CFdGY70M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gB5CFdGY70M/hqdefault.jpg",
+        "durationInMinutes": 218,
+        "releaseDate": 1513874512000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "700a2ccc-e8e2-4276-9cb7-46bc04a4ddfd",
+      "title": "Haverok fegyverben",
+      "subtitle": null,
+      "timestampString": "02:23:00",
+      "timestampInSeconds": 8580,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #105",
+        "youtubeId": "73Hk03Cs0mQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/73Hk03Cs0mQ/hqdefault.jpg",
+        "durationInMinutes": 214,
+        "releaseDate": 1471773217000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

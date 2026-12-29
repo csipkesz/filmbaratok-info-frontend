@@ -1,0 +1,45 @@
+{
+  "id": "6330206e-1c57-4c74-9d5c-06ba83d93a4b",
+  "title": "Colony [2026]",
+  "originalTitle": null,
+  "overview": null,
+  "backdropPath": null,
+  "posterPath": null,
+  "releaseDate": null,
+  "topics": [
+    {
+      "id": "c6781287-5949-48de-aeca-2e438dc129be",
+      "title": "Colony [2026]",
+      "subtitle": null,
+      "timestampString": "02:25:28",
+      "timestampInSeconds": 8728,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #332",
+        "youtubeId": "TxY_PejOCHo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/TxY_PejOCHo/hqdefault.jpg",
+        "durationInMinutes": 209,
+        "releaseDate": 1786734027000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

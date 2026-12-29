@@ -1,0 +1,45 @@
+{
+  "id": "a2ef8791-4c32-468d-8eff-7df3265fed15",
+  "title": "Annie Hall",
+  "originalTitle": "Annie Hall",
+  "overview": "Rendkívül zavaros Alvy Singer, a negyvenéves tévékomikus magánélete. Egyrészt idegbeteggé teszi New York állandó lüktetése, másrészt a közelmúltban elhagyta a barátnője. Ebben a felfokozott lelkiállapotban Alvy visszatekint az életére, a gyerekkorától kezdve egészen a különböző nőügyekig. Közülük is kiemelkedik az Annie Hallhoz fűződő kapcsolata. Egyfelől inába szállt a bátorsága, hogy elkötelezze magát, ám amikor Annie hátat fordított neki, minden áron vissza akarta szerezni.",
+  "backdropPath": "/8n9dYsTbXTykzm2Nuy7R2ftapXQ.jpg",
+  "posterPath": "/dEtjPywhDbAXYjoFfhBC4U9unU7.jpg",
+  "releaseDate": "1977-04-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2ce0668c-0086-47bc-8a67-e6ee97222c85",
+      "title": "Annie Hall",
+      "subtitle": null,
+      "timestampString": "02:14:21",
+      "timestampInSeconds": 8061,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #73",
+        "youtubeId": "CojqY6DJFQM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/CojqY6DJFQM/hqdefault.jpg",
+        "durationInMinutes": 197,
+        "releaseDate": 1431625186000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

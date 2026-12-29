@@ -1,0 +1,45 @@
+{
+  "id": "9122bc70-5362-45f3-85a1-df6731b370db",
+  "title": "Félvilág",
+  "originalTitle": "Félvilág",
+  "overview": "Ki ölte meg Mágnás Elzát és miért? Az I. világháború előtt hónapokig ez a kérdés tartotta lázban Budapestet, és foglalkoztatja száz év elteltével is a közvéleményt. Erről a rejtélyről lebbenti fel a fátylat a Félvilág, amely Mágnás Elza (KovácsPatrícia) utolsó napjait dolgozza fel. A félvilági életet élő kurtizán és bigott komornája, Rózsi (Gryllus Dorka), valamint a fiatal és naív cselédlány, Kató (Döbrösi Laura) között szövődő bizarr, szenvedélyes viszonyokat és sikamlós hatalmi játszmákat bonyolítják tovább az Elza körül felbukkanó férfiak (Kulka János és Sándor Péter), egészen a sokkoló végkifejletig.",
+  "backdropPath": "/cvOxBnR3IP2YBIvjFGBc0NDYpg6.jpg",
+  "posterPath": "/v5Z1tGkXHH2ToWOmrpMj7E6jhGe.jpg",
+  "releaseDate": "2015-12-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9e30bbbf-f02d-4081-9406-d108d9f19003",
+      "title": "Félvilág",
+      "subtitle": null,
+      "timestampString": "03:46:14",
+      "timestampInSeconds": 13574,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #91",
+        "youtubeId": "G-6KMqIQhQQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/G-6KMqIQhQQ/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1454001243000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "117f1cf5-7245-4fc3-9585-79478f9dda00",
+  "title": "Kötéltánc",
+  "originalTitle": "The Walk",
+  "overview": "Egy francia kötéltáncos minden idők legmerészebb mutatványára készül 1974-ben: egy kötélen egyensúlyozva kísérel meg átjutni a World Trade Center két épülete között több mint 400 méteres magasságban.",
+  "backdropPath": "/vAYMNOcGgFa7HtjvOdxQYPGntgz.jpg",
+  "posterPath": "/tsSnGhtzcUVLJ80xAQFAnYzg7Pa.jpg",
+  "releaseDate": "2015-09-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "882ad1b5-322c-45fb-a604-5d7d6cc95881",
+      "title": "Kötéltánc",
+      "subtitle": null,
+      "timestampString": "01:42:40",
+      "timestampInSeconds": 6160,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #83",
+        "youtubeId": "hnUVtArlE_k",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hnUVtArlE_k/hqdefault.jpg",
+        "durationInMinutes": 177,
+        "releaseDate": 1445005790000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

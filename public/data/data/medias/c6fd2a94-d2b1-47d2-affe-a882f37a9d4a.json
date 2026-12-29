@@ -1,0 +1,45 @@
+{
+  "id": "c6fd2a94-d2b1-47d2-affe-a882f37a9d4a",
+  "title": "Lizzie Borden's Revenge",
+  "originalTitle": "Lizzie Borden's Revenge",
+  "overview": "",
+  "backdropPath": "/3EnOccKeaVp7YCZ2kQnFlFzfWWY.jpg",
+  "posterPath": "/t6UjPRwfB6DqfFPEIr6gpHzZKqb.jpg",
+  "releaseDate": "2013-10-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b494af68-059f-43a4-96e7-58d0a9f8739d",
+      "title": "Lizzie Borden's Revenge",
+      "subtitle": null,
+      "timestampString": "02:57:10",
+      "timestampInSeconds": 10630,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #107",
+        "youtubeId": "nil8BrN67hQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nil8BrN67hQ/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1475265113000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "53101d4f-6984-4ef4-a27b-4de90150805c",
+            "name": "Emese"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

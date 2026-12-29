@@ -1,0 +1,45 @@
+{
+  "id": "0e6ae99d-f6ed-45e9-bf3e-8b463c8fbaa2",
+  "title": "Meglógtam a Ferrarival",
+  "originalTitle": "Ferris Bueller's Day Off",
+  "overview": "Ferris Bueller elbűvölő és intelligens fiú, aki azonban szeret merész dolgokat elkövetni. Egy szép tavaszi napon például úgy dönt, hogy az iskola helyett inkább bemegy a városba egy kicsit szórakozni. Mivel azonban igazán jól csak barátnője Sloan és legjobb barátja, Cameron társaságában érzi magát, így őket is magával viszi azon a piros Ferrarin, aminek kulcsát Cameron apjától emelte el.",
+  "backdropPath": "/jehzP4JKiFzgTWIaASLFOJocJke.jpg",
+  "posterPath": "/8QFG6S2sMRMc1BBchiGfodaoxsQ.jpg",
+  "releaseDate": "1986-06-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "740b6c02-8f45-4ae0-b31a-b032b372c5c5",
+      "title": "Meglógtam a Ferrarival",
+      "subtitle": null,
+      "timestampString": "03:15:25",
+      "timestampInSeconds": 11725,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #211",
+        "youtubeId": "e7FpksPcoKY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/e7FpksPcoKY/hqdefault.jpg",
+        "durationInMinutes": 232,
+        "releaseDate": 1621526653000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

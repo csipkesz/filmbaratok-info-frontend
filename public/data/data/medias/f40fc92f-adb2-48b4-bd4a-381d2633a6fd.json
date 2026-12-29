@@ -1,0 +1,45 @@
+{
+  "id": "f40fc92f-adb2-48b4-bd4a-381d2633a6fd",
+  "title": "Logan Lucky",
+  "originalTitle": "Logan Lucky",
+  "overview": "A Logan-testvérek nem éppen a sors kegyeltjei: egyiküket éppen kirúgták a munkahelyéről, a másik pedig egy kocsmában csapos, ahol állandóan amiatt piszkálják, mert hiányzik az egyik karja. A fivérek úgy döntenek, hogy véget vetnek balszerencséjüknek, ehhez pedig hihetetlen tervet eszelnek ki: az egyik leghíresebb NASCAR autóverseny hatalmas bevételét akarják elrabolni a futam idején. A nagyszabású rablás és a tökéletesnek tűnő terv megvalósításához azonban először ki kell juttatniuk a börtönből Joe Banget, a bankrablók koronázatlan királyát.",
+  "backdropPath": "/eszmHIWJHAKdnJcE3KcvVzOb6Jd.jpg",
+  "posterPath": "/gBKbljq0WUob1zrRVE6HrSsxVV2.jpg",
+  "releaseDate": "2017-08-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "fccf391b-aa95-4189-9ee5-cde2b45e1f9c",
+      "title": "Logan Lucky",
+      "subtitle": null,
+      "timestampString": "01:35:57",
+      "timestampInSeconds": 5757,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #128",
+        "youtubeId": "YoKRZAg1KR0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YoKRZAg1KR0/hqdefault.jpg",
+        "durationInMinutes": 252,
+        "releaseDate": 1505410953000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

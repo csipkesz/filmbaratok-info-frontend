@@ -1,0 +1,41 @@
+{
+  "id": "cbbe5c5a-ff0d-4c67-bedb-2784f32f0ba1",
+  "title": "A tengeralattjáró",
+  "originalTitle": "Das Boot",
+  "overview": "1942, La Rochelle: az U-612 első útjára indul a legénységgel és Klaus Hoffmann kapitánnyal. A parton Simone Strasser világa irányíthatatlanná válik, amint veszélyes viszonyba keveredik.",
+  "backdropPath": "/fO7130S6aBRzZvu5ty9ZUZbrU04.jpg",
+  "posterPath": "/xVTv85i5JEovFFUl4JCZGHcMZs7.jpg",
+  "releaseDate": "2018-11-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "39c3e8d2-f03d-4e8a-ba2a-bc834add05ea",
+      "title": "A tengeralattjáró",
+      "subtitle": null,
+      "timestampString": "03:01:40",
+      "timestampInSeconds": 10900,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #75",
+        "youtubeId": "5hqAh129dAE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/5hqAh129dAE/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1434729270000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

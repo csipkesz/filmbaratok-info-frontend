@@ -1,0 +1,49 @@
+{
+  "id": "f5804339-5686-49bc-8ca1-c5758847eb95",
+  "title": "Pókember: Nincs hazaút",
+  "originalTitle": "Spider-Man: No Way Home",
+  "overview": "Peter Parker lelepleződik, már nem tudja elválasztani a normális és a szuperhős életét. Amikor Strange segítségét kéri, a tét még veszélyesebbé válik, és arra kényszeríti, hogy felfedezze, mit is jelent valójában Pókembernek lenni.",
+  "backdropPath": "/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+  "posterPath": "/nKFco1gLSpSwAb9Z8ZjDjM1Byol.jpg",
+  "releaseDate": "2021-12-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "655a6e0b-04f9-486c-b5be-0f5b0307a6ae",
+      "title": "Pókember: Nincs hazaút [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "00:24:22",
+      "timestampInSeconds": 1462,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #224",
+        "youtubeId": "Qi7D54DuANc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Qi7D54DuANc/hqdefault.jpg",
+        "durationInMinutes": 380,
+        "releaseDate": 1640954125000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

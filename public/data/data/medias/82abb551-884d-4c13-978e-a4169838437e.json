@@ -1,0 +1,45 @@
+{
+  "id": "82abb551-884d-4c13-978e-a4169838437e",
+  "title": "Suspiria / Sóhajok (2018)",
+  "originalTitle": "Suspiria",
+  "overview": "Történetünk 1977-ben játszódik, amikor a fiatal amerikai, Susie Bannion Berlinbe utazik, hogy csatlakozhasson a méltán híres Markos Tanz Companyhoz. Megérkezésekor a tánctársulat egyik tagja, Patricia titokzatos körülmények között eltűnik. Susie ott tartózkodása idején rengeteget fejlődik a társulat vezetőjének, Madame Blanc-nak irányítása alatt. A próbák során azonban összebarátkozik egy táncossal is, aki azt gyanítja, hogy a vezetőség valamiféle sötét titkot rejteget...",
+  "backdropPath": "/k4renoGJzagylgBYWbpjQLYGAfB.jpg",
+  "posterPath": "/aVxtXday2trM80eZ6H2LSNVXGn6.jpg",
+  "releaseDate": "2018-10-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "98de5090-9b90-44ba-9207-4931eb053c3c",
+      "title": "Suspiria / Sóhajok (2018)",
+      "subtitle": null,
+      "timestampString": "03:34:18",
+      "timestampInSeconds": 12858,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #156",
+        "youtubeId": "cklwRxW_tOo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/cklwRxW_tOo/hqdefault.jpg",
+        "durationInMinutes": 258,
+        "releaseDate": 1543425795000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "83be4f6a-9513-4e6f-8863-2bed7896995f",
+  "title": "Egy zuhanás anatómiája",
+  "originalTitle": "Anatomie d'une chute",
+  "overview": "Egy nőt gyanúsítanak férje meggyilkolásával, az egyetlen tanúként pedig a vak fiuk, aki egy komoly morális döntés előtt találja magát a tárgyalás során.",
+  "backdropPath": "/lDVl2jf6VB8ODl1olZ6FLvOV1gX.jpg",
+  "posterPath": "/fBGeRXrTGEfKeqOmE9v5eSgXbyM.jpg",
+  "releaseDate": "2023-08-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7704f1ab-4d74-4e2b-b65d-dbda7295c11f",
+      "title": "Egy zuhanás anatómiája",
+      "subtitle": null,
+      "timestampString": "00:40:10",
+      "timestampInSeconds": 2410,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #268",
+        "youtubeId": "9TmBeKJi0og",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9TmBeKJi0og/hqdefault.jpg",
+        "durationInMinutes": 211,
+        "releaseDate": 1702918793000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

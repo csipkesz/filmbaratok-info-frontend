@@ -1,0 +1,41 @@
+{
+  "id": "7b30729e-27c0-4bf9-b550-398b1eb34054",
+  "title": "Insidious: A vörös ajtó",
+  "originalTitle": "Insidious: The Red Door",
+  "overview": "Szörnyű dolgok történtek a Lambert családdal és nincs számukra menekvés. Az átok apáról fiúra száll, a borzalmak ott ólálkodnak a közelükben és ők hiába kapálóznak, nem menekülnek soha. Amikor a fia egyetemista korba ér, Josh (Patrick Wilson), aki egy ideig azt hitte, túlléphet a retteneten - amit átélt - elhatározza, hogy nem menekül tovább. Inkább szembefordul a démonokkal. Újra megnyitja az Odaát kapuját, átlép a kegyetlen vörös ajtón és mélyebbre hatol a démonok ellenséges, gonosz világában, mint valaha.Szembe akar nézni a családja múltjának mélyén lapuló sötét titokkal, amely eddig ugrásra készen várt az ajtó mögött. Bátor, kétségbeesett tett volt, hogy elindult. De vajon visszatér-e? És ha visszatér, mit hoz magával Odaátról?",
+  "backdropPath": "/i2GVEvltEu3BXn5crBSxgKuTaca.jpg",
+  "posterPath": "/yvGxfKRJ2KIz9kPd91Sxc58GpMP.jpg",
+  "releaseDate": "2023-07-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e98c9ee9-207d-49a2-9265-62588f7cf6f6",
+      "title": "Insidious: A vörös ajtó",
+      "subtitle": null,
+      "timestampString": "02:12:00",
+      "timestampInSeconds": 7920,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #258",
+        "youtubeId": "sLW3E8Fk1Lk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/sLW3E8Fk1Lk/hqdefault.jpg",
+        "durationInMinutes": 200,
+        "releaseDate": 1689285300000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

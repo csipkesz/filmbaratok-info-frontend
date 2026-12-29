@@ -1,0 +1,41 @@
+{
+  "id": "da4a0eb3-2301-4c74-8050-e226add2fed1",
+  "title": "Préda [Crawl]",
+  "originalTitle": "Crawl 2",
+  "overview": "New Yorkban egy család túlélési képességei a végsőkig próbára kerülnek, miközben eligazodnak a városi vadonban.",
+  "backdropPath": "/lRdbtqEN5sSD0RmoLTAfskjHdSx.jpg",
+  "posterPath": "/ty5k62rPk4lu55uL44K9XhdPitJ.jpg",
+  "releaseDate": "2027-07-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "59766708-e30a-487a-8456-9256efaaeb61",
+      "title": "Préda [Crawl]",
+      "subtitle": null,
+      "timestampString": "00:51:40",
+      "timestampInSeconds": 3100,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #188",
+        "youtubeId": "0HEzLOYhLD4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/0HEzLOYhLD4/hqdefault.jpg",
+        "durationInMinutes": 184,
+        "releaseDate": 1587743952000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

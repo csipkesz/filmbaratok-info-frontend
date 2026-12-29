@@ -1,0 +1,41 @@
+{
+  "id": "8546cbeb-f0bf-47dd-bb79-e47cafda7cd9",
+  "title": "Némaság",
+  "originalTitle": "Silence",
+  "overview": "A 17. század derekán két portugál szerzetes érkezik a távoli és titokzatos Japánba, hogy Isten igéjét terjesszék a helyi lakosság között és megtalálják mentorukat, Cristóvao Ferreirát, akiről az a hír járja, hogy kínzás hatására megtagadta hitét. Az ifjú jezsuita, Sebastiao Rodrigues és társa, Francisco Garrpe a szamurájok kegyetlen és egzotikus világával találja szemben magát, ahol egészen más szabályok érvényesek, mint a keresztény Európában. Rodriguest megrendítik a látottak, háborgó lelke válaszokat követel Istentől. Miközben megpróbálja kideríteni, mi történt Ferreirával, olyan megpróbáltatásokban lesz része, amely nem csak sziklaszilárdnak vélt hitét, de az életét is veszélybe sodorja.",
+  "backdropPath": "/2tE0A6WjLowwQOUY8se1Xlf3O6U.jpg",
+  "posterPath": "/4ZCSf4LE5ll5ajWGGNbTrzEj9yw.jpg",
+  "releaseDate": "2016-12-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "86fd19f6-a2e8-4910-b7eb-88269e65fbd6",
+      "title": "Némaság",
+      "subtitle": null,
+      "timestampString": "02:01:50",
+      "timestampInSeconds": 7310,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #118",
+        "youtubeId": "tsYYwq3fdTw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tsYYwq3fdTw/hqdefault.jpg",
+        "durationInMinutes": 239,
+        "releaseDate": 1490634596000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

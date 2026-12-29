@@ -1,0 +1,45 @@
+{
+  "id": "c17dbd5c-5f0c-47b7-b78b-c0fa57b8eafc",
+  "title": "Kivert kutyák",
+  "originalTitle": "Strays",
+  "overview": "Amikor Reggie az utcára kerül, az eb biztos abban, hogy szeretett gazdája, Doug sosem hagyná őt magára. Ám miután összeismerkedik Bogárral, a mosdatlan szájú kóbor kutyával, Reggie rájön, hogy Doug mekkora egy rohadék. Így aztán Reggie, Bogár és cimborái bosszúra éhesen tervet kovácsolnak, hogy Doug megkapja amit érdemel.",
+  "backdropPath": "/1HzL603WOer58xtnrRYdSIL5K04.jpg",
+  "posterPath": "/1xMvKMPJUwgCLWNPnLBnfwP6ydo.jpg",
+  "releaseDate": "2023-08-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a8762e5a-0941-4ece-ac36-376c499caf10",
+      "title": "Kivert kutyák",
+      "subtitle": null,
+      "timestampString": "02:10:20",
+      "timestampInSeconds": 7820,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #261",
+        "youtubeId": "riCSpLjExWo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/riCSpLjExWo/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1693369891000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

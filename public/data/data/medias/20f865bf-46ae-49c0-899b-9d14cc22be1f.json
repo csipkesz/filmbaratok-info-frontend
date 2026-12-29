@@ -1,0 +1,45 @@
+{
+  "id": "20f865bf-46ae-49c0-899b-9d14cc22be1f",
+  "title": "Vaskarom",
+  "originalTitle": "The Iron Claw",
+  "overview": "A texasi Fritz Von Erich több világbajnoki címmel rendelkezett, és forradalmasította az amerikai pankráció világát. Nem csak a ringet és az üzleti életet vezette kemény kézzel, de a családot is: megszállottan dolgozott azon, hogy a fiai átvegyék majd tőle a birodalmat. Kevint, Kerryt, Davidet és Mike-ot egyaránt abban a szellemben nevelte, hogy ha ők lesznek a legerősebbek, legkeményebbek, akkor semmi sem árthat nekik. De vajon elég volt ahhoz a ringbeli győzelem, hogy a fiúk megtörjék a családot sújtó átkot?",
+  "backdropPath": "/mTJgBqtRNOMox06T40q6AyXfhGP.jpg",
+  "posterPath": "/4D2fnyBk8eJDxklQzFu3KMYa3AZ.jpg",
+  "releaseDate": "2023-12-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c452b3cd-22a3-4373-83eb-2c4ba021e69d",
+      "title": "Vaskarom",
+      "subtitle": null,
+      "timestampString": "01:48:01",
+      "timestampInSeconds": 6481,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #276",
+        "youtubeId": "ozdxgj2AwCk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ozdxgj2AwCk/hqdefault.jpg",
+        "durationInMinutes": 248,
+        "releaseDate": 1713292727000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

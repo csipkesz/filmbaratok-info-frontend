@@ -1,0 +1,41 @@
+{
+  "id": "19882fc0-7bb8-4517-961b-c0be38038cce",
+  "title": "Kung Fury",
+  "originalTitle": "Kung Fury",
+  "overview": "A világhálóra felkerült Kung Fury kétségtelenül az év trashfilmje. A félórás agymenést író, rendező és annak címszerepét, azaz a jövőből a '80-as évekbe (és tovább) visszautazó Kung Fury nevű zsarut játszó David Sandberg a Kickstarter támogatásával alkotta meg ezt a verekedős, időutazós, dinoszauruszos, nácis paródiát, amely a maga giccsességével egyszerre lett borzalmas és mégis rettenetesen vagány. A '80-as évek egyik ikonja, David Hasselhoff mellékszereplésével forgatott iszonyat pörgős rövidfilmet most te is végignézheted.",
+  "backdropPath": "/gdxPHC5nw9sBrrUyiOnzkWqnLE4.jpg",
+  "posterPath": "/f1QpIlCqlFXp1hjnLplXb5irxip.jpg",
+  "releaseDate": "2015-05-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "079ba119-8963-4573-8cdc-063bc6c9c1d1",
+      "title": "Kung Fury",
+      "subtitle": null,
+      "timestampString": "02:29:44",
+      "timestampInSeconds": 8984,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #75",
+        "youtubeId": "5hqAh129dAE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/5hqAh129dAE/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1434729270000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

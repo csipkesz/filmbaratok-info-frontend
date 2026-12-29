@@ -1,0 +1,45 @@
+{
+  "id": "3d315721-ad3d-405f-8e00-f8de1fb12463",
+  "title": "Csütörtöki nyomozóklub",
+  "originalTitle": "The Thursday Murder Club",
+  "overview": "Egy békés nyugdíjasotthonban négy barát minden csütörtökön összeül, hogy megoldatlan gyilkossági ügyekről beszélgessenek.  Amikor kegyetlen gyilkosság történik a faluban, a nyomozóklub tagjai hirtelen egy aktív nyomozás közepébe cseppennek. S bár Elizabeth, Joyce, Ibrahim és Ron már közel járnak a nyolcvanhoz, van pár trükk a tarsolyukban, amire senki sem számít. Vajon képes ez a furcsa, de végtelenül imádni való csapat elkapni a gyilkost, mielőtt túl késő lenne?",
+  "backdropPath": "/4KN06gns94rQFoYQWDGunK7Cob4.jpg",
+  "posterPath": "/b59WKZCHt8QjAJ37hN75f26vRVd.jpg",
+  "releaseDate": "2025-08-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d51db8c0-c68d-4d46-8036-4beb1c45b211",
+      "title": "Csütörtöki nyomozóklub",
+      "subtitle": null,
+      "timestampString": "02:15:00",
+      "timestampInSeconds": 8100,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #310",
+        "youtubeId": "snN5b4JzNgw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/snN5b4JzNgw/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1758218455000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

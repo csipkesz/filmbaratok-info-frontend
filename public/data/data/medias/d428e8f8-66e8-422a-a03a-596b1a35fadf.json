@@ -1,0 +1,45 @@
+{
+  "id": "d428e8f8-66e8-422a-a03a-596b1a35fadf",
+  "title": "Ad Astra - Út a csillagokba",
+  "originalTitle": "Ad Astra",
+  "overview": "Roy McBride asztronauta a Naprendszer peremvidékére utazik, hogy megtalálja eltűnt édesapját és a végére járjon egy bolygónkat fenyegető rejtélynek. Küldetése során olyan titkokra derít fényt, amik megkérdőjelezik az emberi lét természetét és helyünket a kozmoszban.",
+  "backdropPath": "/duengnNbJdTdjR329SmAAJO4stC.jpg",
+  "posterPath": "/9c385rj3LEBrwnjZLdKEv0E9f6C.jpg",
+  "releaseDate": "2019-09-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b19b4939-b2a9-48f8-9f3f-40fff6ea49c9",
+      "title": "Ad Astra - Út a csillagokba",
+      "subtitle": null,
+      "timestampString": "02:38:58",
+      "timestampInSeconds": 9538,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #176",
+        "youtubeId": "IBv2w6mBz1s",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IBv2w6mBz1s/hqdefault.jpg",
+        "durationInMinutes": 267,
+        "releaseDate": 1570124501000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

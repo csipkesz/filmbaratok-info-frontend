@@ -1,0 +1,45 @@
+{
+  "id": "623e7d83-319d-4bb1-98b7-06909b192443",
+  "title": "Sikoly 7",
+  "originalTitle": "Scream 7",
+  "overview": "Amikor egy új Ghostface-jelmezt öltött gyilkos bukkan fel az álmos kisvárosban, ahol Sidney Prescott új életet kezdett, a nő legsötétebb rémálmai válnak valóra: lánya lesz a következő célpont. Sidney bármeddig hajlandó elmenni, hogy megvédje családját, így hát szembenéz a múltjában rejlő borzalmakkal, hogy egyszer s mindenkorra véget vessen a vérontásnak.",
+  "backdropPath": "/3eUyLEF5M0ky3h6KJsWiWzaakB8.jpg",
+  "posterPath": "/9WhnX2bLuVzcYsSDg84SL0KwBTV.jpg",
+  "releaseDate": "2026-02-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b8ac4fca-8d7f-4949-955a-923ff8fae311",
+      "title": "Sikoly 7",
+      "subtitle": null,
+      "timestampString": "01:06:04",
+      "timestampInSeconds": 3964,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #322",
+        "youtubeId": "f696VdP9-xg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/f696VdP9-xg/hqdefault.jpg",
+        "durationInMinutes": 273,
+        "releaseDate": 1773775641000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

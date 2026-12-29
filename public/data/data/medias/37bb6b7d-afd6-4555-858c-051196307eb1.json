@@ -1,0 +1,45 @@
+{
+  "id": "37bb6b7d-afd6-4555-858c-051196307eb1",
+  "title": "Ellenség a kapuknál",
+  "originalTitle": "Enemy at the Gates",
+  "overview": "Az orosz mesterlövész, Vaszilij Zajcsev tettei legendássá váltak a sztálingrádi csatában. Hogy megállítsák őt, a nácik kiküldik legjobb mesterlövészüket, így magánháborúba kezdenek a bátorságért, a becsületért és a hazáért.",
+  "backdropPath": "/wSMaPDDwqfYbwg1GX9B5MaMnmxe.jpg",
+  "posterPath": "/iDP2YwCe4BrIWq8yBzIiyNQRsPC.jpg",
+  "releaseDate": "2001-02-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4a974c99-c7da-420a-9bdf-5602a6242dc5",
+      "title": "Ellenség a kapuknál",
+      "subtitle": null,
+      "timestampString": "03:03:00",
+      "timestampInSeconds": 10980,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #252",
+        "youtubeId": "BAb0S4ADaoM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/BAb0S4ADaoM/hqdefault.jpg",
+        "durationInMinutes": 219,
+        "releaseDate": 1680329169000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

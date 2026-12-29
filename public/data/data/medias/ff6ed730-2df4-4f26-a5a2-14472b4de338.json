@@ -1,0 +1,49 @@
+{
+  "id": "ff6ed730-2df4-4f26-a5a2-14472b4de338",
+  "title": "A vadon szíve",
+  "originalTitle": "Heart of the Beast",
+  "overview": "Egy volt különleges műveleti katona és nyugdíjazott harci kutyája az életben maradásért küzd, miután katasztrofális repülőgép-szerencsétlenséget szenvednek az alaszkai vadon kegyetlen mélyén. A párosnak a zord terepen kell visszatalálnia a civilizációba, miközben megküzdenek az elemekkel és saját belső démonaikkal is.",
+  "backdropPath": "/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+  "posterPath": "/8oxqbsTuYwIkHhtG88Jsf6ElpkQ.jpg",
+  "releaseDate": "2026-09-23T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a59adae3-9058-426d-93b0-a3055839dfb0",
+      "title": "A vadon szíve",
+      "subtitle": null,
+      "timestampString": "01:02:40",
+      "timestampInSeconds": 3760,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #335",
+        "youtubeId": "SBrIMTb3Y38",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SBrIMTb3Y38/hqdefault.jpg",
+        "durationInMinutes": 232,
+        "releaseDate": 1790751633000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

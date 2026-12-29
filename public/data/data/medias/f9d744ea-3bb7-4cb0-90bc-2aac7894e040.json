@@ -1,0 +1,45 @@
+{
+  "id": "f9d744ea-3bb7-4cb0-90bc-2aac7894e040",
+  "title": "Molyember",
+  "originalTitle": "Mothman",
+  "overview": "Egy baráti társaság mindenképpen szeretné, ha a közös barátjuk halálával kapcsolatos információk örökké titokban maradnának. Hamarosan azt veszik észre, hogy egy gonosz, ismeretlen létforma vette őket üldözőbe, menekülniük kell, és talán a titokra is magyarázatot ad a gonosz feltűnése.",
+  "backdropPath": "/hQLz6CxQif3LGDXqMxtidKYcxRK.jpg",
+  "posterPath": "/k3Gefy8wa50VGnciEyiYhgE2SFI.jpg",
+  "releaseDate": "2010-04-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "351b2d86-c79f-478e-aafe-edf9258a57fe",
+      "title": "Molyember",
+      "subtitle": null,
+      "timestampString": "01:16:54",
+      "timestampInSeconds": 4614,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #65",
+        "youtubeId": "Nho9twpqK9c",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Nho9twpqK9c/hqdefault.jpg",
+        "durationInMinutes": 210,
+        "releaseDate": 1420868167000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

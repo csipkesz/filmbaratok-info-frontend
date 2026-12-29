@@ -1,0 +1,41 @@
+{
+  "id": "9cd1a249-cded-4488-8387-f87b2cbe9575",
+  "title": "Bérelt család",
+  "originalTitle": "Rental Family",
+  "overview": "Napjaink Tokiójában egy nehézkesen boldoguló amerikai színész merőben szokatlan munkára bukkan: egy helyi „családbérlő” ügynökség veszi fel, ahol idegenek családtagjait kell eljátszania. Midőn egyre elmerül a kliensek mindennapi életében, valódi kötelékek is formálódni kezdenek közte és köztük, elmosva a határt alakítás és realitás között. Számot vetve munkája összetettségével új célra lel, ismét úgy érezheti, hogy tartozik valahová, és felfedezi az emberi kapcsolatok egyszerű szépségét.",
+  "backdropPath": "/euoXeFAOt9o7yAWA9zGZk7DdZWZ.jpg",
+  "posterPath": "/hXFv9fh2Nse0KqpJMK5uL0JUAEa.jpg",
+  "releaseDate": "2025-11-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8956f994-b039-4d35-ad11-0e9702d23f07",
+      "title": "Bérelt család",
+      "subtitle": null,
+      "timestampString": "01:09:34",
+      "timestampInSeconds": 4174,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #321",
+        "youtubeId": "ASzT3k0iUdk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ASzT3k0iUdk/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1772128964000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

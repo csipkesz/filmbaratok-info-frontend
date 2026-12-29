@@ -1,0 +1,45 @@
+{
+  "id": "380c181a-8fba-4e6d-a32f-e84c1bc472cb",
+  "title": "Arany",
+  "originalTitle": "Gold",
+  "overview": "Kenny Wells egy csóró, ám annál ambiciózusabb üzletember, aki miután egy elképesztően gazdag aranybányára bukkan, hirtelen a Wall Street csúcsán találja magát. Dőlnek a milliárdok, ám az aranyásók rocksztárjának az FBI és az indonéziai kormány embereivel is szembe kell szállnia.",
+  "backdropPath": "/mDzzAQypU9CaolRyMiDVwlwffBY.jpg",
+  "posterPath": "/sChpljNELpA4iVWq45xycz15VU6.jpg",
+  "releaseDate": "2016-02-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "15b18f9b-c27a-4b3f-941a-2f87870a8d06",
+      "title": "Arany",
+      "subtitle": null,
+      "timestampString": "03:27:12",
+      "timestampInSeconds": 12432,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #232",
+        "youtubeId": "9TzGQXyouWk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9TzGQXyouWk/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1651670332000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bf58502d-4e8d-4b53-9eb3-a8434d2d3484",
+  "title": "Nappali műszak / Day shift",
+  "originalTitle": "Day Shift",
+  "overview": "A Los Angeles-i vámpírvadásznak egy hete van, hogy kifizesse a gyereke tandíját és fogszabályzását. Ebbe a munkába manapság bele is lehet halni.",
+  "backdropPath": "/yjZM4QrgA7PqX18Es6DxvJQH3ba.jpg",
+  "posterPath": "/cerq62TyZVsZDKNh9IDfQ3asw9W.jpg",
+  "releaseDate": "2022-08-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e7b0cf4a-78a8-4aa8-8a6e-796dfe69e0f6",
+      "title": "Nappali műszak / Day shift",
+      "subtitle": null,
+      "timestampString": "02:29:49",
+      "timestampInSeconds": 8989,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #238",
+        "youtubeId": "B0d915GjLlk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/B0d915GjLlk/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1661879000000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

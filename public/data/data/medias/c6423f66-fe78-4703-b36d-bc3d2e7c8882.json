@@ -1,0 +1,45 @@
+{
+  "id": "c6423f66-fe78-4703-b36d-bc3d2e7c8882",
+  "title": "Teljesen idegenek",
+  "originalTitle": "Perfetti sconosciuti",
+  "overview": "Hét jó barát találkozik azért, hogy együtt vacsorázzanak. Az este folyamán egy furcsa játékba kezdenek: úgy döntenek, hogy az asztalra rakják mobiltelefonjaikat és bárkinek is jelez a telefonja, együtt hallgatják meg a kihangosított hívásokat, együtt olvassák el a bejövő SMS-eket, és együtt néznek meg minden beérkező képes vagy szöveges tartalmat. Mivel barátokról van szó, úgy hiszik, hogy ismerik egymást, de ez a játék váratlan titkokat is felszínre hoz...",
+  "backdropPath": "/1YhiocGm8aOwILGX7mwlkdbr0ph.jpg",
+  "posterPath": "/hwsEro1xDmCCjpe8AnJRWUrtJsM.jpg",
+  "releaseDate": "2016-02-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ff634ad2-fe21-49dc-aaad-2bdc1343a01c",
+      "title": "Teljesen idegenek",
+      "subtitle": null,
+      "timestampString": "01:50:00",
+      "timestampInSeconds": 6600,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #114",
+        "youtubeId": "-MXopm_I1eY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-MXopm_I1eY/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1484786554000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

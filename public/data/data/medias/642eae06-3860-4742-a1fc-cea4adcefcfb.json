@@ -1,0 +1,45 @@
+{
+  "id": "642eae06-3860-4742-a1fc-cea4adcefcfb",
+  "title": "Maradj íven!",
+  "originalTitle": "Hitting the Apex",
+  "overview": "A \"Hitting the Apex\" egy történet hat harcosról - A hat valaha látott leggyorsabb motorversenyző - és a sorsról ami a sport csúcsán vár rájuk.",
+  "backdropPath": "/v4WrGvZpxrHhn8R1K0dHoE7k64o.jpg",
+  "posterPath": "/lvtyQcHuUc4xh392DeoqPVyUqZk.jpg",
+  "releaseDate": "2015-09-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8a01bb8e-7fbb-40a1-991b-70ee864e9fa9",
+      "title": "Maradj íven!",
+      "subtitle": null,
+      "timestampString": "03:40:58",
+      "timestampInSeconds": 13258,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #328",
+        "youtubeId": "f89B62DScOs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/f89B62DScOs/hqdefault.jpg",
+        "durationInMinutes": 253,
+        "releaseDate": 1781722805000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

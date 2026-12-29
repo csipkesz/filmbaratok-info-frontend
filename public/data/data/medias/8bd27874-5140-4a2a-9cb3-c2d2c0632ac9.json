@@ -1,0 +1,45 @@
+{
+  "id": "8bd27874-5140-4a2a-9cb3-c2d2c0632ac9",
+  "title": "Metropolis",
+  "originalTitle": "Metropolis",
+  "overview": "John Masterman gigantikus Metropolisában csupán egy kiváltságos réteg élvezi a technikai fejlődés nyújtotta előnyöket. Számukra csodálatos kertek és ligetek kapui állnak nyitva, ők fényben és ragyogásban élnek. A város alsó szintjén tengődnek a szegények, a munkások, akik napfényt sose látnak, mesterségesen megvilágított körülmények között robotolnak naphosszat. A két szintet liftek kötik össze, egyébként lakóik között nincs semmi kapcsolat. Mígnem egy napon \"lentről\" érkezett gyerekcsapat zavarja meg a fentiek szórakozását, élükön a fiatal tanítónővel, Mariával. Ericet, Masterman fiát megszédíti a lány szépsége, és utána ered az alsó városba.",
+  "backdropPath": "/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
+  "posterPath": "/vODOVn29fr0nLF9MVfpfKDcxuXF.jpg",
+  "releaseDate": "1927-01-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "fcbc8713-df34-42e6-b7cc-d607d4acf468",
+      "title": "Metropolis",
+      "subtitle": null,
+      "timestampString": "03:34:20",
+      "timestampInSeconds": 12860,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #207",
+        "youtubeId": "nRj4p0apAgo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nRj4p0apAgo/hqdefault.jpg",
+        "durationInMinutes": 247,
+        "releaseDate": 1614949852000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

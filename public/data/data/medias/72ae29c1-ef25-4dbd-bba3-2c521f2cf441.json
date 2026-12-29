@@ -1,0 +1,41 @@
+{
+  "id": "72ae29c1-ef25-4dbd-bba3-2c521f2cf441",
+  "title": "A Hobbit: Az öt sereg csatája",
+  "originalTitle": "The Hobbit: The Battle of the Five Armies",
+  "overview": "Miközben sikeresen visszahódították otthonukat Smaugtól a sárkánytól, Zsákos Bilbo és barátai akaratlanul is halálos veszedelmet szabadítottak a világra. A dühöngő Smaug nőket és gyerekeket sem kímélve támad Tóvárosra. Mindeközben a visszaszerzett kincsektől megrészegült Tölgypajzsos Thorin Bilbo erőfeszítései ellenére hátat fordít barátainak és elárulja őket. Ennél azonban jóval nagyobb veszélyek is leselkednek a hobbitra és barátaira.",
+  "backdropPath": "/3UbaCMmqOd7mca4Y5DOzY2ZVTyX.jpg",
+  "posterPath": "/tGXOtBV2vKrAssQU6zVdQw1S5vt.jpg",
+  "releaseDate": "2014-12-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "dd22f2d6-329d-412e-86c3-2f10da5bf503",
+      "title": "A Hobbit: Az öt sereg csatája",
+      "subtitle": null,
+      "timestampString": "00:29:13",
+      "timestampInSeconds": 1753,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #64",
+        "youtubeId": "vMZFtpkoCfs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/vMZFtpkoCfs/hqdefault.jpg",
+        "durationInMinutes": 229,
+        "releaseDate": 1420013879000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

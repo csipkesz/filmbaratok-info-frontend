@@ -1,0 +1,45 @@
+{
+  "id": "a557d197-72db-4d7f-b2df-c6ebaf54206a",
+  "title": "Mad Max – A harag útja",
+  "originalTitle": "Mad Max: Fury Road",
+  "overview": "A sivatagi körülmények megnehezítik a mindennapokat, és az emberségességet is kiölte már az itt élőkből a betevőért folyó küzdelem. Két lázadó van csupán, akik szeretnék visszaállítani a rendet. Az egyikük Max, aki nem a szavak embere, de annál inkább megszállottja az adrenalinnak. Családja elvesztése után már csak az elméje békességéért küzd. A másik Furiosa, a nő, aki szintén úgy gondolja, hogy csak a békés állapotok visszaállításával lehet ideális körülményeket teremteni az itt éléshez.",
+  "backdropPath": "/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
+  "posterPath": "/u6nSMyGp9Cc9TKMDDxxTZPGGpiV.jpg",
+  "releaseDate": "2015-05-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "68bad3fc-4fd1-40c0-a889-fd065d669771",
+      "title": "Mad Max – A harag útja",
+      "subtitle": null,
+      "timestampString": "00:33:40",
+      "timestampInSeconds": 2020,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #74",
+        "youtubeId": "-_t5F-ALz2U",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-_t5F-ALz2U/hqdefault.jpg",
+        "durationInMinutes": 173,
+        "releaseDate": 1432541028000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

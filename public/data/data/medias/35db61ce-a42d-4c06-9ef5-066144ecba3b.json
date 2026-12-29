@@ -1,0 +1,45 @@
+{
+  "id": "35db61ce-a42d-4c06-9ef5-066144ecba3b",
+  "title": "A szerelem hálójában",
+  "originalTitle": "You've Got Mail",
+  "overview": "Kathleen Kelly a világ talán legszebb gyermekkönyvboltjának a tulajdonosa. Egy nap azonban az utca túloldalán Joe Fox megnyitja könyváruházát, ami korántsem olyan meghitt, viszont sokkal nagyobb, mint Kathleené. A két magányos üzletvezető és harcias ellenfél éjszakánként NY152 és Shopgirl álnév alatt ismerkedik és hamarosan egymásra is találnak a hálón. Álnéven egymásnak tanácsokat adnak és még egymásba is szeretnek. De eljön a nap, amikor fény derül kilétükre.",
+  "backdropPath": "/kD7hiIRlvjlls7U29VjnmYH7RqG.jpg",
+  "posterPath": "/cqQ5Np6In1hIMlUSKbpSGKIpb3C.jpg",
+  "releaseDate": "1998-12-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "afbe2cbc-a8b8-406a-b962-6deca3ddd002",
+      "title": "A szerelem hálójában",
+      "subtitle": null,
+      "timestampString": "03:42:30",
+      "timestampInSeconds": 13350,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #215",
+        "youtubeId": "J6qemr4xa1Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/J6qemr4xa1Y/hqdefault.jpg",
+        "durationInMinutes": 287,
+        "releaseDate": 1627662350000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

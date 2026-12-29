@@ -1,0 +1,41 @@
+{
+  "id": "72af5565-5f3d-40ff-82c5-32f54c89b797",
+  "title": "A herceg menyasszonya",
+  "originalTitle": "The Princess Bride",
+  "overview": "A nagyapa olyan esti mesét mond unokájának, amely nemzedékek óta száll szájról szájra a családjukban. S a mese lassan megelevenedik: a szép hercegnő, Boglárka kezére pályázó gonosz Humperdinck herceg emberrablástól, gyilkosságtól, sőt háborútól sem riad vissza, ha ez az egyetlen módja, hogy elnyerje a kiszemelt kisasszony kezét. Ám egy kicsiny, de annál lelkesebb kompánia útnak indul a leányzó szívszerelmének vezetésével, hogy kiszabadítsa...",
+  "backdropPath": "/onACwa3TjpeaY7EVHSZZbeNkd2q.jpg",
+  "posterPath": "/2OBt9nsqWu6qc0POwM4HdKHEwpP.jpg",
+  "releaseDate": "1987-09-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "eb4a4bfc-c725-41b4-ba2a-3c050cc2c488",
+      "title": "A herceg menyasszonya",
+      "subtitle": null,
+      "timestampString": "02:21:45",
+      "timestampInSeconds": 8505,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #112",
+        "youtubeId": "M7gzW5_pVZk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/M7gzW5_pVZk/hqdefault.jpg",
+        "durationInMinutes": 160,
+        "releaseDate": 1481731219000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

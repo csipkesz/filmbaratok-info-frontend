@@ -1,0 +1,45 @@
+{
+  "id": "ae5b31a3-ca11-4cba-a36d-eb76455447d3",
+  "title": "Az ördögűző: A hívő",
+  "originalTitle": "The Exorcist: Believer",
+  "overview": "Az 1973-as film folytatása, amely egy 12 éves kislányról szól, akit egy titokzatos démoni lény száll meg. Kétségbeesett anyja két pap segítségét kéri a lány megmentéséhez.",
+  "backdropPath": "/d7zDEW6AkRCvEOT2Cela4h0F3Nb.jpg",
+  "posterPath": "/2AVJCsc7FL6pLWkBfJrk9nz3Rji.jpg",
+  "releaseDate": "2023-10-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9a7d21ee-e1c0-4950-9ce3-8be6792af3fe",
+      "title": "Az ördögűző: A hívő",
+      "subtitle": null,
+      "timestampString": "01:25:36",
+      "timestampInSeconds": 5136,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #265",
+        "youtubeId": "W7K_jzS7pPg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/W7K_jzS7pPg/hqdefault.jpg",
+        "durationInMinutes": 254,
+        "releaseDate": 1698781502000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

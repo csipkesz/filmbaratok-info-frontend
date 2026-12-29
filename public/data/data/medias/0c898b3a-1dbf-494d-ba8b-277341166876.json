@@ -1,0 +1,41 @@
+{
+  "id": "0c898b3a-1dbf-494d-ba8b-277341166876",
+  "title": "Nyelés",
+  "originalTitle": "Swallow",
+  "overview": "Hunter élete látszólag tökéletes, jóképű férjével egy lenyűgöző házban élnek és első babájukat várják. Ám ez csak a felszín, a nő úgy érzi, kicsúszott lába alól a talaj és teljesen elveszítette az irányítást élete felett. Napjait egyedül tölti a fényűző házban amíg férje munkában van, unalmas óráit próbálja olyan tevékenységgel eltölteni, melyek a férfi kedvére tesznek. Egy nap azonban elkezd saját új szenvedélyének hódolni.",
+  "backdropPath": "/cJNsnbaQnR3Be86gXbwm1oFmH5V.jpg",
+  "posterPath": "/isRczII7ROn2iuVOwBKuZTm4TWM.jpg",
+  "releaseDate": "2020-01-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d45bc506-eff7-4902-b7ca-68b9b19f438c",
+      "title": "Nyelés",
+      "subtitle": null,
+      "timestampString": "02:05:12",
+      "timestampInSeconds": 7512,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #190",
+        "youtubeId": "w7oFnCSc3u4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/w7oFnCSc3u4/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1590603790000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

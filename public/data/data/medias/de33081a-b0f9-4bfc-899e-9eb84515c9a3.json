@@ -1,0 +1,49 @@
+{
+  "id": "de33081a-b0f9-4bfc-899e-9eb84515c9a3",
+  "title": "Prérifarkas visszavág",
+  "originalTitle": "Coyote vs. Acme",
+  "overview": "Az ACME Megakonszern termékei állandóan cserben- és helybenhagyják a prérifarkast, miközben kitartóan próbálja becserkészni Kengyelfutó Gyalogkakukkot. Prérifarkas Vili egyszer csak besokall és felkeresi az óriásplakátról mosolygó ügyvédet, akit azzal bíz meg, hogy képviselje őt egy ACME elleni perben. A kilátástalan küzdelem során a prérifarkas egy eddig ismeretlen oldalát ismerhetjük meg, és bekukkanthatunk a kulisszák mögé, a rajzfilmfigurák irigylésre nem méltó életébe is.",
+  "backdropPath": "/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+  "posterPath": "/dqfx9BdOcLSZZRmJLeau8uA05C0.jpg",
+  "releaseDate": "2026-08-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "71a21a6c-6d7b-47bd-9d0c-fcb0dbc488a5",
+      "title": "Prérifarkas visszavág",
+      "subtitle": null,
+      "timestampString": "02:02:31",
+      "timestampInSeconds": 7351,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #335",
+        "youtubeId": "SBrIMTb3Y38",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SBrIMTb3Y38/hqdefault.jpg",
+        "durationInMinutes": 232,
+        "releaseDate": 1790751633000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

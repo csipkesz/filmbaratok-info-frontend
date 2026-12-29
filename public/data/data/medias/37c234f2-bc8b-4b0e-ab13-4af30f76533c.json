@@ -1,0 +1,45 @@
+{
+  "id": "37c234f2-bc8b-4b0e-ab13-4af30f76533c",
+  "title": "A ház hideg szíve",
+  "originalTitle": "The Haunting",
+  "overview": "Robert Wise hátborzongató és hatásos filmje egy kísértet-házról szól, melyben egy nyomozó felkér két médiumot (Julie Harris és Claire Bloom), hogy kivizsgálják a furcsa történéseket egy New-England-beli kúrián.",
+  "backdropPath": "/9CVUzIPyBMnHsDDighQNgkDYsP9.jpg",
+  "posterPath": "/vqPmiyo1JBkNLXEIfHRB615HGxo.jpg",
+  "releaseDate": "1963-03-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4b38465d-0c5b-4e21-a34c-b3a6bca2642e",
+      "title": "A ház hideg szíve",
+      "subtitle": null,
+      "timestampString": "02:58:58",
+      "timestampInSeconds": 10738,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #261",
+        "youtubeId": "riCSpLjExWo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/riCSpLjExWo/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1693369891000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

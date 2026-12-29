@@ -1,0 +1,45 @@
+{
+  "id": "201e7b6b-4c87-44d4-9552-279e21929df0",
+  "title": "Terminál",
+  "originalTitle": "The Terminal",
+  "overview": "Viktor Navorski éppen New Yorkba repül Kelet-Európából, amikor hazájában heves harcokkal kísért államcsíny bontakozik ki. A gyanútlan utazó egyszerre ott találja magát a John F. Kennedy repülőtéren, Amerika kapujában, ám útlevele egy éppen nem létező országból való, ezért nem teheti be a lábát az Ígéret Földjére. A reptéren rekedt Navorskinak így fel kell találnia magát, be kell rendezkednie a várakozásra, amíg az otthoni háború véget nem ér. Ahogy telnek-múlnak a hetek, hónapok, Viktor felfedezi, hogy a terminál kicsinyített univerzuma gazdagon összetett világ, ahol fontos szerephez jut az abszurditás, a kicsinyesség, a nagylelkűség, az ambíció, néhány véletlen egybeesés, sőt, még a romantika is egy gyönyörű légikísérő, Amelia képében.",
+  "backdropPath": "/zywtNiaZ9r7azrcNdl2j0jOgrkw.jpg",
+  "posterPath": "/1vsEnJaVaRgykVw4lu7ykx3uint.jpg",
+  "releaseDate": "2004-06-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6da32d7a-380b-4609-8d79-0afa54971729",
+      "title": "Terminál",
+      "subtitle": null,
+      "timestampString": "02:29:45",
+      "timestampInSeconds": 8985,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #204",
+        "youtubeId": "uCWG2Ku59nQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uCWG2Ku59nQ/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1610723034000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

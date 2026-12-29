@@ -1,0 +1,45 @@
+{
+  "id": "4928b3eb-f653-4670-9cfc-1b4c9d9b8165",
+  "title": "A védelmező",
+  "originalTitle": "The Equalizer",
+  "overview": "Robert McCall egy nyugodt életet élő bostoni állampolgár, senki sem gondolná róla, hogy egy visszavonult volt kommandós. A saját halálát megjátszó ügynök újraéled önálló száműzetéséből, hogy megmentsen egy fiatal lányt az erőszakos orosz gengszterektől. A bosszúhadjárat viszont nem csak a bosszúról szól, hanem folyamatosan felfedi, hogy a törvény néha nem elég és át kell lépni a határokat. Ha valaki bajba kerül és nincs hová fordulnia, rá biztosan számíthat, ő a tehetetlenek, gyengék, kiszolgáltatottak védelmezője.",
+  "backdropPath": "/9vAoubhoZE8aSkUZoSfxs3UWZhO.jpg",
+  "posterPath": "/wqDQ4grIDzrLQ0iph1lvmvJ9dcS.jpg",
+  "releaseDate": "2014-09-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e02654de-7db3-4d37-8c3f-9c47e3d2cb5e",
+      "title": "A védelmező",
+      "subtitle": null,
+      "timestampString": "01:04:52",
+      "timestampInSeconds": 3892,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #58",
+        "youtubeId": "fTyqWvDVF00",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fTyqWvDVF00/hqdefault.jpg",
+        "durationInMinutes": 178,
+        "releaseDate": 1412093302000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

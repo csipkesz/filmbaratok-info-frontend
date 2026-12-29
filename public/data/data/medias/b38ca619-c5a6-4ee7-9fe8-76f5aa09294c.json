@@ -1,0 +1,45 @@
+{
+  "id": "b38ca619-c5a6-4ee7-9fe8-76f5aa09294c",
+  "title": "A felolvasó",
+  "originalTitle": "The Reader",
+  "overview": "A második világháború után a kamasz Michael rosszul lesz az utcán, és egy ismeretlen nő segít neki hazajutni. Felgyógyulása után a fiú felkeresi a nála kétszer idősebb Hannát, hogy megköszönje neki a segítségét. Szenvedélyes és titkos viszony alakul ki kettejük között. Michael rendszeresen felolvas a nőnek, aki idővel váratlanul eltűnik, kétségek közt hagyva a fülig szerelmes kamaszt. Nyolc esztendővel később a joghallgató Michael a náci háborús bűnösök tárgyalásaira jár. Megdöbben, amikor a vádlottak padján látja viszont kamaszkori szerelmét.",
+  "backdropPath": "/waMGsUEoHfYj3A1uRMUUgpBa71d.jpg",
+  "posterPath": "/ck9on0l5OXEXu9KwR1DUsiRjeBq.jpg",
+  "releaseDate": "2008-12-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "83ae94ce-ce90-4ce1-a08d-2fcee9966e69",
+      "title": "A felolvasó",
+      "subtitle": null,
+      "timestampString": "02:49:10",
+      "timestampInSeconds": 10150,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #204",
+        "youtubeId": "uCWG2Ku59nQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uCWG2Ku59nQ/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1610723034000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

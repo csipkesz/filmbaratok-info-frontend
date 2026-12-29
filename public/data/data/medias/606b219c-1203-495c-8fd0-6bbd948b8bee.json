@@ -1,0 +1,45 @@
+{
+  "id": "606b219c-1203-495c-8fd0-6bbd948b8bee",
+  "title": "Ex Machina",
+  "originalTitle": "Ex Machina",
+  "overview": "Caleb 24 éves, és programozó a világ legnagyobb internetes cégénél. Megnyer egy versenyt, amelynek díja, hogy egy hetet tölthet egy privát hegyi nyaralóban, amely Nathannek, a cég vezérigazgatójának tulajdona. Ám amikor Caleb megérkezik a mindentől távol eső luxusházba, rájön, hogy tulajdonképpen egy különös és lenyűgöző kísérletben kell részt vennie: kapcsolatba kell lépnie a világ első igazi mesterséges intelligenciájával, amely egy gyönyörű robotlány testében lakik.",
+  "backdropPath": "/uqOuJ50EtTj7kkDIXP8LCg7G45D.jpg",
+  "posterPath": "/dmJW8IAKHKxFNiUnoDR7JfsK7Rp.jpg",
+  "releaseDate": "2015-01-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "103cc8bc-6899-453e-8bf1-da05578dcfad",
+      "title": "Ex Machina",
+      "subtitle": null,
+      "timestampString": "01:29:30",
+      "timestampInSeconds": 5370,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #74",
+        "youtubeId": "-_t5F-ALz2U",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-_t5F-ALz2U/hqdefault.jpg",
+        "durationInMinutes": 173,
+        "releaseDate": 1432541028000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "abc8f31a-f14f-4d58-a32d-aff3c3862418",
+  "title": "Lódító hódító",
+  "originalTitle": "The Invention of Lying",
+  "overview": "Egy olyan világban járunk, amely teljesen olyan mint a mienk, annyi különbséggel, hogy még soha senki nem hazudott, sőt senki sem tudja, hogy egyáltalán mi is az a hazugság. Itt mindenki igazat mond, legyen az kereskedő, ügyvéd, vagy épp politikus. Ebben a világban éli szerencsétlen kis életét Mark Bellison (Ricky Gervais – Csillagpor, A hivatal /Office/, Futottak még /Extras/), mígnem megesik az, ami még sosem: Frank hazudik. És innentől megindul a lavina, Frank könyörtelenül kihasználja vadiúj képességét, és azt a tényt, hogy mindenki hisz neki, hiszen rajta kívül senki sem tudja, mi az a hazugság.",
+  "backdropPath": "/8ZlxM5IYLtg2KnRl1IoS83mlxt0.jpg",
+  "posterPath": "/2jLEGrePnX25oIS5FDnLvRTYxVU.jpg",
+  "releaseDate": "2009-10-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "86c59794-96c6-4397-9b98-a4e53fb41c03",
+      "title": "Lódító hódító",
+      "subtitle": null,
+      "timestampString": "01:15:20",
+      "timestampInSeconds": 4520,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #131",
+        "youtubeId": "QymLKg2wvV4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/QymLKg2wvV4/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1509033085000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

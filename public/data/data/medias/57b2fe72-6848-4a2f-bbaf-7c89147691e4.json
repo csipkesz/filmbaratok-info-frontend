@@ -1,0 +1,45 @@
+{
+  "id": "57b2fe72-6848-4a2f-bbaf-7c89147691e4",
+  "title": "Ember a magasban",
+  "originalTitle": "Man on Wire",
+  "overview": "A film egy francia kötéltáncos, Philippe Petit elképesztő kis sétájáról szól a World Trade Center két tornya közé kifeszített drótkötélen 1974-ben. A film kevésbé magáról a mutatványról, inkább az előkészületekről mesél: a hat évig tartó tervezésről Párizsban és New Yorkban, valamint a végrehajtáshoz összeállt különös kompániáról, köztük értetlen amerikaiakkal, gyanakvó franciákkal és egy szál ausztrállal, akit csak Ausztrálnak neveznek. Petit vérbeli bűnöző elme, WTC-akcióját hosszas megfigyelés előzte meg, társaival együtt iratokat hamisított hozzá, üzletembernek és munkásnak álcázta magát.",
+  "backdropPath": "/yKEe2nFu4fRYcmVdeAwZxTZvP3g.jpg",
+  "posterPath": "/pKrnD0tP5vfrbjANvQIJP64K2Q4.jpg",
+  "releaseDate": "2008-08-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7fab92fa-7708-44be-90ab-daaddc1a282d",
+      "title": "Ember a magasban",
+      "subtitle": null,
+      "timestampString": "02:03:28",
+      "timestampInSeconds": 7408,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #83",
+        "youtubeId": "hnUVtArlE_k",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hnUVtArlE_k/hqdefault.jpg",
+        "durationInMinutes": 177,
+        "releaseDate": 1445005790000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "9aeee3ba-4727-4c8a-857c-0e73b36460cd",
+  "title": "Szemtől szemben",
+  "originalTitle": "Heat",
+  "overview": "A legprofibb rendőr játszmája a legprofibb bankrabló ellen. Neil McCauley a bűnözők királya, az évszázad bűntényére készül. Vincent Hanna nyomozó, a rendőrség legjobb koponyája, aki már szinte mániákusan üldözi McCauley-t, bármi áron el akarja kapni. Az ár magasabb lesz, mint akár ő maga is hitte volna.",
+  "backdropPath": "/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
+  "posterPath": "/Ya8u7WQPRwuKea2XRKPrVCTK1l.jpg",
+  "releaseDate": "1995-12-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "88abee18-1cd8-4c7e-9fdf-79140566b40e",
+      "title": "Szemtől szemben",
+      "subtitle": null,
+      "timestampString": "01:33:52",
+      "timestampInSeconds": 5632,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #299",
+        "youtubeId": "xjwmsXHThGE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/xjwmsXHThGE/hqdefault.jpg",
+        "durationInMinutes": 200,
+        "releaseDate": 1742750106000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

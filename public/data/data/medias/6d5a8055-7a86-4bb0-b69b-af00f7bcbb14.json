@@ -1,0 +1,49 @@
+{
+  "id": "6d5a8055-7a86-4bb0-b69b-af00f7bcbb14",
+  "title": "A könyvelő",
+  "originalTitle": "The Accountant",
+  "overview": "Chris Wolff a világ egyik legjobb könyvelője és kissé autista - kerüli az embereket, magányosan él és nem is vágyik másra. Amikor egy nagy, robotokat tervező gyár könyvelésében furcsa hibák tűnnek fel, természetesen hozzá fordulnak. Ő és a cég egyik munkatársa hamar új,  megmagyarázhatatlan eltérésekre figyel fel, és ez valakinek nagyon nem tetszik. Egy különleges katonai egység leszerelt tisztje megbízást kap, hogy végezzen a párral. Chris és Dana kénytelen együtt bujkálni. De Chris tartogat egy-két meglepetést. Néhány közülük halálos lehet...",
+  "backdropPath": "/dTGECn8He16tZeBHQTLf6rVydE8.jpg",
+  "posterPath": "/7MOQjPDuunXxY3releLLAuHn9j6.jpg",
+  "releaseDate": "2016-10-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8da8b109-50ba-456e-b6e1-e971aec8442b",
+      "title": "A könyvelő",
+      "subtitle": null,
+      "timestampString": "02:03:05",
+      "timestampInSeconds": 7385,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #110",
+        "youtubeId": "8krx-cw6vdg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/8krx-cw6vdg/hqdefault.jpg",
+        "durationInMinutes": 260,
+        "releaseDate": 1479296565000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

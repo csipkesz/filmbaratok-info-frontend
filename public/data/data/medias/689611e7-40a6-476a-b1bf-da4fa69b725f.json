@@ -1,0 +1,45 @@
+{
+  "id": "689611e7-40a6-476a-b1bf-da4fa69b725f",
+  "title": "Az éjféli égbolt",
+  "originalTitle": "The Midnight Sky",
+  "overview": "Egy globális katasztrófát követően a magányos tudós igyekszik kapcsolatba lépni a Földre visszatérő űrhajósokkal, hogy figyelmeztesse őket, nem térhetnek vissza.",
+  "backdropPath": "/dueiWzWc81UAgnbDAyH4Gjqnh4n.jpg",
+  "posterPath": "/ccO4Ddr4CgaQxBxJp36QrCn9qq2.jpg",
+  "releaseDate": "2020-12-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "88c227d2-c79a-4d75-b5ee-8d0d87d414c1",
+      "title": "Az éjféli égbolt",
+      "subtitle": null,
+      "timestampString": "00:59:10",
+      "timestampInSeconds": 3550,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #204",
+        "youtubeId": "uCWG2Ku59nQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uCWG2Ku59nQ/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1610723034000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

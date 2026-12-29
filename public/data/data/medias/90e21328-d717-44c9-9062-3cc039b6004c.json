@@ -1,0 +1,49 @@
+{
+  "id": "90e21328-d717-44c9-9062-3cc039b6004c",
+  "title": "Oroszlán",
+  "originalTitle": "Lion",
+  "overview": "Az öt éves Saroo egyszer csak arra ébred, hogy rossz vonattal utazik egyes egyedül, egyre távolabb észak-indiai otthonától. A megrettent és megzavarodott kisfiú másfél ezer kilométerre vetődik el, a nyüzsgő és átláthatatlan Kalkuttába. Valahogy sikerül boldogulnia az utcákon, mígnem egy árvaházban köt ki. Ott egy ausztrál házaspár fogadja örökbe, így biztonságban és szeretetben nőhet fel Hobart városában. Hogy ne tűnjön hálátlannak újdonsült szüleivel szemben, múltját mélyre temeti - vágyával és reményeivel egyetemben - hogy valaha viszontlátja szülőanyját és testvérét. Egy véletlen találkozás más indiaiakkal azonban ismét feltüzeli titkos sóvárgását. Csupán maroknyi emlékkel és egy Google Earth nevű új technológiával, Saroo korunk legnagyobb és legképtelenebb kutatásába kezd elveszett családja után.",
+  "backdropPath": "/dYWJKQeujrTVTPie6s93Gxvr3XX.jpg",
+  "posterPath": "/ikmCsnNAtdoBFzifJmtqe7dzoMR.jpg",
+  "releaseDate": "2016-11-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a1a37327-0187-43fd-aab3-a309b89374bf",
+      "title": "Oroszlán",
+      "subtitle": null,
+      "timestampString": "00:19:30",
+      "timestampInSeconds": 1170,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #117",
+        "youtubeId": "pgzo-WxFTbU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/pgzo-WxFTbU/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1487953222000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

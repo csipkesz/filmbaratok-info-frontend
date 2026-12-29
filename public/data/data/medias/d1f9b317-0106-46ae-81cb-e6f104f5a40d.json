@@ -1,0 +1,41 @@
+{
+  "id": "d1f9b317-0106-46ae-81cb-e6f104f5a40d",
+  "title": "A silent voice",
+  "originalTitle": "A Silent Voice",
+  "overview": "",
+  "backdropPath": null,
+  "posterPath": "/lGkOCvdX4WjQageVgWVL9mgPNfd.jpg",
+  "releaseDate": "2017-01-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d9b3b07a-4dd6-40a7-a39a-a7799ac7fe9e",
+      "title": "A silent voice",
+      "subtitle": null,
+      "timestampString": "03:01:10",
+      "timestampInSeconds": 10870,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #314",
+        "youtubeId": "tV5E0wGOsV8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tV5E0wGOsV8/hqdefault.jpg",
+        "durationInMinutes": 217,
+        "releaseDate": 1763147106000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

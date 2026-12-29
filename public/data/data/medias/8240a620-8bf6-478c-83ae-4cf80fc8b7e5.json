@@ -1,0 +1,45 @@
+{
+  "id": "8240a620-8bf6-478c-83ae-4cf80fc8b7e5",
+  "title": "The First Purge",
+  "originalTitle": "The First Purge",
+  "overview": "Minden hagyomány mögött egy forradalom nyugszik. Üdvözlünk a mozgalomban, mely egy egyszerű kísérletnek indult: Az első Irtásban. Hogy a bűnözési rátát egy százalék alá csökkenthessék, az Alapítók szociológia elképzelésre alapozva meghirdették az Irtást, mely egyetlen éjszakára szabad utat adott az agressziónak. Azonban amikor az elnyomók erőszakossága találkozik az elnyomottak dühével, a kísérlet túllép a város keretein, és a nemzet egészére kiterjed.",
+  "backdropPath": "/r4clWIxKeWoqrHspQP0XunuUmB7.jpg",
+  "posterPath": "/sWBh6UeZhfPMnsNuLPB3GGSRABl.jpg",
+  "releaseDate": "2018-07-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e780c457-38b2-4c60-ab7f-2e516d91b2ec",
+      "title": "The First Purge",
+      "subtitle": null,
+      "timestampString": "01:56:53",
+      "timestampInSeconds": 7013,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #152",
+        "youtubeId": "1ER_tqoHZVM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/1ER_tqoHZVM/hqdefault.jpg",
+        "durationInMinutes": 208,
+        "releaseDate": 1537972086000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

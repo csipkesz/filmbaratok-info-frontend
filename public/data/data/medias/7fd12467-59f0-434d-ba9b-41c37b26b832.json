@@ -1,0 +1,45 @@
+{
+  "id": "7fd12467-59f0-434d-ba9b-41c37b26b832",
+  "title": "John Wick: 3. felvonás – Parabellum",
+  "originalTitle": "John Wick: Chapter 3 - Parabellum",
+  "overview": "John Wick száműzött státuszba kerül, amikor egy befolyásos maffiózót kiiktat a bűnözőknek menedéket nyújtó Continental szálloda területén. Mindenki holtan akarja látni. 14 millió dolláros vérdíjjal a fején gyilkos eszközöket vet be, hogy élve kijusson New York-ból. A magányos harcos békét akar, de ehhez előbb egy háborúra kell felkészülnie…",
+  "backdropPath": "/vVpEOvdxVBP2aV166j5Xlvb5Cdc.jpg",
+  "posterPath": "/w8NH7CxmgfTQwpbiQUNenVCEzww.jpg",
+  "releaseDate": "2019-05-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "852f315e-bc21-45ba-aa73-4f0d34dcbc9b",
+      "title": "John Wick: 3. felvonás – Parabellum",
+      "subtitle": null,
+      "timestampString": "00:53:44",
+      "timestampInSeconds": 3224,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #169",
+        "youtubeId": "-bLznzpWJe8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-bLznzpWJe8/hqdefault.jpg",
+        "durationInMinutes": 317,
+        "releaseDate": 1559569793000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

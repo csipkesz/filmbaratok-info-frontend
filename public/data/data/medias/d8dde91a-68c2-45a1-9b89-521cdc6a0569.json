@@ -1,0 +1,45 @@
+{
+  "id": "d8dde91a-68c2-45a1-9b89-521cdc6a0569",
+  "title": "Argylle: A szuperkém",
+  "originalTitle": "Argylle",
+  "overview": "Amikor a visszahúzódó író, Elly Conway fiktív kémregényeinek cselekményei egy valós kémszervezet rejtett cselekedeteit kezdik tükrözni, az otthoni csendes esték a múlté válnak. Elly, macskája Alfie és Aiden, egy macskaallergiás kém társaságában száguldozik szerte a világon, hogy egy lépéssel a gyilkosok előtt járjon, miközben a határvonal a kitalált és valódi világa között kezd elmosódni.",
+  "backdropPath": "/mY3CRicUMaX3Btxv8yspud75UJu.jpg",
+  "posterPath": "/pImNFWkLNCdPDcF8KRaxWDJ8pB5.jpg",
+  "releaseDate": "2024-01-31T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a4f4cd00-4b06-49aa-9ed1-0b966bfac13b",
+      "title": "Argylle: A szuperkém",
+      "subtitle": null,
+      "timestampString": "01:51:00",
+      "timestampInSeconds": 6660,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #272",
+        "youtubeId": "KpeK1-FjITs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KpeK1-FjITs/hqdefault.jpg",
+        "durationInMinutes": 253,
+        "releaseDate": 1708456799000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

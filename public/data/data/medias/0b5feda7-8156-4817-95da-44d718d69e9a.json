@@ -1,0 +1,41 @@
+{
+  "id": "0b5feda7-8156-4817-95da-44d718d69e9a",
+  "title": "300: A birodalom hajnala",
+  "originalTitle": "300: Rise of an Empire",
+  "overview": "A görög városok kitartanak. A hatalmas Perzsa Birodalom sem tudja megtörni ellenállásukat. Az athéni városállam egyik hőse, Themisztoklész vezetésével a kis hellén hajóhad az Artemiszion-foknál szembeszáll az óriási perzsa flottával. Természetesen nem tudják megállítani őket, ám a túlerő ellen is kitartanak olyan sokáig, hogy a városok felkészülhessenek - és Szalamisz közelében már legyőzzék a keletről jött ellenséget.",
+  "backdropPath": "/chjkfyo57JexWo1YeIZRMk8wA4m.jpg",
+  "posterPath": "/u5NxoPvjMk4wM4fSprpI7KVYhBB.jpg",
+  "releaseDate": "2014-03-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "efb107ef-8fc8-4295-bea6-c0d83700845c",
+      "title": "300: A birodalom hajnala",
+      "subtitle": null,
+      "timestampString": "00:38:04",
+      "timestampInSeconds": 2284,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #47",
+        "youtubeId": "48-yuKdU7cg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/48-yuKdU7cg/hqdefault.jpg",
+        "durationInMinutes": 147,
+        "releaseDate": 1394966291000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

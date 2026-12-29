@@ -1,0 +1,41 @@
+{
+  "id": "a4e8a542-829f-4be5-b799-e86464626359",
+  "title": "Bridget Jones: Bolondulásig",
+  "originalTitle": "Bridget Jones: Mad About the Boy",
+  "overview": "Bridget Jones végre szerencsés az életben. Van egy remek forgatókönyvírói állása, kis, bár apátlan családja és egy új barátja. Ám hamarosan nem csak az okoz gondot, hogy a férfi több mint húsz évvel fiatalabb nála...",
+  "backdropPath": "/zwSDvbnN51JqU1ULzPnEc22DkqV.jpg",
+  "posterPath": "/tSW4GXL89mzD4tJXnZysFhrrGpq.jpg",
+  "releaseDate": "2025-02-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2f97e221-da4e-4ca5-9881-a5a8f6ddef35",
+      "title": "Bridget Jones: Bolondulásig",
+      "subtitle": null,
+      "timestampString": "01:59:36",
+      "timestampInSeconds": 7176,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #297",
+        "youtubeId": "3hKlobo8elk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3hKlobo8elk/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1740760443000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

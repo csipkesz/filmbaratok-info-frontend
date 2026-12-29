@@ -1,0 +1,45 @@
+{
+  "id": "5dca6c11-4100-44cf-8619-e0ece2e8e83b",
+  "title": "El Camino: A Breaking Bad movie",
+  "originalTitle": "El Camino: A Breaking Bad Movie",
+  "overview": "A fogságból való drámai menekülés után Jesse Pinkmannek meg kell birkóznia a múltjával, hogy valamiféle jövőt teremtsen.",
+  "backdropPath": "/9igMXvlUR1zrahnQdiXAg3dtaTb.jpg",
+  "posterPath": "/1lllM2q5yNPgeeREydtvMq1bpNJ.jpg",
+  "releaseDate": "2019-10-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "120c3b0d-0bb4-4d97-900f-0276b166e988",
+      "title": "El Camino: A Breaking Bad movie [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "03:35:18",
+      "timestampInSeconds": 12918,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #177",
+        "youtubeId": "SiiouPY48NM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/SiiouPY48NM/hqdefault.jpg",
+        "durationInMinutes": 237,
+        "releaseDate": 1571926127000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

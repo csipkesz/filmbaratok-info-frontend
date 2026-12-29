@@ -1,0 +1,41 @@
+{
+  "id": "ce0b512c-5648-43c7-a03b-c9aa1fc90bce",
+  "title": "Éjszakai ragadozók",
+  "originalTitle": "Nocturnal Animals",
+  "overview": "Susan Morrow, Los Angeles-i műkereskedő hihetetlen jómódban él férjével, Hutton Morrowval, ám mégsem érzi teljesnek az életét. Az egyik hétvégén Hutton elutazik az egyik szokásos és túlzottan gyakorta esedékes üzleti útjára, Susan pedig egy csomagot talál a postaládájában. A csomagban egy regény van, melyet a volt férje, Edward Sheffield írt, akivel már évek óta nem beszélt. Este, egyedül az ágyban olvasni kezd. Susant olvasás közben mélyen megindítja Edward írása és akarva-akaratlanul is felidézi a szerzővel közös szerelmi történetük legintimebb pillanatait. Megpróbál magába tekinteni, életének és karrierjének csillogó felszíne alá és egyre inkább egyfajta bosszúként értelmezi a könyvet, melynek története arra kényszeríti, hogy átértékelje a döntéseit. Újraéled a szerelem, melyet elveszettnek hitt és ahogy a történet halad, olyan felismerésre készteti, amely újraértelmezi a regény hősét és saját magát is.",
+  "backdropPath": "/5d6m8CIBQcHeiwr6R5ou4wxO9Vn.jpg",
+  "posterPath": "/zcgrfbN7uMyw52ryhAr9zPXYmYV.jpg",
+  "releaseDate": "2016-11-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "56e45c87-5811-46a2-b1cb-c180bf359de7",
+      "title": "Éjszakai ragadozók",
+      "subtitle": null,
+      "timestampString": "01:28:25",
+      "timestampInSeconds": 5305,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #111",
+        "youtubeId": "klorpdDyo7M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/klorpdDyo7M/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1480773115000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

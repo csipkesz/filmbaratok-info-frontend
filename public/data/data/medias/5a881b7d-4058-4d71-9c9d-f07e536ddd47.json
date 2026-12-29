@@ -1,0 +1,41 @@
+{
+  "id": "5a881b7d-4058-4d71-9c9d-f07e536ddd47",
+  "title": "Arthur király - A kard legendája",
+  "originalTitle": "King Arthur: Legend of the Sword",
+  "overview": "Amikor az ifjú Arthur apját meggyilkolják, nagybátyja, Vortigern ragadja magához a trónt. A származásától megfosztott fiú Londinium sikátoraiban, kemény körülmények között nő fel, mit sem sejtve valódi örökségéről. Miután azonban kihúzza a legendás Excaliburt a kőből, az élete gyökeresen felfordul: a kard erejével és az ellenállás élére állva kell szembeszállnia a zsarnokkal, hogy visszaszerezze a királyságot, amely születése jogán megilleti.",
+  "backdropPath": "/sVkjgKq8cwKm95LCyfrLldLbQIG.jpg",
+  "posterPath": "/onoqnPSfJBH5ilQMEOkETDGr8xW.jpg",
+  "releaseDate": "2017-05-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "976c8ee5-871d-445d-8fe6-e190a9a3e727",
+      "title": "Arthur király - A kard legendája",
+      "subtitle": null,
+      "timestampString": "00:55:18",
+      "timestampInSeconds": 3318,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #122",
+        "youtubeId": "-MTE2KExAs0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-MTE2KExAs0/hqdefault.jpg",
+        "durationInMinutes": 192,
+        "releaseDate": 1495810296000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

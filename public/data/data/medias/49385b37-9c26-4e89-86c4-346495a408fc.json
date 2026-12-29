@@ -1,0 +1,41 @@
+{
+  "id": "49385b37-9c26-4e89-86c4-346495a408fc",
+  "title": "Apánk / Our father",
+  "originalTitle": "Our Father",
+  "overview": "Egy vezető termékenységi orvosnak beteges titka volt: a saját spermáját használta az eljárások során. Évtizedekkel később a \"gyermekei\" összefognak, hogy igazságot szolgáltassanak.",
+  "backdropPath": "/iuGaTFUUNlkSAyyULZVKt9ZwBzg.jpg",
+  "posterPath": "/maG75HDZbOwywDFd1h195CA8I36.jpg",
+  "releaseDate": "2022-05-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cff11c28-28f8-4365-a07f-12d7098a8a57",
+      "title": "Apánk / Our father",
+      "subtitle": null,
+      "timestampString": "01:45:45",
+      "timestampInSeconds": 6345,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #234",
+        "youtubeId": "IyLcC8Sig7I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IyLcC8Sig7I/hqdefault.jpg",
+        "durationInMinutes": 225,
+        "releaseDate": 1655823277000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

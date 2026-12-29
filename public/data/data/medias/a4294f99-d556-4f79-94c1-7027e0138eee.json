@@ -1,0 +1,45 @@
+{
+  "id": "a4294f99-d556-4f79-94c1-7027e0138eee",
+  "title": "47 méter mélyen",
+  "originalTitle": "47 Meters Down",
+  "overview": "Két lánytestvér Mexikóban nyaral, ahol a tengerpart és az éjszakai élet segítik a könnyed kikapcsolódásukat. A lányok egy nap extrém cápanézésre indulnak, s a kirándulás során egy rácsos ketrecben merülnek le az óceán mélyére, hogy közvetlen közelről is láthassák a gyilkos ragadozókat. A biztonsági ketrecet tartó kábel azonban váratlanul elszakad, s 47 méter mélybe süllyed. A lányoknak alig egy órányi oxigénje marad a palackjukban, s ha mindez nem lenne elég, hemzsegnek körülöttük a vérszomjas cápák is. Halálos versenyfutás kezdődik az idővel az életükért.",
+  "backdropPath": "/5JIdbM1SPymEge4f0pMy23Zj26m.jpg",
+  "posterPath": "/o9f20bBavfIW52s7TxYldeIcZGX.jpg",
+  "releaseDate": "2017-05-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8b7f597e-5ee7-46ed-bb52-5f2744f4d28c",
+      "title": "47 méter mélyen",
+      "subtitle": null,
+      "timestampString": "01:01:25",
+      "timestampInSeconds": 3685,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #130",
+        "youtubeId": "gU3ro-u6uQ4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gU3ro-u6uQ4/hqdefault.jpg",
+        "durationInMinutes": 174,
+        "releaseDate": 1507212990000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

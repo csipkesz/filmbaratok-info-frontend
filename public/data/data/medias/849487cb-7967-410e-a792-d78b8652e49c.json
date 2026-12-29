@@ -1,0 +1,45 @@
+{
+  "id": "849487cb-7967-410e-a792-d78b8652e49c",
+  "title": "Trópusi vihar",
+  "originalTitle": "Tropic Thunder",
+  "overview": "Ben Stiller, Jack Black és Robert Downey Jr. olyan filmsztárokat alakítanak ebben az akcióvígjátékban, akik egy szuperdrága háborús filmet forgatnak eredeti helyszíneken. Csakhogy az elszabadult költségvetés miatt a stúdió kihátrál a film mögül, viszont a frusztrált rendező úgy dönt, folytatja a forgatást. Stábját a délkelet-ázsiai dzsungel közepébe vezeti, ahol igazi rosszfiúkkal találják szembe magukat.",
+  "backdropPath": "/4pLi4QMm0MZ9TSoF3l8qQmY9HNO.jpg",
+  "posterPath": "/lQvN67lDroPRiwTnOQUelCNrzpw.jpg",
+  "releaseDate": "2008-08-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "aeb1c9fd-edaf-4f22-aeb5-2d95702cb09a",
+      "title": "Trópusi vihar",
+      "subtitle": null,
+      "timestampString": "03:22:50",
+      "timestampInSeconds": 12170,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #256",
+        "youtubeId": "yK5fnD61khw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/yK5fnD61khw/hqdefault.jpg",
+        "durationInMinutes": 224,
+        "releaseDate": 1686942465000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

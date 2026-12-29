@@ -1,0 +1,41 @@
+{
+  "id": "10cbd86e-ef46-448d-82c4-d5946f3b7302",
+  "title": "Hotel Mumbai",
+  "originalTitle": "Hotel Mumbai",
+  "overview": "Tíz elszánt terrorista köt ki Mumbai partjainál egy motorcsónakkal. Céljuk több helyszínen merénylet elkövetése a hatalmas indiai metropoliszban, amelyekkel a lehető legtöbb áldozatot akarják szedni. Utolsó célpontjukként benyomulnak a világhírű Taj Hotel luxusszállodába. Amíg a kommandósok megérkeznek, a hotelben egy örökkévalóságnak tűnő macska-egér játszma kezdődik a fegyveresek, valamint az ártatlan turisták és alkalmazottak között. A hotel alkalmazottjai közül néhányan a menekülés helyett inkább a maradás mellett döntenek, s életük kockáztatásával igyekeznek védeni a turistákat.",
+  "backdropPath": "/aqSN0jyzGrJUqCe0OeVzSymcRbk.jpg",
+  "posterPath": "/j3p4gBExzDdFXUEQktB8TEmDoNM.jpg",
+  "releaseDate": "2019-03-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "83afd9ba-1b06-4dfc-9752-d6845bdd3145",
+      "title": "Hotel Mumbai",
+      "subtitle": null,
+      "timestampString": "00:32:34",
+      "timestampInSeconds": 1954,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #168",
+        "youtubeId": "_Gfw4jCabeA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/_Gfw4jCabeA/hqdefault.jpg",
+        "durationInMinutes": 156,
+        "releaseDate": 1557378988000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

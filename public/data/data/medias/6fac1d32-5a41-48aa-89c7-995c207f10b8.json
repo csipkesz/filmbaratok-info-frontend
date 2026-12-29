@@ -1,0 +1,45 @@
+{
+  "id": "6fac1d32-5a41-48aa-89c7-995c207f10b8",
+  "title": "Elemi",
+  "originalTitle": "Elemental",
+  "overview": "Egy olyan városban, ahol a tűz, a víz, a szárazföld és a levegő lakói együtt élnek, egy tüzes, fiatal nő és egy jóindulatú srác valami elemi dolgot fedez fel: mennyi a közös bennük.",
+  "backdropPath": "/4fLZUr1e65hKPPVw0R3PmKFKxj1.jpg",
+  "posterPath": "/o3h0rhCiej6aTVfxOKr6kWf3og6.jpg",
+  "releaseDate": "2023-06-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "76b00912-984a-4fcb-8c7d-7b6693e05c65",
+      "title": "Elemi",
+      "subtitle": null,
+      "timestampString": "02:52:12",
+      "timestampInSeconds": 10332,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #257",
+        "youtubeId": "Jm_IXtsLHnw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Jm_IXtsLHnw/hqdefault.jpg",
+        "durationInMinutes": 280,
+        "releaseDate": 1687629613000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

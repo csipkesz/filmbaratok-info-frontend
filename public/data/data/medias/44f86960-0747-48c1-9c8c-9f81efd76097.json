@@ -1,0 +1,45 @@
+{
+  "id": "44f86960-0747-48c1-9c8c-9f81efd76097",
+  "title": "Babylon",
+  "originalTitle": "Babylon",
+  "overview": "Egy mese a túlzott ambíciókról és a felháborító túlzásokról, több szereplő felemelkedését és bukását követve a korai Hollywoodban, a féktelen dekadencia és romlottság korszakában.",
+  "backdropPath": "/5fxTB08O7CW1hAcN2MWOKodp1h1.jpg",
+  "posterPath": "/wjOHjWCUE0YzDiEzKv8AfqHj3ir.jpg",
+  "releaseDate": "2022-12-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c0b86e37-b5b5-4186-bb7e-b8ef47afde32",
+      "title": "Babylon",
+      "subtitle": null,
+      "timestampString": "01:00:50",
+      "timestampInSeconds": 3650,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #249",
+        "youtubeId": "1greFyKaw1M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/1greFyKaw1M/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1676703823000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

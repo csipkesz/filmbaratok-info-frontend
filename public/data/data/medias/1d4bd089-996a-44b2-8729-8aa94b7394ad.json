@@ -1,0 +1,45 @@
+{
+  "id": "1d4bd089-996a-44b2-8729-8aa94b7394ad",
+  "title": "Spíler",
+  "originalTitle": "RocknRolla",
+  "overview": "London változik. Már a bűnözők sem a régik, a fiatalok nem tisztelik az öregebbet. Régen minden szélhámos és bérgyilkos tudta, mit illik és mit nem, ám ma már nincs rend az alvilágban. Amikor egy orosz banda ingatlanügyi ravaszkodásainak köszönhetően több millió dollár kerül egy kis bőröndben a városba, jó néhányan úgy érzik: eljött az ő idejük. A régi iskola tagjai, a feltörekvő fiatalok és az amatőr gengszterek is maguknak akarják a pénzt, de egy csinos könyvelő és egy korrupt politikus is megpróbálja rátenni a kezét a zsákmányra. Az ellenérdekelt felek egymás útját keresztezve, egymás terveit, majd egymást is felrúgva, igyekeznek eljutni a mesés vagyonig. Teljes a káosz. Még szerencse, hogy a zavarosban halászni mindig jövedelmező.",
+  "backdropPath": "/11V6JMreBokxvTZTsxmSQsibaRb.jpg",
+  "posterPath": "/pp7lBp4WI7MoCuhKQd5f31TzRUy.jpg",
+  "releaseDate": "2008-09-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ba32171e-cabb-4a3d-abb8-51f4acf606ec",
+      "title": "Spíler",
+      "subtitle": null,
+      "timestampString": "03:49:48",
+      "timestampInSeconds": 13788,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #197",
+        "youtubeId": "j1hyfnPoTyg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/j1hyfnPoTyg/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1600408834000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "13a360c5-e8d4-4a2d-b1aa-49ccd63aeadd",
+  "title": "Szürke zóna",
+  "originalTitle": "In the Grey",
+  "overview": "Mindig bevetésre kész a világ árnyékos oldalán élő és tevékenykedő elit ügynökök titkos csapata, akik befolyásukkal éppen olyan könnyen elérnek bármit, mint automata fegyverekkel és nagyerejű robbanószerekkel. Mikor egy könyörtelen üzletember milliárdos vagyont emel el, e csapatra vár a feladat, hogy visszalopják – bárki más számára öngyilkos küldetéssel érne fel. Az eleve képtelen rablási akcióterv körülményei csak rosszabbodnak, és végül az egész nyílt háborúvá fajul, ahol a taktika, a megtévesztés és a túlélés játsszák a kulcsszerepeket.",
+  "backdropPath": "/qcIKxhqGMIj8uujsSoSMZWr8QqU.jpg",
+  "posterPath": "/i0doR7wsRtqDtnXN8kZPOrLNxF8.jpg",
+  "releaseDate": "2026-05-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c463f96e-5237-4f41-bc83-f23b910868a3",
+      "title": "Szürke zóna",
+      "subtitle": null,
+      "timestampString": "01:52:50",
+      "timestampInSeconds": 6770,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #329",
+        "youtubeId": "mMxJ3JAYZY4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/mMxJ3JAYZY4/hqdefault.jpg",
+        "durationInMinutes": 212,
+        "releaseDate": 1782846925000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

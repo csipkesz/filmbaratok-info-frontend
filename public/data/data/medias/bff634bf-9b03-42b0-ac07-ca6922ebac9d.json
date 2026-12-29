@@ -1,0 +1,49 @@
+{
+  "id": "bff634bf-9b03-42b0-ac07-ca6922ebac9d",
+  "title": "Holdfény",
+  "originalTitle": "Moonlight",
+  "overview": "Mick St. John, aki helyes, sármos - és halhatatlan - magánnyomozóként dolgozik Los Angelesben. 60 évvel ezelőtt vámpírrá változott, és örökre 30 éves marad. A különleges képességeit - társaival ellentétben - arra használja, hogy védelmezze az embereket. Felbukkan a vonzó riporternő, Beth Turner az életében.",
+  "backdropPath": "/9q096hngNt9jBJVM3hi9beNNK9E.jpg",
+  "posterPath": "/kSpzAA3lOlDckWVbCGHsNPFbQ5i.jpg",
+  "releaseDate": "2007-09-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "23483581-72d6-4059-9f14-66e0273b290d",
+      "title": "Holdfény",
+      "subtitle": null,
+      "timestampString": "00:03:33",
+      "timestampInSeconds": 213,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #117",
+        "youtubeId": "pgzo-WxFTbU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/pgzo-WxFTbU/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1487953222000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

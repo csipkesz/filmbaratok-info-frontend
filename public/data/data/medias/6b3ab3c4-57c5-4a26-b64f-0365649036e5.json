@@ -1,0 +1,45 @@
+{
+  "id": "6b3ab3c4-57c5-4a26-b64f-0365649036e5",
+  "title": "Az utolsó akcióhős",
+  "originalTitle": "Last Action Hero",
+  "overview": "Jack Slater (Arnold Schwarzenegger) nyomozó még soha egyetlen ügyből sem került ki vesztesként. Los Angeles magányos hőse a filmek világában él, a mozivászon az otthona. Ez a világ azonban egyik pillanatról a másikra felbolydul, amikor a 11 éves Danny (Austin O'Brien) egy varázserővel bíró mozijegynek köszönhetően egy Slater-film kellős közepén találja magát, kedvenc hőse oldalán. Az igazi bonyodalmak azonban akkor kezdődnek, amikor Danny varázsjegye a bűnözők kezébe kerül, akik ennek segítségével a filmből a valóságba menekülnek. Az őket üldöző Slaternek azonban szembe kell néznie a szomorú ténnyel, hogy néha a rosszak győzedelmeskednek. Ám Slatert nem olyan fából faragták, hogy egy kis valóság a kedvét szegje.",
+  "backdropPath": "/bumIpNTKmLY380bruTgIDTrXfpZ.jpg",
+  "posterPath": "/p5IpLxUJYqX44X734ZbfLKFBDnn.jpg",
+  "releaseDate": "1993-06-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "953c5339-e469-435d-a564-70d541278587",
+      "title": "Az utolsó akcióhős",
+      "subtitle": null,
+      "timestampString": "02:33:33",
+      "timestampInSeconds": 9213,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #279",
+        "youtubeId": "xiW0oPdZsx4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/xiW0oPdZsx4/hqdefault.jpg",
+        "durationInMinutes": 209,
+        "releaseDate": 1717092028000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

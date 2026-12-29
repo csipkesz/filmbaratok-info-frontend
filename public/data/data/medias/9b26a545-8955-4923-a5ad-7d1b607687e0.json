@@ -1,0 +1,45 @@
+{
+  "id": "9b26a545-8955-4923-a5ad-7d1b607687e0",
+  "title": "Sly",
+  "originalTitle": "Sly",
+  "overview": "A film iránti rajongása a zűrös gyermekkorból való meneküléssel indult. Sylvester Stallone az esélytelenségből hollywoodi legendává vált. A dokumentumfilmben elmeséli a történetét.",
+  "backdropPath": "/eca3tlO1vtnua8LUK70ISDMYcwF.jpg",
+  "posterPath": "/1utWajLPvv1R9ZwkD98s2ZEngS.jpg",
+  "releaseDate": "2023-09-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cd8402bf-f33a-4364-b5f7-ac19db002673",
+      "title": "Sly",
+      "subtitle": null,
+      "timestampString": "00:17:05",
+      "timestampInSeconds": 1025,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #268",
+        "youtubeId": "9TmBeKJi0og",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9TmBeKJi0og/hqdefault.jpg",
+        "durationInMinutes": 211,
+        "releaseDate": 1702918793000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

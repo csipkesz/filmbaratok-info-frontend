@@ -1,0 +1,83 @@
+{
+  "id": "15a7f426-6353-4abd-85d7-63d20e23787e",
+  "title": "Hell or High Water",
+  "originalTitle": "Hell or High Water",
+  "overview": "Toby családja mindig szegény volt. Ennek ellenére volt saját földjük és egy gazdaságuk, melyre generációk óta nagyon büszkék voltak. Most viszont egy lejárt banki fizetés miatt elveszíthetik az egészet. Egy veszélyes tervet ötölnek ki a helyzet megoldására: Toby a börtönből frissen szabadult testvérével, Tannerrel együtt rablással szereznék meg a hiányzó pénzt.",
+  "backdropPath": "/rmPx82V79OetmdWDkyw1gyED6OE.jpg",
+  "posterPath": "/iGl4PCvQC5FUrzVS6mTtFjHwYAj.jpg",
+  "releaseDate": "2016-08-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8832de6b-7f9e-4774-9f5b-4488b7776884",
+      "title": "Hell or High Water",
+      "subtitle": null,
+      "timestampString": "03:24:03",
+      "timestampInSeconds": 12243,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #114",
+        "youtubeId": "-MXopm_I1eY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-MXopm_I1eY/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1484786554000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "db89eab7-91a6-480d-bddd-394bb0016552",
+      "title": "Hell or High Water",
+      "subtitle": null,
+      "timestampString": "00:43:25",
+      "timestampInSeconds": 2605,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #117",
+        "youtubeId": "pgzo-WxFTbU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/pgzo-WxFTbU/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1487953222000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

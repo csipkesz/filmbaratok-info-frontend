@@ -1,0 +1,45 @@
+{
+  "id": "0fb5fcf8-de87-4f2c-90af-827571a5ea42",
+  "title": "Moonfall",
+  "originalTitle": "Moonfall",
+  "overview": "Az emberiséget katasztrófa fenyegeti, amikor egy titokzatos erő eltéríti a Holdat a pályájáról, és közvetlenül a Föld felé löki. A becsapódás elkerülhetetlennek tűnik, a bolygó végveszélyben van. A káosz, és totális pánik közepette Jo Fowler egy meghökkentő teóriával áll elő, ami a megmenekülést jelentheti mindenki számára. Ám arra senki nincs felkészülve, ami a Holdon vár rájuk...",
+  "backdropPath": "/8QpzqK3nPGxpqpKqhe6QasTGBWQ.jpg",
+  "posterPath": "/mODOXfRq2I5YT2E5kVB8P4IxHnQ.jpg",
+  "releaseDate": "2022-02-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "52be88be-118c-44bc-bb37-b6b5cb533783",
+      "title": "Moonfall",
+      "subtitle": null,
+      "timestampString": "01:14:48",
+      "timestampInSeconds": 4488,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #227",
+        "youtubeId": "aLZRPLtke70",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aLZRPLtke70/hqdefault.jpg",
+        "durationInMinutes": 275,
+        "releaseDate": 1645191276000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

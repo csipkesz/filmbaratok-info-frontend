@@ -1,0 +1,49 @@
+{
+  "id": "cee36add-785c-42c5-88d0-95cd3de6c6c1",
+  "title": "Wonka",
+  "originalTitle": "Wonka",
+  "overview": "Willy Wonka igazi legenda. De még a legendák is voltak fiatalok. Csak egészen másképpen, mint bármelyik másik ember. Végre lehull a lepel a csokik mágusa, az édességek géniusza, a legkülönlegesebb, legízesebb, legfurább csokigyáros, Willy Wonka életének nagy titkáról: arról, hogy ő is volt gyerek. Aztán fiatalember. Bejárta a világot, út közben egy egész kicsit meglopott egy társai közt igen nyúlánknak számító umpa-lumpát, őrült csokikat talált fel, és még őrültebb álmokat hajkurászott: arra vágyott, hogy a világjárás véget érjen, ő letelepedjen, és megnyithassa bűvös-bájos-ízes-mágikus csokiboltját. De a szülővárosában sajnos már működik egy csokigyáros trió, amely a legkeserűbb módszerektől sem riad vissza, ha a csokibirodalmát kell megvédenie.",
+  "backdropPath": "/uIk2g2bRkNwNywKZIhC5oIU94Kh.jpg",
+  "posterPath": "/qhb1qOilapbapxWQn9jtRCMwXJF.jpg",
+  "releaseDate": "2023-12-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "acdf660a-3c09-4e41-9787-07e0a19c3a27",
+      "title": "Wonka",
+      "subtitle": null,
+      "timestampString": "00:37:20",
+      "timestampInSeconds": 2240,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #269 (Évösszegző 2023)",
+        "youtubeId": "UqrJRJtzjJs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/UqrJRJtzjJs/hqdefault.jpg",
+        "durationInMinutes": 276,
+        "releaseDate": 1703966409000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

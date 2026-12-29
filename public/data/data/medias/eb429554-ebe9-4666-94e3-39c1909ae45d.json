@@ -1,0 +1,45 @@
+{
+  "id": "eb429554-ebe9-4666-94e3-39c1909ae45d",
+  "title": "Magyar vándor",
+  "originalTitle": "Magyar vándor",
+  "overview": "Hont foglalni indul a magyar. Az Etelközben átmulatott búcsúéjszaka után ébredező hét vezér azonban már csak hűlt helyét találja a magyarjainak. Márpedig nélkülük új hazát találni nem lehet. Lóra kapnak hát, hogy felkutassák a szeretett népet. Fiaikat keresve bejárják a magyar történelmet, Az egyszerre komikus és tragikomikus kalandtúra során várak helyett hotelszobákat foglalnak el, ellenség helyett felhevült háremhölgyekkel küzdenek meg, csaták helyett pedig ott van nemzeti nagy létünk víg mementója, a Meccs.",
+  "backdropPath": "/8MX2V0YhkJEbapX3uafaLoushFy.jpg",
+  "posterPath": "/hq1EYQ9ba1hnxRIdzkl0YkOpwDV.jpg",
+  "releaseDate": "2004-02-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b5d7302f-d3b6-46c8-86d6-1fc60e29e662",
+      "title": "Magyar vándor",
+      "subtitle": null,
+      "timestampString": "01:08:08",
+      "timestampInSeconds": 4088,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #163 (Oscar)",
+        "youtubeId": "eQI9z_VhYj4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/eQI9z_VhYj4/hqdefault.jpg",
+        "durationInMinutes": 244,
+        "releaseDate": 1550837351000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

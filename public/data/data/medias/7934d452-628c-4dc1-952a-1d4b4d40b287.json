@@ -1,0 +1,45 @@
+{
+  "id": "7934d452-628c-4dc1-952a-1d4b4d40b287",
+  "title": "Kézipoggyász",
+  "originalTitle": "Carry-On",
+  "overview": "Egy biztonsági tiszt igyekszik túljárni egy rejtélyes utas eszén, aki arra kényszeríti, hogy engedjen fel egy veszélyes tárgyat egy zsúfolt karácsonyi repülőgépjáratra.",
+  "backdropPath": "/rhc8Mtuo3Kh8CndnlmTNMF8o9pU.jpg",
+  "posterPath": "/7lXkvAUDEqIojdtwvYKZTZp8Mo9.jpg",
+  "releaseDate": "2024-12-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9f4f1240-3384-4944-bd40-acf4a985bc19",
+      "title": "Kézipoggyász",
+      "subtitle": null,
+      "timestampString": "02:24:08",
+      "timestampInSeconds": 8648,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #294",
+        "youtubeId": "MjMjFJlwupc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/MjMjFJlwupc/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1737058478000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

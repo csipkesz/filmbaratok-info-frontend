@@ -1,0 +1,45 @@
+{
+  "id": "f32aa22a-4c4e-45e2-a7e8-a84b4dd6f224",
+  "title": "Skinamarink",
+  "originalTitle": "Skinamarink",
+  "overview": "Két gyerek arra ébred az éjszaka közepén, hogy édesapjuknak nyomaveszett és az összes ablak és ajtó eltűnt az otthonukból.",
+  "backdropPath": "/8Y0RxH5cXiKV8C9Wyj6JkW9VYaG.jpg",
+  "posterPath": "/a3UJtH5vB9ghQWKwdUqyfTtRLm6.jpg",
+  "releaseDate": "2023-01-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "24f1c5d0-88d3-4e87-8153-94699c82b95f",
+      "title": "Skinamarink",
+      "subtitle": null,
+      "timestampString": "03:23:25",
+      "timestampInSeconds": 12205,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #257",
+        "youtubeId": "Jm_IXtsLHnw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Jm_IXtsLHnw/hqdefault.jpg",
+        "durationInMinutes": 280,
+        "releaseDate": 1687629613000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

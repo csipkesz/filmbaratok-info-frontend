@@ -1,0 +1,45 @@
+{
+  "id": "66bdc5a3-dd89-4483-a00f-0ecbef976277",
+  "title": "Új mutánsok",
+  "originalTitle": "The New Mutants",
+  "overview": "Egy csapat ifjú mutánst pszichiátriai megfigyelés céljából tartanak bent egy a világtól elzárt kórházban. Amikor új mutációs képességeiket és barátságukat is próbatétel elé állító, különös dolgok történnek, a fiatalok elszánt küzdelembe kezdenek, hogy élve kijussanak.",
+  "backdropPath": "/1MoeNacOltBWojkStjhT3svBTOK.jpg",
+  "posterPath": "/9TDIa6bi1JoQhkQYvhnRlBGm8GR.jpg",
+  "releaseDate": "2020-08-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3b3f7ce2-d29b-4309-a155-9f53c6692067",
+      "title": "Új mutánsok",
+      "subtitle": null,
+      "timestampString": "02:14:37",
+      "timestampInSeconds": 8077,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #197",
+        "youtubeId": "j1hyfnPoTyg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/j1hyfnPoTyg/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1600408834000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

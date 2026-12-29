@@ -1,0 +1,41 @@
+{
+  "id": "60b7f163-78a0-4d4c-85a3-e66c41f9c2a2",
+  "title": "Mielőtt meghaltam (Dallas Buyers Club)",
+  "originalTitle": "Dallas Buyers Club",
+  "overview": "1986-ban járunk, amikor egy Texasban élő villanyszerelőnél AIDS-et diagnosztizálnak. Ő ezt követően Mexikóba utazik, hogy illegális gyógyszert csempésszen és adjon el sorstársainak. Igaz történet alapján.",
+  "backdropPath": "/rGvIkAG5euAUIHvMVdmrV8YPZrR.jpg",
+  "posterPath": "/g1gRMm2JgKuLqeQOrVRVcotVxHk.jpg",
+  "releaseDate": "2013-11-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1aec36f0-b712-46e3-b8fa-585d04af37e4",
+      "title": "Mielőtt meghaltam (Dallas Buyers Club)",
+      "subtitle": null,
+      "timestampString": "00:05:31",
+      "timestampInSeconds": 331,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #46 (Oscar 2014)",
+        "youtubeId": "BjIg8Ny1Bfg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/BjIg8Ny1Bfg/hqdefault.jpg",
+        "durationInMinutes": 145,
+        "releaseDate": 1393580650000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

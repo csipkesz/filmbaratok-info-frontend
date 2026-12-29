@@ -1,0 +1,41 @@
+{
+  "id": "1510a363-6422-48bf-a20e-17947ae68e20",
+  "title": "Who is America?",
+  "originalTitle": "Who Is America?",
+  "overview": "",
+  "backdropPath": "/4zhHLDXSzJszkzNtVPxP05J7MAU.jpg",
+  "posterPath": "/c9mfeInTpaaft7FzbeAdTj1eCAt.jpg",
+  "releaseDate": "2018-07-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b14006a8-79b5-4d94-b56b-713305e7472d",
+      "title": "Who is America?",
+      "subtitle": null,
+      "timestampString": "02:49:10",
+      "timestampInSeconds": 10150,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #149",
+        "youtubeId": "VBEVVw6KCTg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VBEVVw6KCTg/hqdefault.jpg",
+        "durationInMinutes": 243,
+        "releaseDate": 1534514845000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "13738a7d-5543-45c2-9bed-a56c415c0b1d",
+  "title": "Bus 174",
+  "originalTitle": "Ônibus 174",
+  "overview": "",
+  "backdropPath": "/purLFx9MR327mRclyc4sFYjE1cv.jpg",
+  "posterPath": "/7udLKE60eJuELgm4CnbSGhbpMS7.jpg",
+  "releaseDate": "2002-10-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "87af8821-aca6-4240-ba31-c02da13484f2",
+      "title": "Bus 174",
+      "subtitle": null,
+      "timestampString": "01:45:19",
+      "timestampInSeconds": 6319,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #33",
+        "youtubeId": "IomFNhWRQNA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/IomFNhWRQNA/hqdefault.jpg",
+        "durationInMinutes": 148,
+        "releaseDate": 1375255137000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

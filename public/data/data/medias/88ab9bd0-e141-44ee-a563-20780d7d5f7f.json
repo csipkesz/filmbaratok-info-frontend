@@ -1,0 +1,37 @@
+{
+  "id": "88ab9bd0-e141-44ee-a563-20780d7d5f7f",
+  "title": "88 perc",
+  "originalTitle": "88 Minutes",
+  "overview": "Dr. Jack Gramm, a híres pszichiáter és igazságügyi szakértő halálos fenyegetést kap: már csak 88 perce van hátra az életéből! Biztos benne, hogy a háttérből a kivégzésére váró sorozatgyilkos, Jon Forster irányít, akit egykor ő juttatott rács mögé. Jack egyre paranoiásabb és bizonytalanabb lesz, már nem bízik sem az asszisztensében, sem a diákjában, Laurenben, de még az egyetem igazgatónőjében, Carolban sem. Ráadásul a rendőrség is a nyomában van, az újabb gyilkosságokkal ugyanis őt gyanúsítják.",
+  "backdropPath": "/lEimZXv1tMve0VG9Oox8dfongto.jpg",
+  "posterPath": "/2YzowQDb9xzUe4ZUEQJiWtIv0M2.jpg",
+  "releaseDate": "2007-02-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "fe499bfc-a0ac-4b9f-b48b-d15a04768765",
+      "title": "88 perc",
+      "subtitle": null,
+      "timestampString": "01:30:40",
+      "timestampInSeconds": 5440,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #52",
+        "youtubeId": "z5hnMqJSVxs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z5hnMqJSVxs/hqdefault.jpg",
+        "durationInMinutes": 121,
+        "releaseDate": 1403347391000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

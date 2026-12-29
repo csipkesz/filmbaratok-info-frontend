@@ -1,0 +1,45 @@
+{
+  "id": "24297acc-1eee-4c5a-a6d5-174749b0c694",
+  "title": "A majmok bolygója – Háború",
+  "originalTitle": "War for the Planet of the Apes",
+  "overview": "A háború az emberek és a majmok közt elkerülhetetlennek látszik. Ezúttal már az egész bolygó sorsa a tét, a kérdés csak az, hogy melyik faj kerekedik felül a legvégén. Caesar, a majom valahol a két világ között ragadt, szíve húzza mindkét helyre. Álma a békés együttélés lenne, de ez kivitelezhetetlennek tűnik. Szükség lesz az eszére, hogy az az erős vezető lehessen, akire szükség van a még nagyobb katasztrófa megakadályozása érdekében.",
+  "backdropPath": "/ulMscezy9YX0bhknvJbZoUgQxO5.jpg",
+  "posterPath": "/hgnvjFEnKy0ckddyWIR7wLBfQTH.jpg",
+  "releaseDate": "2017-07-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b5a663ae-cd19-487b-a5b4-e3d13ebc2a67",
+      "title": "A majmok bolygója – Háború",
+      "subtitle": null,
+      "timestampString": "01:23:23",
+      "timestampInSeconds": 5003,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #125",
+        "youtubeId": "4TEl2okYMLY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/4TEl2okYMLY/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1500394983000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "bcd69506-29db-4239-a915-0952c6da8e95",
+  "title": "Tiger King",
+  "originalTitle": "Tiger King",
+  "overview": "",
+  "backdropPath": "/8GGD7djS6oqTWcKwJb3uT833xeA.jpg",
+  "posterPath": "/1PggCw2LLYn0g7BktKlW6PDdNT0.jpg",
+  "releaseDate": "2020-03-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "6bbf9cf8-e4a2-4000-a655-fbf3daff2cac",
+      "title": "Tiger King",
+      "subtitle": null,
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Tiger King",
+        "youtubeId": "xyPMvfbYNmQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/xyPMvfbYNmQ/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1587085210000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

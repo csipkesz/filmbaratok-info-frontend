@@ -1,0 +1,45 @@
+{
+  "id": "43ee0bc7-bd0c-4b52-91f1-531d29607ed1",
+  "title": "Alvás! ZAVAR",
+  "originalTitle": "Chasing Sleep",
+  "overview": "Ed Saxon (Jeff Daniels) egyetemi tanár nem túl sikeres a magánéletben. Egy reggel arra ébred, hogy felesége faképnél hagyta. A rendőrség nyomozni kezd, Ed pedig elkezdi lidércnyomásokkal és víziókkal tarkított útját egy olyan világba, ahol az ember már abban sem biztos, mikor van ébren, mikor álmodik, meddig tart a valóság és hol lépi át a képzelet határát. Ed különös utazása meghökkentő eredményt hoz.",
+  "backdropPath": "/bET2U7hMozQlSolyRcB508X5Erl.jpg",
+  "posterPath": "/aJRgirKdi7Huu8nPhXk2Kl3osBe.jpg",
+  "releaseDate": "2001-05-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "08df54cd-3180-48ba-8e14-0e9b54a63eb4",
+      "title": "Alvás! ZAVAR",
+      "subtitle": null,
+      "timestampString": "02:40:20",
+      "timestampInSeconds": 9620,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #115",
+        "youtubeId": "kbUqk0bddqo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kbUqk0bddqo/hqdefault.jpg",
+        "durationInMinutes": 231,
+        "releaseDate": 1485969786000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

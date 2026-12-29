@@ -1,0 +1,37 @@
+{
+  "id": "1ee97ce5-25c4-4186-a4b6-88b5511dc48e",
+  "title": "Bright",
+  "originalTitle": "Bright",
+  "overview": "Egy világban ahol mágikus lények élnek közöttünk, a fajok közti feszültség egyre fokozódik. A Los Angeles utcáin szolgáló Daryl és ork kollégája nagy erejű varázstárgyra bukkan, és egy megjövendölt háború közepén találják magukat.",
+  "backdropPath": "/hu4psJoKxDYezvvS4GlLF531fom.jpg",
+  "posterPath": "/bamMYBZ9ntoRfBWPvfKIXqVZDGX.jpg",
+  "releaseDate": "2017-12-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "63df27db-8801-4d9e-a757-bc2711398adc",
+      "title": "Bright",
+      "subtitle": null,
+      "timestampString": "02:09:55",
+      "timestampInSeconds": 7795,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #136",
+        "youtubeId": "4b51e0H7UII",
+        "thumbnailUrl": "https://i.ytimg.com/vi/4b51e0H7UII/hqdefault.jpg",
+        "durationInMinutes": 187,
+        "releaseDate": 1516893789000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

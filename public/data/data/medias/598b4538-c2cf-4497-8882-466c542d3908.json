@@ -1,0 +1,45 @@
+{
+  "id": "598b4538-c2cf-4497-8882-466c542d3908",
+  "title": "A Lego-kaland 2",
+  "originalTitle": "The Lego Movie 2: The Second Part",
+  "overview": "Emmet és Lucy egy apokaliptikus kockavilágban élnek, ahol semmi sem olyan szipi-szuper, mint korábban volt. Ráadásul a körülmények tovább romlanak, amikor egy idegen űrhajó elrabolja a Lego-világ harcosait. Hőseink nem maradhatnak tétlenek, úgy döntenek, megmentik társaikat. Ehhez első lépésként egy űrhajót kell építeniük...",
+  "backdropPath": "/2U2h8PpsaWn90jdtyG0tu9ZxttZ.jpg",
+  "posterPath": "/3rBMYANDR8frkz81LBes68aiEli.jpg",
+  "releaseDate": "2019-02-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f40feb4f-1e66-43cd-89ae-cb54eda254cb",
+      "title": "A Lego-kaland 2",
+      "subtitle": null,
+      "timestampString": "00:39:30",
+      "timestampInSeconds": 2370,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #162",
+        "youtubeId": "Pm_3kToMJek",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Pm_3kToMJek/hqdefault.jpg",
+        "durationInMinutes": 231,
+        "releaseDate": 1550070901000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

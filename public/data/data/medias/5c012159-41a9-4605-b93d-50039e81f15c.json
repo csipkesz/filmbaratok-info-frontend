@@ -1,0 +1,41 @@
+{
+  "id": "5c012159-41a9-4605-b93d-50039e81f15c",
+  "title": "Nagymenők",
+  "originalTitle": "GoodFellas",
+  "overview": "A történet az 1950-es években kezdődik, amikor Henry még csak egy 13 éves kamasz, aki vágyakozva figyeli a szemközt lakó, sokak által a legnagyobb tiszteletben tartott maffiózó, Jimmy fényűző életét. A félig ír, félig szicíliai származású fiút, aki mindig is közéjük vágyott, könnyen elcsábítja a gengszterek világa, és egy napon a helyi keresztapák családjának szolgálatába áll. Ugyanekkor csatlakozik a csapathoz a Henry-vel nagyjából azonos korú, így még könnyen befolyásolható Tommy DeVito, akivel a bajtársiasság jegyében és a nagymenők árnyékában gyorsan beletanulnak a szakmába. Néhány hónap sem telik el és Henry-t, akit maga Jimmy vezet be a könnyen szerzett pénz és a brutalitás világába, egyre többen előre köszöntik az utcán és név szerint ismeri a legjobb bár ajtónállója. Az újdonsült gengszterek gyorsan profikká válnak és hozzászoknak a vérrel áztatott, ám annál fényesebben csillogó gazdagsághoz...",
+  "backdropPath": "/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
+  "posterPath": "/eEMTzNny4jFlhqQm86ixeyTnn6b.jpg",
+  "releaseDate": "1990-09-12T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a2aba5a6-b816-4725-bbb1-25971ef4a58b",
+      "title": "Nagymenők",
+      "subtitle": null,
+      "timestampString": "01:19:30",
+      "timestampInSeconds": 4770,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #54",
+        "youtubeId": "z2MBRvmBR0k",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z2MBRvmBR0k/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1406308806000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

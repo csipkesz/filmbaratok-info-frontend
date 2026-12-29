@@ -1,0 +1,45 @@
+{
+  "id": "17d02a16-e334-4e08-8da4-b76155d75089",
+  "title": "A buborék",
+  "originalTitle": "The Bubble",
+  "overview": "Egy sokoldalú színészekből álló csapat a pandémia következtében egy patinás hotelben reked. Ebben a buborékban próbálják meg befejezni a repülő dínókról szóló akciófilmjük (Cliff Beast) következő részét...",
+  "backdropPath": "/y89hoB6di11oe3C2LJxNm2NyLJC.jpg",
+  "posterPath": "/jJaeDXOeN1iyK7TgGQHxBdR0QNv.jpg",
+  "releaseDate": "2022-03-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "92b44cba-744a-430a-9469-01e06d3d1ef6",
+      "title": "A buborék",
+      "subtitle": null,
+      "timestampString": "03:06:45",
+      "timestampInSeconds": 11205,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #233",
+        "youtubeId": "YF7Jep8cRvw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YF7Jep8cRvw/hqdefault.jpg",
+        "durationInMinutes": 256,
+        "releaseDate": 1654016337000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

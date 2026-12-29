@@ -1,0 +1,45 @@
+{
+  "id": "3a6190aa-b093-4258-9381-c3b518266d99",
+  "title": "Richard Jewell balladája",
+  "originalTitle": "Richard Jewell",
+  "overview": "Richard Jewell több száz ember életét mentette meg, miközben a sajátját kockáztatta. Hős lett belőle, egy ország ünnepelte. Egy darabig. Nem sokkal később már az első számú közellenségként tekintett rá Amerika két legnagyobb hatalma: az igazságszolgáltatás és a sajtó...",
+  "backdropPath": "/zAfG4ZmpNfKSyr8MVn1CHjgYYXx.jpg",
+  "posterPath": "/9iWDCZc8iucBRdnzqllCA4a7Llr.jpg",
+  "releaseDate": "2019-12-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "433e15e1-5c68-4ea4-8975-9d4b05db5322",
+      "title": "Richard Jewell balladája",
+      "subtitle": null,
+      "timestampString": "01:55:20",
+      "timestampInSeconds": 6920,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #185",
+        "youtubeId": "eq07jUces30",
+        "thumbnailUrl": "https://i.ytimg.com/vi/eq07jUces30/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1582698378000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

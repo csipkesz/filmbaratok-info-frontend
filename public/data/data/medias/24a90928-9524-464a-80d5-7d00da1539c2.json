@@ -1,0 +1,45 @@
+{
+  "id": "24a90928-9524-464a-80d5-7d00da1539c2",
+  "title": "Black Dynamite",
+  "originalTitle": "Black Dynamite",
+  "overview": "",
+  "backdropPath": "/fyborNmaXj3CujrDmcm6tcOzoUZ.jpg",
+  "posterPath": "/o1E5J4QQ3ATBpns69LR5FQy1QJI.jpg",
+  "releaseDate": "2012-07-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "507a15e7-458b-43af-b4ae-4498f9f95658",
+      "title": "Black Dynamite",
+      "subtitle": null,
+      "timestampString": "03:42:30",
+      "timestampInSeconds": 13350,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #128",
+        "youtubeId": "YoKRZAg1KR0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YoKRZAg1KR0/hqdefault.jpg",
+        "durationInMinutes": 252,
+        "releaseDate": 1505410953000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

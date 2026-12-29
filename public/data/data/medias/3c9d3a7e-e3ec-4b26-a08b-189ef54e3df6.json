@@ -1,0 +1,41 @@
+{
+  "id": "3c9d3a7e-e3ec-4b26-a08b-189ef54e3df6",
+  "title": "Rebel Moon 2. rész: A Sebejtő",
+  "originalTitle": "Rebel Moon - Part Two: The Scargiver",
+  "overview": "A felkelők az anyavilág könyörtelen erői elleni háborúra készülnek. Eltéphetetlen kötelékek kovácsolódnak, hősök emelkednek fel és legendák születnek.",
+  "backdropPath": "/FUnAVgaTs5xZWXcVzPJNxd9qGA.jpg",
+  "posterPath": "/vONFAE7ecvfGog60VMlEyqLJm48.jpg",
+  "releaseDate": "2024-04-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "16efbee7-1d40-4820-aa21-8d0a6fcef870",
+      "title": "Rebel Moon 2. rész: A Sebejtő",
+      "subtitle": null,
+      "timestampString": "02:18:45",
+      "timestampInSeconds": 8325,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #277",
+        "youtubeId": "VVHLdlqq_xY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/VVHLdlqq_xY/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1714501831000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

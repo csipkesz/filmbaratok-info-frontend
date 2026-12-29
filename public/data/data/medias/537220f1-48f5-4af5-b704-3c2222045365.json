@@ -1,0 +1,41 @@
+{
+  "id": "537220f1-48f5-4af5-b704-3c2222045365",
+  "title": "Maestro",
+  "originalTitle": "Maestro",
+  "overview": "Egy zenész egy festői szépségű szigeten készül fesztivált rendezni, ahol nem várt románcba bonyolódik, ráadásul mások gondjainak sűrűjében találja magát.",
+  "backdropPath": "/lMIIAqdNUOiyIDlqs8p9H3SHj0G.jpg",
+  "posterPath": "/6lacPlstK6mcdu3tYAj5GXmJJZR.jpg",
+  "releaseDate": "2022-10-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1b27956d-a18f-4f85-8cf0-0f3dd53b1724",
+      "title": "Maestro",
+      "subtitle": null,
+      "timestampString": "01:05:30",
+      "timestampInSeconds": 3930,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #270",
+        "youtubeId": "Hk6gv0cu8TY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Hk6gv0cu8TY/hqdefault.jpg",
+        "durationInMinutes": 222,
+        "releaseDate": 1705227394000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

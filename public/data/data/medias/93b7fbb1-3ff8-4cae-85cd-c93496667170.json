@@ -1,0 +1,45 @@
+{
+  "id": "93b7fbb1-3ff8-4cae-85cd-c93496667170",
+  "title": "A rózsa neve",
+  "originalTitle": "The Name of the Rose",
+  "overview": "1379-ben Baskerville-i Vilmos ferences szerzetes és fiatal kísérője, Adson von Melk felkeresnek egy észak-itáliai bencés kolostort az Appeninek magányos völgyeiben. Útjuk egyházi feladat, egy teológiai vitát kell előkészíteniük. Pápai legátusok és ferences szerzetesek között kell a világi hatalmi törekvések, a földi javak gyűjtése és a krisztusi szegénységi fogadalom figyelembevételével az egyház szerepének kérdését tisztázni. Mielőtt azonban az előkészületeket megkezdhetnék, néhány titokzatos haláleset bolygatja föl a kolostor nyugodt életét. William nyomozni kezd és a két látogató hamarosan felfedezi, hogy a közösségben az ájtatosság máza mögött titokzatos és gonosz dolgok történnek és a szerzetesek nem természetes halállal haltak meg.",
+  "backdropPath": "/v4d6PPfqHeUNSdcyBVQ2Xb8yBk0.jpg",
+  "posterPath": "/17MPVxfEMDeLjpASDyuWNV9IKQb.jpg",
+  "releaseDate": "1986-09-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d5009160-4f1d-4a28-af4e-f6be2827bca9",
+      "title": "A rózsa neve",
+      "subtitle": null,
+      "timestampString": "02:43:30",
+      "timestampInSeconds": 9810,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #336",
+        "youtubeId": "zpHRhNv6BOA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/zpHRhNv6BOA/hqdefault.jpg",
+        "durationInMinutes": 257,
+        "releaseDate": 1792083609000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

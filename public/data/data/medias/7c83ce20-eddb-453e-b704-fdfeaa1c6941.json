@@ -1,0 +1,37 @@
+{
+  "id": "7c83ce20-eddb-453e-b704-fdfeaa1c6941",
+  "title": "Hogyan rohanj a VeszTEDbe",
+  "originalTitle": "A Million Ways to Die in the West",
+  "overview": "Albertet, a gyáva birkatenyésztő farmert, miután kihátrál egy pisztolypárbajból, szeszélyes barátnője elhagyja egy másik férfiért. Amikor egy titokzatos, gyönyörű nő lovagol be a városba, segít hősünknek megtalálni a bátorságát, és közben egymásba szeretnek. Ám amikor a nő férje, a hírhedt bandita bosszúszomjasan megérkezik, Albertnek próbára kell tennie újdonsült bátorságát.",
+  "backdropPath": "/5ZDM988DfYLFPBqy4CNvQ9AXnp4.jpg",
+  "posterPath": "/aOYqk4ttFyd7yfqP6GfgUWY6swI.jpg",
+  "releaseDate": "2014-05-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5f903b06-eae8-4d8a-9698-3172c1405ac9",
+      "title": "Hogyan rohanj a VeszTEDbe",
+      "subtitle": null,
+      "timestampString": "00:44:18",
+      "timestampInSeconds": 2658,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #52",
+        "youtubeId": "z5hnMqJSVxs",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z5hnMqJSVxs/hqdefault.jpg",
+        "durationInMinutes": 121,
+        "releaseDate": 1403347391000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

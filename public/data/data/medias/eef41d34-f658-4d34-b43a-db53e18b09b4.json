@@ -1,0 +1,49 @@
+{
+  "id": "eef41d34-f658-4d34-b43a-db53e18b09b4",
+  "title": "A magam ura",
+  "originalTitle": "De capul nostru",
+  "overview": "Flavia szülei nélkül nőtt fel, akik a jobb megélhetés reményében Nyugatra távoztak munkát vállalni. A magára hagyott lány kemény, ám érzelmileg elutasító és távolságtartó tinédzserré cseperedett. Szigorúan felépített mindennapi rutinja, amely eddig a biztonságérzetet és a külvilágtól való védelmet nyújtotta számára, gyökeresen megváltozik, amikor két otthonról elszökött kisgyermek kér tőle menedéket.",
+  "backdropPath": "/cUEIQ7xpatVsrJ7zTwsGVNMmuqU.jpg",
+  "posterPath": "/rU5pNjFTQDetVstKYpKosFOw6Lc.jpg",
+  "releaseDate": "2026-06-26T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "295312c0-6244-4e60-978a-c971038dc95b",
+      "title": "A magam ura",
+      "subtitle": null,
+      "timestampString": "03:07:43",
+      "timestampInSeconds": 11263,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #110",
+        "youtubeId": "8krx-cw6vdg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/8krx-cw6vdg/hqdefault.jpg",
+        "durationInMinutes": 260,
+        "releaseDate": 1479296565000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

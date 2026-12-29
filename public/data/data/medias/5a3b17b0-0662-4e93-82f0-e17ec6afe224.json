@@ -1,0 +1,41 @@
+{
+  "id": "5a3b17b0-0662-4e93-82f0-e17ec6afe224",
+  "title": "Így neveld a sárkányodat 1",
+  "originalTitle": "How to Train Your Dragon",
+  "overview": "Egy viking vezér fiaként a szégyenlős Hablatynak ki kell állnia a vikingek próbáját: meg kell ölnie egy sárkányt, hogy bizonyítsa rátermettségét. Ám, miután földre kényszeríti a rettegett ellenfelét, rájön, hogy nem akarja elpusztítani, így végül barátságot köt a bestiával -Fogatlannal-, apjának ezzel sok fejfájást okozva.",
+  "backdropPath": "/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg",
+  "posterPath": "/2ifkBXEVLeDea37ouawwby2fbOR.jpg",
+  "releaseDate": "2010-03-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "33787684-3ed2-403e-be76-32daffc3028b",
+      "title": "Így neveld a sárkányodat 1 & 2",
+      "subtitle": null,
+      "timestampString": "01:20:26",
+      "timestampInSeconds": 4826,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #71",
+        "youtubeId": "K9mj59Uot1I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/K9mj59Uot1I/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1428520974000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

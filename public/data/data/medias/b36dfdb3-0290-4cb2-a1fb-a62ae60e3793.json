@@ -1,0 +1,49 @@
+{
+  "id": "b36dfdb3-0290-4cb2-a1fb-a62ae60e3793",
+  "title": "A tengeri fenevad",
+  "originalTitle": "The Sea Beast",
+  "overview": "Amikor egy kislány elrejtőzik a legendás szörnyvadász hajóján, közös útjuk mindkettejük számára feltérképezetlen vizekre vezet, teli új kalandokkal.",
+  "backdropPath": "/wUwizGzbTk5CTiKBnE4Pq1MONwD.jpg",
+  "posterPath": "/kj3S6Ue9JyusZeZtxrumDWvxWjc.jpg",
+  "releaseDate": "2022-06-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "eb6968a9-54b3-48e6-81f8-5af940847b04",
+      "title": "A tengeri fenevad",
+      "subtitle": null,
+      "timestampString": "02:41:20",
+      "timestampInSeconds": 9680,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #236",
+        "youtubeId": "amde_-Gdpc4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/amde_-Gdpc4/hqdefault.jpg",
+        "durationInMinutes": 262,
+        "releaseDate": 1658250003000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "4a7d03bf-7642-441a-a214-4315a999717f",
+  "title": "All this mayhem",
+  "originalTitle": "All This Mayhem",
+  "overview": "",
+  "backdropPath": "/3bHvhii2t12hClH0uCZZj9YLe3G.jpg",
+  "posterPath": "/6jbwLGjsy2vvWAabKBtXBr8Hhnc.jpg",
+  "releaseDate": "2014-07-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "07b12551-eb32-411c-9f04-4ea0e9ba2974",
+      "title": "All this mayhem",
+      "subtitle": null,
+      "timestampString": "02:52:23",
+      "timestampInSeconds": 10343,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #75",
+        "youtubeId": "5hqAh129dAE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/5hqAh129dAE/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1434729270000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

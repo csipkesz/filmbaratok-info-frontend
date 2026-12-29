@@ -1,0 +1,45 @@
+{
+  "id": "b8692930-69e9-4466-acfb-dff4c7b521b5",
+  "title": "Guy Ritchie's The Covenant",
+  "originalTitle": "Guy Ritchie's The Covenant",
+  "overview": "A film John Kinley őrmestert követi nyomon, aki utolsó afganisztáni szolgálati útja során a helyi tolmáccsal, Ahmeddel dolgozik együtt, aki a saját életét kockáztatva viszi a sérült Johnt a kimerítő terepen át a biztonságba.",
+  "backdropPath": "/eTvN54pd83TrSEOz6wbsXEJktCV.jpg",
+  "posterPath": "/pPKWqHFJjz7mH4pfmadFlIzF5Cs.jpg",
+  "releaseDate": "2023-04-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "fef992b7-e788-4bc0-98c9-5ea5108f8d79",
+      "title": "Guy Ritchie's The Covenant",
+      "subtitle": null,
+      "timestampString": "02:19:45",
+      "timestampInSeconds": 8385,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #255",
+        "youtubeId": "z9qYgREOM9c",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z9qYgREOM9c/hqdefault.jpg",
+        "durationInMinutes": 258,
+        "releaseDate": 1685482206000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

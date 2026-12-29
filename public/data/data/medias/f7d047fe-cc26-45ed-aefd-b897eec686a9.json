@@ -1,0 +1,45 @@
+{
+  "id": "f7d047fe-cc26-45ed-aefd-b897eec686a9",
+  "title": "Tremors",
+  "originalTitle": "Tremors",
+  "overview": "Egy sivatagi kisvárosban különös, megmagyarázhatatlan halálesetek borzolják a kedélyeket. Hamarosan azonban nyilvánvalóvá válik, kik, vagy inkább mik okolhatók a gyilkosságokkal: a föld alatt lakó, alulról alattomosan támadó mutáns óriás-férgek! A túlélők mindenek előtt biztonságos fedezéket keresnek a férgek támadásai elől, majd ők is támadásba lendülnek mindennel, ami csak a kezük ügyébe kerül...",
+  "backdropPath": "/3L3DUwfRLW18OUiLSdmovfICyY3.jpg",
+  "posterPath": "/tOi1YrBpWZFxZzMXPPue9VOzvVa.jpg",
+  "releaseDate": "1990-01-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7e449d07-431d-4f2e-a8ac-14f8160245f0",
+      "title": "Tremors",
+      "subtitle": null,
+      "timestampString": "03:22:15",
+      "timestampInSeconds": 12135,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #276",
+        "youtubeId": "ozdxgj2AwCk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/ozdxgj2AwCk/hqdefault.jpg",
+        "durationInMinutes": 248,
+        "releaseDate": 1713292727000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

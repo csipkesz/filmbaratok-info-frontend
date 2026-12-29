@@ -1,0 +1,45 @@
+{
+  "id": "2c8d0065-9f4d-4f79-851e-43b9af81989b",
+  "title": "Galaxy Quest",
+  "originalTitle": "Galaxy Quest",
+  "overview": "A terem zsúfolásig tele űrhajósokkal és űrlényekkel. Mindenki a Protector űrhajó elszánt legénységét várja a színpadra. Talán egy csillagközi űrtalálkozón vagyunk? Nem. A színfalak mögött a már rég nem futó, de rajongóik körében még mindig hihetetlenül népszerű Galaxy Quest tévésorozat elfásult szereplői várják, hogy elmondhassák szokott szövegüket, és dedikálják fényképeiket, majd felvegyék gázsijukat, amiből a következő konferenciáig kihúzzák valahogy. Ám ma a jelmezes rajongók közt van néhány fura figura is. Ûrlényeknek öltöztek, és kétségbeesetten kérik Taggart kapitányt, hogy mentse meg népüket a gonosz Sarristól... És a haknizó csepűrágók életébe kis változatosságot hoz a másnap...",
+  "backdropPath": "/yzQ0mkz1OUJKtUK1NWp53jiGcaJ.jpg",
+  "posterPath": "/rlUDgQhsTihh1tqzZdBFZbKo6nn.jpg",
+  "releaseDate": "1999-12-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f4fa3564-c690-4a6b-8bb8-149bef2cd819",
+      "title": "Galaxy Quest",
+      "subtitle": null,
+      "timestampString": "04:09:59",
+      "timestampInSeconds": 14999,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #227",
+        "youtubeId": "aLZRPLtke70",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aLZRPLtke70/hqdefault.jpg",
+        "durationInMinutes": 275,
+        "releaseDate": 1645191276000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

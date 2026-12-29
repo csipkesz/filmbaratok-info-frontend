@@ -1,0 +1,41 @@
+{
+  "id": "ee6b6f6b-3c3b-44bd-a114-5c0ee8240f0e",
+  "title": "Beasts of No Nation",
+  "originalTitle": "Beasts of No Nation",
+  "overview": "Egy fiatal fiú, Agu utazása, aki kénytelen csatlakozni egy csapat katonához egy kitalált Nyugat-afrikai országban.",
+  "backdropPath": "/vDfbeUK3OhoeyQRlUODwfSy6tyE.jpg",
+  "posterPath": "/1D4vcJmJc58WXarpRtwgd2do9Rg.jpg",
+  "releaseDate": "2015-09-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "16c61687-6e37-42af-ab04-aec5e713eb4a",
+      "title": "Beasts of No Nation",
+      "subtitle": null,
+      "timestampString": "01:49:36",
+      "timestampInSeconds": 6576,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #84",
+        "youtubeId": "s9vFywEHs8Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/s9vFywEHs8Y/hqdefault.jpg",
+        "durationInMinutes": 172,
+        "releaseDate": 1445961315000,
+        "participants": [
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

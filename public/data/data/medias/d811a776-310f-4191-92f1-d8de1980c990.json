@@ -1,0 +1,45 @@
+{
+  "id": "d811a776-310f-4191-92f1-d8de1980c990",
+  "title": "Az Igazság Ligája",
+  "originalTitle": "Justice League",
+  "overview": "Bruce Wayne tudja, hogy nem vonulhat vissza. A világnak szüksége van rá és a hozzá hasonlókra, mert különben védtelen. Új szövetségese, Diane Prince segítségével csapatot toboroz.  Ehhez hasonló nem történt még soha: Batman és Wonder Woman mellé felsorakozik egy csapat metahumán: Aquaman, Cyborg és Flash. Amikor végre összefognak, rá kell jönniük, hogy talán még az ő egyesített erejük is kevés. Lassúak voltak. A Földet fenyegető katasztrófa már nagyon közel jár és elképesztő hatalommal bír. Nincs metahumán, aki képes lehet megállítani.",
+  "backdropPath": "/2nyaeISu2xIxIgZYNpX4UayY8PN.jpg",
+  "posterPath": "/wrCkCcArb7QJckpsz5245o7ptbH.jpg",
+  "releaseDate": "2017-11-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7cc50e44-c311-432c-be03-33d5493f956e",
+      "title": "Az Igazság Ligája",
+      "subtitle": null,
+      "timestampString": "01:31:00",
+      "timestampInSeconds": 5460,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #133",
+        "youtubeId": "HByKV2iRM34",
+        "thumbnailUrl": "https://i.ytimg.com/vi/HByKV2iRM34/hqdefault.jpg",
+        "durationInMinutes": 235,
+        "releaseDate": 1512135779000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

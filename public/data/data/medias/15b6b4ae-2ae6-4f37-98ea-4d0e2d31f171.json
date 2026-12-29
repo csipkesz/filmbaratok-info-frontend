@@ -1,0 +1,41 @@
+{
+  "id": "15b6b4ae-2ae6-4f37-98ea-4d0e2d31f171",
+  "title": "Az éhezők viadala: Énekesmadarak és kígyók balladája",
+  "originalTitle": null,
+  "overview": null,
+  "backdropPath": null,
+  "posterPath": null,
+  "releaseDate": null,
+  "topics": [
+    {
+      "id": "c698562c-9522-4084-b4a9-f5af41aa9c4d",
+      "title": "Az éhezők viadala: Énekesmadarak és kígyók balladája [SPOILERES]",
+      "subtitle": null,
+      "timestampString": "00:40:15",
+      "timestampInSeconds": 2415,
+      "isSpoiler": true,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #267",
+        "youtubeId": "fjGmqt2DQZg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fjGmqt2DQZg/hqdefault.jpg",
+        "durationInMinutes": 201,
+        "releaseDate": 1701380416000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

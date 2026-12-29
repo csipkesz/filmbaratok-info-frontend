@@ -1,0 +1,41 @@
+{
+  "id": "9854780d-e136-42ed-abcd-f9ab00f01e62",
+  "title": "A hó társadalma",
+  "originalTitle": "La sociedad de la nieve",
+  "overview": "1972-ben egy uruguayi  rögbicsapat repülőgépe lezuhant az Andok mélyén. A néhány túlélő nem tehetett mást, mint hogy egymásra bízták az életüket, a világ egyik legnehezebben túlélhető környezetében.",
+  "backdropPath": "/md848EEPm3dHZOqwGxxTVwH2vu5.jpg",
+  "posterPath": "/2RMWZKKvkWQeTSe02sfWUzaTMIY.jpg",
+  "releaseDate": "2023-12-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "70121e19-4305-4a3d-8265-a39d5f57f79f",
+      "title": "A hó társadalma",
+      "subtitle": null,
+      "timestampString": "02:33:00",
+      "timestampInSeconds": 9180,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #270",
+        "youtubeId": "Hk6gv0cu8TY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Hk6gv0cu8TY/hqdefault.jpg",
+        "durationInMinutes": 222,
+        "releaseDate": 1705227394000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

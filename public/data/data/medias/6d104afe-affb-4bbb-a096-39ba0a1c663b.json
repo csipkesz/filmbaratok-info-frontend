@@ -1,0 +1,45 @@
+{
+  "id": "6d104afe-affb-4bbb-a096-39ba0a1c663b",
+  "title": "Peninsula: Holtak szigete",
+  "originalTitle": "반도",
+  "overview": "Jung-seok a katona, aki korábban elmenekült a beteg sivatagból, újraéli a rémületet, amikor két egyszerű célú küldetéssel bízzák meg: \"hozza vissza és élje túl\". Amikor csapata váratlanul belebotlik a túlélőkbe, életük attól függ, hogy az emberi természet legjobb vagy legrosszabb oldala érvényesül ezen körülmények között...",
+  "backdropPath": "/d2UxKyaJ5GgzuHaSsWinFfv3g6L.jpg",
+  "posterPath": "/s6Vd7mrQza9waXQ3WmauuLEjuqH.jpg",
+  "releaseDate": "2020-07-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1c0bd6ca-0713-4b2e-b580-e4e2e20794d1",
+      "title": "Peninsula: Holtak szigete",
+      "subtitle": null,
+      "timestampString": "01:26:20",
+      "timestampInSeconds": 5180,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #198",
+        "youtubeId": "A61oXuDlUgE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/A61oXuDlUgE/hqdefault.jpg",
+        "durationInMinutes": 168,
+        "releaseDate": 1601560074000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

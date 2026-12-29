@@ -1,0 +1,45 @@
+{
+  "id": "2a57165d-2661-4a25-86d5-e5ee99caeb78",
+  "title": "The Alto Knights",
+  "originalTitle": "The Alto Knights",
+  "overview": "A 20. századi alvilágban az olasz-amerikai bűnöző nagyurak, Vito Genovese és Frank Costello irányítják befolyásos családjaikat. 1957-re halálos hatalmi játszma bontakozik ki, amikor Genovese célja Costello likvidálása lesz.",
+  "backdropPath": "/iveeHEGtkq0dBJZtOcoK650sZ6x.jpg",
+  "posterPath": "/6ymuN8CqpnW6JmHohyM7hE5lZXI.jpg",
+  "releaseDate": "2025-03-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "122f0fd6-4192-42f2-bc58-a1c15b00b8e3",
+      "title": "The Alto Knights",
+      "subtitle": null,
+      "timestampString": "02:03:04",
+      "timestampInSeconds": 7384,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #305",
+        "youtubeId": "lzDte9B9xGc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/lzDte9B9xGc/hqdefault.jpg",
+        "durationInMinutes": 222,
+        "releaseDate": 1750949472000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "d021bda6-5177-410b-a672-3ab476bbaf41",
+            "name": "Ódor Kristóf"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

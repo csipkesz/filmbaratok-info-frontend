@@ -1,0 +1,45 @@
+{
+  "id": "ea048e04-ad15-4ad9-a2f6-c6e3e5dd7d46",
+  "title": "Üres lovak",
+  "originalTitle": "Üres lovak",
+  "overview": "Lichter Péter legújabb kísérleti játékfilmje, az Üres lovak két legendás filmrendező, Kertész Mihály és Bódy Gábor halál utáni beszélgetéséről szól. A Mácsai Pál és Rába Roland által megformált kísértetek szellemes párbeszédét régi hollywoodi klasszikusok, illetve szerzői és avantgárd munkák asszociatív kollázsa kíséri.",
+  "backdropPath": null,
+  "posterPath": "/ddYsXNgAohtvHiEYYZcrRUOuDl3.jpg",
+  "releaseDate": "2019-03-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c828eedd-3093-4985-afaf-52efa97b3b99",
+      "title": "Üres lovak",
+      "subtitle": null,
+      "timestampString": "03:09:00",
+      "timestampInSeconds": 11340,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #245",
+        "youtubeId": "thnBmMbVpOo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/thnBmMbVpOo/hqdefault.jpg",
+        "durationInMinutes": 266,
+        "releaseDate": 1671033623000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

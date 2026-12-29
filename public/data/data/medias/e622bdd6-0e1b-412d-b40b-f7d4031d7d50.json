@@ -1,0 +1,45 @@
+{
+  "id": "e622bdd6-0e1b-412d-b40b-f7d4031d7d50",
+  "title": "Fantomszál",
+  "originalTitle": "Phantom Thread",
+  "overview": "A csillogó 50-es években, a háború utáni Londonban Reynold Woodcock, a híres szabó és nővére, Cyril a brit divatvilág központi figurái: ők öltöztetik a királyi családot, a filmsztárokat, az örökösnőket, a felső tízezer tagjait, az első bálozókat és a rutinos dámákat a Woodcock Ház sajátos stílusában. Nők jönnek és mennek Woodcock életében, akik ihletet és társaságot biztosítanak a megrögzött agglegénynek, míg össze nem találkozik egy fiatal, magabiztos nővel, Almával, aki hamarosan az élete állandó részévé válik, mint múzsa és szerető. Reynold eddig pontosan megtervezett és mintaszerűre szabott életét szép lassan szétzilálja a szerelem…",
+  "backdropPath": "/sJZd1H4cl2Nxhj0nutVCK5pMczL.jpg",
+  "posterPath": "/86x25NbkAX6RfOxRRhVJneTWFHi.jpg",
+  "releaseDate": "2017-12-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "ccf8754b-0cd6-459c-af9f-ae7d2f76b2c9",
+      "title": "Fantomszál",
+      "subtitle": null,
+      "timestampString": "01:27:00",
+      "timestampInSeconds": 5220,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #138",
+        "youtubeId": "nNL55zk0j6I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/nNL55zk0j6I/hqdefault.jpg",
+        "durationInMinutes": 255,
+        "releaseDate": 1519187400000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

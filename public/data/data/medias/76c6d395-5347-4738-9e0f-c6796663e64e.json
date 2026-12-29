@@ -1,0 +1,45 @@
+{
+  "id": "76c6d395-5347-4738-9e0f-c6796663e64e",
+  "title": "Hubie, a halloween hőse",
+  "originalTitle": "Hubie Halloween",
+  "overview": "Hubie nem éppen közkedvelt a massachusettsi Salemben, de egy valóban parás Halloween alkalmával a jószívű fickó, aki mellesleg egy gyáva nyúl, a város védelmére kel.",
+  "backdropPath": "/aOeshAxAhiDVIiHsXVFmF6bgclh.jpg",
+  "posterPath": "/ydQpguJVxdW64i1uYQv3sCKMEM1.jpg",
+  "releaseDate": "2020-10-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "cea98557-0d63-4538-8064-732b867138b3",
+      "title": "Hubie, a halloween hőse",
+      "subtitle": null,
+      "timestampString": "01:32:15",
+      "timestampInSeconds": 5535,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #199",
+        "youtubeId": "fQW3yV4nVGM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fQW3yV4nVGM/hqdefault.jpg",
+        "durationInMinutes": 264,
+        "releaseDate": 1603214829000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

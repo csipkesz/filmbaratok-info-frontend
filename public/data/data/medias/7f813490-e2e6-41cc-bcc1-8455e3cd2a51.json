@@ -1,0 +1,41 @@
+{
+  "id": "7f813490-e2e6-41cc-bcc1-8455e3cd2a51",
+  "title": "Apolló 13",
+  "originalTitle": "Apollo 13",
+  "overview": "Az  Apollo 13  három fős legénysége nekivág a végtelen világűrnek 1970. április 11-én. Küldetésük nem mindennapi: leszállni a Holdra. A kilövés simán megy, a mérnökökből, tudósokból és matematikusokból álló houstoni irányító központ felügyeli a repülést. Az űrhajó majdnem eléri a Holdat, amikor a következő üzenet érkezik 330 ezer kilométer messzeségből a Földre: \"Houston, baj van.\" A három űrhajóst egy hibás alkatrész miatt bekövetkezett robbanás megfosztja az oxigéntől, az energiától és a hajó irányításának lehetőségétől. A tét többé már nem a Hold elérése, hanem az életben maradás.",
+  "backdropPath": "/n0FDJI9c0uWiZwm8wgXVjaMBn96.jpg",
+  "posterPath": "/tVeKscCm2fY1xDXZk8PgnZ87h9S.jpg",
+  "releaseDate": "1995-06-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "01ecc4a3-c26f-4176-9f13-88d6e5588368",
+      "title": "Apolló 13",
+      "subtitle": null,
+      "timestampString": "03:33:37",
+      "timestampInSeconds": 12817,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #216",
+        "youtubeId": "30tV_qEGOIE",
+        "thumbnailUrl": "https://i.ytimg.com/vi/30tV_qEGOIE/hqdefault.jpg",
+        "durationInMinutes": 291,
+        "releaseDate": 1629219607000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

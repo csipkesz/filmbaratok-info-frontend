@@ -1,0 +1,45 @@
+{
+  "id": "10c91fbd-8687-4268-ac90-bcf1c34586c3",
+  "title": "Old dads / Vén csókák",
+  "originalTitle": "Old Dads",
+  "overview": "A házsártos középkorú apuka és két jó barátja nem találja a helyét az ezredfordulós vezérigazgatók és az erős óvodavezetők változó világában.",
+  "backdropPath": "/8G50Gbincsi1WYJXTyqsFuXNyK.jpg",
+  "posterPath": "/vk3GlZr7nIkW6CyJZDlcxXx5ZwJ.jpg",
+  "releaseDate": "2023-10-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "faea35eb-36f6-47d6-be55-9e3a5fd7882e",
+      "title": "Old dads / Vén csókák",
+      "subtitle": null,
+      "timestampString": "02:03:20",
+      "timestampInSeconds": 7400,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #266",
+        "youtubeId": "N4U228aSkd8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/N4U228aSkd8/hqdefault.jpg",
+        "durationInMinutes": 221,
+        "releaseDate": 1700081301000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

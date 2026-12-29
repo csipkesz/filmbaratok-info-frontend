@@ -1,0 +1,41 @@
+{
+  "id": "afded548-0336-4837-864e-068f59ff9614",
+  "title": "Kandahár",
+  "originalTitle": "Kandahar",
+  "overview": "Miután a küldetése lelepleződött, az Afganisztán ellenséges területén rekedt Tom Harris CIA-ügynöknek, afgán tolmácsával együtt kell eljutnia a kandahári kimentési pontra, miközben az ellenséges elit erők és a megölésükkel megbízott külföldi kémek keresik őket.",
+  "backdropPath": "/c6Splshb8lb2Q9OvUfhpqXl7uP0.jpg",
+  "posterPath": "/AdNDXFzuClhkD3wULLTvL992L8Y.jpg",
+  "releaseDate": "2023-05-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9e026ee8-d731-4157-885c-37d56532e91a",
+      "title": "Kandahár",
+      "subtitle": null,
+      "timestampString": "01:38:50",
+      "timestampInSeconds": 5930,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #258",
+        "youtubeId": "sLW3E8Fk1Lk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/sLW3E8Fk1Lk/hqdefault.jpg",
+        "durationInMinutes": 200,
+        "releaseDate": 1689285300000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

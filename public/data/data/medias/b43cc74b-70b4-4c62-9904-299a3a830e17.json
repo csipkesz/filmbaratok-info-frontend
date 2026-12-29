@@ -1,0 +1,41 @@
+{
+  "id": "b43cc74b-70b4-4c62-9904-299a3a830e17",
+  "title": "Fogságban",
+  "originalTitle": "Prisoners",
+  "overview": "Keller Dover minden szülő rémálmával néz szembe, mikor 6 éves kislánya, Anna, barátnőjével együtt eltűnik. A kétségbeesés óráiban teljesen eluralkodik a családon a pánik. Az egyetlen nyom egy rozzant lakókocsi, amit az utcájukban láttak parkolni. A nyomozást vezető detektív letartóztatja a sofőrt, Alex Jonest, de bizonyítékok hiányában mégis szabadon kell engednie. Az őrjöngő apa tudva, hogy gyermeke élete forog kockán és a rendőrség egyetlen nyomot követve nem bukkant a kislányokra, úgy dönt, nincs más esélye: kezébe veszi az irányítást, kerüljön bármibe.",
+  "backdropPath": "/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
+  "posterPath": "/ojfvEddujBhYgdpuwdpGz50KkHZ.jpg",
+  "releaseDate": "2013-09-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "bb8973dd-969e-408b-95be-5046718cc634",
+      "title": "Fogságban",
+      "subtitle": null,
+      "timestampString": "03:21:35",
+      "timestampInSeconds": 12095,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #118",
+        "youtubeId": "tsYYwq3fdTw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tsYYwq3fdTw/hqdefault.jpg",
+        "durationInMinutes": 239,
+        "releaseDate": 1490634596000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

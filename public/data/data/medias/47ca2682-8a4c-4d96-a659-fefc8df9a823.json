@@ -1,0 +1,45 @@
+{
+  "id": "47ca2682-8a4c-4d96-a659-fefc8df9a823",
+  "title": "Jexi - Túl okos telefon",
+  "originalTitle": "Jexi",
+  "overview": "Phil totális mobilfüggő: reggel munkába menet már a telefonja képernyőjét bújja, az estéit pedig egy tökéletesen megfilterezett poszttal zárja. Hiába van számos haverja a világhálón, valójában se barátja se macskája. Amikor egy véletlen baleset folytán telefont kell cserélnie, az új modellel egy akaratos mesterséges intelligenciát is kézhez kap, Jexit. A női hangon operáló telefon, egyszerre tanácsadó, asszisztens, és lélekbúvár, és bár minden lehetséges módon megszívatja Philt, mégis sikerül visszaráznia őt az életbe. Ám amikor a srác végre egy barátnőre is szert tesz, és kezdené magát függetleníteni a mobiljától, a felbőszült program egy technikai rémálommá válik…",
+  "backdropPath": "/s5mWOQ4rc90hhRebpBHdW0f1gix.jpg",
+  "posterPath": "/rz4mDsBQ0O4Qrt3oDr2BK4m3ZdK.jpg",
+  "releaseDate": "2019-10-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "38627f48-53ec-4701-81d5-bc5a7f6cfb27",
+      "title": "Jexi - Túl okos telefon",
+      "subtitle": null,
+      "timestampString": "02:34:30",
+      "timestampInSeconds": 9270,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #183",
+        "youtubeId": "uA5tRdykPyw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uA5tRdykPyw/hqdefault.jpg",
+        "durationInMinutes": 277,
+        "releaseDate": 1579802407000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

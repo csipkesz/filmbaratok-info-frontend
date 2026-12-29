@@ -1,0 +1,41 @@
+{
+  "id": "e52ca142-469d-4a46-8843-9e34cdbb3ec4",
+  "title": "Joe",
+  "originalTitle": "Joe",
+  "overview": "Joe egy favágó brigád vezetője, aki sittes múlttal, de amennyire tőle telik, tisztességesen és keményen próbál boldogulni, sőt, még bizonyos határig embereket is képes közel engedni magához. Gary egy családnak nem nevezhető rettenetben él, két alkoholista, munkanélküli ronccsal, akik a szülei, és akik közül az apja folyamatosan veri, és elszedi tőle minden pénzét. A fiú néma kishúga és anyja miatt nem lép le, hanem munkásnak jelentkezik Joe-nál és ezzel mindkettőjük sorsát megváltoztatja.",
+  "backdropPath": "/ql13iTyPHlx2rErb2gPnB4pJ3Mz.jpg",
+  "posterPath": "/sKnKzmKG1bD9pXnZmLlZGw9D8BG.jpg",
+  "releaseDate": "2014-04-11T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8c4703f0-b32a-477e-824a-467088f3e9f2",
+      "title": "Joe",
+      "subtitle": null,
+      "timestampString": "01:04:13",
+      "timestampInSeconds": 3853,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #49",
+        "youtubeId": "KInB1pvzVo0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KInB1pvzVo0/hqdefault.jpg",
+        "durationInMinutes": 177,
+        "releaseDate": 1397986559000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

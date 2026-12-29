@@ -1,0 +1,45 @@
+{
+  "id": "08a1d688-b049-4a40-a130-5a174dd1d2a4",
+  "title": "Az unoka",
+  "originalTitle": "Az unoka",
+  "overview": "Az unoka egy nyomozós thrillerbe oltott felnövés-történet, a fekete komédia elemeivel árnyalva. A napjainkban játszódó bosszútörténet főhőse egy szelíd, illedelmes irodista fiú, Rudi (Blahó Gergő). Miután imádott nagyapja (Jordán Tamás) egy lelketlen csalás áldozata lesz, elhatározza, hogy saját maga szolgáltat igazságot. Ehhez találékonyságra, rafinériára és önbizalomra van szüksége – meg egy csapat szövetségesre.",
+  "backdropPath": "/wlPSzVY8Ttn9K5MT6rcyjUrecqh.jpg",
+  "posterPath": "/cNrNzSUIY9wIgPQOb4Sf77qqhQ3.jpg",
+  "releaseDate": "2022-01-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8a060014-5f6e-4b3f-9e0e-351bee2173af",
+      "title": "Az unoka",
+      "subtitle": null,
+      "timestampString": "00:45:37",
+      "timestampInSeconds": 2737,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #227",
+        "youtubeId": "aLZRPLtke70",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aLZRPLtke70/hqdefault.jpg",
+        "durationInMinutes": 275,
+        "releaseDate": 1645191276000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

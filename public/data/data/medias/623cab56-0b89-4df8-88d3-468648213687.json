@@ -1,0 +1,45 @@
+{
+  "id": "623cab56-0b89-4df8-88d3-468648213687",
+  "title": "Marley meg én",
+  "originalTitle": "Marley & Me",
+  "overview": "Az ifjú házaspár, John és Jenny Grogan Floridában kezd új életet. Beköltöznek első közös otthonukba, ahol a házasság, a karrier és a családalapítás kihívásai várnak rájuk. John azonban még nem érzi magát felkészültnek az apaságra. Barátja tanácsára örökbe fogadnak egy kölyökkutyát, hogy némi tapasztalatot szerezzenek a gondoskodásról. Marley, a tündéri labrador kölyök azonban hamarosan féktelen kutyussá cseperedik, megbukik a kiképzőiskolában és katasztrófa sújtotta övezetté változtatja otthonukat. Az évek során végigkíséri Groganékat jóban-rosszban.",
+  "backdropPath": "/tVoWbAAfTDIhTeo78SbA2V6mv8E.jpg",
+  "posterPath": "/wd341VENirBdKylFD5dgSFkIaZg.jpg",
+  "releaseDate": "2008-12-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "30c217b5-0655-414c-a03d-5438c8662a13",
+      "title": "Marley meg én",
+      "subtitle": null,
+      "timestampString": "02:34:31",
+      "timestampInSeconds": 9271,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #88",
+        "youtubeId": "wEd9ZOCpPII",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wEd9ZOCpPII/hqdefault.jpg",
+        "durationInMinutes": 226,
+        "releaseDate": 1450458682000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

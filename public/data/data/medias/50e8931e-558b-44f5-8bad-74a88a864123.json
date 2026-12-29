@@ -1,0 +1,41 @@
+{
+  "id": "50e8931e-558b-44f5-8bad-74a88a864123",
+  "title": "The Crash Reel",
+  "originalTitle": "The Crash Reel",
+  "overview": "",
+  "backdropPath": "/v9AghOkrVgoah0X9p1peshJY64W.jpg",
+  "posterPath": "/k2TCICq6OMmvbxLZ9Wm55ky73H8.jpg",
+  "releaseDate": "2013-06-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "32dfc38d-7c60-413e-97d5-db7e6012ecf4",
+      "title": "The Crash Reel",
+      "subtitle": null,
+      "timestampString": "02:18:11",
+      "timestampInSeconds": 8291,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #50",
+        "youtubeId": "3fU-zjKUKtc",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3fU-zjKUKtc/hqdefault.jpg",
+        "durationInMinutes": 195,
+        "releaseDate": 1399567403000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

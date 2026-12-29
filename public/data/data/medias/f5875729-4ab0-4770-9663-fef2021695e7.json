@@ -1,0 +1,41 @@
+{
+  "id": "f5875729-4ab0-4770-9663-fef2021695e7",
+  "title": "Bűnösök",
+  "originalTitle": "Sinners",
+  "overview": "Az ikertestvérek visszatérnek szülővárosukba, hogy újrakezdjék az életüket. Ott azonban egy gonosz lény várja őket vissza...",
+  "backdropPath": "/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg",
+  "posterPath": "/3x1lwI6bg7MzXwz87tzePEftvl.jpg",
+  "releaseDate": "2025-04-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1ebc720e-9198-4025-91a4-8abe5cd3662f",
+      "title": "Bűnösök",
+      "subtitle": null,
+      "timestampString": "01:51:27",
+      "timestampInSeconds": 6687,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #302",
+        "youtubeId": "3K4xdZiHI_w",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3K4xdZiHI_w/hqdefault.jpg",
+        "durationInMinutes": 235,
+        "releaseDate": 1747414746000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

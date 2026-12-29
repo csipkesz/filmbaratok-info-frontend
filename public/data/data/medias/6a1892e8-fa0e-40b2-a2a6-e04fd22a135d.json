@@ -1,0 +1,41 @@
+{
+  "id": "6a1892e8-fa0e-40b2-a2a6-e04fd22a135d",
+  "title": "A szomorúság háromszöge",
+  "originalTitle": "Triangle of Sadness",
+  "overview": "Gazdag turisták nyaralnak egy hatalmas luxus óceánjárón. A szupergazdagok és divatmodellek gondtalan semmittevését előbb megzavarja egy harsányan politizáló kapitány, majd a hajó elsüllyedése után a túlélőknek egy szigeten kell újabb megpróbáltatásokkal szembenézniük.",
+  "backdropPath": "/vNPY4oCSUp7CxbHkKJNRx1fmCl0.jpg",
+  "posterPath": "/sBNYMiGe3RvwWx6Jz2hJIQoeMRf.jpg",
+  "releaseDate": "2022-09-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f267b143-b3e5-46cd-b912-cd84af091d64",
+      "title": "A szomorúság háromszöge",
+      "subtitle": null,
+      "timestampString": "01:00:50",
+      "timestampInSeconds": 3650,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #242",
+        "youtubeId": "aT0O2kW4N38",
+        "thumbnailUrl": "https://i.ytimg.com/vi/aT0O2kW4N38/hqdefault.jpg",
+        "durationInMinutes": 223,
+        "releaseDate": 1667206800000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

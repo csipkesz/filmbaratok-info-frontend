@@ -1,0 +1,41 @@
+{
+  "id": "df53d530-fca7-4e25-ad36-33c1d1e9db8d",
+  "title": "Az amatőr",
+  "originalTitle": "The Amateur",
+  "overview": "Charlie Heller briliáns elméjű, ám meglehetősen zárkózott kódfejtő, aki a CIA alagsori irodái egyikében dolgozik a langley-i központban. Élete fenekestül felfordul, amikor feleségét megölik egy londoni terrortámadásban. Midőn azt látja, hogy felettesei tétlenek maradnak az ügyben, Heller a saját kezébe veszi a dolgokat; veszélyes magánküldetésre indul a fél világon át, hogy a felelősök nyomára akadjon. Bosszúja végrehajtásában intelligenciája lesz a legfőbb fegyvere.",
+  "backdropPath": "/aD7FXrm2GErTmzrIFBntPyhAqS9.jpg",
+  "posterPath": "/cvZ0YwcD28eyw1b3tKg8373CRVZ.jpg",
+  "releaseDate": "2025-04-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "137385b1-85aa-4237-951a-d08be4c5126f",
+      "title": "Az amatőr",
+      "subtitle": null,
+      "timestampString": "01:30:15",
+      "timestampInSeconds": 5415,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #302",
+        "youtubeId": "3K4xdZiHI_w",
+        "thumbnailUrl": "https://i.ytimg.com/vi/3K4xdZiHI_w/hqdefault.jpg",
+        "durationInMinutes": 235,
+        "releaseDate": 1747414746000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

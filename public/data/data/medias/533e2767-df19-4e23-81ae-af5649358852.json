@@ -1,0 +1,41 @@
+{
+  "id": "533e2767-df19-4e23-81ae-af5649358852",
+  "title": "Oldboy (2013)",
+  "originalTitle": "Oldboy",
+  "overview": "Joe Doucett egy tönkretett találkozó után, részegen elmegy egy barátjához, de a férfi nem engedi be. Mikor egy hotelszobában ébred, rádöbben, hogy fogoly. Elrablói 20 éven át fogva tartják, anélkül, hogy tudná annak okát. Mikor váratlanul egyik napról a másikra elengedik, a férfi megszállott küldetésbe kezd, hogy magyarázatot találjon gyötrelmes büntetésének okára.",
+  "backdropPath": "/yl9waUJoMTp1NnraBn4KWHuUSsx.jpg",
+  "posterPath": "/lb0btJSeYPn4RQe0cPAibVwnFd.jpg",
+  "releaseDate": "2013-11-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a60f9b57-8778-4c7e-ac1a-959fe8bbeaa8",
+      "title": "Oldboy (2013)",
+      "subtitle": null,
+      "timestampString": "01:38:40",
+      "timestampInSeconds": 5920,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #45",
+        "youtubeId": "9hNSnIZK61I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9hNSnIZK61I/hqdefault.jpg",
+        "durationInMinutes": 145,
+        "releaseDate": 1392563971000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

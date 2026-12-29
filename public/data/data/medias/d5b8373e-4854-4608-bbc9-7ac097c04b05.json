@@ -1,0 +1,41 @@
+{
+  "id": "d5b8373e-4854-4608-bbc9-7ac097c04b05",
+  "title": "Romlott oktatás",
+  "originalTitle": "Bad Education",
+  "overview": "Frank Tassone köztiszteletben álló Long Island-i szuperintendens, aki asszisztensével, Pam Gluckinnal együtt a Roslyn Iskolai Körzet felvirágoztatásán dolgozik. Frank a pozitív üzenetküldés mestere, akit a polgárok és a diákok egyaránt kedvelnek. Ám egy diákújságíró néhány kiadási bizonylat láttán elhatározza, hogy alaposabban utánanéz néhány dolognak. Minél mélyebbre ás, annál sötétebb ügyekre bukkan. A film az amerikai történelem legnagyobb állami iskolai sikkasztási botrányát dolgozza fel.",
+  "backdropPath": "/kriOlxu4KVEjd0ZaY3dW7YYyP4z.jpg",
+  "posterPath": "/gaH2MtGfUJMYANyyKxCPWUoNrPo.jpg",
+  "releaseDate": "2019-09-08T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5f135f0f-c556-4892-805d-32eb832d4e2a",
+      "title": "Romlott oktatás",
+      "subtitle": null,
+      "timestampString": "01:15:33",
+      "timestampInSeconds": 4533,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #190",
+        "youtubeId": "w7oFnCSc3u4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/w7oFnCSc3u4/hqdefault.jpg",
+        "durationInMinutes": 188,
+        "releaseDate": 1590603790000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

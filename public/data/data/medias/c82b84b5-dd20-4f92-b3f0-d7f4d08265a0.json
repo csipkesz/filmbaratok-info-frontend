@@ -1,0 +1,45 @@
+{
+  "id": "c82b84b5-dd20-4f92-b3f0-d7f4d08265a0",
+  "title": "Lake Mungo",
+  "originalTitle": "Lake Mungo",
+  "overview": "A 16 éves Alice Palmer úszás közben a vizbe fullad. A temetés után a gyászoló család egy sor különös,megmagyarázhatatlan természetfeletti esemény középpontjává válik. Kiderül Alice titkos kettös élete,és a nyomok a Mungo-tóhoz vezetnek,ahol egyre inkább kirajzolódik Alice titkos múltja. De Alice vajon valóban halott?...",
+  "backdropPath": "/5eaS62YjA5Z7WPcf4quyZa5VpeO.jpg",
+  "posterPath": "/rGYCuJBOEsDHOJ8WVQ6urtIjost.jpg",
+  "releaseDate": "2009-07-30T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "35a7fcf1-a7c5-4c25-b101-33d01462b51f",
+      "title": "Lake Mungo",
+      "subtitle": null,
+      "timestampString": "03:29:16",
+      "timestampInSeconds": 12556,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #88",
+        "youtubeId": "wEd9ZOCpPII",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wEd9ZOCpPII/hqdefault.jpg",
+        "durationInMinutes": 226,
+        "releaseDate": 1450458682000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

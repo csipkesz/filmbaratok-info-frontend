@@ -1,0 +1,45 @@
+{
+  "id": "9dabb13c-9442-4bdd-8f15-fd9f9ff3af51",
+  "title": "Barry Seal: A beszállító",
+  "originalTitle": "American Made",
+  "overview": "Barry Seal amerikai pilóta volt, aki a Pablo Escobar-féle Medellín kartell szállítója lett, és fegyvert és drogot csempészett a repülőin, majd váratlanul beszervezte a CIA, és az amerikai történelem egyik legnagyobb titkos akcióját hajtotta végre.",
+  "backdropPath": "/5TKGbYKEwGrJlHFfTQzaz1FC5AJ.jpg",
+  "posterPath": "/ibPA6XccQLxENMGppJTvXIKXR1h.jpg",
+  "releaseDate": "2017-08-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "bb6d53d6-85e3-4a94-91bb-d6a5095eef10",
+      "title": "Barry Seal: A beszállító",
+      "subtitle": null,
+      "timestampString": "02:19:55",
+      "timestampInSeconds": 8395,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #128",
+        "youtubeId": "YoKRZAg1KR0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YoKRZAg1KR0/hqdefault.jpg",
+        "durationInMinutes": 252,
+        "releaseDate": 1505410953000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

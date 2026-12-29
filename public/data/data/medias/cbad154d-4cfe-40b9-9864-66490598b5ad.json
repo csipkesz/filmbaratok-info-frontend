@@ -1,0 +1,41 @@
+{
+  "id": "cbad154d-4cfe-40b9-9864-66490598b5ad",
+  "title": "Az ügyfél",
+  "originalTitle": "The Client",
+  "overview": "Mark Sway, a tizenegy éves kisfiú egy kegyetlen gyilkosság szemtanúja. A kerület ambiciózus ügyésze mindent elkövet, hogy a megfélemlített kisfiút vallomásra bírja. Mark azonban hallgat, hiszen nyomában a kegyetlen gyilkos, aki megfenyegette, hogy megöli, ha beszél. A félelem nem alaptalan, hiszen Mark egy maffia-leszámolás egyetlen tanúja, a gyilkos pedig tapasztalt profi, akinek egyel több, vagy kevesebb élet nem nagyon számít, különösen, ha a “karrierje” van veszélyben.  A nemrég még gondtalan gyermekkorát élő Mark egy halálos játszma kereszttüzében találja magát. Egyetlen barátja a bátor, ám tapasztalatlan ügyvédnő, aki kockára teszi érte karrierjét ... és életét.",
+  "backdropPath": "/ncU6X4hosU9srxqC0hGxajZvAyD.jpg",
+  "posterPath": "/i0RL5RQI70UBHFzhrn3pgvetDqG.jpg",
+  "releaseDate": "1994-07-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "643f7cae-db13-4695-a6a8-f4414b110d7f",
+      "title": "Az ügyfél",
+      "subtitle": null,
+      "timestampString": "02:41:35",
+      "timestampInSeconds": 9695,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #120",
+        "youtubeId": "-3teFOfAauw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-3teFOfAauw/hqdefault.jpg",
+        "durationInMinutes": 251,
+        "releaseDate": 1493646027000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

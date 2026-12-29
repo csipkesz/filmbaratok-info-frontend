@@ -1,0 +1,41 @@
+{
+  "id": "7584b30e-e443-412e-b76e-346c5a918ee1",
+  "title": "A megmentő",
+  "originalTitle": "Shelter",
+  "overview": "Egy isten háta mögötti skót szigeten él egy titokzatos férfi (Jason Statham). Senkivel sem tart kapcsolatot: a múltjával is szakítani akar.  Egyetlen kapcsolata a világgal egy kislány, aki hetente egyszer ételt visz neki. Az átmeneti harmóniát két veszély is fenyegeti: a közelgő hatalmas vihar, meg azok a deszantosok, akik éppen a bujkáló férfit keresik. A két baj egyszerre csap le, mindent felforgat, és nincs menekvés elölük: a férfi végül nem talál más kiutat, kénytelen áthágni a saját szigorú szabályait. Először csak a lányra akart vigyázni. Aztán már az otthonát kell védenie. Végül pedig a saját élete a tét és mindenkié, akit még szeretni tud.",
+  "backdropPath": "/nHxWyy18SvAZ8jJeemtS8k1UNjM.jpg",
+  "posterPath": "/qdEwOLMdVRWKOhAi2gcyhzty3tN.jpg",
+  "releaseDate": "2026-01-28T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b0eb343d-c1c5-489f-83ad-766f9ce66f7a",
+      "title": "A megmentő",
+      "subtitle": null,
+      "timestampString": "01:23:10",
+      "timestampInSeconds": 4990,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #320",
+        "youtubeId": "JOlQcUNht4E",
+        "thumbnailUrl": "https://i.ytimg.com/vi/JOlQcUNht4E/hqdefault.jpg",
+        "durationInMinutes": 181,
+        "releaseDate": 1771072699000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

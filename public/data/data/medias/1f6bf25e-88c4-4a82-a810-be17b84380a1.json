@@ -1,0 +1,41 @@
+{
+  "id": "1f6bf25e-88c4-4a82-a810-be17b84380a1",
+  "title": "Camp X-Ray",
+  "originalTitle": "Camp X-Ray",
+  "overview": "Egy fiatal lány úgy dönt, hogy csatlakozik a hadsereghez, csak hogy elhagyhassa végre a kisvárost, ahol gyerekkora óta él. Csupán remélni meri, hogy nem küldik Irakba, s számítása be is jön, ehelyett Guantanamoba kell mennie. Itt furcsa barátságot köt egy rabbal, akit nyolc évre börtönöztek be.",
+  "backdropPath": "/54VZRYfpnAf0yRUFTjTIP34djLQ.jpg",
+  "posterPath": "/aqNzRiaEsfv567Ji9njJofblRBE.jpg",
+  "releaseDate": "2014-10-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a9be2f9c-749f-4821-b84c-104167a9e75c",
+      "title": "Camp X-Ray",
+      "subtitle": null,
+      "timestampString": "03:41:33",
+      "timestampInSeconds": 13293,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #151",
+        "youtubeId": "hcylcX_kgM0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hcylcX_kgM0/hqdefault.jpg",
+        "durationInMinutes": 234,
+        "releaseDate": 1537428229000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

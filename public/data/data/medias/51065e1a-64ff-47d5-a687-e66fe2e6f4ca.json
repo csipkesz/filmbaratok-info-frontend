@@ -1,0 +1,45 @@
+{
+  "id": "51065e1a-64ff-47d5-a687-e66fe2e6f4ca",
+  "title": "A halhatatlan gárda / The old guard",
+  "originalTitle": "The Old Guard",
+  "overview": "Négy halhatatlan harcos, akik évszázadok óta titokban védik az emberiséget. Hirtelen veszélybe kerülnek a képességeik miatt, amikor új halhatatlant fedeznek fel.",
+  "backdropPath": "/m0ObOaJBerZ3Unc74l471ar8Iiy.jpg",
+  "posterPath": "/fWDP0ngpkrtgw3l5sMJmAJ1noNx.jpg",
+  "releaseDate": "2020-07-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "148a911e-8db8-421f-b8af-7bcab834add1",
+      "title": "A halhatatlan gárda / The old guard",
+      "subtitle": null,
+      "timestampString": "01:23:50",
+      "timestampInSeconds": 5030,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #194",
+        "youtubeId": "2m4_RXJX-Pw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/2m4_RXJX-Pw/hqdefault.jpg",
+        "durationInMinutes": 236,
+        "releaseDate": 1596041624000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

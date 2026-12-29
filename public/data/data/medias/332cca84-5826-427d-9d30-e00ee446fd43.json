@@ -1,0 +1,45 @@
+{
+  "id": "332cca84-5826-427d-9d30-e00ee446fd43",
+  "title": "Téli szünet",
+  "originalTitle": "The Holdovers",
+  "overview": "Eljön a téli szünet, ám a jó nevű amerikai iskolából nem megy mindenki haza az ünnepekre. Tully, a jó eszű, ám különc és bajkeverő diák családi zűrök miatt. Mary, az iskola szakácsnője azért, mert egyetlen fiát gyászolja, aki nemrég esett el Vietnamban, és az iskola az utolsó hely, ahol együtt volt vele. Hunham, a történelemtanár pedig azért nem, mert az igazgató őt jelölte ki felvigyázónak az iskolában rekedtek mellé...",
+  "backdropPath": "/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
+  "posterPath": "/inQIcvGDpLFp1F0DY1oC0DfSBMf.jpg",
+  "releaseDate": "2023-10-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5147d840-dc5f-445e-838c-9ca9c6148c17",
+      "title": "Téli szünet",
+      "subtitle": null,
+      "timestampString": "01:02:10",
+      "timestampInSeconds": 3730,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #274",
+        "youtubeId": "U5btDyv5pPk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/U5btDyv5pPk/hqdefault.jpg",
+        "durationInMinutes": 285,
+        "releaseDate": 1710534459000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

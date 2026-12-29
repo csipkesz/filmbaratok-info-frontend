@@ -1,0 +1,45 @@
+{
+  "id": "cc62b2ad-4817-412b-8088-3ecc00f9fb9f",
+  "title": "Nevada Smith",
+  "originalTitle": "Nevada Smith",
+  "overview": "Nevada Smith fehér apa és indián anya gyermeke. A szüleit három bandita legyilkolja, mert szerintük fehér ember nem állhat össze indián nővel. Az árván maradt ifjú elhatározza, bosszút áll a gyilkosokon. Mivel nem ért a fegyverekhez, Jonas Cord segítségét kéri, aki megtanítja őt a használatukra. Az egyik banditával késpárbajban végez, sérüléséből egy indián lány gyógyítja fel. Amikor megtudja, hogy a másik börtönben van, oda is követi őt. Már csak a harmadik, a legveszélyesebb fickó van hátra.",
+  "backdropPath": "/dBkDRdpmbArGDFrM256I1ixY0BC.jpg",
+  "posterPath": "/lNtlgSIKVIe0t4AtAHRCwbFmw5p.jpg",
+  "releaseDate": "1966-06-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d4641a02-7cf1-415c-b899-53e3dcf5deda",
+      "title": "Nevada Smith",
+      "subtitle": null,
+      "timestampString": "01:34:00",
+      "timestampInSeconds": 5640,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #88",
+        "youtubeId": "wEd9ZOCpPII",
+        "thumbnailUrl": "https://i.ytimg.com/vi/wEd9ZOCpPII/hqdefault.jpg",
+        "durationInMinutes": 226,
+        "releaseDate": 1450458682000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

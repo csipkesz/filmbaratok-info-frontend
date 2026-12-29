@@ -1,0 +1,45 @@
+{
+  "id": "a7b91878-24f2-4cbd-afa4-a7692131832a",
+  "title": "The Social Reckoning - A hálózat ára",
+  "originalTitle": "The Social Reckoning",
+  "overview": "A megtörtént esetet feltáró filmben Frances, a Facebook egyik fiatal mérnöke megkeresi a Wall Street Journal újságíróját, mert olyan dolgokat tudott meg, amikről, úgy érzi, nincs joga elhallgatni. A jó ügy érdekében csalni, kémkedni és hazudni is hajlandó. Ketten együtt mennek végig azon az egyre veszélyesebbé váló úton, amelynek az eredménye egy megrázó és hatalmas botrányt okozó cikk lett a közösségi háló legféltettebb titkairól.",
+  "backdropPath": "/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
+  "posterPath": "/cW4lkWY3G1oWy2XHZcRuGw9w3CU.jpg",
+  "releaseDate": "2026-10-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9429155c-8631-4a92-8a70-6e46dedf07e0",
+      "title": "The Social Reckoning - A hálózat ára",
+      "subtitle": null,
+      "timestampString": "02:25:30",
+      "timestampInSeconds": 8730,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #337",
+        "youtubeId": "gCt1l_PsgQk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gCt1l_PsgQk/hqdefault.jpg",
+        "durationInMinutes": 250,
+        "releaseDate": 1793462407000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

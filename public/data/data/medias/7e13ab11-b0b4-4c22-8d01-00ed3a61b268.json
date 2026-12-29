@@ -1,0 +1,49 @@
+{
+  "id": "7e13ab11-b0b4-4c22-8d01-00ed3a61b268",
+  "title": "Mindörökké Batman",
+  "originalTitle": "Batman Forever",
+  "overview": "Gotham City épp csak megszabadult a rátelepedő bűnözőktől, máris itt van az új ellenség. Persze Batman sem ül karba tett kézzel. Nem csak a felszerelése, autója, fegyverei újultak meg, hanem két segítőtársa is akadt: Robin és a gyönyörű doktornő.",
+  "backdropPath": "/snlu32RmjldF9b068UURJg8sQtn.jpg",
+  "posterPath": "/qHXsDNAAjmf3Jwoa6cu30GTvFdP.jpg",
+  "releaseDate": "1995-06-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "3405921d-b602-429a-b0c3-5fb009ac5364",
+      "title": "Mindörökké Batman",
+      "subtitle": null,
+      "timestampString": "03:11:24",
+      "timestampInSeconds": 11484,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #193",
+        "youtubeId": "WZrbCRuXQqU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/WZrbCRuXQqU/hqdefault.jpg",
+        "durationInMinutes": 250,
+        "releaseDate": 1594492684000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "bd7a1977-f38c-46d2-ba48-f70c589591bf",
+  "title": "Running Time",
+  "originalTitle": "Running Time",
+  "overview": "",
+  "backdropPath": "/lbq606b9dQiqrLObLcsemgwFX4X.jpg",
+  "posterPath": "/f8mduE3FgPFWKWPsfM6rbE6paHO.jpg",
+  "releaseDate": "1997-12-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "da05ef4d-5fe9-48b9-8333-1b0b99a47d3b",
+      "title": "Running Time",
+      "subtitle": null,
+      "timestampString": "02:56:34",
+      "timestampInSeconds": 10594,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #110",
+        "youtubeId": "8krx-cw6vdg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/8krx-cw6vdg/hqdefault.jpg",
+        "durationInMinutes": 260,
+        "releaseDate": 1479296565000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

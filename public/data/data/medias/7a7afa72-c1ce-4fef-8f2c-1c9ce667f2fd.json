@@ -1,0 +1,45 @@
+{
+  "id": "7a7afa72-c1ce-4fef-8f2c-1c9ce667f2fd",
+  "title": "The Babadook",
+  "originalTitle": "The Babadook",
+  "overview": "Amelia akkor veszítette el a férjét, amikor az éppen kórházba vitte őt, hogy megszülje első gyereküket. A baleset óta hét év telt el, de a nő még mindig nincs túl rajta, és azóta is egyedül neveli fiát, Samuelt. A srác nem könnyíti meg a dolgát: súlyos viselkedési problémákkal küzd, követelőző és erőszakos, ugyanakkor folyton retteg a szobájában ólálkodó szörnyetegektől. Egy nap talál egy Mr. Babadook nevű, nem hétköznapi gyerekkönyvet, amely hatására a fiú állapota rosszabbodik. Ahogy anya és fia egyre jobban elszigetelődik a külvilágtól, Amelia sejteni kezdi, hogy talán tényleg nincsenek egyedül a házukban.",
+  "backdropPath": "/t18ocAG0cpgC1AP288SseqmXqB5.jpg",
+  "posterPath": "/sT9T8f99Exb0ldvnrtbxqNvd889.jpg",
+  "releaseDate": "2014-05-22T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "0561d345-ca92-41cf-9cbd-ff47ddedea0d",
+      "title": "The Babadook",
+      "subtitle": null,
+      "timestampString": "01:15:43",
+      "timestampInSeconds": 4543,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #61",
+        "youtubeId": "lu3n5Wpq2k0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/lu3n5Wpq2k0/hqdefault.jpg",
+        "durationInMinutes": 185,
+        "releaseDate": 1415901482000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

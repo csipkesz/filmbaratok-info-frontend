@@ -1,0 +1,45 @@
+{
+  "id": "7e13840a-0575-4c76-a927-8df300b965ff",
+  "title": "A kaptár - Raccoon City visszavár",
+  "originalTitle": "Resident Evil: Welcome to Raccoon City",
+  "overview": "Egykor az Umbrella Corporation virágzó otthona volt, de Raccoon City ma csak egy haldokló középnyugati város. A társaság kivándorlása pusztává tette a várost… de a felszín alatt nagy gonoszság lakozik. Amikor ez a gonosz elszabadul, a városlakók örökre… megváltoznak… és a túlélők egy kis csoportjának együtt kell működnie, hogy feltárják az Umbrella mögötti igazságot, és túléljék az éjszakát.",
+  "backdropPath": "/wYtEvBmpBRXPdwGgr1gcWiwJSI7.jpg",
+  "posterPath": "/4iZn7wQNh05BEzsir8t2MPVDNW3.jpg",
+  "releaseDate": "2021-11-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "b28baf0e-fad8-4c4b-975d-ae03262812c8",
+      "title": "A kaptár - Raccoon City visszavár",
+      "subtitle": null,
+      "timestampString": "01:40:00",
+      "timestampInSeconds": 6000,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #226",
+        "youtubeId": "g-SEAVbxOlA",
+        "thumbnailUrl": "https://i.ytimg.com/vi/g-SEAVbxOlA/hqdefault.jpg",
+        "durationInMinutes": 224,
+        "releaseDate": 1643475639000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

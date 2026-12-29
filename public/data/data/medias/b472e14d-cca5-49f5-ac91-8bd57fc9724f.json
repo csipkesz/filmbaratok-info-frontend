@@ -1,0 +1,45 @@
+{
+  "id": "b472e14d-cca5-49f5-ac91-8bd57fc9724f",
+  "title": "Szamaritánus",
+  "originalTitle": "Samaritan",
+  "overview": "A tizenhárom éves Sam azt gyanítja, hogy a visszahúzódó, titokzatos szomszédja, Mr. Smith valójában az a legenda, akit húsz évvel ezelőtt egy nagy csata után halottnak nyilvánítottak. Mivel a bűnözés egyre nő, Sam küldetésének tekinti, hogy előcsalogassa szomszédját a rejtekhelyéről, hogy megmentse a várost a káosztól.",
+  "backdropPath": "/hYZ4a0JvPETdfgJJ9ZzyFufq8KQ.jpg",
+  "posterPath": "/covJ7zBHXNRK7PBfEudl5PX2lJA.jpg",
+  "releaseDate": "2022-08-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c733ab43-9207-4030-8658-eae4c8a3c59f",
+      "title": "Szamaritánus",
+      "subtitle": null,
+      "timestampString": "00:46:25",
+      "timestampInSeconds": 2785,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #239",
+        "youtubeId": "fLgXm-yTEGg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/fLgXm-yTEGg/hqdefault.jpg",
+        "durationInMinutes": 259,
+        "releaseDate": 1663259409000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

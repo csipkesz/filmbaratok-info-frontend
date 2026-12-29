@@ -1,0 +1,45 @@
+{
+  "id": "9079023d-52a3-4d0f-92cc-e8569f9a100c",
+  "title": "Legenda",
+  "originalTitle": "Legenda",
+  "overview": "",
+  "backdropPath": "/2fOToAjBXLouKfZsWAsVMpJjSDc.jpg",
+  "posterPath": "/ciok6ZPKZ3zIJXx4tktnyGRf1np.jpg",
+  "releaseDate": "2006-12-29T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d684bd9b-e371-45d9-bcd2-7bb7b076fd2b",
+      "title": "Legenda",
+      "subtitle": null,
+      "timestampString": "01:23:50",
+      "timestampInSeconds": 5030,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #83",
+        "youtubeId": "hnUVtArlE_k",
+        "thumbnailUrl": "https://i.ytimg.com/vi/hnUVtArlE_k/hqdefault.jpg",
+        "durationInMinutes": 177,
+        "releaseDate": 1445005790000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

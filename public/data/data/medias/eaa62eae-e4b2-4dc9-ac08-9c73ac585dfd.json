@@ -1,0 +1,41 @@
+{
+  "id": "eaa62eae-e4b2-4dc9-ac08-9c73ac585dfd",
+  "title": "Kong: Koponya-sziget",
+  "originalTitle": "Kong: Skull Island",
+  "overview": "A Csendes-óceán egy távoli, feltérképezetlen szigetére különös expedíció érkezik. Vegyes csapat: kutatók, természettudósok, üzletemberek és katonák is vannak köztük, de mindannyian a sziget belsejét szeretnék jobban megismerni. Az erdő ősi, háborítatlan Paradicsomnak látszik. Ám a látszat csal. A sűrűben egyre mélyebbre jutók nem tudják, hogy átléptek egy határt és már a legendás Kong területén járnak…",
+  "backdropPath": "/nVodCGKYLpqNC8YwQAbivKlWCgZ.jpg",
+  "posterPath": "/jEcTKXih5iEecSSczeGKFQgbEEU.jpg",
+  "releaseDate": "2017-03-08T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "587eeea3-8a69-418e-b7f7-8e8346c4dc68",
+      "title": "Kong: Koponya-sziget",
+      "subtitle": null,
+      "timestampString": "01:28:36",
+      "timestampInSeconds": 5316,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #118",
+        "youtubeId": "tsYYwq3fdTw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tsYYwq3fdTw/hqdefault.jpg",
+        "durationInMinutes": 239,
+        "releaseDate": 1490634596000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

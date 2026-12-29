@@ -1,0 +1,45 @@
+{
+  "id": "d3ee2205-9b70-4251-9aab-99f63d3649db",
+  "title": "Spielberg",
+  "originalTitle": "Spielberg",
+  "overview": "Steven Spielberg egyike a világ leghíresebb filmeseinek. A közel ötven éves pályafutása során páratlan életművet alkotott. Most elmeséli életét, egyedülálló kapcsolatát a filmkészítéssel. A keserédes gyerekkorától kezdve végigkövethetjük pályáját a felemelkedésen, majd a hihetetlen kasszasikereken át a drámai alkotásokig. Az HBO saját gyártású filmje betekintést nyújt a Spielberg család tagjainak életébe is, megszólalnak a barátai és kollégái, és számos kulisszák mögötti felvételt is láthatunk.",
+  "backdropPath": "/fHM3ChEYaoAEcCCpRokQzN2DBYy.jpg",
+  "posterPath": "/2AAvIR2PHoxNITgLDOkXXlWLlua.jpg",
+  "releaseDate": "2017-10-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1e7da67e-ac9c-4b4e-804e-859793b55035",
+      "title": "Spielberg",
+      "subtitle": null,
+      "timestampString": "02:54:50",
+      "timestampInSeconds": 10490,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #133",
+        "youtubeId": "HByKV2iRM34",
+        "thumbnailUrl": "https://i.ytimg.com/vi/HByKV2iRM34/hqdefault.jpg",
+        "durationInMinutes": 235,
+        "releaseDate": 1512135779000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "197e9e0c-a273-4127-bc4e-daf90d315d1e",
+  "title": "Dealer",
+  "originalTitle": "Dealer",
+  "overview": "A 14 éves drogdíler Johnny egy ifjúsági otthonban van. Amikor megtudja, hogy hétvégén már nem mehet haza, megkéri egyik ügyfelét, a híres és sikeres színészt, Antony-t, hogy legyen a hétvégi gyámja.",
+  "backdropPath": "/hTW8GpH61xAtJwesQVcalp2Zkip.jpg",
+  "posterPath": "/rumD0ZxYnosJ0VxWbFUz8rUynMo.jpg",
+  "releaseDate": "2021-10-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "20a6b47c-4645-4d97-a9fc-24e159d1e8ca",
+      "title": "Dealer",
+      "subtitle": null,
+      "timestampString": "01:29:04",
+      "timestampInSeconds": 5344,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #122",
+        "youtubeId": "-MTE2KExAs0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-MTE2KExAs0/hqdefault.jpg",
+        "durationInMinutes": 192,
+        "releaseDate": 1495810296000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

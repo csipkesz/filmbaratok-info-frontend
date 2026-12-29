@@ -1,0 +1,45 @@
+{
+  "id": "8b511f36-8116-4328-b350-04e4f814a28c",
+  "title": "Detroit Rock City",
+  "originalTitle": "Detroit Rock City",
+  "overview": "Amióta a Kiss rockegyüttes megénekelte az amerikai autógyártás fellegvárát, azóta Detroitot nemcsak Motor Citynek, hanem Rock Citynek is nevezik. Itt cseperedett fel a hetvenes évek végén a négy jó barát, Hawk, Lex, Trip és Jam. A tizenéves fanatikus rockrajongók megtudják, hogy a városban is fellép a Kiss együttes. Sikerül is jegyet szerezniük a koncertre, ám egyikük anyja, aki a gonosz megtestesülésének tartja a zenekart, elégeti a belépőket. A négy tinédzsert azonban ez sem rettenti el attól, hogy valóra váltsák az álmukat, és izgalmas kalandok során eljussanak a koncertre.",
+  "backdropPath": "/uucplwYtpAOeeT6RW1Wzzt5GS3r.jpg",
+  "posterPath": "/jedOctnsD20K4IvOeh5jG811B8L.jpg",
+  "releaseDate": "1999-08-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "faa8006f-f2a8-48d3-8b6e-ffabcd9ecb64",
+      "title": "Detroit Rock City",
+      "subtitle": null,
+      "timestampString": "00:59:55",
+      "timestampInSeconds": 3595,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #202",
+        "youtubeId": "E2b82odyb3w",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E2b82odyb3w/hqdefault.jpg",
+        "durationInMinutes": 223,
+        "releaseDate": 1608135119000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

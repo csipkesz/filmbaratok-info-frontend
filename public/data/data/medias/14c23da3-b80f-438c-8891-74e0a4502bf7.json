@@ -1,0 +1,45 @@
+{
+  "id": "14c23da3-b80f-438c-8891-74e0a4502bf7",
+  "title": "Tanítóm, a polip",
+  "originalTitle": "My Octopus Teacher",
+  "overview": "A filmkészítő furcsa barátságot köt egy dél-afrikai moszaterdőben élő polippal, és betekintést nyer az állat életének rejtelmeibe.",
+  "backdropPath": "/sW7VOrkHKYIeV9PaYc5IqGU2XK8.jpg",
+  "posterPath": "/oiqdvhZP4NKOiJQg43WtCVLqhK.jpg",
+  "releaseDate": "2020-09-04T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "439e283d-9380-47e4-a66e-ad0fe80d1bad",
+      "title": "Tanítóm, a polip",
+      "subtitle": null,
+      "timestampString": "02:21:55",
+      "timestampInSeconds": 8515,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #211",
+        "youtubeId": "e7FpksPcoKY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/e7FpksPcoKY/hqdefault.jpg",
+        "durationInMinutes": 232,
+        "releaseDate": 1621526653000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

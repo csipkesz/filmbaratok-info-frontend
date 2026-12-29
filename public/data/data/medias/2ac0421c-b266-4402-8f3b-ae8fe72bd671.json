@@ -1,0 +1,45 @@
+{
+  "id": "2ac0421c-b266-4402-8f3b-ae8fe72bd671",
+  "title": "Toxikoma",
+  "originalTitle": "Toxikoma",
+  "overview": "A drogos alfahím és az istent játszó pszichiáter egymásnak feszülése és baráttá válása. Egy hosszú évekig tartó drogos zuhanás, melynek végén minden szétesik Győző körül, aki végül rászánja magát az elvonókúrára. Szabó Győző azonos című önéletrajzi írása alapján.",
+  "backdropPath": "/6BsSGsgVArJHb9qXAI2rEzCpdWa.jpg",
+  "posterPath": "/7WxLxRyNrowN9DxqGc3TCXsT5J.jpg",
+  "releaseDate": "2021-09-02T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d792eadc-fd15-4de4-aff9-b21aa6b461fa",
+      "title": "Toxikoma",
+      "subtitle": null,
+      "timestampString": "00:47:45",
+      "timestampInSeconds": 2865,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #218",
+        "youtubeId": "c2D577gQ6vU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/c2D577gQ6vU/hqdefault.jpg",
+        "durationInMinutes": 196,
+        "releaseDate": 1631901622000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

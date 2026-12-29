@@ -1,0 +1,75 @@
+{
+  "id": "9dd90965-a6bf-41b2-b065-a1ebd93c0c49",
+  "title": "Időről időre",
+  "originalTitle": "About Time",
+  "overview": "21 éves korában Tim Lake rájön, hogy képes az időutazásra...  Egy újabb gyászos szilveszteri buli után Tim apja közli a fiával, hogy a család férfitagjai mindig is képesek voltak utazni az időben. Tim nem írhatja át a történelmet, de változtathat azon, ami a saját életében történt és történni fog. Így hát úgy dönt, jobbá teszi a világot... azzal, hogy szerez egy barátnőt. Sajnos kiderül, hogy ez nem is olyan könnyű, mint hinnénk.",
+  "backdropPath": "/fUmbOLgASynNe4nSoLCciMyC17t.jpg",
+  "posterPath": "/r2EChswmN039Yjozt3Vvq1uPgwY.jpg",
+  "releaseDate": "2013-06-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "30c76133-d2e8-4540-a874-6150b3d53fbf",
+      "title": "Időről időre",
+      "subtitle": null,
+      "timestampString": "01:29:00",
+      "timestampInSeconds": 5340,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #43",
+        "youtubeId": "WupIquHhCt0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/WupIquHhCt0/hqdefault.jpg",
+        "durationInMinutes": 164,
+        "releaseDate": 1389645501000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "79250654-026a-4e58-9a1a-fa8e75cf60c6",
+      "title": "Időről időre",
+      "subtitle": null,
+      "timestampString": "02:21:11",
+      "timestampInSeconds": 8471,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #66",
+        "youtubeId": "E4v-47u65NI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E4v-47u65NI/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1422556505000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

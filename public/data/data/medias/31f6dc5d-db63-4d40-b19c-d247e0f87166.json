@@ -1,0 +1,45 @@
+{
+  "id": "31f6dc5d-db63-4d40-b19c-d247e0f87166",
+  "title": "Nyomás utána",
+  "originalTitle": "Nati con la camicia",
+  "overview": "A humorral és izgalommal átszőtt film az immár klasszikusnak számító páros, Bud Spencer és Terence Hill stílusában készült. Rosco, a jóképű, munkanélküli vagány alkalomadtán hasbeszéléssel szórakoztatja önmagát és környezetét. Éppen stoppol az út mentén, amikor kis híján elgázolja egy kamion. Sürgősen felkeresi a legközelebbi kocsmát, ahol vélhetőleg a kamionos megpihent. Itt iszogat éppen Doug, a megtermett kalandor, aki nem ijed meg sem a saját árnyékától, sem egy kis verekedéstől. Nem kell sokat várni, hamarosan elcsattannak az első pofonok.",
+  "backdropPath": "/8jCS8ngr5CPrsSY1oR259402MVP.jpg",
+  "posterPath": "/cSs4XOShMcqJS9cDnFtYcci2QKh.jpg",
+  "releaseDate": "1983-02-01T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9ca03ee9-cc6b-456e-b6c2-fe3d8abea4b7",
+      "title": "Nyomás utána",
+      "subtitle": null,
+      "timestampString": "02:25:40",
+      "timestampInSeconds": 8740,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #333",
+        "youtubeId": "MkgpfCpaaI0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/MkgpfCpaaI0/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1788285606000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

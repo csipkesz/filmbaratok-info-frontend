@@ -1,0 +1,45 @@
+{
+  "id": "8d76c19a-ca3a-4fd9-bb87-4998925c46cb",
+  "title": "Új múlt",
+  "originalTitle": "Reminiscence",
+  "overview": "A jövő nem ígér semmi jót. Amerika nagyvárosai víz alá kerültek. De Nick Bannister magándetektív ebből él: lehetőséget kínál az ügyfeleknek, hogy átélhessék minden emléküket, amire vágynak. Élete megváltozik, amikor megismerkedik egy titokzatos, Mae nevű fiatal nővel. Ami egyszerűen elveszett és megtalált dologként kezdődik, szenvedélyes szerelemmé válik. Miközben mások emlékeiben kutat a nő után, egy összeesküvés nyomaira bukkan. El  kell merülnie a múlt sötét világában, hogy kiderüljön az igazság arról a nőről.",
+  "backdropPath": "/8yhWlFcJ8zCqjfCvLy3lWFuawR1.jpg",
+  "posterPath": "/5DKAonrgE4f6ADFDWZglWjr0yqi.jpg",
+  "releaseDate": "2021-08-18T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8ca1f2ec-e973-4fb9-b7e1-3f521086fcbc",
+      "title": "Új múlt",
+      "subtitle": null,
+      "timestampString": "00:57:40",
+      "timestampInSeconds": 3460,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #217",
+        "youtubeId": "Od1GuNVVFjI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Od1GuNVVFjI/hqdefault.jpg",
+        "durationInMinutes": 218,
+        "releaseDate": 1630552500000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

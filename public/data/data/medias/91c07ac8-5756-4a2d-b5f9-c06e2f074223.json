@@ -1,0 +1,41 @@
+{
+  "id": "91c07ac8-5756-4a2d-b5f9-c06e2f074223",
+  "title": "Második esély",
+  "originalTitle": "Second Chance",
+  "overview": "Otto, a kivételes IQ-val rendelkező zseni az emberi kapcsolatok terén súlyos nehézségekkel küzd - ikernővére nélkül nem boldogulna a világban. Amikor kiderül, hogy Mary gyógyíthatatlan beteg, kidolgoz egy módszert, amellyel életre kelthet egy donort. Az ehhez szükséges DNS-sel egy hetvenes, lezüllött, valaha hatékonyan, de kétes módszerekkel dolgozó rendőrfőnök rendelkezik, akit betörők öltek meg. A kísérletek még csak kezdeti fázisban vannak, de az idő sürget. A volt rendőr, Jimmy Pritchard fiatalemberként, de minden emlékével együtt éled újjá, és csakhamar megjelenik a fiánál, hogy segítsen neki egy nyomozásban.",
+  "backdropPath": "/cVjcq52suVSKlPAW8cfJqvQfFuL.jpg",
+  "posterPath": "/vXQXjPQ0qq5caOSvTElc9UMp6Rf.jpg",
+  "releaseDate": "2016-01-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "e4785d62-b6aa-4c70-be4d-fb0bf5f25b50",
+      "title": "Második esély",
+      "subtitle": null,
+      "timestampString": "02:05:45",
+      "timestampInSeconds": 7545,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #70",
+        "youtubeId": "_vL1V5oablM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/_vL1V5oablM/hqdefault.jpg",
+        "durationInMinutes": 182,
+        "releaseDate": 1427860093000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

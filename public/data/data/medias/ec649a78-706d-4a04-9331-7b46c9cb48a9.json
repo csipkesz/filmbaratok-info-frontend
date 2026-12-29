@@ -1,0 +1,45 @@
+{
+  "id": "ec649a78-706d-4a04-9331-7b46c9cb48a9",
+  "title": "A jégrémes",
+  "originalTitle": "Ice Cream Man",
+  "overview": "Egy idilli nyári kisvárosban a békés felszín lassan rémálommá torzul, amikor egy különös fagylaltos olyan különleges édességeket kínál a gyerekeknek, amelyek szörnyű következményekkel járnak: a gyerekek egyre vadabbá és erőszakosabbá válnak, miközben a település fokozatosan a káoszba süllyed.",
+  "backdropPath": "/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
+  "posterPath": "/lvc6k5dxHRiY7dgQq31QGT0kROO.jpg",
+  "releaseDate": "2026-08-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c032513b-cbe3-4760-a3b8-36f05dcaec21",
+      "title": "A jégrémes",
+      "subtitle": null,
+      "timestampString": "01:24:00",
+      "timestampInSeconds": 5040,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #333",
+        "youtubeId": "MkgpfCpaaI0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/MkgpfCpaaI0/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1788285606000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          },
+          {
+            "id": "ef960db5-3b74-4af8-af92-2fa9b856a52c",
+            "name": "Márk"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "a29d92b2-29ed-4cb2-a488-99b55c808c51",
+  "title": "Last shift [2014]",
+  "originalTitle": "Last Shift",
+  "overview": "A filmben egy fiatal nyomozó, Jessica Loren kerül bajba, ugyanis őt jelölik ki az őrség teljesítésére egy rendőrőrsön, s meg kell várnia az őt váltó legénységet. Semmi esetre sem szabad elhagynia az elhagyatott őrsöt, de hamarosan tudatosodik benne, hogy ez egyáltalán nem egy elhagyatott rendőrségi bázis, hanem egy ördögi szörnyeteg és harminc vérszomjas követőjének a lakóhelye...",
+  "backdropPath": "/gYhheyDkKanBAN2JAi7ZuPiwH36.jpg",
+  "posterPath": "/iEE85jSGNaiPGvVLx2PS52SJ4y0.jpg",
+  "releaseDate": "2014-10-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5b9ed7cb-ca92-49d6-a481-657c34b4ff12",
+      "title": "Last shift [2014]",
+      "subtitle": null,
+      "timestampString": "01:51:19",
+      "timestampInSeconds": 6679,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #268",
+        "youtubeId": "9TmBeKJi0og",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9TmBeKJi0og/hqdefault.jpg",
+        "durationInMinutes": 211,
+        "releaseDate": 1702918793000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

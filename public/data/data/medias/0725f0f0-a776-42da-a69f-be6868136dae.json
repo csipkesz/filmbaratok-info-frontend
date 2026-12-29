@@ -1,0 +1,41 @@
+{
+  "id": "0725f0f0-a776-42da-a69f-be6868136dae",
+  "title": "Lee Cronin – A múmia",
+  "originalTitle": "Lee Cronin's The Mummy",
+  "overview": "Egy újságíró fiatal lánya nyomtalanul eltűnik a sivatagban. Nyolc évvel később a megtört családot váratlan sokk éri, amikor a lány visszatér hozzájuk. Az örömteli viszontlátás helyett azonban egy valóságos rémálom kezdődik.",
+  "backdropPath": "/wr8k3DsJvqlFeR3xE1xfIsasNUb.jpg",
+  "posterPath": "/vMA3nXmjQ5LMAxQWrXigEZaBych.jpg",
+  "releaseDate": "2026-04-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1d80c801-a5e7-47a9-a93c-197203c48c37",
+      "title": "Lee Cronin – A múmia",
+      "subtitle": null,
+      "timestampString": "00:52:50",
+      "timestampInSeconds": 3170,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #326",
+        "youtubeId": "PyX_W5BWsXo",
+        "thumbnailUrl": "https://i.ytimg.com/vi/PyX_W5BWsXo/hqdefault.jpg",
+        "durationInMinutes": 236,
+        "releaseDate": 1778948292000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

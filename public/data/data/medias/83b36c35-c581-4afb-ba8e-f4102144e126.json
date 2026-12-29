@@ -1,0 +1,45 @@
+{
+  "id": "83b36c35-c581-4afb-ba8e-f4102144e126",
+  "title": "Eltűnt",
+  "originalTitle": "Missing",
+  "overview": "Amikor édesanyja eltűnik, miközben új barátjával Kolumbiában nyaral, June válaszok utáni keresését a nemzetközi bürokrácia akadályozza. A több ezer mérfölddel távolabb, Los Angelesben rekedt June kreatívan használja a karnyújtásnyira lévő legújabb technológiát, hogy megpróbálja megtalálni, mielőtt túl késő lenne.",
+  "backdropPath": "/tVH1qEFyKiCpP6kNDFyXKW2Tiif.jpg",
+  "posterPath": "/zPhAPwRkkgx800mYmN6MHYAJAvX.jpg",
+  "releaseDate": "2023-01-19T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "d9bd28df-67d7-4306-b8fb-fbb3029b5774",
+      "title": "Eltűnt",
+      "subtitle": null,
+      "timestampString": "02:01:35",
+      "timestampInSeconds": 7295,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #251",
+        "youtubeId": "sMMPgkRN14I",
+        "thumbnailUrl": "https://i.ytimg.com/vi/sMMPgkRN14I/hqdefault.jpg",
+        "durationInMinutes": 273,
+        "releaseDate": 1678475107000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

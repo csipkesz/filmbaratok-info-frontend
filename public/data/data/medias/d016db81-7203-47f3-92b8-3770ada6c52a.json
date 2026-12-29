@@ -1,0 +1,45 @@
+{
+  "id": "d016db81-7203-47f3-92b8-3770ada6c52a",
+  "title": "Wonder Woman 1984",
+  "originalTitle": "Wonder Woman 1984",
+  "overview": "Hidegháború. Az ezerkilencszázhetvenes-nyolcvanas évekbeli Európában, a közelinek látszó atomháború árnyékában igazán szükség volt hősökre. Diana sem maradhat tétlen: igazságérzete a régi, ereje nagyobb, mint valaha, úgy érzi, tennie kell valamit azért, hogy a világ kevésbé veszélyes hely legyen.",
+  "backdropPath": "/egg7KFi18TSQc1s24RMmR9i2zO6.jpg",
+  "posterPath": "/z9hVW2JKLbWLFjYSbVyN6T1mYef.jpg",
+  "releaseDate": "2020-12-16T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "9ecc2fed-eef7-476c-b4dd-393c8aed5709",
+      "title": "Wonder Woman 1984",
+      "subtitle": null,
+      "timestampString": "00:31:08",
+      "timestampInSeconds": 1868,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #204",
+        "youtubeId": "uCWG2Ku59nQ",
+        "thumbnailUrl": "https://i.ytimg.com/vi/uCWG2Ku59nQ/hqdefault.jpg",
+        "durationInMinutes": 207,
+        "releaseDate": 1610723034000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

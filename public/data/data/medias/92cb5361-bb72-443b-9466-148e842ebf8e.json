@@ -1,0 +1,41 @@
+{
+  "id": "92cb5361-bb72-443b-9466-148e842ebf8e",
+  "title": "Pirula Panda",
+  "originalTitle": "Turning Red",
+  "overview": "Mei Lee, a 13 éves magabiztos lány próbál anyukája kötelességtúdó lánya lenni, miközben küzd a kamaszkori problémákkal. Védelme érdekében édesanyja, Ming mindig lánya közelében van, ami egy sajnálatos valóság a kamasz számára. És ha a változások a lány érdeklődési körében, kapcsolataiban és testében nem lenne elég, mindannyiszor, amikor ő túl izgatott lesz (szinte mindig), átváltozik egy hatalmas vörös pandává.",
+  "backdropPath": "/fOy2Jurz9k6RnJnMUMRDAgBwru2.jpg",
+  "posterPath": "/7U6YRbZU6UP76CjVpqmLXooWbtn.jpg",
+  "releaseDate": "2022-03-10T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "1ae26253-a55e-4c50-9e35-bdc14fb3075d",
+      "title": "Pirula Panda",
+      "subtitle": null,
+      "timestampString": "01:29:30",
+      "timestampInSeconds": 5370,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #231",
+        "youtubeId": "GwvFCLoE8cY",
+        "thumbnailUrl": "https://i.ytimg.com/vi/GwvFCLoE8cY/hqdefault.jpg",
+        "durationInMinutes": 252,
+        "releaseDate": 1650126613000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

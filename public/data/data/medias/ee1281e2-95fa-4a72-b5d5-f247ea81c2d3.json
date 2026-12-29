@@ -1,0 +1,45 @@
+{
+  "id": "ee1281e2-95fa-4a72-b5d5-f247ea81c2d3",
+  "title": "Én játszom Rockyt",
+  "originalTitle": "I Play Rocky",
+  "overview": "Szinte hihetetlen igaz történet egy ismeretlen színészről, aki szentül hitte, hogy a feladata nem merül ki a Rocky megírásában – arra rendeltetett, hogy ő maga legyen Rocky Balboa. Fáradhatatlanul utasítva vissza minden ajánlatot, ami ettől eltér, Sylvester Stallone mindenét egy lapra (magára) teszi fel, és kitart a végsőkig a főszerep eljátszásáért, hiába tűnik lehetetlennek a dolog. Állhatatossága az egyik legismertebb történet a győzelmet arató esélytelenről, melynek eredménye az egyik legismertebb film a győzelmet arató esélytelenről.",
+  "backdropPath": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+  "posterPath": "/xe84TJqMXu3ZEPB247ydPk1zLxa.jpg",
+  "releaseDate": "2026-11-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "2474bcca-9311-46c2-a093-bc2c3862ac93",
+      "title": "Én játszom Rockyt",
+      "subtitle": null,
+      "timestampString": "00:06:45",
+      "timestampInSeconds": 405,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #340",
+        "youtubeId": "KWxPdCU-W4Y",
+        "thumbnailUrl": "https://i.ytimg.com/vi/KWxPdCU-W4Y/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1797445249000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

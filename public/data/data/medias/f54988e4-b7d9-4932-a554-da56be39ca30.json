@@ -1,0 +1,41 @@
+{
+  "id": "f54988e4-b7d9-4932-a554-da56be39ca30",
+  "title": "Szólít a szörny",
+  "originalTitle": "A Monster Calls",
+  "overview": "A 12 éves Conor csodálatos fantáziával és rajztehetséggel megáldott kisfiú. Amikor élete legnagyobb megpróbáltatásával kell szembenéznie, nem akármilyen segítőt kap: egy hatalmas szörny látogat el hozzá éjszakánként, aki fantasztikus történetekkel ébreszti fel a fiúban szunnyadó erőt és bátorságot. Conor végül a mesék és a szörny segítségével nemcsak édesanyja súlyos betegségével, és iskolatársai zaklatásával küzd meg, de a saját félelmeivel, dühével és bűntudatával is.",
+  "backdropPath": "/9iz9NrxldLvJof2133xvQH5vvhh.jpg",
+  "posterPath": "/grZy560flXvEGhTZqbALfj9WFo8.jpg",
+  "releaseDate": "2016-10-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f9339cca-2d4c-44a5-ac5c-911182bc6eee",
+      "title": "Szólít a szörny",
+      "subtitle": null,
+      "timestampString": "02:18:40",
+      "timestampInSeconds": 8320,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #118",
+        "youtubeId": "tsYYwq3fdTw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/tsYYwq3fdTw/hqdefault.jpg",
+        "durationInMinutes": 239,
+        "releaseDate": 1490634596000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

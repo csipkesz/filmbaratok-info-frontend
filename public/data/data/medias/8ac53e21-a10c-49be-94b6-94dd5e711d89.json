@@ -1,0 +1,41 @@
+{
+  "id": "8ac53e21-a10c-49be-94b6-94dd5e711d89",
+  "title": "K-pop démonvadászok",
+  "originalTitle": "KPop Demon Hunters",
+  "overview": "Amikor Rumi, Mira és Zoey K-pop-szupersztárok koncertje nem telt házas, a titkos képességeiket használják, hogy megvédjék rajongóikat a természetfeletti fenyegetésektől.",
+  "backdropPath": "/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
+  "posterPath": "/57YDbHvzqR8zMqjbCzfwk99A9G.jpg",
+  "releaseDate": "2025-06-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "15489fc8-3c9e-4f44-97f2-a35f231a04c8",
+      "title": "K-pop démonvadászok",
+      "subtitle": null,
+      "timestampString": "02:05:30",
+      "timestampInSeconds": 7530,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #308",
+        "youtubeId": "JX8Yhmv3ho0",
+        "thumbnailUrl": "https://i.ytimg.com/vi/JX8Yhmv3ho0/hqdefault.jpg",
+        "durationInMinutes": 210,
+        "releaseDate": 1755468901000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

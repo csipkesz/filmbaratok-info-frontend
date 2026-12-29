@@ -1,0 +1,45 @@
+{
+  "id": "0a32b16c-a083-4d87-b1d1-20b6813037bb",
+  "title": "The Zero Theorem",
+  "originalTitle": "The Zero Theorem",
+  "overview": "Qohen Leth számítógépes hacker, aki visszahúzódva él egy kiégett kápolnában. Azon dolgozik, hogy megoldja a Zéró-tételt, azaz tulajdonképpen megfejtse az élet értelmét, egy olyan alak megbízásából, akit még soha nem látott. Figyelmét a munkájáról váratlanul eltereli csábító nő és Bob, egy tizenéves fiú érkezése.",
+  "backdropPath": "/6RcWkHz1LT8wJBlAwYRoq2nOzG6.jpg",
+  "posterPath": "/jRQaqNRdq1xAl4YMVK2qooLrCrE.jpg",
+  "releaseDate": "2013-09-20T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "8a5bc84b-723f-4033-886f-9b2ba1883de9",
+      "title": "The Zero Theorem",
+      "subtitle": null,
+      "timestampString": "02:25:32",
+      "timestampInSeconds": 8732,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #55",
+        "youtubeId": "QgGmQw_m1m8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/QgGmQw_m1m8/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1407941546000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

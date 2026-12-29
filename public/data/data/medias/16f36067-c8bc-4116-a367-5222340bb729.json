@@ -1,0 +1,45 @@
+{
+  "id": "16f36067-c8bc-4116-a367-5222340bb729",
+  "title": "Megalopolis",
+  "originalTitle": "Megalopolis",
+  "overview": "A Megalopolisz jövőképében Új Róma városának fényűző, hatalmas felhőkarcolói között komoly ellentétek feszülnek. Az ambiciózus és vizionárius építész, Cesar Catilina progresszív gondolkodásával szemben áll Franklyn Cicero polgármester hatalmi beágyazottsága és kapzsiságtól hajtott játszmái. A kettejük közötti konfliktust tovább hevíti Cesar kapcsolata a polgármester lányával, Juliával, aki számára a tét nemcsak a város jövője, hanem szerelme és családja is.",
+  "backdropPath": "/1DHbZ1XRvdeXbD2P7W1OJbxqN9b.jpg",
+  "posterPath": "/pH5BFEYuzaqPlezx4h1c8bLuAVW.jpg",
+  "releaseDate": "2024-09-25T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "a81ad632-28f1-481e-ad2d-13a0a61c5845",
+      "title": "Megalopolis",
+      "subtitle": null,
+      "timestampString": "03:06:16",
+      "timestampInSeconds": 11176,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #288",
+        "youtubeId": "y8PRwmbTmMM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/y8PRwmbTmMM/hqdefault.jpg",
+        "durationInMinutes": 241,
+        "releaseDate": 1729192342000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

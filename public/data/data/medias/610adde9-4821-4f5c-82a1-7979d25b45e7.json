@@ -1,0 +1,41 @@
+{
+  "id": "610adde9-4821-4f5c-82a1-7979d25b45e7",
+  "title": "Exit through the gift shop",
+  "originalTitle": "Exit Through the Gift Shop",
+  "overview": "Adott a világ egyik leghíresebb graffitise, szebben fogalmazva street art művésze, Banksy, valamint egy fura francia bolt tulaj, aki amatőr filmes. Utóbbi elhatározza, hogy dokumentumfilmet forgat Banksyről, aki mivel művészete büntetőjogi kategóriának minősül, nem fogadja lelkesen újdonsült \"barátja\" közeledését. Végül Banksy a kamerát az operatőr \"ellen\" fordítja, így végül a filmes lett alkotásának főszereplője, de persze feltűnnek a világ leghíresebb graffiti művészei is.",
+  "backdropPath": "/yGtoR1fi3e2xU7N91cb2DKJjtyL.jpg",
+  "posterPath": "/ruM5ehUQlHC1Kx3SF18d6klfrAx.jpg",
+  "releaseDate": "2010-03-05T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "565f8327-e489-4873-9c04-4e43480bb578",
+      "title": "Exit through the gift shop",
+      "subtitle": null,
+      "timestampString": "03:03:56",
+      "timestampInSeconds": 11036,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #120",
+        "youtubeId": "-3teFOfAauw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-3teFOfAauw/hqdefault.jpg",
+        "durationInMinutes": 251,
+        "releaseDate": 1493646027000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "b6d31b3a-ebfc-450d-8458-d4739470ee97",
+  "title": "Vivarium",
+  "originalTitle": "Vivarium",
+  "overview": "Álmaik otthonát keresve Gemma és Tom találkozik egy hóbortos ingatlanossal, aki tökéletes lakást ígér nekik: egy csendes és kényelmes helyet, amely minden igényüket kielégíti. A pár úgy dönt, megtekintik a szóban forgó családi házat, ám a környék egyforma épületeinek véget nem érő sora kissé visszaveti a lelkesedésüket. Nem is sejtik, hogy ez még a legkisebb probléma, ami rájuk vár…",
+  "backdropPath": "/zLa8fA7boGtNoNH7n6iYi9UqoaH.jpg",
+  "posterPath": "/aMTOjYh5DCwtWFiirpJMNtzIx2h.jpg",
+  "releaseDate": "2019-09-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "325f9c97-b329-45a3-a6ee-d5050db8136d",
+      "title": "Vivarium",
+      "subtitle": null,
+      "timestampString": "01:39:10",
+      "timestampInSeconds": 5950,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #188",
+        "youtubeId": "0HEzLOYhLD4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/0HEzLOYhLD4/hqdefault.jpg",
+        "durationInMinutes": 184,
+        "releaseDate": 1587743952000,
+        "participants": [
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

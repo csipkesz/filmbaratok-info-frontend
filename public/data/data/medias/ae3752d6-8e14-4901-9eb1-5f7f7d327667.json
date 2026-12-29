@@ -1,0 +1,58 @@
+{
+  "id": "ae3752d6-8e14-4901-9eb1-5f7f7d327667",
+  "title": "A farkas gyermekei",
+  "originalTitle": "Raised by Wolves",
+  "overview": "A világűr gyarmatosításának korai szakaszában két android feladata, hogy emberi gyerekeket neveljenek egy bolygón. Apának és Anyának komoly kihívással kell szembenéznie, amikor a kolóniát széteséssel fenyegeti egy vallási konfliktus.",
+  "backdropPath": "/na2xUduK8HviOFT97TiFG2MkJmY.jpg",
+  "posterPath": "/5nM5qJTgHZPgzfUfZPQazOJB8fA.jpg",
+  "releaseDate": "2020-09-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "35afa946-e767-4868-847f-aa6d35bd42e6",
+      "title": "A farkas gyermekei 2. évad",
+      "subtitle": "2. évad",
+      "timestampString": "00:31:45",
+      "timestampInSeconds": 1905,
+      "isSpoiler": false,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: Sorozatok (Békeharcos, A farkas gyermekei 2. évad, Holdlovag)",
+        "youtubeId": "b3LUO08pTFI",
+        "thumbnailUrl": "https://i.ytimg.com/vi/b3LUO08pTFI/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1653110209000,
+        "participants": [
+          {
+            "id": "2b1932a2-000d-4777-81d3-0cc46f5a76ac",
+            "name": "Shirin"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          }
+        ]
+      }
+    },
+    {
+      "id": "50dc8439-e38c-4d0b-86fc-1dbd2530f17a",
+      "title": "A farkas gyermekei 1. évad [SPOILERES]",
+      "subtitle": "1. évad",
+      "timestampString": null,
+      "timestampInSeconds": 0,
+      "isSpoiler": true,
+      "content": {
+        "category": "EXPRESS",
+        "title": "Filmbarátok Expressz: A farkas gyermekei 1. évad [SPOILERES]",
+        "youtubeId": "33dV3QKrFHw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/33dV3QKrFHw/hqdefault.jpg",
+        "durationInMinutes": 0,
+        "releaseDate": 1603103916000,
+        "participants": []
+      }
+    }
+  ]
+}

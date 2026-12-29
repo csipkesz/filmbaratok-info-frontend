@@ -1,0 +1,41 @@
+{
+  "id": "08664290-cfbc-41ef-8a8e-81f640b6063c",
+  "title": "Alvilági játékok",
+  "originalTitle": "Lucky Number Slevin",
+  "overview": "Slevin Kelevra tudja, a bajok csőstül jönnek. Először megcsalják, majd kirabolják, végül végzetesen összetévesztik a haverjával. Slevin néhány óra leforgása alatt egy gengszterháború közepén találja magát, sarkában a halálos Macska úrral. A Főnök megbízásából meg kell ölnie a rivális banda vezetőjének, a Rabbinak a fiát, míg a Rabbi 33 ezer dollárt követel tőle. Mindkét helyen az életével fizet, ha a határidő lejár. A fiú egyetlen segítsége a szép Lindsey, aki nem is sejti, hogy Slevin ki is valójában.",
+  "backdropPath": "/ShDHEWiJ4NL6ldn4W2m3bEkIBr.jpg",
+  "posterPath": "/hR8RckmUsHgi5iIgNpyIUuJthFZ.jpg",
+  "releaseDate": "2006-02-24T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "011be600-43ef-418c-8167-33b2c39af4bf",
+      "title": "Alvilági játékok",
+      "subtitle": null,
+      "timestampString": "01:54:00",
+      "timestampInSeconds": 6840,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #81",
+        "youtubeId": "jxVu-FT-Qv8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/jxVu-FT-Qv8/hqdefault.jpg",
+        "durationInMinutes": 158,
+        "releaseDate": 1442306890000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

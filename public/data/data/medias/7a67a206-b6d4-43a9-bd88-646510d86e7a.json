@@ -1,0 +1,45 @@
+{
+  "id": "7a67a206-b6d4-43a9-bd88-646510d86e7a",
+  "title": "Top Gun: Maverick",
+  "originalTitle": "Top Gun: Maverick",
+  "overview": "Több mint harminc évnyi szolgálat után a haditengerészet egyik legkiválóbb pilótájaként, kikerülve a földi szolgálathoz szükséges előléptetést, Pete „Maverick” Mitchell azon kapja magát, hogy egy különítményt képez ki egy speciális küldetésre, amihez hasonlót még egyetlen pilóta sem látott.",
+  "backdropPath": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+  "posterPath": "/tJCErs6CrSHWdqOaC1LprTmNA1O.jpg",
+  "releaseDate": "2022-05-21T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5a4e5747-045c-46a8-9b80-dae314c65e13",
+      "title": "Top Gun: Maverick",
+      "subtitle": null,
+      "timestampString": "00:52:20",
+      "timestampInSeconds": 3140,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #233",
+        "youtubeId": "YF7Jep8cRvw",
+        "thumbnailUrl": "https://i.ytimg.com/vi/YF7Jep8cRvw/hqdefault.jpg",
+        "durationInMinutes": 256,
+        "releaseDate": 1654016337000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

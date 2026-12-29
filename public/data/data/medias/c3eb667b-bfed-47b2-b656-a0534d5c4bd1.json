@@ -1,0 +1,45 @@
+{
+  "id": "c3eb667b-bfed-47b2-b656-a0534d5c4bd1",
+  "title": "Instant család",
+  "originalTitle": "Instant Family",
+  "overview": "Ellie és Pete sikeres vállalkozókként régi házakat újítanak fel és adnak el. Párként egyre gyakrabban merül fel köztük a családalapítás kérdése, és bizony úgy érzik, hogy lassan eljár felettük az idő emiatt, így elhatározzák, hogy örökbe fogadnak egy ötéves gyermeket. Ám az elvárásaik ellenére a sors egy tinédzserrel találják szemben magukat, akinek még két testvére van. Nem kell sok idő hozzá, hamar családdá fonódnak össze.",
+  "backdropPath": "/hgESQ2sK21j22Yode4w99jfwj44.jpg",
+  "posterPath": "/fYIPBF5XBcNSoZqssUomTWlocyq.jpg",
+  "releaseDate": "2018-11-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4a6a9e5a-c029-4959-a02c-26a04c6dba35",
+      "title": "Instant család",
+      "subtitle": null,
+      "timestampString": "01:10:49",
+      "timestampInSeconds": 4249,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #162",
+        "youtubeId": "Pm_3kToMJek",
+        "thumbnailUrl": "https://i.ytimg.com/vi/Pm_3kToMJek/hqdefault.jpg",
+        "durationInMinutes": 231,
+        "releaseDate": 1550070901000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

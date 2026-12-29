@@ -1,0 +1,45 @@
+{
+  "id": "e167873d-2176-4630-9865-d43276673cca",
+  "title": "Lightyear",
+  "originalTitle": "Lightyear",
+  "overview": "Buzz Lightyear és robottársa, Sox intergalaktikus kalandra indul egy csapat újonccal.",
+  "backdropPath": "/hwUxHPkuUleJeoick4uZsrKDXxF.jpg",
+  "posterPath": "/ox4goZd956BxqJH6iLwhWPL9ct4.jpg",
+  "releaseDate": "2022-06-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "bc716a63-b840-4f5e-a7ff-30488f16c7f8",
+      "title": "Lightyear",
+      "subtitle": null,
+      "timestampString": "00:49:20",
+      "timestampInSeconds": 2960,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #235",
+        "youtubeId": "E8HgTAqoW8U",
+        "thumbnailUrl": "https://i.ytimg.com/vi/E8HgTAqoW8U/hqdefault.jpg",
+        "durationInMinutes": 220,
+        "releaseDate": 1657007879000,
+        "participants": [
+          {
+            "id": "4b1fb3b2-9fa2-4420-9508-3c442a258077",
+            "name": "Anna"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

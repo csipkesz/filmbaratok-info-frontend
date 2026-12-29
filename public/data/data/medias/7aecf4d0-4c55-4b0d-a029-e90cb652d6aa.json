@@ -1,0 +1,45 @@
+{
+  "id": "7aecf4d0-4c55-4b0d-a029-e90cb652d6aa",
+  "title": "Legendás állatok: Dumbledore titkai",
+  "originalTitle": "Fantastic Beasts: The Secrets of Dumbledore",
+  "overview": "Albus Dumbledore egykori tanítványa segítségét kéri, hogy meghiúsítsa Grindelwald varázslóvilág feletti irányítás átvételére irányuló terveit. Göthe beleegyezik, hogy egy varázslókból, boszorkányokból és a bátor mugli pékből álló csapatot, egy veszélyes küldetésre vezesse, ahol régi és új vadállatokkal találkoznak, és összecsapnak Grindelwald követőinek egyre növekvő légiójával.",
+  "backdropPath": "/zGLHX92Gk96O1DJvLil7ObJTbaL.jpg",
+  "posterPath": "/gBBHCJ3rYhS9zPkvSdEmifVS4Aq.jpg",
+  "releaseDate": "2022-04-06T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "061c221e-1673-478a-ac5d-c3eff55aea1b",
+      "title": "Legendás állatok: Dumbledore titkai",
+      "subtitle": null,
+      "timestampString": "01:27:30",
+      "timestampInSeconds": 5250,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #232",
+        "youtubeId": "9TzGQXyouWk",
+        "thumbnailUrl": "https://i.ytimg.com/vi/9TzGQXyouWk/hqdefault.jpg",
+        "durationInMinutes": 238,
+        "releaseDate": 1651670332000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "b296bf51-308e-467b-82bd-3eb1ecf742fa",
+            "name": "Gábor"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

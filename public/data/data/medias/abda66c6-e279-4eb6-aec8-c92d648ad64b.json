@@ -1,0 +1,45 @@
+{
+  "id": "abda66c6-e279-4eb6-aec8-c92d648ad64b",
+  "title": "Számkivetett a holdon",
+  "originalTitle": "김씨 표류기",
+  "overview": "Az eladósodott kisember, Kim úr öngyilkosságot kísérel meg, leveti magát Szöul egyik hídjáról, ám a megnyugvást hozó mennyország helyett egy lakatlan szigeten ébred. A folyóparti lakások egyikében él egy lány, aki már három éve nem mozdult ki az otthonából.",
+  "backdropPath": "/t9T6jKk2TqDqzpWTCMSeMNjYcX7.jpg",
+  "posterPath": "/jRrdzFcJUTz9yb6A5quSQrvhJDB.jpg",
+  "releaseDate": "2009-05-14T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "f18b871e-fe56-4422-9c97-a1baddb03ea9",
+      "title": "Számkivetett a holdon",
+      "subtitle": null,
+      "timestampString": "02:43:20",
+      "timestampInSeconds": 9800,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #140",
+        "youtubeId": "LQ8tU4s4F2M",
+        "thumbnailUrl": "https://i.ytimg.com/vi/LQ8tU4s4F2M/hqdefault.jpg",
+        "durationInMinutes": 184,
+        "releaseDate": 1521209750000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

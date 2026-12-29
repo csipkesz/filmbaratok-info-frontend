@@ -1,0 +1,45 @@
+{
+  "id": "7f2454df-c083-481d-a188-e744c51f33e3",
+  "title": "Borg/McEnroe",
+  "originalTitle": "Borg vs McEnroe",
+  "overview": "Wimbledon, 1980. Évtizedek óta a legcsapadékosabb nyár. Mindenki várja, hogy a világ első számú teniszezője, Björn Borg megszerezze az ötödik wimbledoni bajnoki címét. De csak kevesen tudnak a színfalak mögött zajló drámáról: a mindössze 24 éves Borg az összeomlás határán áll: fásult, kimerült, kételyek gyötrik. Eközben kihívójának, a húszéves John McEnroe-nak feltett szándéka, hogy letaszítja a trónról az eddigi bajnokot...",
+  "backdropPath": "/led6mPvEAMsF5fpJUqiUy07ZPty.jpg",
+  "posterPath": "/njCMqwxJ8eA47Q2PvPiGteWj7aR.jpg",
+  "releaseDate": "2017-09-08T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4b94eed3-a20f-4541-b870-3cdc815aa142",
+      "title": "Borg/McEnroe",
+      "subtitle": null,
+      "timestampString": "02:03:47",
+      "timestampInSeconds": 7427,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #131",
+        "youtubeId": "QymLKg2wvV4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/QymLKg2wvV4/hqdefault.jpg",
+        "durationInMinutes": 230,
+        "releaseDate": 1509033085000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

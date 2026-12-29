@@ -1,0 +1,45 @@
+{
+  "id": "3cffdf7a-06ab-45eb-ae91-0acbd78911de",
+  "title": "Mandy",
+  "originalTitle": "Mandy",
+  "overview": "Az Úr 1983. évében járunk, Red Miller és Mandy Bloom egy társadalomból kivonult, remeteként élő pár, akik a szeretetben és békében való létezés legmagasabb szintjére törekszenek. Egy napon azonban egy szadista szektavezető, Jeremiah Sand  és kegyetlen bandája tör rájuk a világ mocskától eddig védett búvóhelyükön, ami elindítja Redet a bosszú vérgőzös, a pokol lángjaival szegélyezett, lázálomszerű útján.",
+  "backdropPath": "/tNa19CK0CQZl5rxZ35QRdKAT2s0.jpg",
+  "posterPath": "/98lXme37iAgFcoN6Gkm4HH5z6rG.jpg",
+  "releaseDate": "2018-09-13T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "c2bc26d8-7ae4-482f-b335-724cb50d3468",
+      "title": "Mandy",
+      "subtitle": null,
+      "timestampString": "02:59:20",
+      "timestampInSeconds": 10760,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #153",
+        "youtubeId": "o2r_oHM2CEM",
+        "thumbnailUrl": "https://i.ytimg.com/vi/o2r_oHM2CEM/hqdefault.jpg",
+        "durationInMinutes": 239,
+        "releaseDate": 1539286396000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

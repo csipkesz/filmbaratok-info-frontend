@@ -1,0 +1,49 @@
+{
+  "id": "d785ce01-b9e9-4841-899a-30a5574e84ab",
+  "title": "A régi város",
+  "originalTitle": "Manchester by the Sea",
+  "overview": "Nem mintha olyan nagyszerű élete volna eddig, de Lee ragaszkodik hozzá. Amikor a bátyja halála után kiderül, hogy neki kell felelősséget vállalnia kamaszodó unokaöccséért, mégis kénytelen mindent feladni és visszaköltözni abba a kisvárosba, ahol felnőtt. És ahol túl sok emlék várja. Régi nő, régi barátok, régi titkok. És a feladat: túllendülni a gyászon, és talán belekezdeni egy másik életbe – amit a bátyja, a rábízott kamaszsrác apja választott számára.",
+  "backdropPath": "/fjk4eE8Ypke4YLv5A3ArDH4GzYH.jpg",
+  "posterPath": "/o4JLYLNA8cjVhmbnv1BCpGrhvhU.jpg",
+  "releaseDate": "2016-11-17T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4327897a-2d00-435b-b39c-cfc3e27e155b",
+      "title": "A régi város",
+      "subtitle": null,
+      "timestampString": "01:05:30",
+      "timestampInSeconds": 3930,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #117",
+        "youtubeId": "pgzo-WxFTbU",
+        "thumbnailUrl": "https://i.ytimg.com/vi/pgzo-WxFTbU/hqdefault.jpg",
+        "durationInMinutes": 176,
+        "releaseDate": 1487953222000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "be57677e-38ff-429b-8090-abbb46398496",
+            "name": "Szöllőskei Gábor"
+          }
+        ]
+      }
+    }
+  ]
+}

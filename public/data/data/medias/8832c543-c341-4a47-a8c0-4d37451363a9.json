@@ -1,0 +1,45 @@
+{
+  "id": "8832c543-c341-4a47-a8c0-4d37451363a9",
+  "title": "Bill & Ted face the music",
+  "originalTitle": "Bill & Ted Face the Music",
+  "overview": "2020-at írunk, amikor az időutazó, wannabe rocksztárok, Bill (Alex Winter) és Ted (Keanu Reeves) élik az átlagos középkorúak mindennapi életét: dolgozni járnak, gyereket nevelnek. Ám máig nem sikerült megírniuk azt a megjövendölt dalt, ami egyesítené a széthullóban levő világot, így a Földet katasztrófa fenyegeti. Ez az utolsó esélyük, hogy beteljesítsék rock and roll sorsukat, ami egyúttal a bolygó valóságának megmentését is jelenti, ezért a már fáradékony és nem éppen fiatal legjobb barátok új kalandra indulnak. Elutaznak a jövőbe, hogy jövőbeli énjüktől kérjenek segítséget a dal megírásához, amivel elkerülhető az emberiség pusztulása. Útjuk során segítségükre sietnek lányaik, néhány történelmi személyiség és pár zenei legenda is.",
+  "backdropPath": "/ceVaixg5VUfx8j0N81FT0hRayRm.jpg",
+  "posterPath": "/s7Tx2OujO62rD8GB3s9Vi6OaFnF.jpg",
+  "releaseDate": "2020-08-27T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7b6400a8-97fe-4db8-b6ed-d56f47e1fd97",
+      "title": "Bill & Ted face the music",
+      "subtitle": null,
+      "timestampString": "03:13:16",
+      "timestampInSeconds": 11596,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #197",
+        "youtubeId": "j1hyfnPoTyg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/j1hyfnPoTyg/hqdefault.jpg",
+        "durationInMinutes": 296,
+        "releaseDate": 1600408834000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

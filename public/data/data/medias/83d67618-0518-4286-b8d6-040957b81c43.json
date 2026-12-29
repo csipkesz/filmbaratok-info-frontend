@@ -1,0 +1,45 @@
+{
+  "id": "83d67618-0518-4286-b8d6-040957b81c43",
+  "title": "Dermesztő hajsza",
+  "originalTitle": "Cold Pursuit",
+  "overview": "A fagyos coloradói síközpontban hókotró-sofőrként dolgozó Nels nyugodt élete fenekestül felfordul, mikor fiát, a helyi, nagy hatalmú drogbáró meggyilkolja. Az Év Polgára cím birtokosa még sosem tért le a helyes útról, egészen mostanáig: a feldühödött apa kezébe veszi az irányítást, extrém előítéletekkel és nehézfegyverekkel felvértezve bosszúhadjáratba kezd. A gyilkos tempójú Nelst egyetlen cél élteti, egytől egyig ki akarja iktatni a kartell embereit… és az egykor feddhetetlen hómunkás kezei között csak úgy hullanak a gengszterek a hófödte hegyekben…",
+  "backdropPath": "/aiM3XxYE2JvW1vJ4AC6cI1RjAoT.jpg",
+  "posterPath": "/75n4hZtOGmVpiicL9ZS0zxL7g28.jpg",
+  "releaseDate": "2019-02-07T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "4c1d066f-c69d-439f-a875-9ca77f92cd68",
+      "title": "Dermesztő hajsza",
+      "subtitle": null,
+      "timestampString": "01:31:45",
+      "timestampInSeconds": 5505,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #164",
+        "youtubeId": "8dO_Vj7_jg8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/8dO_Vj7_jg8/hqdefault.jpg",
+        "durationInMinutes": 258,
+        "releaseDate": 1553010517000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "c58945d3-e208-4c8e-9d05-79aa6cd8187d",
+  "title": "Exit 8",
+  "originalTitle": "Exit 8A",
+  "overview": "",
+  "backdropPath": null,
+  "posterPath": "/8VXcFgJQRjkhOi6bV3FOdxeMFJ9.jpg",
+  "releaseDate": "2004-01-15T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "eb396d00-c104-4f25-99fd-330b186ad18f",
+      "title": "Exit 8",
+      "subtitle": null,
+      "timestampString": "02:24:40",
+      "timestampInSeconds": 8680,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #322",
+        "youtubeId": "f696VdP9-xg",
+        "thumbnailUrl": "https://i.ytimg.com/vi/f696VdP9-xg/hqdefault.jpg",
+        "durationInMinutes": 273,
+        "releaseDate": 1773775641000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}

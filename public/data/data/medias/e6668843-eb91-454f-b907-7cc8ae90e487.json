@@ -1,0 +1,45 @@
+{
+  "id": "e6668843-eb91-454f-b907-7cc8ae90e487",
+  "title": "A part",
+  "originalTitle": "The Beach",
+  "overview": "Richard a világ legszabadabb embere, csupán három dologra van szüksége a túléléshez: nikotinra, videojátékokra és Vietnamban játszódó háborús filmekre. Egyébként szabad, mint a madár, a világot járja, és nem törődik semmivel.Egy lepusztult és elhagyott bangkoki szállodában öngyilkos lesz lepusztult és elhagyott szomszédja, és Richardra hagy egy térképet, mely egy titokzatos szigetre vezető utat mutat. A srác nem is akar ennél többet tudni, nekivág az útnak, megküzd a tengerrel és a hadsereggel, hogy végül rátaláljon valamire, ami csodálatos, elmesélhetetlen és megközelíthetetlen. Aztán fokozatosan kiderül, hogy a sziget mégsem hasonlít annyira a paradicsomhoz, mint azt első látásra gondolná az ember. A paradicsomnak például nem volt ennyi furcsa lakója. Ami pedig a megközelíthetetlenséget illeti: ha éppen menekülni kell egy szigetről, akkor nem előny, ha senki sem tudja, hol az a sziget…",
+  "backdropPath": "/gj4v8pmU6Noxrjry2upTAIQ88xF.jpg",
+  "posterPath": "/eAneLOX6bFla7cOXiSPkImWMz8N.jpg",
+  "releaseDate": "2000-02-03T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "7d79c5d9-774b-4e1b-a4ae-fd340d2e3c62",
+      "title": "A part",
+      "subtitle": null,
+      "timestampString": "01:12:46",
+      "timestampInSeconds": 4366,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #55",
+        "youtubeId": "QgGmQw_m1m8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/QgGmQw_m1m8/hqdefault.jpg",
+        "durationInMinutes": 204,
+        "releaseDate": 1407941546000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "08cf72a0-b5bb-49b3-8c05-79d217b4add8",
+            "name": "Zoly"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "f7f0546a-7e6f-4f26-9651-20ad24d99126",
+  "title": "Brightburn – A lángoló fiú",
+  "originalTitle": "Brightburn",
+  "overview": "Brandon Breyerről kiderül, hogy egy másik világból érkezett hozzánk, és a gyermektelen Breyer-család befogadta őt, hogy aztán közösen szembesüljenek azzal, hogy a fiú különleges képességekkel rendelkezik. Aztán itt jön a fordulat: ahelyett, hogy ezeket világmegváltásra használná, inkább az emberek ellen fordítja - igen hátborzongató módon.",
+  "backdropPath": "/j3w3lT3ABvJsVE3byNOMCYmnGMB.jpg",
+  "posterPath": "/w1fEFYrHWW2rZhM4HBP3FUwz31T.jpg",
+  "releaseDate": "2019-05-09T00:00:00.000Z",
+  "topics": [
+    {
+      "id": "5bd98e1a-511d-4a75-9f5a-a8892170d5c6",
+      "title": "Brightburn – A lángoló fiú",
+      "subtitle": null,
+      "timestampString": "03:45:44",
+      "timestampInSeconds": 13544,
+      "isSpoiler": false,
+      "content": {
+        "category": "PODCAST",
+        "title": "Filmbarátok Podcast #169",
+        "youtubeId": "-bLznzpWJe8",
+        "thumbnailUrl": "https://i.ytimg.com/vi/-bLznzpWJe8/hqdefault.jpg",
+        "durationInMinutes": 317,
+        "releaseDate": 1559569793000,
+        "participants": [
+          {
+            "id": "0670ee16-3467-4710-b8fa-9cf17f471709",
+            "name": "Blacksheep"
+          },
+          {
+            "id": "6d8c03a3-3111-4347-a99b-fe4bb1d5ff3b",
+            "name": "Gergő"
+          },
+          {
+            "id": "98d97ef2-76e4-4e47-aed5-32a9df0a7ce0",
+            "name": "freddyD"
+          },
+          {
+            "id": "dc95445d-3e53-4210-841e-8ccb91711450",
+            "name": "Sorter"
+          }
+        ]
+      }
+    }
+  ]
+}
